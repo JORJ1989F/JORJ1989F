@@ -54,6 +54,8 @@ def under(g,cols,seed,z=-9,m=None):
     for i in range(46):
         x=r.uniform(-46,46); y=r.uniform(26,62); b=bush('ub',[g['leaf'],g['lime'],g['dark'],g['blue']][i%4],None,26,r.uniform(3,6),r.choice([.35,.5]),1.1,4,r.choice(['oval','heart','lance','strap']),seed+i,1.); b.location=(x,y,z+r.uniform(0,3))
     for i in range(12): p=pot(mat('clay','#8f4523','#c4713f','clay',.8,1.3,.4,dark=.8),2.6,4); p.location=(r.uniform(-40,40),r.uniform(25,40),z)
+def keep(ok,o):
+    o.hide_render=not ok # glass shards stay off the playing field
 EDGE=lambda x,y:max(0,min(1,(max(abs(x)-12.1,y-15.7,-1.8-y))*.35))
 def tuft(m,seed,n=26,L=.8,W=.05): 
     r=random.Random(seed); b=Bag(); lv=leafv(1,W,.9,.2,'lance',3,6)
@@ -265,7 +267,7 @@ def cellar(night=False,wreck=False):
     wm=mat('wormm','#a8584a','#e09a88',rough=.25,scale=6,sss=.2,coat=.6); [tube('wr',[(x+math.sin(q*.6+i)*.5+q*.09,y+math.cos(q*.5+i)*.35,.1+hz(x,y)) for q in range(18)],lambda t:.1*(.55+math.sin(math.pi*t)*.5),wm,9) for i,(x,y) in enumerate(((-13.4,7.6),(13,2.2),(-12.8,15.2),(14.6,16)))]
     stn=[boulder(mat('cstone','#4a443c','#8a8072','stone',.7,2,.6),(0,0,0),.3,i) for i in range(4)]; scatter(stn,130,(-24,24,-5,19),6,lambda x,y:.05+CE(x,y),lambda x,y:hz(x,y)+.04,(.5,1.8),.6); mg=mat('moss4','#2a4a1a','#6a8f34','leaf',.9,1,.1,trans=.3); scatter([tuft(mg,i,30,.5,.05) for i in range(3)],260,(-24,24,-5,20),7,CE,lambda x,y:hz(x,y)-.02,(.6,1.3),.2); snail((-12.7,12.6,.1),.4,.8)
     crt=mat('crate','#5a4024','#a07a48','wood',.8,1.3,.6,dark=.4); [box('cr',crt,(4.4,.35,.8),(18.5,15.6+q*2.4,1.5+k*.95),(0,0,.12),bev=.05) for q in(0,1) for k in range(3)]; web=mat('web','#d8d8d0',None,rough=.4,bump=0)
-    if night: world('#04120f','#0c332c',.5,'#030605'); area((12,17,9),(0,7,0),2,2600,'#7dffc0'); area((-20,-4,14),(0,6,0),6,1300,'#4060ff')
+    if night: world('#04120f','#0c332c',.5,'#030605'); area((12,17,9),(0,7,0),2,2600,'#7dffc0').visible_glossy=False; area((-20,-4,14),(0,6,0),6,1300,'#4060ff')
     else: world('#120c0a','#2a1c14',.5,'#070403'); area((-12,17.4,9.5),(-1,6.5,0),2.2,5600,'#ffb878'); area((8,-10,22),(0,7,0),14,4200,'#ffcfa8'); area((22,10,10),(8,8,0),6,1500,'#5fd0c0')
     return dict(focus=(0,7,0),fstop=.07,exp=.5 if not night else 1.05)
 # ---------------------------------------------------------------- 5 palm dome
@@ -306,7 +308,7 @@ def dome(night=False,wreck=False):
     drops('dewd',1700,(-25,25,-5,20),.01,(.03,.18),lambda x,y:.16+EDGE(x,y)*.5,4); [puddle(p,q,i) for i,(p,q) in enumerate((((-8.4,13.2),1.4),((9.2,2.6),1.7),((12.6,11.6),1.3),((-12.4,1.),1.4)))]; bi=mat('brassd','#7a5a20','#d8ae58','metal',.25,2,.15,metal=1)
     for R_ in (12.02,13.05): tube('ri',[(math.cos(a)*R_,7.5+math.sin(a)*R_,.0) for a in np.linspace(0,math.tau,120)],.05,bi,6)
     lf=[leaf('plf',pl,L=1.7,W=.07,curl=.5,fold=.2,shape='lance'),leaf('plf',mat('pdry','#6a5a2a','#b09a54','leaf',.6,1,.2),L=1.5,W=.08,curl=.8,fold=.2,shape='lance')]; scatter(lf,130,(-25,25,-5,20),3,lambda x,y:.05+EDGE(x,y),.05,(.6,1.2),.1); shg=glass('shg','#d8f0f6',.0)
-    for i in range(46): k=r.uniform(.25,.9); x,y=r.uniform(-22,22),r.uniform(-4,19); (EDGE(x,y)>r.random()*.8 or i%9==0) and place(obj('gs',[(0,0,0),(k,.1,0),(k*.5,k*1.1,0),(0,0,.05),(k,.1,.05),(k*.5,k*1.1,.05)],[(2,1,0),(3,4,5),(0,1,4,3),(1,2,5,4),(2,0,3,5)],shg,[(0,0)]*6,smooth=False),(x,y,.04),(0,r.uniform(-.1,.1),r.random()*6))
+    for i in range(46): k=r.uniform(.25,.9); x,y=r.uniform(-22,22),r.uniform(-4,19); (EDGE(x,y)>r.random()*.8 or i%9==0) and keep(EDGE(x,y)>.3,place(obj('gs',[(0,0,0),(k,.1,0),(k*.5,k*1.1,0),(0,0,.05),(k,.1,.05),(k*.5,k*1.1,.05)],[(2,1,0),(3,4,5),(0,1,4,3),(1,2,5,4),(2,0,3,5)],shg,[(0,0)]*6,smooth=False),(x,y,.04),(0,r.uniform(-.1,.1),r.random()*6)))
     md=mat('mossd','#2a4a2a','#6a9a54','leaf',.9,1,.1,trans=.3); scatter([tuft(md,i,30,.55,.05) for i in range(3)],420,(-26,26,-5,20),7,EDGE,.0,(.6,1.3),.2); mf=mat('moonf','#c8d4f4','#ffffff','petal',.4,1,.1,trans=.4,emit='#cfe0ff',es=.12); [flowers_on(sx*x,y,0,mf,mat('fctr','#7a4a10','#e0a020',rough=.8,scale=8),g,5,i*9+(sx>0)*5,1.6,.6,8,2,1.5) for i,(x,y) in enumerate(((14.6,9.4),(14.2,.4),(15.2,17.2))) for sx in(-1,1)]; [place(frond(3.4,18,.95,mat('fd','#1f5a3a','#4f9a5a','leaf',.42,1,.2,trans=.3),None,seed=400+i),(r.choice((-1,1))*r.uniform(14,17),r.uniform(-2,17),0),(0,0,r.random()*6.3)) for i in range(20)]
     cv=mat('creep','#3a5a2a','#7a9a4a',rough=.5,scale=3); [strand((sx*22,y,.4),(sx*12.8,y+q,.1),cv,.13,-.8,i) for i,(y,q) in enumerate(((2,2),(8.4,-1.4),(13.4,1.6))) for sx in(-1,1)]; snail((-13.6,6.2,0),.3,.8)
     iron=mat('iron5','#d8dcd4','#9aa8a4','stone',.6,1,.3,dark=1)
