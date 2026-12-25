@@ -127,6 +127,15 @@
       "size": 36155522
     },
     {
+      "id": "charlie-west",
+      "name": "CHARLIE",
+      "title": "Charlie West",
+      "path": "games/charlie-west/index.html",
+      "readme": "An open-world caper through Clendenin and Charleston, West Virginia, in 1986, with 160 story missions, 1,000 side missions and 30 camera views",
+      "added": "2026-12-25",
+      "size": 49401887
+    },
+    {
       "id": "chess-coach",
       "name": "CHESS",
       "title": "Chess Coach",
@@ -232,6 +241,15 @@
       "readme": "Run, jump and spell your way down the river as a trash-loving raccoon",
       "added": "2026-12-25",
       "size": 9340738
+    },
+    {
+      "id": "elk-river-bandit-4k",
+      "name": "ELK4K",
+      "title": "Elk River Bandit 4K",
+      "path": "games/elk-river-bandit-4k/index.html",
+      "readme": "The river heist with every map, animal and object made real in 3D, up to 4K",
+      "added": "2026-12-25",
+      "size": 48715076
     },
     {
       "id": "elk-river-harvest",
@@ -548,6 +566,15 @@
       "size": 20155386
     },
     {
+      "id": "manufacturing-point",
+      "name": "MANUFACT",
+      "title": "Manufacturing Point",
+      "path": "games/manufacturing-point/index.html",
+      "readme": "Run a factory for one shift. Machines break, readings drift, and the trucks leave at two.",
+      "added": "2026-12-25",
+      "size": 46765496
+    },
+    {
       "id": "melody-steps",
       "name": "MELODY",
       "title": "Melody Steps",
@@ -799,6 +826,15 @@
       "size": 8593755
     },
     {
+      "id": "rain-walk",
+      "name": "RAIN",
+      "title": "Rain Walk",
+      "path": "games/rain-walk/index.html",
+      "readme": "A quiet first-person walk through 272 places in up to 4K, from a rainy jungle river to a giant’s garden, a palace of ice and the edge of a black hole",
+      "added": "2026-12-25",
+      "size": 45808332
+    },
+    {
       "id": "rally",
       "name": "RALLY",
       "title": "Rally!!",
@@ -842,6 +878,15 @@
       "readme": "Four skateboarding games in one, starring teddy bears and other plush animals, across 33 giant places from the attic to the rooftops.",
       "added": "2026-12-25",
       "size": 2114537
+    },
+    {
+      "id": "seven-lanterns",
+      "name": "SEVEN",
+      "title": "Seven Lanterns",
+      "path": "games/seven-lanterns/index.html",
+      "readme": "The lights under the mountain have gone out. Climb, swim and fight your way down to relight them.",
+      "added": "2026-12-25",
+      "size": 48049717
     },
     {
       "id": "splitline-rally",
@@ -1075,6 +1120,15 @@
       "readme": "Race golf carts down 196 real West Virginia roads and sew all 55 counties into a quilt.",
       "added": "2026-12-25",
       "size": 12593026
+    },
+    {
+      "id": "wildroot",
+      "name": "WILDROOT",
+      "title": "Wildroot",
+      "path": "games/wildroot/index.html",
+      "readme": "Realistic 3D survival across 190 lands, with a long story, a sandbox and a quiet farming mode",
+      "added": "2026-12-25",
+      "size": 55068842
     },
     {
       "id": "windhusk",
