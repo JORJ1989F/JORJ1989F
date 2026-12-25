@@ -1,0 +1,14 @@
+import {Sim} from '../web/game/sim.js'; import {T} from '../web/data/tuning.js'; import {dist} from '../web/core/rng.js'; import {threadPoint} from '../web/game/bosses.js';
+export const SKILL={beginner:{gap:.95,err:13,lead:.55,see:.9},regular:{gap:.55,err:7,lead:.85,see:.5},expert:{gap:.3,err:3.5,lead:.97,see:.25}};
+export class Bot{ constructor(sim,k){this.s=sim;this.k=SKILL[k];this.t=0;this.claim=new Map();}
+ step(dt){ const s=this.s,k=this.k; if(s.state==='pick'){const pr=['rekindle','wide','echo','stock','reload','heavy','seek','linger','frost','umbrella','quick','twin','lampoil'];let b=0;s.pick.forEach((o,i)=>{if(pr.indexOf(o)<pr.indexOf(s.pick[b]))b=i;});s.choose(b);return;}
+  this.t-=dt; if(this.t>0)return; this.t=k.gap*(.8+Math.random()*.4);
+  const c=[]; for(const e of s.enemies){ if(e.dead||e.t<k.see||e.warn>.5||e.orbit&&Math.random()<.4)continue; if((this.claim.get(e)||0)>s.time)continue; const eta=e.stage?2:(1-e.u)*e.L/(e.E.speed*s.speedMul*e.pace)+(e.orbit?6:0); if(e.y>158)continue; let pri=eta-(e.type==='warden'?3:0)-(e.type==='snuffer'?3:0)-(e.type==='brood'||e.type==='kite'?3:0)+(e.mini?1:0); c.push([pri,e]); }
+  const b=s.boss; if(b&&b.intro<=0&&!b.dying){ for(const n of b.nodes)if(n.open&&!n.dead)c.push([n.kind==='core'||n.kind==='pupil'?2.2:3.5,n,1]); if(b.id===4)for(const n of b.nodes)if(n.kind==='spindle'&&!n.dead&&n.thread>.3){const p=threadPoint(b,n,s.towns[n.i]);c.push([(1-n.thread)*5,{x:p.x,y:p.y,r:3},1]);} }
+  if(s.balloon&&Math.abs(s.balloon.x)<150)c.push([4,{x:s.balloon.x+s.balloon.v*.5,y:s.balloon.y},1]);
+  if(!c.length)return; c.sort((a,b)=>a[0]-b[0]); const [,e,still]=c[0]; if(s.lamp.charge>=100&&s.enemies.length>7)s.lampOn();
+  const tl=dist(0,20,e.x,e.y)/s.shellSpeed+.16; let [x,y]=still?[e.x,e.y]:s.predict(e,tl*k.lead); const g=()=>(Math.random()+Math.random()-1)*k.err; x+=g();y+=g(); const bb=s.bestBase(x,y); if(!bb)return; s.pl[0].base=bb.i; s.setAim(0,x,Math.max(16,y)); if(s.fire(0)&&!still)this.claim.set(e,s.time+.9); } }
+export function run(k,o,maxT=3600){ const s=new Sim(o),b=new Bot(s,k),log=[]; s.begin(); let cont=0; const zt=[]; let zs=0;
+ while(s.time<maxT){ s.step(); b.step(T.step); for(const e of s.events){ if(e.type==='zoneEnd'||e.type==='win'){zt.push([Math.round(s.time-zs),s.litCount]);zs=s.time;} if(e.type==='over')log.push(`Z${s.zone+1}W${s.wave+1}${s.boss?'B':''}`); if(o.trace)o.trace(e,s);} s.events.length=0;
+  if(s.state==='zoneEnd')s.zoneReward(); if(s.state==='over'){ if(o.noCont||cont>=(o.maxCont??99))break; cont++; s.relight(); } if(s.state==='win')break; for(const e of s.enemies)if(!isFinite(e.x+e.y))throw Error('NaN '+e.type); }
+ return {k,state:s.state,time:Math.round(s.time),score:s.score,cont,zt,log,wave:s.endlessN,kills:s.stats.total,shots:s.stats.shots,chain:s.stats.bestChain,multi:s.stats.bestMulti,ferries:s.stats.ferries,pairs:s.stats.pairs}; }

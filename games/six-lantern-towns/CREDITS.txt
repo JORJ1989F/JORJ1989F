@@ -1,0 +1,15 @@
+SIX LANTERN TOWNS - credits and licences
+Produced by Jack Orville Rose Jr
+
+File                              Source                                   Licence
+assets/tex/cliff*                 ambientCG Rock023                        CC0 1.0
+assets/tex/moss*                  ambientCG Ground037                      CC0 1.0
+assets/tex/stone*                 cc0textures (ambientCG) Rocks07          CC0 1.0
+assets/tex/ all others            generated for this game                  original
+assets/terrain                    generated for this game (erosion baker)  original
+assets/music, assets/sfx          synthesised for this game                original
+assets/voice                      spoken by Kokoro-82M                     model Apache 2.0
+assets/fonts/share-tech-mono      Carrois Apostrophe, via Fontsource       SIL OFL 1.1
+assets/fonts/ibm-plex-sans        IBM, via Fontsource                      SIL OFL 1.1
+lib/three                         three.js r180                            MIT
+All models, characters, bosses, icons and interface drawings are made in code for this game.

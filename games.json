@@ -1362,6 +1362,15 @@
       "readme": "Race a home-built car round a live volcano as a plush hare: 16 tracks in five places, 12 cars, five cups with a story, ghosts, two players and roads that change on the last lap.",
       "added": "2026-12-25",
       "size": 74493575
+    },
+    {
+      "id": "six-lantern-towns",
+      "name": "SIX",
+      "title": "Six Lantern Towns",
+      "path": "games/six-lantern-towns/index.html",
+      "readme": "Aim bursts from three bases to save six lantern towns from a meteor storm, with a plush fox, five places and five bosses.",
+      "added": "2026-12-25",
+      "size": 45688754
     }
   ]
 }
