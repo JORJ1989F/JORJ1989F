@@ -63,6 +63,15 @@
       "size": 103205739
     },
     {
+      "id": "play-something",
+      "name": "PLAYSOME",
+      "title": "PlaySomething!",
+      "path": "games/play-something/index.html",
+      "readme": "263 games in one cupboard: cards, dice, chess, sudoku, puzzles, quizzes, reflexes and a full arcade, most of them on real-looking 3D tables.",
+      "added": "2026-12-25",
+      "size": 16690244
+    },
+    {
       "id": "plush-voltage",
       "name": "PLUSH",
       "title": "Plush Voltage",
