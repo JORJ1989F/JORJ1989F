@@ -55,6 +55,15 @@
       "size": 150756767
     },
     {
+      "id": "aurora-hauler",
+      "name": "AURORA",
+      "title": "Aurora Hauler",
+      "path": "games/aurora-hauler/index.html",
+      "readme": "Jump craters and shoot ahead and up in an ice rover with a plush crew: 26 checkpoints, five giant machines and a harder second run.",
+      "added": "2026-12-25",
+      "size": 55766505
+    },
+    {
       "id": "bedlam-99",
       "name": "BEDLAM",
       "title": "Bedlam '99",
@@ -908,6 +917,15 @@
       "size": 2515571
     },
     {
+      "id": "post",
+      "name": "POST",
+      "title": "Post",
+      "path": "games/post/index.html",
+      "readme": "A storybook role-playing adventure about a postwoman, 38 levels and one very late letter",
+      "added": "2026-12-25",
+      "size": 319752332
+    },
+    {
       "id": "printfarm",
       "name": "PRINTFAR",
       "title": "PrintFarm",
@@ -1317,15 +1335,6 @@
       "readme": "A cozy 3D platformer trilogy starring a honey badger: 68 levels, 14 bosses and five art styles",
       "added": "2026-12-25",
       "size": 58980993
-    },
-    {
-      "id": "aurora-hauler",
-      "name": "AURORA",
-      "title": "Aurora Hauler",
-      "path": "games/aurora-hauler/index.html",
-      "readme": "Jump craters and shoot ahead and up in an ice rover with a plush crew: 26 checkpoints, five giant machines and a harder second run.",
-      "added": "2026-12-25",
-      "size": 55766505
     }
   ]
 }
