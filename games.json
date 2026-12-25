@@ -37,6 +37,15 @@
       "size": 5227707
     },
     {
+      "id": "harbor-battery",
+      "name": "HARBOR",
+      "title": "Harbor Battery",
+      "path": "games/harbor-battery/index.html",
+      "readme": "Defend a stormy harbor as a plush otter gunner through 40 waves and ten giant sea machines, plus 128 rule-bending drills.",
+      "added": "2026-12-25",
+      "size": 92522439
+    },
+    {
       "id": "ironbeam-rescue",
       "name": "IRONBEAM",
       "title": "Ironbeam Rescue",
