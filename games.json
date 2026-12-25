@@ -154,6 +154,15 @@
       "size": 3084722
     },
     {
+      "id": "cinderglaze",
+      "name": "CINDERGL",
+      "title": "Cinderglaze",
+      "path": "games/cinderglaze/index.html",
+      "readme": "A first-person adventure about a power-line rigger against walking porcelain, in eight missions with storms, snow and a land yacht",
+      "added": "2026-12-25",
+      "size": 150125475
+    },
+    {
       "id": "critter-haven",
       "name": "CRITTER",
       "title": "Critter Haven",
@@ -270,6 +279,15 @@
       "size": 2583051
     },
     {
+      "id": "ember-sky",
+      "name": "EMBER",
+      "title": "Ember Sky",
+      "path": "games/ember-sky/index.html",
+      "readme": "Defend 140 real places from an alien invasion by gun, helicopter, armoured car and jet, or play as the aliens",
+      "added": "2026-12-25",
+      "size": 15531184
+    },
+    {
       "id": "farm",
       "name": "FARM",
       "title": "Farm",
@@ -286,6 +304,15 @@
       "readme": "Ride through six fossil formations and photograph 20 lifelike prehistoric species, scored by a picture desk, up to 4K",
       "added": "2026-12-25",
       "size": 110563286
+    },
+    {
+      "id": "first-loaf",
+      "name": "FIRST",
+      "title": "First Loaf",
+      "path": "games/first-loaf/index.html",
+      "readme": "Throw warm bread from a bakery bike into every basket, as Juno or Theo, across 25 very different towns",
+      "added": "2026-12-25",
+      "size": 69676904
     },
     {
       "id": "first-warm-rain",
@@ -780,6 +807,15 @@
       "readme": "A neon arena shooter for one or two players",
       "added": "2026-12-25",
       "size": 774514
+    },
+    {
+      "id": "pew-pew-4k",
+      "name": "PEW4K",
+      "title": "Pew!-Pew! 4K",
+      "path": "games/pew-pew-4k/index.html",
+      "readme": "Battle robots in realistic 3D, up to 4K: 115 arenas to fight in and ten courses to race on",
+      "added": "2026-12-25",
+      "size": 20423216
     },
     {
       "id": "play-something",
