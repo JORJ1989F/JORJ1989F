@@ -10,6 +10,15 @@
       "size": 95507983
     },
     {
+      "id": "apex-rally-x",
+      "name": "APEXX",
+      "title": "Apex Rally X",
+      "path": "games/apex-rally-x/index.html",
+      "readme": "Seven rally games in one: over 11,200 stages and real roads, real hills, and 505 vehicles from rally cars to golf carts and tanks.",
+      "added": "2026-12-25",
+      "size": 136276009
+    },
+    {
       "id": "windhusk",
       "title": "Windhusk",
       "path": "games/windhusk/index.html",
