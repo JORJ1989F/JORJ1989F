@@ -1,6 +1,15 @@
 {
   "games": [
     {
+      "id": "acceptable-losses",
+      "name": "ACCEPTAB",
+      "title": "Acceptable Losses",
+      "path": "games/acceptable-losses/index.html",
+      "readme": "The world ended over a software update. You have been put in charge of what is left.",
+      "added": "2026-12-25",
+      "size": 3028792
+    },
+    {
       "id": "apex-rally",
       "name": "APEX",
       "title": "Apex Rally",
@@ -19,6 +28,15 @@
       "size": 150756767
     },
     {
+      "id": "cat-quest",
+      "name": "CAT",
+      "title": "Cat Quest",
+      "path": "games/cat-quest/index.html",
+      "readme": "A cat platformer and thirteen more cat games in one box",
+      "added": "2026-12-25",
+      "size": 4139938
+    },
+    {
       "id": "chess-coach",
       "name": "CHESS",
       "title": "Chess Coach",
@@ -28,6 +46,15 @@
       "size": 362742
     },
     {
+      "id": "chonk-and-slim",
+      "name": "CHONK",
+      "title": "Chonk & Slim vs. the Baddies",
+      "path": "games/chonk-and-slim/index.html",
+      "readme": "Two dinosaurs brawl through a forest and a desert to bring the boys home to Gran before bedtime",
+      "added": "2026-12-25",
+      "size": 3084722
+    },
+    {
       "id": "critter-haven",
       "name": "CRITTER",
       "title": "Critter Haven",
@@ -35,6 +62,15 @@
       "readme": "Raise 394 breeds in a cottage garden, with a vet clinic, a kitchen and a parade",
       "added": "2026-12-25",
       "size": 1900296
+    },
+    {
+      "id": "dab",
+      "name": "DAB",
+      "title": "Dab and the Colourless Book",
+      "path": "games/dab/index.html",
+      "readme": "A drop of paint runs through a picture book and colours it back in",
+      "added": "2026-12-25",
+      "size": 4798451
     },
     {
       "id": "deep-current",
@@ -81,6 +117,15 @@
       "size": 2583051
     },
     {
+      "id": "farm",
+      "name": "FARM",
+      "title": "Farm",
+      "path": "games/farm/index.html",
+      "readme": "A farming life in a storybook valley: 38 crops, animals, fishing, a 40-floor mine, festivals, 51 neighbours and a table to fill",
+      "added": "2026-12-25",
+      "size": 4588897
+    },
+    {
       "id": "frizz",
       "name": "FRIZZ",
       "title": "Frizz and the Nine Sunshards",
@@ -97,6 +142,15 @@
       "readme": "A 3D corridor platformer with a snowman who wants Christmas back",
       "added": "2026-12-25",
       "size": 1345571
+    },
+    {
+      "id": "gatepost-83",
+      "name": "GATEPOST",
+      "title": "Gatepost 83",
+      "path": "games/gatepost-83/index.html",
+      "readme": "Squeeze a 1983 rally coupe through stone gates on thirty stages of tarmac, gravel and snow.",
+      "added": "2026-12-25",
+      "size": 2906817
     },
     {
       "id": "glazewick",
@@ -214,6 +268,15 @@
       "readme": "A 16-bit platformer about a lamplighter relighting five beacons",
       "added": "2026-12-25",
       "size": 1040684
+    },
+    {
+      "id": "lantern-woods",
+      "name": "LANTWOOD",
+      "title": "Lantern Woods",
+      "path": "games/lantern-woods/index.html",
+      "readme": "A farm sim about having too many jobs",
+      "added": "2026-12-25",
+      "size": 3033146
     },
     {
       "id": "lanternwake",
@@ -448,6 +511,15 @@
       "size": 738
     },
     {
+      "id": "resident-not-nice",
+      "name": "RESIDENT",
+      "title": "Resident Not Nice",
+      "path": "games/resident-not-nice/index.html",
+      "readme": "You have just moved in. The neighbours are not nice, and not human",
+      "added": "2026-12-25",
+      "size": 4473346
+    },
+    {
       "id": "ridge-runner-nine",
       "name": "RIDGE",
       "title": "Ridge Runner Nine",
@@ -466,6 +538,15 @@
       "size": 2114537
     },
     {
+      "id": "splitline-rally",
+      "name": "SPLITLIN",
+      "title": "Splitline Rally",
+      "path": "games/splitline-rally/index.html",
+      "readme": "Real West Virginia roads, with a co-driver calling every bend",
+      "added": "2026-12-25",
+      "size": 3760114
+    },
+    {
       "id": "steeped-500-doors",
       "name": "STEEPED",
       "title": "Steeped · 500 Doors",
@@ -473,6 +554,24 @@
       "readme": "A first-person hallway of 500 doors into endless rooms, after a cup of tea",
       "added": "2026-12-25",
       "size": 2555521
+    },
+    {
+      "id": "sunday-driver",
+      "name": "SUNDAY",
+      "title": "Sunday Driver",
+      "path": "games/sunday-driver/index.html",
+      "readme": "An open-world rideshare and racing sandbox in West Virginia",
+      "added": "2026-12-25",
+      "size": 2913581
+    },
+    {
+      "id": "tansy-hollow",
+      "name": "TANSY",
+      "title": "Tansy Hollow",
+      "path": "games/tansy-hollow/index.html",
+      "readme": "Grow a farm, make a home, light the lanterns of a giant oak, and wake a lighthouse by the sea.",
+      "added": "2026-12-25",
+      "size": 4781976
     },
     {
       "id": "deep-archive",
@@ -564,6 +663,24 @@
       "size": 1454227
     },
     {
+      "id": "tumblefell",
+      "name": "TUMBLEFE",
+      "title": "Tumblefell",
+      "path": "games/tumblefell/index.html",
+      "readme": "Walk a dry riverbed from the sea to the mountain as a small stack of river stones, and bring the water home.",
+      "added": "2026-12-25",
+      "size": 3568834
+    },
+    {
+      "id": "updraft",
+      "name": "UPDRAFT",
+      "title": "Updraft",
+      "path": "games/updraft/index.html",
+      "readme": "Two-on-two rooftop basketball, where floor vents throw you at the rim and rivals learn how you play.",
+      "added": "2026-12-25",
+      "size": 4515549
+    },
+    {
       "id": "verdigris",
       "name": "VERDIGRI",
       "title": "Verdigris",
@@ -589,6 +706,15 @@
       "readme": "A gentle adventure up a changing river, with 162 places and seasons",
       "added": "2026-12-25",
       "size": 1530695
+    },
+    {
+      "id": "wick",
+      "name": "WICK",
+      "title": "Wick and the Long Dusk",
+      "path": "games/wick/index.html",
+      "readme": "First you put the bay to bed. Then you find out who took the morning.",
+      "added": "2026-12-25",
+      "size": 3946530
     },
     {
       "id": "windhusk",
