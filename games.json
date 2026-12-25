@@ -28,6 +28,14 @@
       "size": 34249508
     },
     {
+      "id": "duskbell",
+      "title": "Duskbell",
+      "path": "games/duskbell/index.html",
+      "readme": "Relight a stuck sunset with four lamplighters, in a turn-based adventure where elements chain into chords.",
+      "added": "2026-12-25",
+      "size": 1773674
+    },
+    {
       "id": "glazewick",
       "name": "GLAZE",
       "title": "Glazewick",
@@ -90,6 +98,14 @@
       "size": 7513135
     },
     {
+      "id": "quiltwake",
+      "title": "Quiltwake",
+      "path": "games/quiltwake/index.html",
+      "readme": "Climb into a dreaming quilt to wake a sleeping village, in turn-based fights where you change costume and start pillow fights.",
+      "added": "2026-12-25",
+      "size": 738
+    },
+    {
       "id": "ridge-runner-nine",
       "name": "RIDGE",
       "title": "Ridge Runner Nine",
@@ -106,6 +122,14 @@
       "readme": "Four skateboarding games in one, starring teddy bears and other plush animals, across 33 giant places from the attic to the rooftops.",
       "added": "2026-12-25",
       "size": 2114537
+    },
+    {
+      "id": "tidelost",
+      "title": "Tidelost",
+      "path": "games/tidelost/index.html",
+      "readme": "Drive a ferry on wheels across the empty sea floor and win back the tide, in turn-based fights you push high or low.",
+      "added": "2026-12-25",
+      "size": 729
     },
     {
       "id": "windhusk",
