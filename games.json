@@ -80,6 +80,15 @@
       "size": 103205739
     },
     {
+      "id": "lodgepole",
+      "name": "LODGE",
+      "title": "Lodgepole",
+      "path": "games/lodgepole/index.html",
+      "readme": "Live off grid in a ten-by-ten cabin with a dog named Tick. Fish, trap, hunt and cook through four realistic 3D seasons.",
+      "added": "2026-12-25",
+      "size": 20060521
+    },
+    {
       "id": "play-something",
       "name": "PLAYSOME",
       "title": "PlaySomething!",
