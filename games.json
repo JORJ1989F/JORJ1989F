@@ -55,6 +55,42 @@
       "size": 150756767
     },
     {
+      "id": "bedlam-99",
+      "name": "BEDLAM",
+      "title": "Bedlam '99",
+      "path": "games/bedlam-99/index.html",
+      "readme": "Fast, brutal masked wrestling: 192 brawlers in 14 crews (31 giants), 555 moves, 84 match types, nine arenas, 55 backstage rooms and over 500 weapons",
+      "added": "2026-12-25",
+      "size": 12616243
+    },
+    {
+      "id": "bronze-hill-clans",
+      "name": "BRONZE",
+      "title": "Bronze Hill Clans",
+      "path": "games/bronze-hill-clans/index.html",
+      "readme": "Bounce a molten cannonball off bronze shields as one of four plush hill clans, in 25 events, a story and matches for up to four.",
+      "added": "2026-12-25",
+      "size": 33339861
+    },
+    {
+      "id": "calculator-museum",
+      "name": "CALCULAT",
+      "title": "Calculator Museum",
+      "path": "games/calculator-museum/index.html",
+      "readme": "Walk a hall of 51 working calculators and fill a stamp book by using them.",
+      "added": "2026-12-25",
+      "size": 18751142
+    },
+    {
+      "id": "card-arcade",
+      "name": "CARD",
+      "title": "Card Arcade",
+      "path": "games/card-arcade/index.html",
+      "readme": "Solitaire, board games, word games and two collectible card games",
+      "added": "2026-12-25",
+      "size": 20287984
+    },
+    {
       "id": "cardboard-hero",
       "name": "CARDBOAR",
       "title": "Cardboard Hero",
@@ -180,6 +216,15 @@
       "size": 4588897
     },
     {
+      "id": "first-warm-rain",
+      "name": "FIRSRAIN",
+      "title": "First Warm Rain",
+      "path": "games/first-warm-rain/index.html",
+      "readme": "Lead a line of salamanders over wet roads, toxic swamps, railways and runways to a clean pool.",
+      "added": "2026-12-25",
+      "size": 15879920
+    },
+    {
       "id": "frankensteins-monster",
       "name": "FRANKENS",
       "title": "Frankenstein's Monster",
@@ -252,6 +297,15 @@
       "size": 92522439
     },
     {
+      "id": "hawaii-trails",
+      "name": "HAWAII",
+      "title": "Hawaiʻi Trails",
+      "path": "games/hawaii-trails/index.html",
+      "readme": "A survival hike across every main Hawaiian island",
+      "added": "2026-12-25",
+      "size": 13599541
+    },
+    {
       "id": "hollow-paws",
       "name": "HOLLOW",
       "title": "Hollow Paws",
@@ -259,6 +313,24 @@
       "readme": "Adopt 443 strange animals at a crooked house beside a graveyard",
       "added": "2026-12-25",
       "size": 1369554
+    },
+    {
+      "id": "hollow-woods",
+      "name": "HOLLWOOD",
+      "title": "Hollow Woods",
+      "path": "games/hollow-woods/index.html",
+      "readme": "A boy, a firefly, and the long way through the dark.",
+      "added": "2026-12-25",
+      "size": 22475223
+    },
+    {
+      "id": "hollow-woods-2",
+      "name": "HOLLOWII",
+      "title": "Hollow Woods II",
+      "path": "games/hollow-woods-2/index.html",
+      "readme": "Fifty levels, each torn in two, with another world on the far side.",
+      "added": "2026-12-25",
+      "size": 16276631
     },
     {
       "id": "hollowbrook-library",
@@ -395,6 +467,15 @@
       "size": 2771163
     },
     {
+      "id": "lockdown",
+      "name": "LOCKDOWN",
+      "title": "LockDown",
+      "path": "games/lockdown/index.html",
+      "readme": "Keep four neighbours alive through a siege winter. By day you hold the flat together; by night the dark is all you have.",
+      "added": "2026-12-25",
+      "size": 12068552
+    },
+    {
       "id": "lodgepole",
       "name": "LODGE",
       "title": "Lodgepole",
@@ -429,6 +510,15 @@
       "readme": "Look after animals in a dark lodge by flashlight, in first person",
       "added": "2026-12-25",
       "size": 953947
+    },
+    {
+      "id": "nobodys-purrfect",
+      "name": "NOBODY",
+      "title": "Nobody’s Purrfect",
+      "path": "games/nobodys-purrfect/index.html",
+      "readme": "A card and board game arcade full of cats, with a plain mode for Dad",
+      "added": "2026-12-25",
+      "size": 20572357
     },
     {
       "id": "nuuk-drone",
@@ -619,6 +709,15 @@
       "size": 8593755
     },
     {
+      "id": "rally",
+      "name": "RALLY",
+      "title": "Rally!!",
+      "path": "games/rally/index.html",
+      "readme": "740 real roads from West Virginia to Antarctica, 12 vehicles, one co-driver who never stops talking.",
+      "added": "2026-12-25",
+      "size": 13176537
+    },
+    {
       "id": "resident-not-nice",
       "name": "RESIDENT",
       "title": "Resident Not Nice",
@@ -671,6 +770,15 @@
       "readme": "A first-person hallway of 500 doors into endless rooms, after a cup of tea",
       "added": "2026-12-25",
       "size": 2555521
+    },
+    {
+      "id": "street-illegal-rally",
+      "name": "STREET",
+      "title": "Street Illegal Rally",
+      "path": "games/street-illegal-rally/index.html",
+      "readme": "Outrun the police in a golf cart. Reach the county line and collect the price on your head.",
+      "added": "2026-12-25",
+      "size": 26890526
     },
     {
       "id": "sunday-driver",
@@ -852,6 +960,15 @@
       "size": 3946530
     },
     {
+      "id": "wild-and-wonderful",
+      "name": "WILDWOND",
+      "title": "Wild & Wonderful!",
+      "path": "games/wild-and-wonderful/index.html",
+      "readme": "Race golf carts down 196 real West Virginia roads and sew all 55 counties into a quilt.",
+      "added": "2026-12-25",
+      "size": 12593026
+    },
+    {
       "id": "windhusk",
       "title": "Windhusk",
       "path": "games/windhusk/index.html",
@@ -867,15 +984,6 @@
       "readme": "Keep 301 exotic animals of 36 species in habitats that suit them",
       "added": "2026-12-25",
       "size": 1656512
-    },
-    {
-      "id": "bronze-hill-clans",
-      "name": "BRONZE",
-      "title": "Bronze Hill Clans",
-      "path": "games/bronze-hill-clans/index.html",
-      "readme": "Bounce a molten cannonball off bronze shields as one of four plush hill clans, in 25 events, a story and matches for up to four.",
-      "added": "2026-12-25",
-      "size": 33339861
     }
   ]
 }
