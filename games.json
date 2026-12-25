@@ -109,6 +109,15 @@
       "size": 4139938
     },
     {
+      "id": "cathedral-of-light",
+      "name": "LIGHT",
+      "title": "Cathedral of Light",
+      "path": "games/cathedral-of-light/index.html",
+      "readme": "Break a sealed cathedral of tinted glass with a steel ball as a plush wren, across 100 windows in five realistic 3D places.",
+      "added": "2026-12-25",
+      "size": 36155522
+    },
+    {
       "id": "chess-coach",
       "name": "CHESS",
       "title": "Chess Coach",
