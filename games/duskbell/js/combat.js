@@ -17,7 +17,8 @@ function heroStats(h) {
   for (const k of ['hp', 'oil']) s[k] = Math.round(s[k]);
   return s;
 }
-const knownSkills = h => HEROES[h.id].learn.filter(([l]) => l <= h.level).map(([, s]) => s);
+const Hook = { skills: null };                          // a game can decide for itself what a hero knows
+const knownSkills = h => Hook.skills ? Hook.skills(h) : HEROES[h.id].learn.filter(([l]) => l <= h.level).map(([, s]) => s);
 const skillCost = (h, id) => Math.ceil((SKILLS[id].cost || 0) * (1 - ((CHARMS[h.charm] || {}).cost || 0)));
 
 class Battle {
@@ -187,6 +188,6 @@ function gainXP(h, xp) {                                // returns a list of { l
   }
   return ups;
 }
-const newHero = (id, name) => { const h = { id, name: name || HEROES[id].name, level: 1, xp: 0, arm: 0, coat: 0, charm: null }; const s = heroStats(h); h.hp = s.hp; h.oil = s.oil; return h; };
+const newHero = (id, name) => { const h = { id, name: name || HEROES[id].name, level: 1, xp: 0, arm: 0, coat: 0, charm: null }; if (HEROES[id].wear) h.wear = HEROES[id].wear, h.prac = {}; const s = heroStats(h); h.hp = s.hp; h.oil = s.oil; return h; };
 
-if (typeof module !== 'undefined') module.exports = { Battle, heroStats, knownSkills, skillCost, gainXP, newHero, DIFF };
+if (typeof module !== 'undefined') module.exports = { Hook, Battle, heroStats, knownSkills, skillCost, gainXP, newHero, DIFF };

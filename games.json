@@ -14,9 +14,9 @@
       "name": "APEXX",
       "title": "Apex Rally X",
       "path": "games/apex-rally-x/index.html",
-      "readme": "Seven rally games in one: over 11,200 stages and real roads, real hills, and 505 vehicles from rally cars to golf carts and tanks.",
+      "readme": "Seven rally games in one: over 11,200 stages and real roads, 505 vehicles, police chases, a garage and a county quilt.",
       "added": "2026-12-25",
-      "size": 136276009
+      "size": 150756767
     },
     {
       "id": "doing-time-4k",
@@ -33,7 +33,34 @@
       "path": "games/duskbell/index.html",
       "readme": "Relight a stuck sunset with four lamplighters, in a turn-based adventure where elements chain into chords.",
       "added": "2026-12-25",
-      "size": 1392591
+      "size": 1773674
+    },
+    {
+      "id": "glazewick",
+      "name": "GLAZE",
+      "title": "Glazewick",
+      "path": "games/glazewick/index.html",
+      "readme": "Paint in 4K, colour in, write tunes and make films in a midnight pottery studio, then catch glow-bugs with a ribbon of light.",
+      "added": "2026-12-25",
+      "size": 5227707
+    },
+    {
+      "id": "harbor-battery",
+      "name": "HARBOR",
+      "title": "Harbor Battery",
+      "path": "games/harbor-battery/index.html",
+      "readme": "Defend a stormy harbor as a plush otter gunner through 40 waves and ten giant sea machines, plus 128 rule-bending drills.",
+      "added": "2026-12-25",
+      "size": 92522439
+    },
+    {
+      "id": "icebreaker-drift",
+      "name": "ICE",
+      "title": "Icebreaker Drift",
+      "path": "games/icebreaker-drift/index.html",
+      "readme": "Drift with real inertia through a shattered ice moon as a plush otter, cutting rocks along your shots in five places with five bosses.",
+      "added": "2026-12-25",
+      "size": 37078299
     },
     {
       "id": "ironbeam-rescue",
@@ -53,6 +80,15 @@
       "size": 103205739
     },
     {
+      "id": "play-something",
+      "name": "PLAYSOME",
+      "title": "PlaySomething!",
+      "path": "games/play-something/index.html",
+      "readme": "263 games in one cupboard: cards, dice, chess, sudoku, puzzles, quizzes, reflexes and a full arcade, most of them on real-looking 3D tables.",
+      "added": "2026-12-25",
+      "size": 16690244
+    },
+    {
       "id": "plush-voltage",
       "name": "PLUSH",
       "title": "Plush Voltage",
@@ -62,6 +98,14 @@
       "size": 7513135
     },
     {
+      "id": "quiltwake",
+      "title": "Quiltwake",
+      "path": "games/quiltwake/index.html",
+      "readme": "Climb into a dreaming quilt to wake a sleeping village, in turn-based fights where you change costume and start pillow fights.",
+      "added": "2026-12-25",
+      "size": 738
+    },
+    {
       "id": "ridge-runner-nine",
       "name": "RIDGE",
       "title": "Ridge Runner Nine",
@@ -69,6 +113,15 @@
       "readme": "Fly a rescue jet both ways over five valleys, shoot harvest drones and catch falling plush shepherds in mid-air.",
       "added": "2026-12-25",
       "size": 1613876
+    },
+    {
+      "id": "seamrippers",
+      "name": "SEAM",
+      "title": "Seamrippers",
+      "path": "games/seamrippers/index.html",
+      "readme": "Four skateboarding games in one, starring teddy bears and other plush animals, across 33 giant places from the attic to the rooftops.",
+      "added": "2026-12-25",
+      "size": 2114537
     },
     {
       "id": "tidelost",

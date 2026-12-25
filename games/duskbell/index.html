@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Duskbell</title>
-<meta name="claude:search" content="Duskbell and Tidelost are two original fantasy role-playing games on one page. In the first, four lamplighters restart a stopped sunset. In the second, a ferry crew crosses a dry seabed to bring back the tide. Choose a party, explore a 3D storybook world and fight turn-based battles with timed presses. Renders at up to 4K, with keyboard, gamepad or touch. Also called: RPG, JRPG-style adventure.">
+<meta name="claude:search" content="Duskbell, Tidelost and Quiltwake are three original fantasy role-playing games on one page. Four lamplighters restart a stopped sunset, a ferry crew crosses a dry seabed to bring back the tide, and a night shift climbs into a dreaming quilt to wake a village. Choose a party, explore a 3D storybook world and fight turn-based battles with timed presses. Renders at up to 4K, with keyboard, gamepad or touch. Also called: RPG, JRPG-style adventure.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
 @font-face{font-family:"Alegreya Sans";font-weight:500;font-display:swap;src:url(fonts/alegreya-sans-latin-500-normal.woff2) format("woff2")}
@@ -23,6 +23,8 @@ button:disabled{opacity:.45;cursor:default}
 .layer{position:absolute;inset:0;display:flex}.hide{display:none!important}.dim{opacity:.75}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 @font-face{font-family:"Lilita One";font-display:swap;src:url(fonts/lilita-one-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Modak";font-display:swap;src:url(fonts/modak-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Baloo 2";font-weight:800;font-display:swap;src:url(fonts/baloo-2-latin-800-normal.woff2) format("woff2")}
 </style>
 </head>
 <body>
@@ -92,7 +94,10 @@ label.opt{display:flex;justify-content:space-between;gap:1rem;align-items:center
 </style>
 <div id="title" class="layer hide"><div><h1>Duskbell</h1><p>The sun stopped a hundred days ago. Four lamplighters are going to do something about it.</p></div><nav></nav></div>
 <style>
-#shelf{z-index:12;gap:0;background:#0e2327}.cover,.cover:hover:not(:disabled),.cover:focus-visible{flex:1;display:flex;flex-direction:column;gap:.5rem;border:0;border-radius:0;box-shadow:none;outline:0;transform:none;padding:0 4vw 5vh;color:#fff;text-align:left;font-size:1.25rem;min-width:0;min-height:0;background:#3a1f2b}.c2,.c2:hover:not(:disabled),.c2:focus-visible{background:#123f52}.cover>*{max-width:30rem}.cover::before{content:"";flex:1;min-height:0;margin:0 -4vw 1.2vh;background:url(img/duskbell.jpg) 50% 72%/cover}.c2::before{background:url(img/tidelost.jpg) 50% 72%/cover}.cover .big{font-size:clamp(2.6rem,6.4vw,7rem);line-height:.95;color:#fff1d6}.c2 .big{font-family:"Lilita One","Grenze Gotisch",sans-serif;font-weight:400;line-height:1}.cover b{align-self:flex-start;background:#fff1d6;color:#10292d;border-radius:.45rem;padding:.55rem 1.4rem;margin-top:.4rem;font-size:1.3rem}.cover:hover b,.cover:focus-visible b{background:#ff7a59;color:#2a0d06}.cover:focus-visible b{outline:3px solid #fff;outline-offset:3px}@media(max-aspect-ratio:1/1){#shelf{flex-direction:column}.cover,.cover:hover:not(:disabled),.cover:focus-visible{padding:0 6vw 2.4vh;font-size:1.1rem}.cover::before{margin:0 -6vw .8vh}}
+#shelf{z-index:12;gap:0;background:#0e2327}.cover,.cover:hover:not(:disabled),.cover:focus-visible{flex:1;display:flex;flex-direction:column;gap:.5rem;border:0;border-radius:0;box-shadow:none;outline:0;transform:none;padding:0 4vw 5vh;color:#fff;text-align:left;font-size:1.25rem;min-width:0;min-height:0;background:#3a1f2b}.c2,.c2:hover:not(:disabled),.c2:focus-visible{background:#123f52}.cover>*{max-width:30rem}.cover::before{content:"";flex:1;min-height:0;margin:0 -4vw 1.2vh;background:url(img/duskbell.jpg) 50% 72%/cover}.c2::before{background:url(img/tidelost.jpg) 50% 72%/cover}.c3,.c3:hover:not(:disabled),.c3:focus-visible{background:#3a2a68}.c3::before{background:url(img/quiltwake.jpg) 50% 72%/cover}.cover .big{font-size:clamp(2.5rem,5.4vw,7rem);line-height:.95;color:#fff1d6}.cover.c3 .big{font-family:"Modak","Grenze Gotisch",sans-serif;font-weight:400;line-height:.95;font-size:clamp(2.4rem,4.9vw,6.4rem)}.c2 .big{font-family:"Lilita One","Grenze Gotisch",sans-serif;font-weight:400;line-height:1}.cover b{align-self:flex-start;background:#fff1d6;color:#10292d;border-radius:.45rem;padding:.55rem 1.4rem;margin-top:.4rem;font-size:1.3rem}.cover:hover b,.cover:focus-visible b{background:#ff7a59;color:#2a0d06}.cover:focus-visible b{outline:3px solid #fff;outline-offset:3px}@media(max-aspect-ratio:1/1){#shelf{flex-direction:column}.cover,.cover:hover:not(:disabled),.cover:focus-visible{padding:0 6vw 2.4vh;font-size:1.1rem}.cover::before{margin:0 -6vw .8vh}}
+body[data-game="3"]{--panel:rgba(58,42,104,.95);--ptext:#fff3ea;--card:#51408c;--hi:#ffd27a;--btn:#ffe3ee;--btext:#3a2a68;--bedge:#b886b8;--hot:#ffd070;--hotedge:#c48a2c;--hottext:#3a2a68;--act:#7a5fb4;--track:#261a4c;--facebg:#a58fd8;--line:#f3a8c0;--coral:#ff8a7a}
+body[data-game="3"] :is(h1,h2,h3,.big):not(.cover *){font-family:"Baloo 2","Alegreya Sans",sans-serif;font-weight:800}body[data-game="3"] #title h1{font-family:"Modak","Baloo 2",sans-serif;font-weight:400;font-size:clamp(4rem,13vw,11.5rem);line-height:.9;color:#ffe3ee}body[data-game="3"] .panel{outline:.14rem dashed rgba(255,227,238,.55);outline-offset:-.42rem}body[data-game="3"] #lower .hero.panel,body[data-game="3"] .tag{outline:0}body[data-game="3"] #order span{background-color:#a58fd8;box-shadow:0 0 0 .13rem #ffe3ee}body[data-game="3"] #order span.foe{background-color:#c0587a;box-shadow:0 0 0 .13rem #ff8a7a}body[data-game="3"] .bar u{background:#7fd6a4}body[data-game="3"] .bar u.low,body[data-game="3"] .tag .bar u{background:#ff8a7a}body[data-game="3"] .bar.oil u{background:#ffd070}body[data-game="3"] .sheet h2{font-size:2.5rem}@media(min-width:1001px){body[data-game="3"] #cmd button{min-height:2.3rem;padding:.15rem .6rem}body[data-game="3"] #cmd .grid{gap:.34rem}body[data-game="3"] #cmd p{margin-top:.4rem;min-height:2.6em;line-height:1.25}}body[data-game="3"] #cmd h3{font-size:1.45rem;display:flex;align-items:baseline;gap:.7rem}#cmd h3 small{font:700 1.05rem "Alegreya Sans",sans-serif;color:var(--hi)}
+.feathers{display:flex;gap:.15rem}#chime .feathers svg{width:2rem;height:2rem;color:#fff3ea}#chime .feathers svg.on{color:#ffd070;transform:none}#chime .feathers svg.new{animation:feather .5s}@keyframes feather{0%{transform:translateY(-1.4rem) rotate(40deg)}100%{transform:none}}#cmd .fresh .ic{color:#c0407a}@media(max-width:760px){#chime .feathers svg{width:1.45rem;height:1.45rem}}
 body[data-game="2"]{--panel:rgba(253,246,230,.96);--ptext:#1c2b45;--card:#dcecef;--hi:#a3471b;--btn:#1f4468;--btext:#fff7e6;--bedge:#0f2740;--hot:#ffd23f;--hotedge:#b98a08;--hottext:#1c2b45;--act:#bfe3ea;--track:#b9c4cc;--facebg:#9fcdd8;--line:#1f4468}
 body[data-game="2"] :is(h1,h2,h3,.big):not(.cover *){font-family:"Lilita One","Alegreya Sans",sans-serif;font-weight:400;letter-spacing:.01em}body[data-game="2"] #title h1{font-size:clamp(4rem,13vw,11rem);line-height:.95}body[data-game="2"] .bar u{background:#3fa86a}body[data-game="2"] .bar u.low,body[data-game="2"] .tag .bar u{background:#e2553d}body[data-game="2"] .bar.oil u{background:#f0a81e}body[data-game="2"] #order span{background-color:#9fcdd8;box-shadow:0 0 0 .13rem #1f4468}body[data-game="2"] #order span.foe{background-color:#f0b7a4;box-shadow:0 0 0 .13rem #e2553d}body[data-game="2"] .tabs .on{background:#ffd23f;color:#1c2b45}body[data-game="2"] .tag.pick{background:#ffd23f;color:#1c2b45}body[data-game="2"] :is(select,input[type=text]){background:#fff;color:#1c2b45;box-shadow:inset 0 0 0 .1rem #1f4468}body[data-game="2"] .pickgrid .on{background:#ffd23f;color:#1c2b45}body[data-game="2"] .pickgrid .face{background-color:#9fcdd8}body[data-game="2"] #cmd button .ic{background:#fff7e6;border-radius:.3rem;padding:.1rem}body[data-game="2"] .tag.pick .st{color:#1c2b45}
 @media(max-width:760px){.gauge{width:7rem;height:1.2rem}.gauge i{width:1.5rem;height:1.5rem;margin:-.75rem 0 0 -.75rem}}
@@ -112,13 +117,18 @@ body[data-game="2"] :is(h1,h2,h3,.big):not(.cover *){font-family:"Lilita One","A
 <script src="js/models.js"></script>
 <script src="js/world.js"></script>
 <script src="js/tide-data.js"></script>
+<script src="js/quilt-data.js"></script>
 <script src="js/tide-combat.js"></script>
 <script src="js/tide-world.js"></script>
+<script src="js/quilt-combat.js"></script>
+<script src="js/quilt-world.js"></script>
 <script src="js/packs.js"></script>
 <script src="js/tide-models.js"></script>
+<script src="js/quilt-models.js"></script>
 <script src="js/ui.js"></script>
 <script src="js/battle.js"></script>
 <script src="js/tide-play.js"></script>
+<script src="js/quilt-play.js"></script>
 <script src="js/game.js"></script>
 </body>
 </html>

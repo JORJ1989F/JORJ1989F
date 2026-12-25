@@ -1,5 +1,5 @@
-Duskbell and Tidelost. Two games that share one engine; Tidelost starts from games/tidelost.
+Duskbell, Tidelost and Quiltwake. Three games that share one engine; Tidelost starts from games/tidelost and Quiltwake from games/quiltwake.
 Story, characters, monsters, maps, models, tunes and game code: original to these games.
 
 three.js: MIT, see lib/three-LICENSE.txt
-Alegreya Sans, Grenze Gotisch and Lilita One lettering: SIL Open Font License, see the fonts folder
+Alegreya Sans, Grenze Gotisch, Lilita One, Modak and Baloo 2 lettering: SIL Open Font License, see the fonts folder
