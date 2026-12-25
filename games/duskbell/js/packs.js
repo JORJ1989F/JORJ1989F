@@ -16,5 +16,5 @@ const PACKS = {
 };
 function usePack(n) {
   const src = n === 3 ? QUILT : n === 2 ? TIDE : BASE; for (const k in LIVE) { const o = LIVE[k]; if (Array.isArray(o)) { o.length = 0; o.push(...src[k]); } else { for (const q in o) delete o[q]; Object.assign(o, src[k]); } }
-  for (const q in Pack) delete Pack[q]; Object.assign(Pack, PACKS[n]); Hook.skills = Pack.skills || null; document.body.dataset.game = n; document.title = Pack.name; try { localStorage.setItem('duskbell-last', n); } catch { }
+  for (const q in Pack) delete Pack[q]; Object.assign(Pack, PACKS[n]); Hook.skills = Pack.skills || null; document.body.dataset.game = n; for (const [m, c] of [[MAT.ground, ['#b98d5c', '#e9d3a2'][n - 1]], [MAT.paved, ['#c3a988', '#c9b797'][n - 1]]]) if (c) { m.userData.want = c; if (m.userData.road) m.userData.road.value.set(c); } document.title = Pack.name; try { localStorage.setItem('duskbell-last', n); } catch { }
 }
