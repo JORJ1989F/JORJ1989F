@@ -1,0 +1,17 @@
+GLASSHOUSE BLOOM
+Produced by Jack Orville Rose Jr
+
+1. Right-click the zip and choose Extract All.
+2. Run Install.bat in the extracted folder. The game stays in that folder.
+3. Start it from the Desktop shortcut.
+
+Windows may warn about an unknown publisher, because the app is not signed.
+
+Keys: WASD, arrows or the mouse fly. Space or the mouse button sprays. Esc pauses.
+Controller: left stick flies, A sprays, Menu pauses.
+Second player: Set up the can, Two players. Arrow keys and Enter, or a second controller.
+
+Saves, scores and settings: %APPDATA%\GlasshouseBloom (a backup copy sits beside each file)
+Mods: put JSON files in %APPDATA%\GlasshouseBloom\mods, for example {"T":{"player":{"speed":16}}}
+
+The game never goes online.

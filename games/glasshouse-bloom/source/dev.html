@@ -1,0 +1,9 @@
+<!DOCTYPE html><meta charset="utf-8"><style>body{margin:0;background:#000}canvas{width:100vw;height:100vh;display:block}</style><canvas id="c"></canvas>
+<script type="module">
+import '@fontsource/bungee/400.css';
+import { World } from './src/sim/world.js'; import { Bot } from './src/sim/bot.js'; import { View } from './src/view/view.js'; import { ZONES } from './src/data/waves.js';
+const v = window.v = new View(document.getElementById('c'), { keep: true, res: 1, msaa: 4, shadow: 2048 });
+window.start = async (o, w0 = 1280, h0 = 720) => { v.fx.n = 0; v.finale = 0; v.resize(w0, h0, 1); if (!v.M) await v.load('./'); const w = window.w = new World(o); if (o.stage) { w.stage = o.stage - 1; w.next(); w.ev.length = 0; } await v.setPlace(w.zone, w.loop); for (const k of ['bindweed','fiddlehead','slippers','ghost','rotking','tangle','boilerroot']) if ((w.S.boss || w.S.mini) === k || (k === 'fiddlehead' && w.zone === 1)) await v.need(k); window.b = new Bot(1); window.b2 = new Bot(1, 1); v.wreckWant = 0; return ZONES[w.zone].name; };
+window.adv = (s, draw = 8) => { const n = Math.round(s * 60); for (let i = 0; i < n; i++) { for (let k = 0; k < 2; k++) { b.think(w); if (w.players[1]) b2.think(w); w.step([b.c, b2.c]); for (const e of w.ev) v.event(e, w); w.ev.length = 0; } if (i >= n - draw) v.draw(w, 1, 1 / 60); else { v.t += 1 / 60; v.fx.step(1 / 60); for (const q of [v.glows, v.dead]) for (let j = q.length - 1; j >= 0; j--) { q[j].t += 1 / 60; if (q[j].t > .35) q.splice(j, 1); } v.shake *= .95; } } return [w.phase, w.stage, w.vines.length, w.pests.length, w.shots.n, w.boss?.k, w.boss?.hp, w.lives]; };
+window.ready = 1;
+</script>

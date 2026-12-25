@@ -1,0 +1,9 @@
+// Three saved gardens, with autosave and backups. Produced by Jack Orville Rose Jr
+const N = window.gbNative; export const isApp = !!N;
+const box = { get(k) { try { return JSON.parse(localStorage.getItem('gb_' + k)) || JSON.parse(localStorage.getItem('gb_' + k + '_bak')); } catch { try { return JSON.parse(localStorage.getItem('gb_' + k + '_bak')); } catch { return null; } } }, set(k, v) { try { const o = localStorage.getItem('gb_' + k); if (o) localStorage.setItem('gb_' + k + '_bak', o); localStorage.setItem('gb_' + k, JSON.stringify(v)); } catch { } }, del(k) { try { localStorage.removeItem('gb_' + k); localStorage.removeItem('gb_' + k + '_bak'); } catch { } } };
+export const load = async k => N ? await N.load(k) : box.get(k);
+const q = {}; export const save = (k, v) => { if (N) { const s = JSON.stringify(v); if (q[k] === s) return; q[k] = s; N.save(k, JSON.parse(s)); } else box.set(k, v); };
+export const erase = k => { delete q[k]; return N ? N.erase(k) : box.del(k); };
+export const SETTINGS = { v: 1, slot: 1, quality: 'auto', glow: 1, shadow: 1, fur: 1, effects: 1, shake: 1, flash: 1, text: 1, hitDot: 1, display: 'fullscreen', uncapped: 0, master: .9, music: .7, sfx: .85, voice: .8, menu: .7, amb: .6, fire: 'hold', touch: 'stick', swap: 0, invert: 0, sens: 1, vibrate: 1, radio: 1, story: 1, speed: 1, extra: 0, keys: null, pad: null, diff: 'normal', two: 0, noz: 'plain', noz2: 'rose', coat: 0 };
+export const newSlot = () => ({ v: 1, made: Date.now(), played: 0, stats: { cuts: 0, blooms: 0, kills: 0, geysers: 0, freed: 0, combo: 0, chain: 0, loop: 0, top: 0, trays: 0, gold: 0, boss: {}, fin: {}, guide: 0, secrets: 0 }, seen: {}, ribbons: [], trays: {}, scores: {}, daily: {}, run: null, scenes: {}, secret: {} });
+export const upgrade = s => { const d = newSlot(); return s ? { ...d, ...s, stats: { ...d.stats, ...s.stats } } : d; };
