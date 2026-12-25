@@ -46,6 +46,15 @@
       "size": 92522439
     },
     {
+      "id": "icebreaker-drift",
+      "name": "ICE",
+      "title": "Icebreaker Drift",
+      "path": "games/icebreaker-drift/index.html",
+      "readme": "Drift with real inertia through a shattered ice moon as a plush otter, cutting rocks along your shots in five places with five bosses.",
+      "added": "2026-12-25",
+      "size": 37078299
+    },
+    {
       "id": "ironbeam-rescue",
       "name": "IRONBEAM",
       "title": "Ironbeam Rescue",
