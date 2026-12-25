@@ -1389,6 +1389,15 @@
       "readme": "Homemade remote-control tanks and biplanes duel across a real workshop bench: 30 two-minute battles in five places, plush drivers, two bosses, a cat, and split screen for two. Loser sweeps the floor.",
       "added": "2026-12-25",
       "size": 146648059
+    },
+    {
+      "id": "factory-floor",
+      "name": "FACTORY",
+      "title": "Factory Floor Simulator",
+      "path": "games/factory-floor/index.html",
+      "readme": "Watch 27 things being made in realistic 3D, from bricks and steel to an airship, or work the machines yourself: ten steps each.",
+      "added": "2026-12-25",
+      "size": 2541501
     }
   ]
 }

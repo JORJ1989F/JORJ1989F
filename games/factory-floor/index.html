@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Factory Floor Simulator</title>
+<!-- Factory Floor Simulator. Produced by Jack Orville Rose Jr -->
+<meta name="author" content="Produced by Jack Orville Rose Jr">
+<meta name="description" content="Watch 27 things being made from start to finish in realistic 3D, or take the controls and make them yourself.">
+<script src="../shared/needs3d.js"></script>
+<meta name="claude:search" content="A realistic 3D factory simulator showing how 27 things are made, step by step. Watch mode runs every machine and explains each step; play mode hands over the controls. Home building: granite slabs, lumber, bricks, steel, nails and staples, nuts and bolts, electrical cable, baseboard heater, ceramic tile, laminate, breaker panel, roof shingles, concrete pipe. Also a fork, prosthetic leg, peanut butter, bacon, film projector, axe, table knife, escalator, optical fiber, airplane wing, thermometer, rescue cutter, vinyl record and airship. How it is made.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%230b2426'/%3E%3Cpath d='M5 26V13l7 5v-5l7 5V7h7v19z' fill='%23ffc62e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{color-scheme:dark;--ink:#f3f2ec;--dim:#b9c0bf;--teal:#15888d;--deep:#0b2426;--yel:#ffc62e;--ok:#7ee08a;--bad:#ff8a5c;--h:"Barlow Semi Condensed","Arial Narrow",sans-serif}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html,body{height:100%;margin:0;background:#0d1112;color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",sans-serif;overflow:hidden}
+#view{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:0;opacity:0;transition:opacity .9s}.live #view{opacity:1}
+button{font:600 17px/1.1 var(--h);color:var(--ink);background:rgba(11,36,38,.72);border:0;border-radius:6px;min-height:44px;padding:0 16px;cursor:pointer;touch-action:manipulation}
+button:hover{background:rgba(21,136,141,.85)}button:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.go{background:var(--yel);color:#17201f;font-size:21px;min-height:54px;padding:0 28px}.go:hover{background:#ffd867}.go:disabled{background:#39504f;color:#dfe6e4;cursor:progress}
+h1,h2{font-family:var(--h);font-weight:700;line-height:1.05;margin:0;text-wrap:balance}p{margin:0;text-wrap:pretty}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<canvas id="view" tabindex="-1" aria-label="3D view of the factory"></canvas>
+
+<style>
+#title{position:fixed;inset:0;display:flex;align-items:center;padding:0 max(24px,6vw);pointer-events:none;background:linear-gradient(90deg,rgba(6,16,17,.82),rgba(6,16,17,.35) 48%,transparent 66%)}
+#title>div{width:min(100%,500px);display:grid;gap:18px;justify-items:start}#title button{pointer-events:auto}
+#title h1{font-size:clamp(42px,6.2vw,76px)}#title p{color:#dfe4e2;font-size:19px;max-width:30em}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}#title .row button:not(.go){min-height:54px}
+@media(max-aspect-ratio:1/1){#title{align-items:flex-end;padding-bottom:34px;background:linear-gradient(0deg,rgba(6,16,17,.94) 28%,rgba(6,16,17,.5) 52%,transparent 66%)}}
+</style>
+<section id="title"><div><h1>Factory floor simulator</h1>
+<p>Watch 27 things being made from start to finish, from the bricks in your walls to an airship. Or take the controls and make them yourself.</p>
+<div class="row"><button class="go" id="begin" disabled>Loading</button><button id="beginP" hidden>Play it myself</button><button id="tCont" hidden></button></div></div></section>
+
+<style>
+#top{position:fixed;inset:0 0 auto;display:flex;gap:12px;justify-content:space-between;align-items:flex-start;padding:16px 18px;pointer-events:none;background:linear-gradient(rgba(6,14,15,.72),transparent)}
+#top button{pointer-events:auto;font-size:16px;padding:0 13px}#top h2{font-size:28px}#stN{color:var(--dim);font-size:16px}
+#ticks{display:flex;gap:4px;margin-top:9px;width:min(300px,60vw)}#ticks i{flex:1;height:5px;border-radius:3px;background:rgba(255,255,255,.22)}#ticks .did{background:var(--teal)}#ticks .on{background:var(--yel)}
+#tools{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+@media(max-width:760px){#top h2{font-size:22px}#top button{font-size:14px;padding:0 10px}#bFull{display:none}#tools{max-width:46%}}
+</style>
+<header id="top" hidden><div><p id="stN"></p><h2 id="stT"></h2><div id="ticks"></div></div>
+<div id="tools"><button id="bRes" title="Change render resolution">4K</button><button id="bSnd">Sound on</button><button id="bFull">Full screen</button><button id="bMenu">Stations</button></div></header>
+
+<style>
+#hud{position:fixed;inset:auto 0 0;display:grid;justify-items:center;gap:12px;padding:40px 18px 20px;pointer-events:none;background:linear-gradient(transparent,rgba(6,14,15,.80) 55%)}
+#toast{font:600 24px/1.15 var(--h);min-height:28px;text-align:center;text-shadow:0 1px 10px #000}#toast.good{color:var(--ok)}#toast.bad{color:var(--bad)}
+#ctl{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 22px;width:min(100%,960px)}
+#mini{width:min(340px,74vw);height:auto;background:rgba(6,16,17,.62);border-radius:8px}
+#meter{flex:1 1 300px;max-width:470px}#meter .t{display:flex;justify-content:space-between;font:600 18px/1.3 var(--h)}#mV{font-variant-numeric:tabular-nums}
+.bar{position:relative;height:18px;border-radius:4px;background:rgba(255,255,255,.17);margin-top:5px;overflow:hidden}#mB{position:absolute;inset-block:0;background:rgba(126,224,138,.55)}#mN{position:absolute;top:0;bottom:0;width:5px;margin-left:-2.5px;background:#fff;box-shadow:0 0 0 1.5px #0b1516}.ok #mN{background:var(--yel)}
+#sub{display:flex;align-items:center;gap:10px;font:500 15px var(--h);margin-top:7px}#sub div{flex:1;height:7px;border-radius:4px;background:rgba(255,255,255,.17);overflow:hidden}#sF{display:block;height:100%;background:#d2a56c}#sF.low{background:var(--bad)}
+#act,#judge button{pointer-events:auto;user-select:none;-webkit-user-select:none;touch-action:none;font-size:20px;min-height:58px;min-width:180px}#act{background:var(--yel);color:#17201f}#act:active{transform:translateY(2px);background:#e9ad10}#judge{display:flex;gap:12px}#judge button{min-width:120px}#pass{background:#2c8d4b}#rej{background:#a93a22}
+#count{font:600 18px var(--h);min-width:130px;text-align:center;font-variant-numeric:tabular-nums}#how{transition:opacity .8s;color:#d5dad8;font-size:16px;text-align:center;max-width:62em}
+@media(max-width:700px){#how{font-size:15px}#toast{font-size:20px}#ctl{gap:10px}#meter{flex-basis:100%}}@media(max-height:480px){#how{display:none}}
+</style>
+<style>
+#cap{font-size:20px;line-height:1.42;max-width:44em;text-align:center;text-shadow:0 1px 8px #000}#wbar{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}#wbar button{pointer-events:auto;min-width:88px;background:rgba(255,255,255,.13)}#wbar button:hover{background:rgba(21,136,141,.85)}
+body:not(.watch) :is(#cap,#wbar){display:none}.watch :is(#act,#judge,#how){display:none!important}.watch #hud{gap:10px;padding-bottom:16px}.watch #hud{background:linear-gradient(transparent,rgba(6,14,15,.86) 42%)}.watch #toast{font-size:20px;min-height:24px}
+@media(max-width:700px){#cap{font-size:17px}#wbar{width:100%}#wbar button{flex:1 1 20%;min-width:0;padding:0 8px;font-size:15px}#wPlay{flex-basis:100%!important}}
+</style>
+<section id="hud" hidden><div id="toast" role="status"></div><p id="cap"></p><canvas id="mini" width="680" height="190" hidden aria-label="Progress map of the fork"></canvas>
+<div id="ctl"><span id="count"></span><div id="meter"><div class="t"><span id="mL"></span><span id="mV"></span></div><div class="bar"><div id="mB"></div><div id="mN"></div></div><div id="sub" hidden><span id="sL"></span><div><span id="sF"></span></div></div></div>
+<button id="act"></button><div id="judge" hidden><button id="pass">Pass</button><button id="rej">Reject</button></div></div><p id="how"></p><div id="wbar"><button id="wBack">Back</button><button id="wPause">Pause</button><button id="wNext">Next</button><button id="wPlay">Play it myself</button></div></section>
+
+<style>
+#card{position:fixed;left:max(18px,4vw);bottom:max(18px,6vh);width:min(440px,calc(100vw - 36px));background:var(--deep);border-radius:10px;padding:24px 26px 26px;display:grid;gap:12px;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+#card h2{font-size:34px}#card.done h2{font-size:60px;color:var(--yel)}#cS{color:#dbe2e0}#cH{font-weight:600}#card .row{margin-top:6px}
+#menu{position:fixed;inset:0;display:grid;place-items:center;background:rgba(5,12,13,.72);padding:16px;overflow:auto}#menu>div{background:var(--deep);border-radius:10px;padding:24px;width:min(720px,100%)}#menu header{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}#menu h2{font-size:32px}
+#list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:8px}#list button{width:100%;display:flex;gap:12px;align-items:center;text-align:left;font-size:18px;min-height:52px;background:rgba(255,255,255,.07)}#list button:hover{background:var(--teal)}#list span{color:var(--yel);width:1.3em}em{font-style:normal;margin-left:auto;color:var(--dim)}
+#report{position:fixed;inset:0;display:flex;align-items:center;padding:24px max(24px,6vw);overflow:auto;background:linear-gradient(90deg,rgba(6,16,17,.92),rgba(6,16,17,.62) 52%,transparent 72%)}#report>div{width:min(100%,540px);display:grid;gap:14px;margin:auto 0}#report h2{font-size:clamp(40px,5vw,60px)}
+#rows{list-style:none;margin:0;padding:0;display:grid;gap:7px}#rows li{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) 62px;gap:12px;align-items:center;font:500 17px/1.2 var(--h)}#rows b{height:10px;border-radius:3px;background:linear-gradient(90deg,var(--yel) var(--v),rgba(255,255,255,.15) 0)}#rows em{text-align:right}
+@media(max-aspect-ratio:1/1){#report{background:rgba(6,16,17,.86)}}
+</style>
+<section id="card" hidden><h2 id="cT"></h2><p id="cS"></p><p id="cH"></p><div class="row"><button class="go" id="cGo"></button><button id="cRe" hidden style="min-height:54px">Run it again</button><button id="cWatch" style="min-height:54px">Just watch</button></div></section>
+<section id="report" hidden><div><p>Shift report</p><h2 id="rG"></h2><p id="rS"></p><ul id="rows"></ul><div class="row"><button class="go" id="rNew">Next product</button><button id="rAll" style="min-height:54px">All products</button><button id="rMenu" style="min-height:54px">Repeat a station</button><button id="home" style="min-height:54px">Title screen</button></div></div></section>
+<style>
+#pick{position:fixed;inset:0;overflow:auto;background:#0a1c1e;padding:26px max(18px,4vw) 40px}#pick header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:20px}#pick h2{font-size:clamp(34px,4.4vw,52px)}#pS{color:var(--dim)}
+#seg{display:inline-flex;margin-top:14px;background:#12302f;border-radius:8px;padding:4px;gap:4px}#seg button{background:none;min-width:110px}#seg [aria-pressed=true]{background:var(--yel);color:#17201f}#grid h3{font:700 27px/1.1 var(--h);margin:26px 0 12px}#grid h3:first-child{margin-top:0}
+#grid ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:16px}#grid button{width:100%;height:100%;padding:0 0 14px;display:grid;gap:3px;align-content:start;text-align:left;background:#12302f;border-radius:10px;overflow:hidden}#grid button:hover{background:#17494a}#grid img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;background:#0d2627;margin-bottom:9px}#grid b{font:700 23px/1.1 var(--h);padding:0 16px}#grid span{font:400 16px/1.35 Barlow,sans-serif;color:#d3dbd9;padding:0 16px}#grid em{margin:5px 0 0;padding:0 16px;color:var(--yel);font-size:16px}
+#veil{position:fixed;inset:0;display:grid;place-content:center;gap:16px;background:rgba(6,16,17,.9);text-align:center}#veil h2{font-size:44px}#veil div{width:min(320px,70vw);height:8px;border-radius:4px;background:rgba(255,255,255,.16);overflow:hidden}#vB{display:block;height:100%;width:0;background:var(--yel)}
+</style>
+<section id="pick" hidden><header><div><h2 id="pH">What will you make?</h2><p id="pS"></p><div id="seg" role="group" aria-label="Mode"><button id="mWatch">Watch</button><button id="mPlay">Play it myself</button></div></div><button id="pX">Close</button></header><div id="grid"></div></section>
+<section id="veil" hidden><h2 id="vT"></h2><div><i id="vB"></i></div><p>Setting up the machines</p></section>
+<section id="menu" hidden><div><header><h2>Stations</h2><div class="row"><button id="mAll">All products</button><button id="mX">Close</button></div></header><ol id="list"></ol></div></section>
+
+<script type="importmap">{"imports":{"three":"./lib/three.module.min.js"}}</script>
+<script type="module">
+const b = document.getElementById('begin');
+try {
+  const m = await import('./js/main.js'); window.sim = m.dbg;
+  const go = d => m.boot(d).catch(fail);
+  window.claude?.hot?.ready ? window.claude.hot.ready(go) : go(window.claude?.hot?.data ?? null);
+} catch (e) { fail(e); }
+function fail(e) { console.error(e); b.textContent = 'This browser could not start 3D graphics'; }
+</script>
+</body></html>
