@@ -10,6 +10,15 @@
       "size": 3028792
     },
     {
+      "id": "amberdeep",
+      "name": "AMBER",
+      "title": "Amberdeep",
+      "path": "games/amberdeep/index.html",
+      "readme": "Tunnel through clay, bone and glowing amber as a plush badger, and drop stones on blind plush moles that hunt by sound, in 35 mazes.",
+      "added": "2026-12-25",
+      "size": 21236426
+    },
+    {
       "id": "apex-rally",
       "name": "APEX",
       "title": "Apex Rally",

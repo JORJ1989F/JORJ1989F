@@ -1,0 +1,12 @@
+// Amberdeep. Produced by Jack Orville Rose Jr. Saves: three field books, an autosave and settings. On Windows they are files, in a browser they live in its storage.
+const D = globalThis.desk, mem = {}, K = 'amberdeep.';
+export const raw = { get(n) { if (D) return D.load(n); for (const k of [K + n, K + n + '.bak']) try { const v = localStorage.getItem(k); if (v) return JSON.parse(v); } catch { /* try the copy */ } return mem[n] ?? null; }, set(n, v) { if (D) return D.save(n, v); mem[n] = v; try { const old = localStorage.getItem(K + n); if (old) localStorage.setItem(K + n + '.bak', old); localStorage.setItem(K + n, JSON.stringify(v)); } catch { /* storage is off: keep it for this visit */ } } };
+export const VERSION = 1;
+export const DEF = { v: VERSION, slot: 1, diff: 'normal', music: .7, sfx: .85, air: .6, menu: .7, voice: .8, tier: -1, auto: 1, mode: 'full', uncap: 0, bright: 1, shake: 1, bloom: 1, marks: 1, hints: 1, close: 0, walk: 0, pad: 0, buzz: 1, hold: 1, big: 0, calm: 0, ghost: 1, scenes: 1, fps: 0, keys: { up: ['ArrowUp', 'KeyW'], down: ['ArrowDown', 'KeyS'], left: ['ArrowLeft', 'KeyA'], right: ['ArrowRight', 'KeyD'], pump: ['Space', 'Enter'], pause: ['Escape', 'KeyP'], again: ['KeyR', ''] }, padmap: { pump: 0, back: 1, again: 3, pause: 9 } };
+const merge = (a, b) => { const o = structuredClone(a); for (const k in b || {}) o[k] = o[k] && typeof o[k] === 'object' && !Array.isArray(o[k]) ? merge(o[k], b[k]) : b[k]; return o; };
+export const settings = merge(DEF, raw.get('settings')); export const saveSettings = () => raw.set('settings', settings);
+const BOOK = () => ({ v: VERSION, name: '', stars: {}, best: {}, seen: {}, relics: [0, 0, 0, 0, 0], unlocked: 1, loops: 0, scores: {}, goals: {}, tot: { dug: 0, crush: 0, dbl: 0, trip: 0, pops: 0, mazes: 0, time: 0, near: 0, beads: 0, chain: 0, perfect: 0 }, outfit: 0, run: null, mine: [] });
+export let book = BOOK(); export function openBook(n) { settings.slot = n; book = merge(BOOK(), raw.get('book' + n)); return book; } export const saveBook = () => raw.set('book' + settings.slot, book); export const peek = n => raw.get('book' + n); export const wipe = n => { raw.set('book' + n, null); if (n === settings.slot) openBook(n); };
+export const ghosts = { get: id => raw.get('ghost' + settings.slot + id.replace(/\W/g, '').toLowerCase()), set: (id, v) => raw.set('ghost' + settings.slot + id.replace(/\W/g, '').toLowerCase(), v) };
+export const mods = () => { try { return D?.mods?.() || []; } catch { return []; } };
+openBook(settings.slot);
