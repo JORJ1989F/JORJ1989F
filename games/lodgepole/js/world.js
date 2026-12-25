@@ -154,7 +154,7 @@ export class Water {
 void main(){float D=distance(vP,cameraPosition);vec3 V=normalize(cameraPosition-vP);float dep=max(vP.y-hgt(vP.xz),0.);float t=uTimeW;vec3 nn;float foam=0.;vec2 wsh=vec2(sin(t*.31),cos(t*.27))*.6;
 #ifdef CREEK
  vec2 f=vF.xy*(.55+.9*vF.z);vec2 p=vP.xz*.42;float a=fract(t*.45),b=fract(t*.45+.5);vec3 n1=texture2D(uN,p-f*a*.9).rgb,n2=texture2D(uN,p-f*b*.9+.37).rgb;float m=abs(a*2.-1.);nn=mix(n1,n2,m);vec3 q=mix(texture2D(uN,p*3.1-f*a*2.4).rgb,texture2D(uN,p*3.1-f*b*2.4+.6).rgb,m);vec2 g=(nn.xy-.5)*.55*(.5+vF.z*1.6)+(q.xy-.5)*.42*(.4+vF.z);
- foam=smoothstep(.55,.74,q.b*.55+nn.b*.45+vF.z*.40-.04+.10*(1.-smoothstep(.0,.12,dep)))*(.45+.55*smoothstep(.12,.5,vF.z));
+ {float rf=textureLod(uNoise,vP.xz*.21-f*t*.012,0.).g*.6+textureLod(uNoise,vP.xz*.057,0.).r*.4;vec3 fq=mix(texture2D(uN,p*5.3-f*a*4.2).rgb,texture2D(uN,p*5.3-f*b*4.2+.3).rgb,m);float st_=smoothstep(.50,.66,rf+vF.z*.34);foam=st_*smoothstep(.46,.70,fq.b*.6+q.b*.4+vF.z*.22)*(.25+.75*smoothstep(.10,.45,vF.z));foam=max(foam,(1.-smoothstep(.015,.075,dep))*smoothstep(.45,.62,fq.b)*.55);g*=.75+.8*st_;}
 #else
  float w=.35+uWind.z*.9;vec2 wd=uWind.xy;vec3 a=texture2D(uN,vP.xz*.055+wd*t*.012).rgb,b=texture2D(uN,vP.xz*.021-wd.yx*t*.006+.3).rgb,c3=texture2D(uN,vP.xz*.23+wd*t*.045).rgb;float gu=smoothstep(.35,.65,texture2D(uNoise,vP.xz*.004-wd*t*.004).r+.12*uWind.z);vec2 g=((a.xy-.5)*.30+(b.xy-.5)*.16+(c3.xy-.5)*.26*gu)*w;
 #endif
@@ -162,14 +162,14 @@ void main(){float D=distance(vP,cameraPosition);vec3 V=normalize(cameraPosition-
  if(uRain>0.&&D<45.){vec2 rp=vP.xz*2.2;vec2 ci=floor(rp);vec2 o=fract(sin(vec2(dot(ci,vec2(12.9,78.2)),dot(ci,vec2(39.3,11.1))))*43758.5);float ph=fract(t*1.3+o.x*7.);vec2 dd=fract(rp)-.25-o*.5;float l=length(dd);g+=normalize(dd+1e-4)*sin((l-ph*.45)*38.)*exp(-abs(l-ph*.45)*16.)*(1.-ph)*uRain*.5*(1.-D/45.);}
  g*=1.-smoothstep(80.,420.,D)*.55;vec3 n=normalize(vec3(-g.x,1.,-g.y));float nv=max(dot(n,V),.02);
 #ifdef CREEK
- float F=.05+.95*pow(1.-nv,3.6);dep*=1.9;
+ float F=.03+.80*pow(1.-nv,4.4);dep*=1.5;
 #else
  float F=.02+.98*pow(1.-nv,5.);
 #endif
  vec3 R=reflect(-V,n);R.y=abs(R.y);
  vec3 sk=texture2D(uSky,skyUV(R)).rgb;vec3 wood=vec3(.020,.030,.016)*dot(texture2D(uSky,vec2(.5,.9)).rgb,vec3(.6))*2.;vec3 rf;
 #ifdef CREEK
- float cn=texture2D(uCanopy,vP.xz/1024.+.5).r;rf=mix(wood*1.6,sk*1.15,smoothstep(.02+cn*.22,.34+cn*.30,R.y));
+ float cn=texture2D(uCanopy,vP.xz/1024.+.5).r;rf=mix(wood*1.5,sk*.95,smoothstep(.10+cn*.34,.52+cn*.40,R.y));rf+=uSunCol*.10*pow(max(dot(R,uLightDir),0.),90.)*cloudShade(vP);
 #else
  rf=mix(wood,sk,smoothstep(.0,.16,R.y));if(uHasR>0.){vec4 rs=uRM*vec4(vP,1.);vec2 s=rs.xy/rs.w;vec2 so=g*vec2(.30,.75)*clamp(14./D+.22,0.,1.);so.y=mix(so.y,-abs(so.y),smoothstep(22.,70.,D));s+=so;s=clamp(s,.002,.998);rf=texture2D(uRefl,s).rgb;float rm=max(rf.r,max(rf.g,rf.b));if(rm>2.2)rf*=(2.2+(rm-2.2)*.10)/rm;}
 #endif

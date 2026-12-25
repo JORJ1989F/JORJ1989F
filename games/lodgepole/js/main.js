@@ -5,7 +5,7 @@ import { Sound } from './audio.js';
 import { Game } from './game.js';
 import { UI } from './ui.js';
 import { INTRO, CHAPTERS } from './story.js';
-import { height, CAB } from './world.js';
+import { height, CAB, creek } from './world.js'; window.CK = creek;
 import { clamp, ss, V } from './util.js';
 import { Pad } from './pad.js';
 const $ = s => document.querySelector(s), canvas = $('#c'); const DEF = { res: '4k', tier: 'auto', dyn: true, fov: 72, sens: 1, vol: .8, dayMin: 24, fps: false }; let set = { ...DEF }; try { Object.assign(set, JSON.parse(localStorage.getItem('lodgepole.set')) || {}); } catch (e) { }
@@ -18,7 +18,7 @@ function outSize() { const a = innerWidth / Math.max(1, innerHeight), w = { '4k'
 const max = () => E.r.capabilities.maxTextureSize; function resize() { if (!E) return; let [w, h] = outSize(); const k = Math.min(1, max() / Math.max(w, h)); E.resize(Math.max(2, w * k | 0), Math.max(2, h * k | 0)); info(); }
 function info() { const e = $('#resinfo'); if (e) e.textContent = `Drawing ${E.post.w} × ${E.post.h}, shown at ${E.W} × ${E.H}. Detail: ${TIERS[E.tier].name}.`; }
 function applyTier() { E.setTier(set.tier === 'auto' ? AUTO[tierIx] : set.tier); }
-async function boot(e) {
+async function boot(e) { document.fonts?.load?.('40px Kalam').catch?.(() => { });
   E = e; window.E = E; E.post.scale = set.dyn ? (touch ? .35 : .5) : 1; if (touch) { tierIx = 2; if (set.res === '4k' && !localStorageHas()) set.res = '1080'; } applyTier(); G = window.G = new Game(E, snd, ui, set); ui.G = G; ui.cb = { start, title, cont, settings, lamp, full, leave, find, stay, stick: () => G.throwStick() }; G.rate = 24 / (set.dayMin * 60); resize(); E.r.setRenderTarget(null); title(true); $('#load small').textContent = 'Waiting for light'; await new Promise(r => setTimeout(r, 30)); try { E.r.setRenderTarget(E.post.main); for (const a of G.animals) a.q.obj.visible = true; if (!window.noLoop) await Promise.race([E.r.compileAsync(E.scene, E.cam), new Promise(r => setTimeout(r, 25000))]); } catch (e) { } E.r.setRenderTarget(null); G.update(.016, false); E.primeSky(); E.render(.016); document.body.classList.add('ready'); setTimeout(() => $('#load').remove(), 1400); lastT = performance.now(); window.ready = 1; if (!window.noLoop) requestAnimationFrame(loop);
   const h = window.claude?.hot; h?.snapshot?.(() => G.mode === 'play' && !G.free ? { save: G.pack() } : {}); h?.ready?.(d => { if (d?.save) { try { localStorage.setItem('lodgepole.v1', JSON.stringify(d.save)); } catch (e) { } ui.refresh(); } });
 }
