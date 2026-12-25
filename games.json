@@ -1,0 +1,12 @@
+{
+  "games": [
+    {
+      "id": "windhusk",
+      "title": "Windhusk",
+      "path": "games/windhusk/index.html",
+      "readme": "Run, leap and glide as a caracal through 75 realistic 3D stages with 96 ways out, to free seven stolen winds, up to 4K.",
+      "added": "2026-12-25",
+      "size": 51033363
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+// JORJ-DOS 4K: the little speaker, the disk, and the sound card for real DOS programs.
+// Produced by Jack Orville Rose Jr
+export class Sound {
+  constructor() { this.on = true; }
+  wake() { if (!this.c) try { this.c = new (window.AudioContext || window.webkitAudioContext)(); this.m = this.c.createGain(); this.m.gain.value = .5; this.m.connect(this.c.destination); } catch { return; } if (this.c.state == 'suspended') this.c.resume().catch(() => { }); }
+  beep(f = 880, ms = 90, v = .06) { if (!this.on || !this.c || this.c.state != 'running') return; const t = this.c.currentTime, o = this.c.createOscillator(), g = this.c.createGain(), l = this.c.createBiquadFilter(); o.type = 'square'; o.frequency.value = f; l.type = 'lowpass'; l.frequency.value = 3600; g.gain.setValueAtTime(v, t); g.gain.setValueAtTime(v, t + ms / 1000); g.gain.linearRampToValueAtTime(0, t + ms / 1000 + .008); o.connect(l).connect(g).connect(this.m); o.start(t); o.stop(t + ms / 1000 + .02); }
+  disk(n = 5) { if (!this.on || !this.c || this.c.state != 'running') return; if (!this.nz) { const b = this.nz = this.c.createBuffer(1, 2205, 44100), d = b.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * Math.exp(-i / 260); } let t = this.c.currentTime + .01; for (let i = 0; i < n; i++) { const s = this.c.createBufferSource(), g = this.c.createGain(), f = this.c.createBiquadFilter(); s.buffer = this.nz; f.type = 'bandpass'; f.frequency.value = 900 + Math.random() * 1500; f.Q.value = 2.5; g.gain.value = .05 + Math.random() * .05; s.connect(f).connect(g).connect(this.m); s.start(t); t += .022 + Math.random() * .055; } }
+  // samples from a DOS program, laid end to end
+  push(a, rate) { if (!this.on || !this.c || this.c.state != 'running' || !a.length) return; const b = this.c.createBuffer(1, a.length, rate); b.copyToChannel(a, 0); const s = this.c.createBufferSource(); s.buffer = b; s.connect(this.m); const now = this.c.currentTime; if (!this.next || this.next < now) this.next = now + .06; if (this.next > now + .35) return; s.start(this.next); this.next += b.duration; }
+}

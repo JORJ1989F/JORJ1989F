@@ -1,0 +1,35 @@
+// JORJ-DOS 4K: finds the games. Any folder in this repo with an index.html is a game, so a new one shows up in HELP
+// by itself a minute after it is pushed. games.json can add a title and a line about it, but nothing has to be listed there.
+// Produced by Jack Orville Rose Jr
+const SKIP = /^(dos|_[^/]*|\.[^/]*|node_modules)(\/|$)/i, squash = s => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g, '');
+const HOME = 'JORJ1989F/JORJ1989F', TTL = 6e4;
+export const LIBRARY = 'https://jackrosejr.github.io/start/';
+const store = { get(k) { try { return JSON.parse(localStorage.getItem('jorj-dos.' + k)); } catch { return null; } }, set(k, v) { try { localStorage.setItem('jorj-dos.' + k, JSON.stringify(v)); } catch { /* no room */ } } };
+// which repo this page came from
+export function repo() { const q = new URLSearchParams(location.search).get('repo'); if (q && /^[\w.-]+\/[\w.-]+$/.test(q)) return q; const m = location.hostname.match(/^([\w-]+)\.github\.io$/i); if (m) { const p = location.pathname.split('/')[1]; return m[1].toUpperCase() + '/' + (p && !p.includes('.') ? p : location.hostname); } return null; }
+export class Games {
+  constructor() { this.c = []; this.d = null; this.repo = repo(); this.home = this.repo || HOME; }
+  // DOS names are eight letters. Two that come out the same get a number.
+  short(list) { const used = new Set(); for (const g of list) { let s = squash(g.id).toUpperCase().slice(0, 8) || 'GAME'; if (used.has(s)) { let i = 1; while (used.has(s.slice(0, 7 - ('' + i).length) + '~' + i)) i++; s = s.slice(0, 7 - ('' + i).length) + '~' + i; } used.add(s); g.short = s; } return list; }
+  async load() {
+    let listed = []; try { listed = (await (await fetch('games.json', { cache: 'no-cache' })).json()).games || []; } catch { /* the scan still finds them */ }
+    const by = new Map(); for (const g of listed) if (g.path) by.set(g.path.replace(/\/?index\.html$/i, ''), { id: g.id || g.path, title: g.title || g.id, line: g.readme || g.tagline || '', path: g.path, size: g.size, date: g.added });
+    this.found = false; const tree = await this.scan(); if (tree) { this.found = true; for (const g of tree) { const o = by.get(g.root); if (o) { o.size = g.size; o.real = true; } else by.set(g.root, g); } for (const [k, g] of by) if (!g.real && !g.scan) by.delete(k); }
+    this.c = this.short([...by.values()].filter(g => !/^https?:/i.test(g.path)).sort((a, b) => a.title.localeCompare(b.title))); this.named = this.name(); return this.c;
+  }
+  // ask GitHub what files the repo has right now
+  async scan() {
+    if (!this.repo) return null; const key = 'tree.' + this.repo, old = store.get(key); let t = old?.t; if (!old || Date.now() - old.at > TTL) try { const r = await fetch(`https://api.github.com/repos/${this.repo}/git/trees/HEAD?recursive=1`, { headers: old?.tag ? { 'If-None-Match': old.tag } : {}, signal: AbortSignal.timeout(6000) }); if (r.status == 304) store.set(key, { ...old, at: Date.now() }); else if (r.ok) { t = this.roots((await r.json()).tree); store.set(key, { at: Date.now(), tag: r.headers.get('etag'), t }); } } catch { /* offline: use what we knew */ } return t || null;
+  }
+  roots(tree) {
+    const blobs = tree.filter(f => f.type == 'blob' && !SKIP.test(f.path)), roots = blobs.filter(f => /\/index\.html$/i.test(f.path)).map(f => f.path.slice(0, -11)).sort((a, b) => a.length - b.length), keep = []; for (const r of roots) if (!keep.some(k => r.startsWith(k + '/'))) keep.push(r);
+    const out = keep.map(r => ({ id: r.split('/').pop(), root: r, title: nice(r.split('/').pop()), line: '', path: r + '/index.html', size: 0, scan: true })); for (const f of blobs) { const g = out.find(g => f.path.startsWith(g.root + '/')); if (g) g.size += f.size || 0; else if (/^(games\/)?[^/]+\.html$/i.test(f.path) && !/^(index|404)\.html$/i.test(f.path)) out.push({ id: f.path.split('/').pop().slice(0, -5), root: f.path, title: nice(f.path.split('/').pop().slice(0, -5)), line: '', path: f.path, size: f.size || 0, scan: true }); } return out;
+  }
+  // games nobody described: read the title off their own page
+  async name() { const need = this.c.filter(g => g.scan && !g.line); await Promise.all(need.slice(0, 60).map(async g => { try { const k = 'page.' + g.path, was = store.get(k); let m = was; if (!was || was.size != g.size) { const h = new DOMParser().parseFromString(await (await fetch(g.path)).text(), 'text/html'); m = { size: g.size, title: h.title.trim().slice(0, 60), line: (h.querySelector('meta[name=description]')?.content || h.querySelector('meta[name="claude:search"]')?.content || '').split(/(?<=[.!?])\s/)[0].slice(0, 160) }; store.set(k, m); } if (m.title) g.title = m.title; g.line = m.line; } catch { /* keep the folder name */ } })); this.c.sort((a, b) => a.title.localeCompare(b.title)); this.onName?.(); }
+  // drive D: the library, looked up only when somebody wants it
+  async library() { if (this.d) return this.d; try { const j = await (await fetch(LIBRARY + 'games.json', { signal: AbortSignal.timeout(12000) })).json(); this.d = this.short(j.games.filter(g => g.path && !/^https?:/i.test(g.path)).map(g => ({ id: g.id, title: g.title, line: g.readme || g.tagline || '', path: LIBRARY + g.path, date: g.added, app: (g.kind || (g.action ? 'app' : 'game')) == 'app', far: true })).sort((a, b) => a.title.localeCompare(b.title))); } catch { return null; } return this.d; }
+  // what somebody typed to the game they meant
+  find(s, list = this.c) { const q = squash(s.replace(/\.(exe|com|bat)$/i, '')); if (!q || !list) return null; return list.find(g => g.short.toLowerCase() == s.toLowerCase().replace(/\.exe$/, '') || squash(g.id) == q || squash(g.title) == q) || (q.length > 2 ? (l => l.length == 1 ? l[0] : null)(list.filter(g => squash(g.id).startsWith(q) || squash(g.title).startsWith(q) || squash(g.title.replace(/^(the|a) /i, '')).startsWith(q))) : null); }
+}
+const nice = s => s.replace(/[-_]+/g, ' ').replace(/\b[a-z]/g, c => c.toUpperCase());
