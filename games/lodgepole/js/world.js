@@ -2,6 +2,7 @@
 import * as THREE from 'three';
 import { U, patch, RT, pass, blit, COMMON } from './gfx.js';
 import { clamp, lerp, ss, noise, fbm, ridge, hash2 } from './util.js';
+import { SITES, site } from './sites.js';
 export const SIZE = 1024, N = 1025, HALF = 512;
 export const LAKE = { x: -188, z: -28, r: 114, y: 0 };
 export const CAB = { x: 0, z: 0, rot: -Math.PI / 2 + .16, y: 0, hx: 1.72, hz: 1.72, ridge: 3.22 };
@@ -26,7 +27,7 @@ function base(x, z) {
 // The range around the valley: grown and eroded offline, stored as heights every 16 m and a finer normal map.
 export const MT = { S: 6144, n: 0, h: null };
 export function mtn(x, z) { const n = MT.n, u = clamp((x + MT.S) / (2 * MT.S) * n - .5, 0, n - 1.001), v = clamp((z + MT.S) / (2 * MT.S) * n - .5, 0, n - 1.001), i = u | 0, j = v | 0, a = u - i, b = v - j, h = MT.h, k = j * n + i; return (h[k] * (1 - a) + h[k + 1] * a) * (1 - b) + (h[k + n] * (1 - a) + h[k + n + 1] * a) * b; }
-let H = null;
+let H = null, HS = null;
 export function buildHeights(prog) {
   // creek water level: smoothed, always falling toward the lake
   const n = cr.x.length; let y = 1e9; const raw = cr.x.map((x, i) => base(x, cr.z[i])); for (let i = 0; i < n; i++) { let s = 0, c = 0; for (let j = Math.max(0, i - 14); j <= Math.min(n - 1, i + 14); j++) { s += raw[j]; c++; } y = Math.min(y - .004, s / c - 1.15); cr.y[i] = y; cr.w[i] = 1.9 + .9 * noise(i / 26, 1.7) + i / n * 1.1; }
@@ -41,10 +42,23 @@ function shape(x, z) {
   const [d, i] = creekNear(x, z); if (d < 26) { const w = cr.w[i], y = cr.y[i], b = d < w ? y - .5 * (1 - (d / w) ** 2) - .12 + .10 * noise(x * .9, z * .9) : y + (d - w) * .16 + ss(0, 2.2, d - w) * .5; h = lerp(b, h, ss(w + 1.5, w + 19, d)); if (d < w + 3) h = Math.min(h, b + .02); }
   const r = Math.hypot(x, z); if (x < 14 && x > -96 && Math.abs(z) < 52) { const c = 1 - ss(12, 34, Math.abs(z + x * -.10) - clamp(-x / 90) * 14), t = lerp(CAB.y, 1.1, ss(9, 72, -x)) + noise(x / 13, z / 13) * .35 * ss(12, 30, r); if (s > 1.12 || c <= 0) h = lerp(h, t, c * ss(1.12, 1.3, s) * ss(14, 2, x)); } if (r < 30) h = lerp(CAB.y, h, ss(9.5, 28, r)); return h;
 }
+// The special places are cut into the ground after the forest is laid out, so the woods stay the same from one version to the next.
+export function carve(trees) {
+  HS = H.slice(); const n = cr.x.length, redo = (x0, z0, r) => { for (let j = Math.max(0, Math.floor(z0 - r + HALF)); j <= Math.min(N - 1, z0 + r + HALF); j++) for (let i = Math.max(0, Math.floor(x0 - r + HALF)); i <= Math.min(N - 1, x0 + r + HALF); i++) H[j * N + i] = shape(i - HALF, j - HALF); };
+  for (const s of SITES) { if (s.creek) { s.i = s.creek; s.x = cr.x[s.i]; s.z = cr.z[s.i]; const a = Math.max(0, s.i - 3), b = Math.min(n - 1, s.i + 3); s.rot = Math.atan2(cr.x[b] - cr.x[a], cr.z[b] - cr.z[a]); } else if (s.shore !== undefined) { let R = 60; while (R < 220 && lakeS(LAKE.x + Math.cos(s.shore) * R, LAKE.z + Math.sin(s.shore) * R) < 1.045) R += .5; s.x = LAKE.x + Math.cos(s.shore) * R; s.z = LAKE.z + Math.sin(s.shore) * R; s.rot = -s.shore + .5; } }
+  { const f = site('falls'), k = f.i, m = 17, top = cr.y[k - m], y1 = cr.y[k]; for (let i = k - m; i < k; i++) cr.y[i] = Math.max(cr.y[i], top - (i - k + m) * .012); f.top = cr.y[k - 1]; f.drop = f.top - y1; for (let i = k; i < k + 7; i++) { cr.y[i] = Math.min(cr.y[i], cr.y[k + 7] + .02 * (k + 7 - i)); cr.w[i] += 1.3 * (1 - Math.abs(i - k - 3) / 5); } f.y = cr.y[k]; f.drop = f.top - f.y; redo(f.x, f.z, 52); }
+  { const d = site('dam'), k = d.i; for (let i = k - 60; i <= k; i++) { const t = ss(k - 60, k - 14, i); cr.y[i] += .62 * t; cr.w[i] += 3.6 * ss(k - 44, k - 14, i) * (1 - ss(k - 3, k + 1, i) * .55); } d.y = cr.y[k]; redo(d.x, d.z, 84); }
+  for (const s of SITES) { s.y = height(s.x, s.z); if (!s.flat) continue; const h0 = s.y, R = s.flat, e = R + 6; for (let j = Math.floor(s.z - e + HALF); j <= s.z + e + HALF; j++) for (let i = Math.floor(s.x - e + HALF); i <= s.x + e + HALF; i++) { const d = Math.hypot(i - HALF - s.x, j - HALF - s.z), k = j * N + i; H[k] = lerp(h0 + (H[k] - h0) * .06, H[k], ss(R, e, d)); } }
+  { const s = site('spring'), R = s.pool; s.wy = s.y - .10; for (let j = Math.floor(s.z - 7 + HALF); j <= s.z + 7 + HALF; j++) for (let i = Math.floor(s.x - 7 + HALF); i <= s.x + 7 + HALF; i++) { const d = Math.hypot(i - HALF - s.x, j - HALF - s.z); if (d < R + 1.6) H[j * N + i] = Math.min(H[j * N + i], lerp(s.y - 1.0, s.y + .04, ss(R * .45, R + 1.2, d))); } }
+  trees.cut = new Uint8Array(trees.n); for (let i = 0; i < trees.n; i++) { for (const s of SITES) if (Math.hypot(trees.x[i] - s.x, trees.z[i] - s.z) < s.clr) { trees.cut[i] = 1; trees.shadeR[i] = 0; break; } trees.y[i] = height(trees.x[i], trees.z[i]) - .05; }
+}
+export function settle() { HS = H; } // from here on slopes are read from the finished ground
 export function height(x, z) { const fx = clamp(x + HALF, 0, N - 1.001), fz = clamp(z + HALF, 0, N - 1.001), i = fx | 0, j = fz | 0, u = fx - i, v = fz - j, k = j * N + i; return (H[k] * (1 - u) + H[k + 1] * u) * (1 - v) + (H[k + N] * (1 - u) + H[k + N + 1] * u) * v; }
-export function slope(x, z) { const a = height(x + 1, z) - height(x - 1, z), b = height(x, z + 1) - height(x, z - 1); return Math.hypot(a, b) / 2; }
+const hs = (x, z) => { if (!HS || HS === H) return height(x, z); const k = H; H = HS; const v = height(x, z); H = k; return v; };
+export function slope(x, z) { const a = hs(x + 1, z) - hs(x - 1, z), b = hs(x, z + 1) - hs(x, z - 1); return Math.hypot(a, b) / 2; }
 export function waterDepth(x, z) { // >0 when under water
-  const h = height(x, z); if (lakeS(x, z) < 1.25 && h < LAKE.y) return LAKE.y - h; const [d, i] = creekNear(x, z); return i >= 0 && d < cr.w[i] + .6 ? Math.max(0, cr.y[i] - h) : 0; }
+  const h = height(x, z); if (lakeS(x, z) < 1.25 && h < LAKE.y) return LAKE.y - h; const [d, i] = creekNear(x, z); if (i >= 0 && d < cr.w[i] + .6) return Math.max(0, cr.y[i] - h); const q = pool(x, z); return q ? Math.max(0, q.wy - h) : 0; }
+const SP = site('spring'); export const pool = (x, z) => Math.abs(x - SP.x) < 5 && Math.hypot(x - SP.x, z - SP.z) < SP.pool + 1.4 ? SP : null;
 const MEADOWS = [[100, 118, 78], [-52, 112, 52], [70, -240, 62], [-300, 190, 85], [250, 40, 48], [-20, -330, 60], [330, 300, 70], [-380, -260, 60]];
 export function meadow(x, z) { let m = 0; for (const [a, b, r] of MEADOWS) m = Math.max(m, 1 - ss(.62, 1.05, Math.hypot(x - a, z - b) / r + noise(x / 28, z / 28) * .22)); const s = lakeS(x, z); m = Math.max(m, (1 - ss(1.06, 1.24, s + noise(x / 20, z / 20) * .07)) * .9); const [d, i] = creekNear(x, z); if (i >= 0) m = Math.max(m, (1 - ss(5, 15, d + noise(x / 12, z / 12) * 5)) * .9); return m; }
 export function clearing(x, z) { const r = Math.hypot(x, z); let c = 1 - ss(17, 33, r + noise(x / 14, z / 14) * 7); const t = clamp(-x / 90), w = Math.abs(z + x * -.10) - (9 + t * 13); if (x < 0 && x > -95) c = Math.max(c, 1 - ss(0, 9, w + noise(x / 11, z / 11) * 4)); return c; }
@@ -60,12 +74,12 @@ export class Terrain {
     this.group = new THREE.Group(); const hT = new THREE.DataTexture(H, N, N, THREE.RedFormat, THREE.FloatType); hT.minFilter = hT.magFilter = THREE.NearestFilter; hT.needsUpdate = true; this.hT = hT;
     // control maps
     const M = SIZE, a = new Uint8Array(M * M * 4), b = new Uint8Array(M * M * 4); const path = new Float32Array(M * M).fill(9); for (const [x, z] of PS) { const ci = Math.round(x + HALF), cj = Math.round(z + HALF); for (let j = -4; j < 5; j++) for (let i = -4; i < 5; i++) { const k = (cj + j) * M + ci + i; if (k >= 0 && k < M * M) path[k] = Math.min(path[k], Math.hypot(ci + i + .5 - HALF - x, cj + j + .5 - HALF - z)); } }
-    const can = new Float32Array(M * M), lit = new Float32Array(M * M);
+    const can = new Float32Array(M * M), lit = new Float32Array(M * M); const SM = new Uint8Array(M * M); for (const s of SITES) if (s.gr) { const R = s.gr + 2; for (let j = Math.floor(s.z - R + HALF); j <= s.z + R + HALF; j++) for (let i = Math.floor(s.x - R + HALF); i <= s.x + R + HALF; i++) if (i >= 0 && j >= 0 && i < M && j < M) { const d = Math.hypot(i + .5 - HALF - s.x, j + .5 - HALF - s.z), k = j * M + i; SM[k] = Math.max(SM[k], 255 * (1 - ss(s.gr - 1, s.gr + 1.4, d + noise(i / 3, j / 3)))); } }
     for (let q = 0; q < trees.n; q++) { const R = trees.shadeR[q], cx = trees.x[q] + HALF, cz = trees.z[q] + HALF, ri = Math.ceil(R); for (let j = -ri; j <= ri; j++) for (let i = -ri; i <= ri; i++) { const X = Math.round(cx) + i, Z = Math.round(cz) + j; if (X < 0 || Z < 0 || X >= M || Z >= M) continue; const d = Math.hypot(X + .5 - cx, Z + .5 - cz) / R; if (d < 1) { const k = Z * M + X, w = (1 - d * d) * (trees.kind[q] < 6 ? .8 : .5); can[k] = 1 - (1 - can[k]) * (1 - w); if (trees.sp[q] === 2) lit[k] = 1 - (1 - lit[k]) * (1 - (1 - d * .8) * .8); } } }
     for (let j = 0; j < M; j++) for (let i = 0; i < M; i++) {
       const k = j * M + i, x = i + .5 - HALF, z = j + .5 - HALF, m = Math.max(meadow(x, z), clearing(x, z) * .8), p = 1 - ss(.25, 1.25, path[k] + noise(x / 3, z / 3) * .5), s = lakeS(x, z), [d, ci] = creekNear(x, z), h = H[j * N + i];
       let g = 0; if (s < 1.35) g = Math.max(g, 1 - ss(.35, 1.1, h - LAKE.y + noise(x / 5, z / 5) * .35)); if (ci >= 0) g = Math.max(g, 1 - ss(.2, .75, h - cr.y[ci] + noise(x / 3, z / 3) * .25) * 1); if (ci >= 0 && d > cr.w[ci] + 4) g *= 0; if (s < 1.35) g = Math.max(g, 1 - ss(.35, 1.0, h - LAKE.y + noise(x / 5, z / 5) * .35));
-      const yard = 1 - ss(4.2, 9, Math.hypot(x, z) + noise(x / 3, z / 3) * 1.6); const pp = Math.max(p, yard * .85), gm = m * (1 - pp) * (1 - g);
+      let yard = 1 - ss(4.2, 9, Math.hypot(x, z) + noise(x / 3, z / 3) * 1.6); if (SM[k]) yard = Math.max(yard, SM[k] / 255 * (SM[k] > 250 ? 1 : 1 - .5 * ss(.1, .5, noise(x / 2.2 + 4, z / 2.2)))); const pp = Math.max(p, yard * .85), gm = m * (1 - pp) * (1 - g);
       a[k * 4] = 255 * clamp(1 - m); a[k * 4 + 1] = 255 * clamp(m); a[k * 4 + 2] = 255 * pp; a[k * 4 + 3] = 255 * g;
       const wet = s < 1.35 ? 1 - ss(0, .28, h - LAKE.y) : ci >= 0 ? 1 - ss(0, .22, h - cr.y[ci]) : 0; const under = .16 * (1 - can[k] * .75) * ss(-.15, .35, noise(x / 9, z / 9)) * (1 - pp) * (1 - g);
       b[k * 4] = 255 * can[k]; b[k * 4 + 1] = 255 * lit[k]; b[k * 4 + 2] = 255 * clamp(wet); b[k * 4 + 3] = 255 * clamp(Math.max(gm * (.62 + .5 * noise(x / 6, z / 6) + .2) * (1 - can[k] * .45), under)) * (slope(x, z) > 1 ? .2 : 1) * footprint(x, z);

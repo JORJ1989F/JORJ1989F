@@ -2,7 +2,7 @@
 import * as THREE from 'three';
 import { U, Sky, Post } from './gfx.js';
 import { loadAll } from './load.js';
-import { buildHeights, Terrain, Water, Trail, height, N, CAB, MT } from './world.js';
+import { carve, settle, buildHeights, Terrain, Water, Trail, height, N, CAB, MT } from './world.js';
 import { plantTrees, Forest, Grass, Cover, Blooms, scatter, rockGeos } from './flora.js';
 import { Climate } from './climate.js';
 import { Horizon, NearLight } from './light.js';
@@ -20,8 +20,8 @@ export async function createEngine(canvas, onP) {
   const an = Math.min(8, r.capabilities.getMaxAnisotropy()); const { T, M } = await loadAll(an, p => onP(p * .55, 'Unpacking gear')); U.uNoise.value = T.noise; MT.n = T.mtnH.n; MT.h = T.mtnH.h;
   const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(72, 16 / 9, .08, 9000); scene.add(cam); const E = { r, scene, cam, T, M, frame: 0 };
   onP(.57, 'Raising the mountains'); await tick(); const hb = buildHeights(); for (let j = 0; j < N; j++) { hb.step(j); if (j % 64 === 0) { onP(.57 + .13 * j / N, 'Raising the mountains'); await tick(); } }
-  onP(.71, 'Planting the forest'); await tick(); const trees = E.trees = plantTrees(); onP(.76, 'Laying the ground'); await tick(); E.terrain = new Terrain(T, trees); scene.add(E.terrain.group);
-  onP(.82, 'Growing trees'); await tick(); E.forest = new Forest(r, T, trees); scene.add(E.forest.group); onP(.87, 'Scattering stones and flowers'); await tick(); E.field = scatter(T, rockGeos(M.rocks, M.meta.rocks), trees); scene.add(E.field.group); E.grass = new Grass(E.terrain); scene.add(E.grass.group); E.cover = new Cover(E.terrain); scene.add(E.cover.group); E.blooms = new Blooms(E.terrain); scene.add(E.blooms.group);
+  onP(.71, 'Planting the forest'); await tick(); const trees = E.trees = plantTrees(); carve(trees); onP(.76, 'Laying the ground'); await tick(); E.terrain = new Terrain(T, trees); scene.add(E.terrain.group);
+  onP(.82, 'Growing trees'); await tick(); E.forest = new Forest(r, T, trees); scene.add(E.forest.group); onP(.87, 'Scattering stones and flowers'); await tick(); E.field = scatter(T, rockGeos(M.rocks, M.meta.rocks), trees); settle(); scene.add(E.field.group); E.grass = new Grass(E.terrain); scene.add(E.grass.group); E.cover = new Cover(E.terrain); scene.add(E.cover.group); E.blooms = new Blooms(E.terrain); scene.add(E.blooms.group);
   E.water = new Water(T, E.terrain, r); scene.add(E.water.group); E.trail = new Trail(r, E.terrain); E.sky = new Sky(r, T.noise, T.cloud); scene.add(E.sky.dome); E.sky.dome.layers.enable(1); E.post = new Post(r); E.post.taa = new Temporal(); E.post.near = new NearLight(E.post.DU); E.horizon = new Horizon(r, T.mtnH); E.climate = new Climate(scene, E.sky, E.post);
   E.pl = [0, 1, 2].map(i => { const l = new THREE.PointLight([0xffb478, 0xff9c50, 0xffbe82][i], 0, [7, 24, 15][i], 1.7); l.layers.enable(1); l.position.set(0, -50, 0); scene.add(l); return l; }); U.uCab.value.set(CAB.x, CAB.z, Math.cos(CAB.rot), Math.sin(CAB.rot)); U.uCabB.value.set(CAB.hx, CAB.y + .12, CAB.hz, CAB.y + CAB.ridge + .068);
   E.setTier = k => { const q = E.q = TIERS[k]; E.tier = k; E.post.msaa = q.msaa; E.post.taaOn = q.taa && !window.noTaa; E.post.ao = q.ao; E.post.rays = q.rays; E.sky.setSize(q.sky); E.post.steps = q.vol; E.post.vd = q.vd; E.grass.set(q.grass); E.cover.set(q.grass); E.blooms.set(q.grass); E.forest.setQuality(q.lod); const L = E.climate.light; if (L.shadow.mapSize.x !== q.shadow) { L.shadow.mapSize.set(q.shadow, q.shadow); L.shadow.map?.dispose(); L.shadow.map = null; } E.climate.S = q.sh; Object.assign(L.shadow.camera, { left: -q.sh, right: q.sh, top: q.sh, bottom: -q.sh }); L.shadow.camera.updateProjectionMatrix(); E.water.enabled = q.refl > 0; if (E.W) E.resize(E.W, E.H); };
