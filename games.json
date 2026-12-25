@@ -19,6 +19,15 @@
       "size": 136276009
     },
     {
+      "id": "ironbeam-rescue",
+      "name": "IRONBEAM",
+      "title": "Ironbeam Rescue",
+      "path": "games/ironbeam-rescue/index.html",
+      "readme": "Climb a rain-soaked 1930s skyscraper as a plush fox riveter, dodge a runaway crane, and free your crew in 30 levels.",
+      "added": "2026-12-25",
+      "size": 48965792
+    },
+    {
       "id": "larkpost",
       "title": "Larkpost",
       "path": "games/larkpost/index.html",
