@@ -1,0 +1,23 @@
+{
+ "name": "foundry-nine",
+ "version": "1.0.0",
+ "description": "Foundry Nine. Produced by Jack Orville Rose Jr.",
+ "main": "index.js",
+ "scripts": {
+  "build": "vite build",
+  "test": "node tests/bots.mjs"
+ },
+ "keywords": [],
+ "author": "Jack Orville Rose Jr",
+ "license": "ISC",
+ "dependencies": {
+  "@fontsource/barlow": "^5.3.1",
+  "@fontsource/saira-condensed": "^5.3.1",
+  "three": "^0.180.0"
+ },
+ "devDependencies": {
+  "@electron/packager": "^20.3.1",
+  "vite": "^8.4.6"
+ },
+ "type": "module"
+}

@@ -1,0 +1,5 @@
+Foundry Nine. Produced by Jack Orville Rose Jr.
+assets/tex, assets/ui, icon.png   made for this game (source/tools/textures.py, source/tests/bake.js, source/tools/icon.py)
+assets/audio        made for this game (source/tools/audio.py). Machine speech was spoken by eSpeak NG and then processed; the program itself is not included.
+assets/fonts        Saira Condensed and Barlow, SIL Open Font License 1.1, licence files beside them
+three.js             MIT License, assets/three-LICENSE.txt

@@ -342,6 +342,15 @@
       "size": 15879920
     },
     {
+      "id": "foundry-nine",
+      "name": "FOUNDRY",
+      "title": "Foundry Nine",
+      "path": "games/foundry-nine/index.html",
+      "readme": "Run and shoot out of an abandoned foundry as a plush red panda, and dare to stay one second longer while the inspection sphere rolls in: five places, five bosses, two players.",
+      "added": "2026-12-25",
+      "size": 32288511
+    },
+    {
       "id": "frankensteins-monster",
       "name": "FRANKENS",
       "title": "Frankenstein's Monster",
