@@ -11,7 +11,7 @@ async def main(w,h,to,*pairs):
             while time.time()-t<float(to):
                 if await pg.title()=='ready' or bad: break
                 await asyncio.sleep(1)
-            if not bad: await pg.screenshot(path=out,timeout=120000)
+            if not bad: await pg.screenshot(path=out,timeout=400000)
             print(out,'ok' if not bad else 'BAD','%.0fs'%(time.time()-t)); await pg.close()
         await b.close()
 asyncio.run(main(*sys.argv[1:]))

@@ -1,6 +1,6 @@
 # Keeps only what the game uses, then writes the arcade folder and the Windows app folder.
 import json,os,shutil,re
-os.chdir('/home/claude/mo'); src=open('src/data/places.js').read()+open('src/render/view.js').read()+open('src/render/stage.js').read()+open('src/render/plush.js').read()+open('src/data/orchids.js').read()
+os.chdir('/home/claude/mo'); src=open('src/render/flora.js').read()+open('src/render/mats.js').read()+open('src/data/dress.js').read()+open('src/data/places.js').read()+open('src/render/view.js').read()+open('src/render/stage.js').read()+open('src/render/plush.js').read()+open('src/data/orchids.js').read()
 idx=json.load(open('dist/assets/props/index.json')); names=set(re.findall(r"'([A-Za-z0-9_]+)'",src)); keep={n for n in idx if n in names}; used={m['tex'] for n in keep for m in idx[n]['mats'].values() if m['tex']}|names
 gone=0
 for f in os.listdir('dist/assets/props'):
