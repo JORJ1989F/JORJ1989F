@@ -199,6 +199,15 @@
       "size": 861324
     },
     {
+      "id": "desert-drift",
+      "name": "DESERT",
+      "title": "Desert Drift",
+      "path": "games/desert-drift/index.html",
+      "readme": "Slide a car across the dunes and spend the winnings in the garage",
+      "added": "2026-12-25",
+      "size": 671590
+    },
+    {
       "id": "desert-drift-4k",
       "name": "DESERT4K",
       "title": "Desert Drift 4K",
@@ -268,6 +277,15 @@
       "readme": "A farming life in a storybook valley: 38 crops, animals, fishing, a 40-floor mine, festivals, 51 neighbours and a table to fill",
       "added": "2026-12-25",
       "size": 4588897
+    },
+    {
+      "id": "fernlight",
+      "name": "FERNLIGH",
+      "title": "Fernlight",
+      "path": "games/fernlight/index.html",
+      "readme": "Ride through six fossil formations and photograph 20 lifelike prehistoric species, scored by a picture desk, up to 4K",
+      "added": "2026-12-25",
+      "size": 110563286
     },
     {
       "id": "first-warm-rain",
@@ -340,6 +358,15 @@
       "readme": "Paint in 4K, colour in, write tunes and make films in a midnight pottery studio, then catch glow-bugs with a ribbon of light.",
       "added": "2026-12-25",
       "size": 5227707
+    },
+    {
+      "id": "glimmer-tide",
+      "name": "GLIMMER",
+      "title": "Glimmer Tide",
+      "path": "games/glimmer-tide/index.html",
+      "readme": "Carry a lantern over a dark sea",
+      "added": "2026-12-25",
+      "size": 197370
     },
     {
       "id": "grapple-cat",
@@ -591,6 +618,15 @@
       "readme": "Race a monsoon as a plush red panda: 255 screens, vines, five bosses and 75 orchids to save.",
       "added": "2026-12-25",
       "size": 110375894
+    },
+    {
+      "id": "neon-borough",
+      "name": "NEON",
+      "title": "Neon Borough",
+      "path": "games/neon-borough/index.html",
+      "readme": "Taxi jobs and trouble in a neon harbor city, 1993",
+      "added": "2026-12-25",
+      "size": 450003
     },
     {
       "id": "night-and-day",
@@ -979,6 +1015,24 @@
       "size": 1327419
     },
     {
+      "id": "unrung-bell",
+      "name": "UNRUNG",
+      "title": "The Unrung Bell",
+      "path": "games/unrung-bell/index.html",
+      "readme": "A cozy 16-bit adventure across a valley and its silent twin, with 14 levels and four art styles",
+      "added": "2026-12-25",
+      "size": 64962445
+    },
+    {
+      "id": "threadbare",
+      "name": "THREADBA",
+      "title": "Threadbare",
+      "path": "games/threadbare/index.html",
+      "readme": "A lost rag rabbit climbs a house of thirty hidden kingdoms to get home",
+      "added": "2026-12-25",
+      "size": 653672
+    },
+    {
       "id": "tide-of-cinders",
       "name": "TIDE",
       "title": "Tide of Cinders",
@@ -1146,6 +1200,15 @@
       "readme": "Keep 301 exotic animals of 36 species in habitats that suit them",
       "added": "2026-12-25",
       "size": 1656512
+    },
+    {
+      "id": "zuzu",
+      "name": "ZUZU",
+      "title": "Zuzu and the Wind-Up Isles",
+      "path": "games/zuzu/index.html",
+      "readme": "A cozy 3D platformer trilogy starring a honey badger: 68 levels, 14 bosses and five art styles",
+      "added": "2026-12-25",
+      "size": 58980993
     }
   ]
 }
