@@ -1,0 +1,19 @@
+VOLCANO RING 1974
+Produced by Jack Orville Rose Jr
+
+The game code, tracks, cars, characters, story, writing, music, engine notes and sound effects were made for this game.
+
+Shared work used in it, with thanks:
+
+SKIES (Poly Haven, CC0): kloofendal_48d_partly_cloudy, sunflowers, qwantani_late_afternoon, kloppenheim_06, belfast_sunset, overcast_soil, quarry_01, table_mountain_1, qwantani_moonrise, drackenstein_quarry, autumn_field, snow_field_2, industrial_sunset_02, qwantani_dusk_2, kloofendal_overcast (pure sky versions, reduced and recoloured)
+PLANTS AND ROCKS (Poly Haven, CC0): island_tree_01, island_tree_02, didelta_spinosa, grass_medium_01, fern_02, calathea_orbifolia_01, anthurium_botany_01, boulder_01, coast_rocks_05, coastal_cliff_01, coastal_cliff_02, coast_land_rocks_02, dead_tree_trunk_02 (reduced, repacked)
+SURFACES AND LEAVES (ambientCG, CC0): see source/tools/art/mats.txt for every name; leaf sets 001, 019, 023, 024
+CC0: https://creativecommons.org/publicdomain/zero/1.0/
+
+LETTERS: Racing Sans One, Copyright (c) 2012 Impallari Type. Barlow Semi Condensed, Copyright 2017 The Barlow Project Authors. SIL Open Font License 1.1, https://openfontlicense.org
+VOICES: spoken by Kokoro-82M, Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0
+INSTRUMENT NOTES: FluidR3 GM soundfont by Frank Wen, MIT License, as single notes from the midi-js-soundfonts collection. The tunes are original.
+DRAWING: three.js, Copyright 2010-2026 three.js authors, MIT License
+WINDOWS APP: Electron, Copyright (c) Electron contributors and GitHub Inc., MIT License. Chromium and other parts: see LICENSES.chromium.html beside the program.
+
+MIT License: permission is granted, free of charge, to any person obtaining a copy of the software, to deal in it without restriction, including the rights to use, copy, modify, merge, publish, distribute, sublicense and sell copies, provided the copyright notice and this notice are included in all copies or substantial portions. The software is provided "as is", without warranty of any kind.

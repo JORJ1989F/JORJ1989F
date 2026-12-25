@@ -1,0 +1,9 @@
+// Volcano Ring 1974. Produced by Jack Orville Rose Jr. Saves: three slots, an autosave after every race, and a backup copy of each.
+const D = typeof window !== 'undefined' && window.desk, K = 'vr74.';
+export function read(n) { if (D) return D.load(n); for (const k of [K + n, K + n + '.bak']) try { const v = JSON.parse(localStorage.getItem(k)); if (v) return v; } catch {} return null; }
+export function write(n, v) { if (D) return D.save(n, v); try { const o = localStorage.getItem(K + n); if (o) localStorage.setItem(K + n + '.bak', o); localStorage.setItem(K + n, JSON.stringify(v)); return true; } catch { return false; } }
+export function wipe(n) { if (D) { D.save(n, null); D.save(n, null); return; } try { localStorage.removeItem(K + n); localStorage.removeItem(K + n + '.bak'); } catch {} }
+export const VERSION = 2;
+export const fresh = () => ({ v: VERSION, at: Date.now(), name: 'Lena Marsh', money: 300, car: 'special', cars: ['special'], parts: {}, paint: {}, cup: 0, race: 0, pts: {}, cupBest: {}, won: [false, false, false, false, false], end: false, found: [], medals: {}, best: {}, laps: 0, dist: 0, wins: 0, drift: 0, win: {}, mwin: {}, pod: {}, hard: 0, seen: {}, diff: 'normal', time: 0 });
+export function upgrade(s) { if (!s || typeof s !== 'object') return null; const f = fresh(); for (const k in f) if (s[k] === undefined) s[k] = f[k]; s.v = VERSION; return s; }
+export const SET0 = { quality: 'auto', scale: true, maxH: 2160, blur: 60, fov: 0, shake: 70, fps: false, mode: 'full', uncap: false, music: 70, sfx: 85, voice: 90, ui: 60, engine: 80, steerHelp: 100, sens: 50, dead: 8, invert: false, autoGear: true, autoGas: false, oneHand: false, brakeHelp: false, tilt: false, touchGas: true, rumble: true, radio: true, hints: true, map: false, subs: 1, units: 'kmh', laps: 4, traffic: 4, cam: 0, flash: true, mirror: false, keys: {}, pad: {} };

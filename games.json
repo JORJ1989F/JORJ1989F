@@ -1353,6 +1353,15 @@
       "readme": "Map one giant sunken cavern with Rhea the plush pony and her dog Moss: 36 charts, five bosses, chases, time trials and a mirrored Second Survey. The line always reels you home.",
       "added": "2026-12-25",
       "size": 57634807
+    },
+    {
+      "id": "volcano-ring-1974",
+      "name": "VOLCANO",
+      "title": "Volcano Ring 1974",
+      "path": "games/volcano-ring-1974/index.html",
+      "readme": "Race a home-built car round a live volcano as a plush hare: 16 tracks in five places, 12 cars, five cups with a story, ghosts, two players and roads that change on the last lap.",
+      "added": "2026-12-25",
+      "size": 74493575
     }
   ]
 }
