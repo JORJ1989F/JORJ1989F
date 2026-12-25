@@ -3,7 +3,7 @@
 import * as THREE from 'three';
 let DATA = null, MOTION = null; const V3 = THREE.Vector3, Q = THREE.Quaternion;
 export async function loadPlush(base = './') {
-  if (DATA) return; const [b, m] = await Promise.all([fetch(base + 'data/plush.bin').then((r) => r.arrayBuffer()), fetch(base + 'data/motion.json').then((r) => r.json())]); setPlush(b, m);
+  if (DATA) return; const [b, m] = await Promise.all([fetch(base + 'data/plush.bin').then((r) => { if (!r.ok) throw new Error('plush ' + r.status); return r.arrayBuffer(); }), fetch(base + 'data/motion.json').then((r) => r.json())]); setPlush(b, m);
 }
 export function setPlush(buf, motion) { const n = new DataView(buf).getUint32(0, true); const H = JSON.parse(new TextDecoder().decode(new Uint8Array(buf, 4, n))); H.buf = buf; H.off = 4 + n; DATA = H; MOTION = motion; for (const c of Object.values(motion.clips)) { c.q = Float32Array.from(c.q); c.hp = Float32Array.from(c.hp); } }
 const lin = new Uint16Array(256).map((_, i) => Math.round(Math.pow(i / 255, 2.2) * 65535));
