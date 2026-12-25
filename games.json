@@ -19,6 +19,15 @@
       "size": 136276009
     },
     {
+      "id": "doing-time-4k",
+      "name": "DOING",
+      "title": "DoingTime 4K",
+      "path": "games/doing-time-4k/index.html",
+      "readme": "Serve a year across five realistic 3D jails with ninety-nine neighbours, or break out in person on the Big Night.",
+      "added": "2026-12-25",
+      "size": 34249508
+    },
+    {
       "id": "ironbeam-rescue",
       "name": "IRONBEAM",
       "title": "Ironbeam Rescue",
