@@ -28,6 +28,15 @@
       "size": 34249508
     },
     {
+      "id": "glazewick",
+      "name": "GLAZE",
+      "title": "Glazewick",
+      "path": "games/glazewick/index.html",
+      "readme": "Paint in 4K, colour in, write tunes and make films in a midnight pottery studio, then catch glow-bugs with a ribbon of light.",
+      "added": "2026-12-25",
+      "size": 5227707
+    },
+    {
       "id": "ironbeam-rescue",
       "name": "IRONBEAM",
       "title": "Ironbeam Rescue",
