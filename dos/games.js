@@ -1,4 +1,4 @@
-// JORJ-DOS 4K: finds the games. Any folder in this repo with an index.html is a game, so a new one shows up in HELP
+// JORJ-DOS: finds the games. Any folder in this repo with an index.html is a game, so a new one shows up in HELP
 // by itself a minute after it is pushed. games.json can add a title and a line about it, but nothing has to be listed there.
 // Produced by Jack Orville Rose Jr
 const SKIP = /^(dos|_[^/]*|\.[^/]*|node_modules)(\/|$)/i, squash = s => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g, '');
@@ -10,10 +10,10 @@ export function repo() { const q = new URLSearchParams(location.search).get('rep
 export class Games {
   constructor() { this.c = []; this.d = null; this.repo = repo(); this.home = this.repo || HOME; }
   // DOS names are eight letters. Two that come out the same get a number.
-  short(list) { const used = new Set(); for (const g of list) { let s = squash(g.id).toUpperCase().slice(0, 8) || 'GAME'; if (used.has(s)) { let i = 1; while (used.has(s.slice(0, 7 - ('' + i).length) + '~' + i)) i++; s = s.slice(0, 7 - ('' + i).length) + '~' + i; } used.add(s); g.short = s; } return list; }
+  short(list) { const used = new Set(); for (const g of list) { let s = squash(g.name || g.id).toUpperCase().slice(0, 8) || 'GAME'; if (used.has(s)) { let i = 1; while (used.has(s.slice(0, 7 - ('' + i).length) + '~' + i)) i++; s = s.slice(0, 7 - ('' + i).length) + '~' + i; } used.add(s); g.short = s; } return list; }
   async load() {
     let listed = []; try { listed = (await (await fetch('games.json', { cache: 'no-cache' })).json()).games || []; } catch { /* the scan still finds them */ }
-    const by = new Map(); for (const g of listed) if (g.path) by.set(g.path.replace(/\/?index\.html$/i, ''), { id: g.id || g.path, title: g.title || g.id, line: g.readme || g.tagline || '', path: g.path, size: g.size, date: g.added });
+    const by = new Map(); for (const g of listed) if (g.path) by.set(g.path.replace(/\/?index\.html$/i, ''), { id: g.id || g.path, title: g.title || g.id, line: g.readme || g.tagline || '', path: g.path, size: g.size, date: g.added, name: g.name });
     this.found = false; const tree = await this.scan(); if (tree) { this.found = true; for (const g of tree) { const o = by.get(g.root); if (o) { o.size = g.size; o.real = true; } else by.set(g.root, g); } for (const [k, g] of by) if (!g.real && !g.scan) by.delete(k); }
     this.c = this.short([...by.values()].filter(g => !/^https?:/i.test(g.path)).sort((a, b) => a.title.localeCompare(b.title))); this.named = this.name(); return this.c;
   }

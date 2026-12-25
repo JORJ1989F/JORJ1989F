@@ -1,4 +1,4 @@
-// JORJ-DOS 4K: the picture. Draws the text, or a DOS program's own screen, onto a glass tube at up to 3840 x 2160.
+// JORJ-DOS: the picture. Draws the text, or a DOS program's own screen, onto a glass tube.
 // Produced by Jack Orville Rose Jr
 export const PALETTE = ['#000000', '#0a2fb0', '#0a9a3c', '#0a9aa0', '#b01c1c', '#a01c9a', '#b0641a', '#c4c3ba', '#9b9a93', '#5a86ff', '#54f07c', '#5cf0f0', '#ff6a5a', '#ff74e8', '#ffe066', '#ffffff'];
 const lin = h => [1, 3, 5].map(i => Math.pow(parseInt(h.slice(i, i + 2), 16) / 255, 2.2));
@@ -44,7 +44,7 @@ void main(){vec2 px=vec2(v.x,1.-v.y)*res,t=(px-rect.xy)/rect.zw,c=t*2.-1.;float 
 export class Screen {
   constructor(canvas, sr) {
     this.c = canvas; this.sr = sr; const g = this.g = canvas.getContext('webgl2', { alpha: false, antialias: false, powerPreference: 'high-performance', preserveDrawingBuffer: false }); if (!g) throw new Error('WebGL 2');
-    this.cols = 80; this.rows = 30; this.set = { mode: 'auto', look: '4k', crt: 1, cab: 1, color: 'vga' }; this.on = 0; this.scale = 1; this.dirty = this.need = true; this.cur = { x: 0, y: 0, on: true }; this.frame = null; this.ms = 8; this.t0 = performance.now();
+    this.cols = 80; this.rows = 30; this.set = { mode: 'auto', look: 'hd', crt: 1, cab: 1, color: 'vga' }; this.on = 0; this.scale = 1; this.dirty = this.need = true; this.cur = { x: 0, y: 0, on: true }; this.frame = null; this.ms = 8; this.t0 = performance.now();
     const sh = (t, s) => { const o = g.createShader(t); g.shaderSource(o, s); g.compileShader(o); if (!g.getShaderParameter(o, g.COMPILE_STATUS)) throw new Error(g.getShaderInfoLog(o)); return o; };
     const prog = f => { const p = g.createProgram(); g.attachShader(p, sh(g.VERTEX_SHADER, V)); g.attachShader(p, sh(g.FRAGMENT_SHADER, f)); g.bindAttribLocation(p, 0, 'p'); g.linkProgram(p); if (!g.getProgramParameter(p, g.LINK_STATUS)) throw new Error(g.getProgramInfoLog(p)); const u = {}; for (let i = 0, n = g.getProgramParameter(p, g.ACTIVE_UNIFORMS); i < n; i++) { const a = g.getActiveUniform(p, i).name.replace('[0]', ''); u[a] = g.getUniformLocation(p, a); } return { p, u }; };
     this.pt = prog(TEXT); this.pf = prog(TUBEF); const b = g.createBuffer(); g.bindBuffer(g.ARRAY_BUFFER, b); g.bufferData(g.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), g.STATIC_DRAW); g.enableVertexAttribArray(0); g.vertexAttribPointer(0, 2, g.FLOAT, false, 0, 0);
@@ -62,7 +62,7 @@ export class Screen {
   resizeGrid(c, r) { this.cols = c; this.rows = r; this.cells = new Uint8Array(c * r * 4); this.dirty = true; }
   // where everything goes for this window
   layout() {
-    const W0 = innerWidth, H0 = this.vh || innerHeight, dpr = devicePixelRatio || 1; let k = this.set.mode == '4k' ? Math.max(3840 / W0, 1) : dpr * this.scale; k = Math.min(k, 3840 / W0, 2400 / H0); if (this.set.mode == '1080') k = Math.min(k, 1920 / W0);
+    const W0 = innerWidth, H0 = this.vh || innerHeight, dpr = devicePixelRatio || 1; let k = this.set.mode == 'max' ? Math.max(3840 / W0, 1) : dpr * this.scale; k = Math.min(k, 3840 / W0, 2400 / H0); if (this.set.mode == '1080') k = Math.min(k, 1920 / W0);
     const w = Math.max(2, Math.round(W0 * k)), h = Math.max(2, Math.round(H0 * k)); if (this.c.width != w || this.c.height != h) { this.c.width = w; this.c.height = h; } this.c.style.height = H0 + 'px'; this.k = k;
     const wide = W0 / H0 > 1.12 && H0 > 430 && W0 >= 760; this.small = !wide && (W0 < 760 || H0 <= 430); this.cabNow = wide && this.set.cab ? 1 : 0; let r;
     if (this.cabNow) { const s = Math.min(h, w / (.665 * 16 / 9)), iw = s * 16 / 9; this.img = [(w - iw) / 2, (h - s) / 2, iw, s]; const tw = TUBE.w * iw, th = TUBE.h * s; r = [(w - tw) / 2, h / 2 - TUBE.y * s - th / 2, tw, th]; }
@@ -81,7 +81,7 @@ export class Screen {
   draw(now) {
     const g = this.g, t = (now - this.t0) / 1000; if (this.on < 1 && this.power) { this.on = Math.min(1, this.on + Math.min(120, now - (this.was || now)) / 850); this.need = true; } this.was = now;
     const blink = this.frame || !this.cur.on ? 0 : (t * 1.9 % 1 < .55 ? 1 : 0); if (blink != this.bl) { this.bl = blink; this.dirty = true; } if (!this.need && !this.dirty) return false;
-    g.disable(g.BLEND); const hi = !this.frame && this.set.look == '4k';
+    g.disable(g.BLEND); const hi = !this.frame && this.set.look != 'vga';
     if (this.frame) { if (this.frame.up) { const { w, h, d, f } = this.frame; if (this.sf != f) this.sw = 0; this.sf = f; g.pixelStorei(g.UNPACK_ALIGNMENT, 1); g.pixelStorei(g.UNPACK_FLIP_Y_WEBGL, true); this.target(w, h, 0, d, f); g.pixelStorei(g.UNPACK_FLIP_Y_WEBGL, false); g.generateMipmap(g.TEXTURE_2D); this.frame.up = false; } }
     else if (this.dirty) {
       const w = this.cols * (hi ? 32 : 9), h = this.rows * (hi ? 64 : 16); if (this.sf != 4) this.sw = 0; this.sf = 4; g.activeTexture(g.TEXTURE0); this.target(w, h); g.bindFramebuffer(g.FRAMEBUFFER, this.F); g.framebufferTexture2D(g.FRAMEBUFFER, g.COLOR_ATTACHMENT0, g.TEXTURE_2D, this.S, 0); g.viewport(0, 0, w, h);

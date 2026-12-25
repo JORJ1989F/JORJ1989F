@@ -1,4 +1,4 @@
-// JORJ-DOS 4K: the disks. C: is this repo plus whatever you save. Your own files stay in this browser.
+// JORJ-DOS: the disks. C: is this repo plus whatever you save. Your own files stay in this browser.
 // Produced by Jack Orville Rose Jr
 const enc = new TextEncoder();
 export const base = p => p.slice(p.lastIndexOf('\\') + 1), parent = p => { const i = p.lastIndexOf('\\'); return i <= 2 ? p.slice(0, 3) : p.slice(0, i); };

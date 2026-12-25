@@ -1,4 +1,4 @@
-// JORJ-DOS 4K: the little speaker, the disk, and the sound card for real DOS programs.
+// JORJ-DOS: the little speaker, the disk, and the sound card for real DOS programs.
 // Produced by Jack Orville Rose Jr
 export class Sound {
   constructor() { this.on = true; }

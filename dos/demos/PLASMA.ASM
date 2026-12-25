@@ -1,4 +1,4 @@
-; PLASMA.COM - a real DOS program for JORJ-DOS 4K, to show the machine underneath is real.
+; PLASMA.COM - a real DOS program for JORJ-DOS, to show the machine underneath is real.
 ; Produced by Jack Orville Rose Jr.  Build: nasm -f bin plasma.asm -o PLASMA.COM
         org 100h
         cpu 386

@@ -6,9 +6,9 @@ import { MeshoptDecoder } from './lib/meshopt_decoder.module.js';
 import { MeshoptSimplifier } from './lib/meshopt_simplifier.module.js';
 export { THREE };
 
-export const Q = { level: 2, scale: 1, msaa: 4, ao: 1, rays: 1, dof: 1, shadow: 2048, flora: 1, shells: 14, max4k: 0 };
-export function setQuality(n) { // 0 light, 1 balanced, 2 high, 3 full 4K
-  Q.level = n; Object.assign(Q, [{ msaa: 0, ao: 0, rays: 0, dof: 0, shadow: 1024, flora: .45, shells: 7, max4k: 0, cap: 1280 }, { msaa: 2, ao: 0, rays: 1, dof: 1, shadow: 2048, flora: .75, shells: 10, max4k: 0, cap: 1920 }, { msaa: 4, ao: 1, rays: 1, dof: 1, shadow: 2048, flora: 1, shells: 14, max4k: 0, cap: 2560 }, { msaa: 4, ao: 1, rays: 1, dof: 1, shadow: 4096, flora: 1.15, shells: 18, max4k: 1, cap: 3840 }][n]);
+export const Q = { level: 2, scale: 1, msaa: 4, ao: 1, rays: 1, dof: 1, shadow: 2048, flora: 1, shells: 14, whole: 0 };
+export function setQuality(n) { // 0 light, 1 balanced, 2 high, 3 full
+  Q.level = n; Object.assign(Q, [{ msaa: 0, ao: 0, rays: 0, dof: 0, shadow: 1024, flora: .45, shells: 7, whole: 0, cap: 1280 }, { msaa: 2, ao: 0, rays: 1, dof: 1, shadow: 2048, flora: .75, shells: 10, whole: 0, cap: 1920 }, { msaa: 4, ao: 1, rays: 1, dof: 1, shadow: 2048, flora: 1, shells: 14, whole: 0, cap: 2560 }, { msaa: 4, ao: 1, rays: 1, dof: 1, shadow: 4096, flora: 1.15, shells: 18, whole: 1, cap: 3840 }][n]);
 }
 const LD = new THREE.TextureLoader(), cache = new Map(), glb = new GLTFLoader(); glb.setMeshoptDecoder(MeshoptDecoder);
 export const prog = { n: 0, d: 0 };
@@ -153,7 +153,7 @@ export class Gfx {
     this.white = new THREE.DataTexture(new Uint8Array([255, 255, 255, 255]), 1, 1); this.white.needsUpdate = true; this.black = new THREE.DataTexture(new Uint8Array([0, 0, 0, 255]), 1, 1); this.black.needsUpdate = true; this.resize();
   }
   resize() {
-    const cw = innerWidth, ch = innerHeight; let w = cw * devicePixelRatio, h = ch * devicePixelRatio; if (Q.max4k) { const k = 3840 / w; w *= k; h *= k; } const cap = Q.cap || 2560; if (w > cap) { h *= cap / w; w = cap; } if (h > cap) { w *= cap / h; h = cap; } w = Math.max(320, Math.round(w * this.dyn)); h = Math.max(200, Math.round(h * this.dyn)); if (this.w == w && this.h == h && this.ms == Q.msaa) return;
+    const cw = innerWidth, ch = innerHeight; let w = cw * devicePixelRatio, h = ch * devicePixelRatio; if (Q.whole) { const k = 3840 / w; w *= k; h *= k; } const cap = Q.cap || 2560; if (w > cap) { h *= cap / w; w = cap; } if (h > cap) { w *= cap / h; h = cap; } w = Math.max(320, Math.round(w * this.dyn)); h = Math.max(200, Math.round(h * this.dyn)); if (this.w == w && this.h == h && this.ms == Q.msaa) return;
     this.w = w; this.h = h; this.ms = Q.msaa; this.r.setPixelRatio(1); this.r.setSize(w, h, false); for (const t of this.all || []) t.dispose(); const F = { type: THREE.HalfFloatType, depthBuffer: false, magFilter: THREE.LinearFilter, minFilter: THREE.LinearFilter };
     this.main = new THREE.WebGLRenderTarget(w, h, { ...F, depthBuffer: true, samples: Q.msaa }); this.main.depthTexture = new THREE.DepthTexture(w, h, THREE.UnsignedIntType); this.dn = []; this.up = []; let a = w, b = h; for (let i = 0; i < 6; i++) { a = Math.max(2, a >> 1); b = Math.max(2, b >> 1); this.dn.push(new THREE.WebGLRenderTarget(a, b, F)); if (i < 5) this.up.push(new THREE.WebGLRenderTarget(a, b, F)); }
     const h2 = { depthBuffer: false }; this.ao1 = new THREE.WebGLRenderTarget(w >> 1, h >> 1, h2); this.ao2 = new THREE.WebGLRenderTarget(w >> 1, h >> 1, h2); this.ray = new THREE.WebGLRenderTarget(w >> 2, h >> 2, F); this.all = [this.main, ...this.dn, ...this.up, this.ao1, this.ao2, this.ray];

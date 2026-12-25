@@ -1,12 +1,21 @@
 {
   "games": [
     {
+      "id": "apex-rally",
+      "name": "APEX",
+      "title": "Apex Rally",
+      "path": "games/apex-rally/index.html",
+      "readme": "Win a championship against eleven rivals, on gravel, snow and tarmac around the world, in 135 vehicles.",
+      "added": "2026-12-25",
+      "size": 95507983
+    },
+    {
       "id": "windhusk",
       "title": "Windhusk",
       "path": "games/windhusk/index.html",
-      "readme": "Run, leap and glide as a caracal through 75 realistic 3D stages with 96 ways out, to free seven stolen winds, up to 4K.",
+      "readme": "Run, leap and glide as a caracal through 75 realistic 3D stages with 96 ways out, to free seven stolen winds.",
       "added": "2026-12-25",
-      "size": 51033363
+      "size": 51033357
     }
   ]
 }

@@ -1,4 +1,4 @@
-/* JORJ-DOS 4K. Produced by Jack Orville Rose Jr */
+/* JORJ-DOS. Produced by Jack Orville Rose Jr */
 :root{color-scheme:dark;--ink:#e9e4d2;--dim:#8d8a80;--paper:#0b0c0d;--key:#cfc4a6;--keyink:#25221a}
 *{box-sizing:border-box}[hidden]{display:none!important}
 html,body{margin:0;height:100%;background:var(--paper);color:var(--ink);overflow:hidden;overscroll-behavior:none;font:16px/1.5 ui-monospace,Menlo,Consolas,monospace}
