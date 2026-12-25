@@ -35,7 +35,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -Command "$w=New-Object -ComObject
 if errorlevel 1 echo  The shortcuts could not be made. Start Game\OneHeadlightPass.exe instead.
 reg add "%UN%" /v DisplayName /t REG_SZ /d "One Headlight Pass" /f >nul
 reg add "%UN%" /v DisplayIcon /t REG_SZ /d "%EXE%" /f >nul
-reg add "%UN%" /v DisplayVersion /t REG_SZ /d "1.0.0" /f >nul
+reg add "%UN%" /v DisplayVersion /t REG_SZ /d "2.0.0" /f >nul
 reg add "%UN%" /v Publisher /t REG_SZ /d "Jack Orville Rose Jr" /f >nul
 reg add "%UN%" /v UninstallString /t REG_SZ /d "\"%HERE%\Uninstall.bat\"" /f >nul
 reg add "%UN%" /v NoModify /t REG_DWORD /d 1 /f >nul

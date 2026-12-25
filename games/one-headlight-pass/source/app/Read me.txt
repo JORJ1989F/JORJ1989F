@@ -13,6 +13,10 @@ Space is the handbrake. C changes the view. B looks behind. R puts you back on t
 Esc pauses. Every key can be changed in Settings. Controllers work too.
 Amber posts are the left edge. White posts are the right edge. Blue posts mark a shortcut.
 
+PICTURE
+Settings, Picture, Quality has Laptop, Medium, High and Ultra 4K. Automatic picks one and
+lowers it by itself if the game slows down. Saves from the first version still work.
+
 SAVES
 %APPDATA%\OneHeadlightPass holds three slots, an autosave and a backup of each.
 Photos go to Pictures\One Headlight Pass.

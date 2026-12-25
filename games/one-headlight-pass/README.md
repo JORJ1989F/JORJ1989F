@@ -5,6 +5,8 @@ A first-person night driving game. You are Tomas Reke, a plush badger with a mai
 Produced by Jack Orville Rose Jr
 
 - 15 roads in 5 cups, each with its own named corner, shortcut and weather, and a last-lap surprise to end every cup
+- Five places built up close: a cobbled village under strings of lights, a wet forest of firs and birches, rock walls with waterfalls and dripping tunnels, snow crags with ice lanterns and a working ski lift, and a hospital avenue at sunrise
+- Native 4K picture with 2K surfaces, tyre spray, snow powder, sparks, chimney smoke and rain on the windscreen
 - 6 plush rivals with their own cars, driving styles and grudges
 - 8 cars, 5 upgrades, paint, 26 stamps to earn
 - Time trials with ghosts and medals, mirrored roads, split screen, photo mode
