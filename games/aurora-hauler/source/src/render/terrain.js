@@ -1,0 +1,83 @@
+// Aurora Hauler. Produced by Jack Orville Rose Jr. The ice itself: a detailed strip you drive on, cut by real holes, and wide country behind it.
+import * as THREE from 'three';
+import { U, FOG_PARS } from './mats.js';
+import { clamp, smooth, lerp } from '../core/util.js';
+const h2 = (x, y) => { let n = Math.imul(x | 0, 374761393) + Math.imul(y | 0, 668265263); n = Math.imul(n ^ (n >>> 13), 1274126177); return ((n ^ (n >>> 16)) >>> 0) / 4294967296; };
+export const vn = (x, y, px = 0) => { const xi = Math.floor(x), yi = Math.floor(y), u = x - xi, v = y - yi, a = u * u * (3 - 2 * u), b = v * v * (3 - 2 * v), w = px ? i => ((i % px) + px) % px : i => i; return (h2(w(xi), yi) * (1 - a) + h2(w(xi + 1), yi) * a) * (1 - b) + (h2(w(xi), yi + 1) * (1 - a) + h2(w(xi + 1), yi + 1) * a) * b; };
+export const fb = (x, y, o = 4, px = 0) => { let s = 0, a = 0.5, f = 1; for (let i = 0; i < o; i++) { s += (vn(x * f + i * 17.3 * (px ? 0 : 1), y * f + i * 9.1, px * f) - 0.5) * a; a *= 0.5; f *= 2; } return s; };
+const ridge = (x, y, o, px) => { let s = 0, a = 0.55, f = 1; for (let i = 0; i < o; i++) { const n = 1 - Math.abs(vn(x * f, y * f + i * 5.7, px * f) * 2 - 1); s += n * n * a; a *= 0.48; f *= 2; } return s; };
+// country beside the road, before holes are cut. Returns height added to the road's own height
+const bowls = (x, z, step, seed) => { let s = 0; const xi = Math.floor(x / step), zi = Math.floor(z / step); for (let i = -1; i <= 1; i++) for (let j = -1; j <= 1; j++) { const r = h2(xi + i + seed, zi + j), cx = (xi + i + 0.2 + 0.6 * h2(xi + i, zi + j + seed)) * step, cz = (zi + j + 0.2 + 0.6 * h2(xi + i + 9, zi + j + seed)) * step, R = step * (0.16 + 0.24 * r), d = Math.hypot(x - cx, z - cz) / R; if (d < 1.7) s += R * (d < 1 ? -0.30 * (1 - d * d) + 0.13 * d * d * d * d : 0.13 * Math.exp(-(d - 1) * 5)); } return s; };
+export function side(zone, x, z) {
+  const a = Math.abs(z), n = fb(x * 0.11, z * 0.11, 3), f = fb(x * 0.5 + 7, z * 0.5, 2);
+  switch (zone) {
+    case 0: { const bank = Math.exp(-(((z + 4.9) / 0.65) ** 2)) * 0.42 + Math.exp(-(((z - 7.4) / 0.9) ** 2)) * 0.30, back = smooth(-9, -30, z); return bank * (0.7 + f) + f * 0.10 * smooth(2.4, 5, a) + n * (0.3 + 2.6 * back) * smooth(5, 14, a); }
+    case 1: { const o = smooth(3.4, 9, a); return o * (n * 3.6 + bowls(x, z, 17, 3) + f * 0.35) + smooth(-24, -66, z) * (3 + 7 * fb(x * 0.035, z * 0.05, 3)) + f * 0.12 * smooth(2.2, 4, a); }
+    case 2: { const edge = 3.55 + 0.35 * f + 0.25 * n, d = a - edge; return d < 0 ? f * 0.10 * smooth(2, 3.4, a) : -smooth(0, 2.6, d) * (13 + 4 * n) - Math.min(26, d * (2.2 + 0.4 * f)); }
+    case 3: { const back = smooth(-5, -11, z), front = smooth(5.5, 13, z); return f * 0.22 * smooth(2.4, 4, a) + back * (n * 3.4 - 0.8) + smooth(-16, -60, z) * (-6 + 12 * fb(x * 0.04 + 3, z * 0.05, 3)) - front * (2.5 + 2 * n + 1.2 * f); }
+    default: { const st = Math.exp(-(((z + 4.7) / 0.7) ** 2)) * 0.35; return st * (0.6 + f) + f * 0.14 * smooth(2.4, 5, a) + n * 1.1 * smooth(6, 13, a) * (z > 0 ? 0.5 : 1) + 0.5 * smooth(-13, -15, z); }
+  }
+}
+const ROWS = [26, 19, 15, 12.4, 10.2, 8.4, 7, 5.9, 5, 4.3, 3.8, 3.4, 3.0, 2.6, 2.1, 1.6, 1.1, 0.6, 0.1, -0.4, -0.9, -1.4, -1.9, -2.4, -2.9, -3.3, -3.7, -4.2, -4.8, -5.6, -6.6, -7.8, -9.2, -11, -13.2, -16, -19.5, -24, -29.5, -36, -44, -54, -66, -80], LEN = 16, COLS = 72;
+const hw = (g, z) => { const w = (g.x1 - g.x0) / 2; if (g.kind === 'crater') { const rz = Math.max(2.5, w * 1.05) * (0.9 + 0.2 * h2(g.seed, 1)), q = 1 - (z / rz) ** 2; return q > 0 ? w * Math.sqrt(q) : 0; } const L = g.id > 1e6 ? 6 : 26; const q = 1 - (Math.abs(z) / L) ** 3; return q > 0 ? w * Math.pow(q, 0.6) * (1 + 0.22 * fb(z * 0.35, g.seed, 2) * smooth(1, 4, Math.abs(z))) : 0; };
+const bend = (g, z) => g.kind === 'crater' ? 0 : (fb(z * 0.16 + g.seed, g.seed * 1.7, 3) * 7 + fb(z * 0.7, g.seed, 2) * 0.9) * smooth(1.3, 9, Math.abs(z));
+const deep = g => g.kind === 'crater' ? 1.5 + (g.x1 - g.x0) * 0.32 : 15;
+function mkMat() {
+  const m = new THREE.MeshStandardMaterial({ roughness: 1, metalness: 0 }); m.userData.u = { rockL: { value: 10 }, wet: { value: 0 }, far: { value: 0 } };
+  m.onBeforeCompile = s => { Object.assign(s.uniforms, U, m.userData.u);
+    s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute vec4 spl; varying vec4 vS; varying vec3 vWP; varying vec3 vWN;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvS = spl; vWP = (modelMatrix*vec4(position,1.)).xyz; vWN = normal;');
+    s.fragmentShader = s.fragmentShader.replace('#include <common>', `#include <common>
+      varying vec4 vS; varying vec3 vWP; varying vec3 vWN; uniform highp sampler2DArray tc; uniform highp sampler2DArray tn; uniform float rockL, far, time; uniform vec3 snowC; ${FOG_PARS} vec3 bw; vec3 gDN; float gRough; float gIce;
+      vec4 tri(highp sampler2DArray t, float L, float k){ vec3 p = vWP*k; vec4 a = texture(t, vec3(p.xz, L)); if (bw.y > .93) return a; return texture(t, vec3(p.zy, L))*bw.x + a*bw.y + texture(t, vec3(p.xy, L))*bw.z; }
+      vec3 triN(float L, float k){ vec3 p = vWP*k; vec2 b = texture(tn, vec3(p.xz, L)).xy*2.-1.; vec3 o = vec3(b.x, 0., -b.y)*bw.y; if (bw.y > .93) return o; vec2 a = texture(tn, vec3(p.zy, L)).xy*2.-1., c = texture(tn, vec3(p.xy, L)).xy*2.-1.; return o + vec3(0., a.y, a.x)*bw.x + vec3(c.x, c.y, 0.)*bw.z; }`)
+      .replace('#include <map_fragment>', `
+      vec3 wn0 = normalize(vWN), gnm = cross(dFdx(vWP), dFdy(vWP)); gnm = dot(gnm,gnm) > 1e-14 ? normalize(gnm) : wn0; bw = pow(abs(mix(wn0*sign(dot(wn0,gnm)+1e-4), gnm, .7)), vec3(4.)) + 1e-5; bw /= bw.x+bw.y+bw.z; float K = mix(1., .22, far);
+      vec4 cs = tri(tc, 8., .29*K), ci = tri(tc, 7., .21*K), cr = tri(tc, rockL, .17*K); float hs = texture(tn, vec3(vWP.xz*.29*K, 8.)).z, hi = tri(tn, 7., .21*K).z, hr = tri(tn, rockL, .17*K).z;
+      float ms = texture(tn, vec3(vWP.xz*.037 + .3, 8.)).z; float ice = clamp(vS.x + (ms-.5)*1.4*step(.02,vS.x), 0., 1.), rock = clamp(vS.y + (ms-.5)*.9*step(.02,vS.y), 0., 1.);
+      float wi = smoothstep(.34,.60, ice + (hi-hs)*.5), wr = smoothstep(.36,.58, rock + (hr-.5)*.55); 
+      vec3 S = pow(cs.rgb, vec3(2.2))*snowC*1.12, I = pow(ci.rgb, vec3(2.2))*vec3(.92,1.,1.04), R = pow(cr.rgb, vec3(2.2))*.95; float br = texture(tc, vec3(vWP.xz*.011, 0.)).r; S *= .82 + .24*br;
+      float trk = vS.z; S = mix(S, S*vec3(.46,.55,.66), trk*.85); vec3 col = mix(S, I, wi); col = mix(col, R, wr); gIce = wi*(1.-wr); gRough = mix(mix(cs.a, ci.a, wi), cr.a, wr); gRough = mix(gRough, .42, trk*.6*(1.-wr));
+      vec3 dn = triN(8., .29*K)*(1.-wi)*mix(.85,.4,trk) + triN(8., .061*K)*.45*(1.-wi) + triN(7., .21*K)*wi*.7; dn = mix(dn, triN(rockL, .17*K)*1.5, wr); gDN = dn;
+      float ao = vS.w; col *= mix(vec3(.10,.17,.26), vec3(1.), ao); diffuseColor.rgb = col;`)
+      .replace('#include <roughnessmap_fragment>', 'float roughnessFactor = clamp(gRough, .06, 1.);')
+      .replace('#include <normal_fragment_maps>', 'normal = normalize(normal + (viewMatrix*vec4(gDN, 0.)).xyz);')
+      .replace('#include <emissivemap_fragment>', `
+      { vec3 V = normalize(cameraPosition - vWP); vec2 gp = vWP.xz*22.; vec2 gi = floor(gp); float r = fract(sin(dot(gi, vec2(12.98,78.23)))*43758.5); float a = r*6.283 + dot(V, vec3(31.,17.,23.)); float sp = step(.985, r)*pow(max(0., sin(a)), 24.)*(1.-length(fract(gp)-.5)*1.6)*(1.-far)*(1.-gIce)*vS.w; totalEmissiveRadiance += max(0.,sp)*sunC*1.1;
+        float tr = pow(max(0., dot(-V, sunD)), 2.)*gIce; totalEmissiveRadiance += sunC*diffuseColor.rgb*(tr*.8 + gIce*(1.-vS.w)*.10); }`)
+      .replace('#include <aomap_fragment>', 'reflectedLight.indirectDiffuse *= vS.w; reflectedLight.indirectSpecular *= vS.w*vS.w;')
+      .replace('#include <opaque_fragment>', 'outgoingLight = airMix(outgoingLight, vWP);\n#include <opaque_fragment>').replace('#include <fog_fragment>', '');
+  }; m.customProgramCacheKey = () => 'ground'; return m;
+}
+export class Terrain {
+  constructor(scene) {
+    this.scene = scene; this.mat = mkMat(); this.farMat = mkMat(); this.farMat.userData.u.far.value = 1; this.pool = []; this.live = new Map(); this.zone = 0; this.look = null; this.far = []; const R = ROWS.length, C = COLS + 1, I = []; for (let r = 0; r < R - 1; r++) for (let c = 0; c < COLS; c++) { const a = r * C + c; I.push(a, a + 1, a + C, a + 1, a + C + 1, a + C); } this.index = new THREE.BufferAttribute(new Uint16Array(I), 1); this.P = new Float64Array(R * C * 3);
+  }
+  setZone(z, look) { this.zone = z; this.look = look; for (const c of this.live.values()) { c.visible = false; this.pool.push(c); } this.live.clear(); this.mat.userData.u.rockL.value = this.farMat.userData.u.rockL.value = look.rockL; this.buildFar(); }
+  mk() { const n = ROWS.length * (COLS + 1), g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(n * 3), 3).setUsage(THREE.DynamicDrawUsage)); g.setAttribute('normal', new THREE.BufferAttribute(new Float32Array(n * 3), 3).setUsage(THREE.DynamicDrawUsage)); g.setAttribute('spl', new THREE.BufferAttribute(new Uint8Array(n * 4), 4, true).setUsage(THREE.DynamicDrawUsage)); g.setIndex(this.index); g.boundingSphere = new THREE.Sphere(); const m = new THREE.Mesh(g, this.mat); m.receiveShadow = true; m.castShadow = true; this.scene.add(m); return m; }
+  height(road, x, z) { let y = road.base(x) + side(this.zone, x, z); for (const g of road.gaps) { const c = (g.x0 + g.x1) / 2 + bend(g, z), w = hw(g, z); if (Math.abs(x - c) < w) y -= deep(g); } return y; }
+  build(m, k, road) {
+    const x0 = k * LEN, R = ROWS.length, C = COLS + 1, P = this.P, z0 = this.zone, L = this.look, g = m.geometry, pa = g.attributes.position.array, na = g.attributes.normal.array, sa = g.attributes.spl.array; const gaps = road.gaps.filter(q => q.x1 > x0 - 6 && q.x0 < x0 + LEN + 6), cols = new Float64Array(C); for (let c = 0; c < C; c++) cols[c] = x0 + c / COLS * LEN;
+    // move the nearest columns onto the lips so every edge is clean
+    const used = new Set(), snap = (x, d) => { if (x <= x0 + 0.02 || x >= x0 + LEN - 0.02) return; let b = 1, bd = 9; for (let c = 1; c < C - 1; c++) if (!used.has(c)) { const e = Math.abs(cols[c] - x); if (e < bd) { bd = e; b = c; } } used.add(b); cols[b] = x; }; for (const q of gaps) for (const [e, s] of [[q.x0, 1], [q.x1, -1]]) { snap(e - s * 0.14); snap(e); snap(e + s * 0.07); snap(e + s * 0.35); } cols.sort();
+    for (let r = 0; r < R; r++) { const z = ROWS[r], az = Math.abs(z), zj = z; for (let c = 0; c < C; c++) {
+      const u = cols[c]; let x = u, dy = 0, ao = 1, ice = 0, rk = 0; for (const q of gaps) { const w0 = (q.x1 - q.x0) / 2, m0 = (q.x0 + q.x1) / 2, W = q.kind === 'crater' ? 2.2 : 4.5; if (u < q.x0 - W || u > q.x1 + W) continue; const w = hw(q, z), b = m0 + bend(q, z), A = b - w, B = b + w; if (u < q.x0) { const t = (u - q.x0 + W) / W; x = lerp(q.x0 - W, A, t); if (q.kind === 'crater' && w > 0) { const e = Math.exp(-(1 - t) * 4) * w / w0; dy += 0.10 * e + (az > 1.7 ? 0.34 * e * smooth(1.7, 2.6, az) : 0); rk = Math.max(rk, e * 0.35); } else if (w > 0) ice = Math.max(ice, t * 0.8); } else if (u > q.x1) { const t = (q.x1 + W - u) / W; x = lerp(q.x1 + W, B, t); if (q.kind === 'crater' && w > 0) { const e = Math.exp(-(1 - t) * 4) * w / w0; dy += 0.10 * e + (az > 1.7 ? 0.34 * e * smooth(1.7, 2.6, az) : 0); rk = Math.max(rk, e * 0.35); } else if (w > 0) ice = Math.max(ice, t * 0.8); }
+        else { const t = (u - q.x0) / (q.x1 - q.x0); x = lerp(A, B, t); const e = Math.min(t, 1 - t) * (q.x1 - q.x0), D = deep(q), k2 = w0 ? w / w0 : 0; if (k2 > 0.01) { if (q.kind === 'crater') { const p = Math.pow(clamp(1 - (2 * t - 1) ** 2, 0, 1), 0.55); dy -= D * p * Math.pow(k2, 0.8); ao = 1 - 0.95 * Math.pow(p, 0.7) * k2; rk = 0.8; } else { const p = smooth(0, 0.42, e + 0.05); dy -= (p * D * (0.75 + 0.5 * vn(x * 0.7, z * 0.7)) + e * 0.5) * Math.min(1, k2 * 2); ao = 1 - 0.93 * smooth(0, 0.9, e); ice = 1; } } } }
+      const s = side(z0, x, zj), y = road.base(x) + s + dy, i = (r * C + c) * 3; P[i] = x; P[i + 1] = y; P[i + 2] = zj; pa[i] = x; pa[i + 1] = y; pa[i + 2] = zj; const j = (r * C + c) * 4, lane = 1 - smooth(1.3, 2.3, az), rut = Math.max(0, 1 - Math.abs(az - 0.74) / 0.30);
+      let I = Math.max(ice, L.ice * (0.5 + 1.1 * vn(x * 0.09 + 3, zj * 0.09))), K = Math.max(rk, L.rock * (0.3 + 1.4 * vn(x * 0.06 + 40, zj * 0.07 + 8)) * smooth(1.4, 5, az)); if (z0 === 2) { I = Math.max(I, smooth(3.2, 3.9, az)); } if (z0 === 3 && az > 5) K = Math.max(K, 0.5 + 0.5 * vn(x * 0.13, zj * 0.13)); if (z0 === 0 && az < 7) { I *= 0.4; }
+      sa[j] = clamp(I, 0, 1) * 255; sa[j + 1] = clamp(K, 0, 1) * 255; sa[j + 2] = clamp(lane * 0.42 + rut * 0.85 + (vn(x * 1.3, zj * 3) - 0.5) * 0.3 * lane, 0, 1) * 255 * (dy < -0.2 ? 0 : 1); sa[j + 3] = clamp(ao, 0.04, 1) * 255; } }
+    for (let r = 0; r < R; r++) for (let c = 0; c < C; c++) { const a = (r * C + Math.max(0, c - 1)) * 3, b = (r * C + Math.min(C - 1, c + 1)) * 3, d = (Math.max(0, r - 1) * C + c) * 3, e = (Math.min(R - 1, r + 1) * C + c) * 3, ux = P[b] - P[a], uy = P[b + 1] - P[a + 1], uz = P[b + 2] - P[a + 2], wx = P[d] - P[e], wy = P[d + 1] - P[e + 1], wz = P[d + 2] - P[e + 2]; let nx = wy * uz - wz * uy, ny = wz * ux - wx * uz, nz = wx * uy - wy * ux; let l = Math.hypot(nx, ny, nz); if (!(l > 1e-7)) { nx = 0; ny = 1; nz = 0; l = 1; } const i = (r * C + c) * 3; na[i] = nx / l; na[i + 1] = ny / l; na[i + 2] = nz / l; const sl = 1 - na[i + 1], j = (r * C + c) * 4; if (sl > 0.18 && z0 !== 2) sa[j + 1] = Math.max(sa[j + 1], Math.min(255, sl * 520) * (sa[j] > 200 ? 0 : 1)); }
+    for (const n of ['position', 'normal', 'spl']) g.attributes[n].needsUpdate = true; g.boundingSphere.center.set(x0 + LEN / 2, road.base(x0 + 8), -32); g.boundingSphere.radius = 62; m.userData.k = k; m.visible = true;
+  }
+  update(road, cam, dirty) {
+    const a = Math.floor((cam - 56) / LEN), b = Math.floor((cam + 66) / LEN); for (const [k, m] of this.live) if (k < a || k > b || dirty) { m.visible = false; this.pool.push(m); this.live.delete(k); }
+    let n = 0; for (let k = a; k <= b; k++) if (!this.live.has(k) && (k + 1) * LEN + 5 < road.end) { const m = this.pool.pop() || this.mk(); this.build(m, k, road); this.live.set(k, m); if (++n >= 2 && !dirty && this.live.size > 6) break; }
+    const S = 512, o = Math.floor(cam / S) * S; this.far.forEach((f, i) => { f.position.x = o + (i - 1) * S; f.position.y = this.fy || 0; });
+  }
+  patch(road, x0, x1) { for (const [k, m] of this.live) if ((k + 1) * LEN > x0 - 6 && k * LEN < x1 + 6) this.build(m, k, road); }
+  // hills and mountains far behind, one long loop
+  buildFar() {
+    for (const f of this.far) this.scene.remove(f); if (this.farG) this.farG.dispose(); const Z = [-74, -84, -96, -110, -126, -144, -165, -190, -218, -250, -286, -326, -372, -424, -482, -546, -620, -700, -790], C = 220, S = 512, n = Z.length * (C + 1), p = new Float32Array(n * 3), s = new Uint8Array(n * 4), q = this.zone, I = [], px = 4; const H = (x, z) => { const u = x / S * px, v = z / 128, d = -z; const wx = fb(u * 2, v * 2 + 40, 3, px * 2) * 0.35, big = ridge(u + 0, v * 1.1 + wx, 5, px), mid = fb(u * 4, v * 4, 4, px * 4); switch (q) { case 0: return -2 + mid * 10 * smooth(74, 150, d) + Math.pow(big, 1.5) * smooth(130, 420, d) * 125 - 6; case 1: return 3 + mid * 26 * smooth(70, 130, d) + Math.pow(big, 1.5) * smooth(180, 520, d) * 95 - 4; case 2: return -40 + mid * 22 + Math.pow(big, 1.8) * smooth(110, 330, d) * 190; case 3: return -34 + mid * 26 + Math.pow(big, 1.5) * smooth(80, 420, d) * 170; default: return 1 + mid * 12 + Math.pow(big, 1.5) * smooth(170, 520, d) * 90; } };
+    for (let r = 0; r < Z.length; r++) for (let c = 0; c <= C; c++) { const x = c / C * S, i = r * (C + 1) + c; p[i * 3] = x; p[i * 3 + 1] = H(x % S, Z[r]); p[i * 3 + 2] = Z[r]; if (r < Z.length - 1 && c < C) I.push(i, i + 1, i + C + 1, i + 1, i + C + 2, i + C + 1); } const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(p, 3)); g.setIndex(I); g.computeVertexNormals(); const N = g.attributes.normal; for (let r = 0; r < Z.length; r++) { const a = r * (C + 1), b = a + C; const v = [0, 1, 2].map(k => (N.array[a * 3 + k] + N.array[b * 3 + k]) / 2); for (const e of [a, b]) for (let k = 0; k < 3; k++) N.array[e * 3 + k] = v[k]; }
+    for (let i = 0; i < n; i++) { const sl = 1 - N.array[i * 3 + 1], w = q === 2; s[i * 4] = w ? 150 : 12; s[i * 4 + 1] = clamp((sl - (w ? 0.42 : 0.16)) * 3.2, 0, 1) * 255; s[i * 4 + 2] = 0; s[i * 4 + 3] = 235; } g.setAttribute('spl', new THREE.BufferAttribute(s, 4, true)); this.farG = g; this.far = [0, 1, 2].map(() => { const m = new THREE.Mesh(g, this.farMat); m.frustumCulled = false; this.scene.add(m); return m; });
+  }
+}

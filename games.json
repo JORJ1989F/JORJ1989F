@@ -1317,6 +1317,15 @@
       "readme": "A cozy 3D platformer trilogy starring a honey badger: 68 levels, 14 bosses and five art styles",
       "added": "2026-12-25",
       "size": 58980993
+    },
+    {
+      "id": "aurora-hauler",
+      "name": "AURORA",
+      "title": "Aurora Hauler",
+      "path": "games/aurora-hauler/index.html",
+      "readme": "Jump craters and shoot ahead and up in an ice rover with a plush crew: 26 checkpoints, five giant machines and a harder second run.",
+      "added": "2026-12-25",
+      "size": 55766505
     }
   ]
 }
