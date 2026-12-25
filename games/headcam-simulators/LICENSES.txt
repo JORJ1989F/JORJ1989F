@@ -1,0 +1,64 @@
+Headcam Simulators
+
+42 first-person sport and adventure simulators. The scenes, vehicles, animals, buildings and sounds are made in code while
+you play. These parts come from other people:
+
+- three.js (lib/three.module.min.js): MIT, text below
+- People, clothes and hair (mesh/people.bin, most of tex/p/): based on MakeHuman, CC0
+- Leaf and bark scans (tex/leaf_*, tex/pine_*, tex/birch_*): ez-tree by Daniel Greenheck, MIT, text below
+- Ground, rock and other surface scans (tex/): Poly Haven and ambientCG, CC0
+- Barramundi fish (mesh/fish.bin, tex/p/fish0*): Khronos glTF Sample Assets, CC0
+- Grey snapper (mesh/fish.bin, tex/p/fish1*): Babylon.js Assets, https://github.com/BabylonJS/Assets,
+  CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ (resized, repacked and recoloured)
+- Earth imagery (tex/earth_*): Solar System Scope, https://www.solarsystemscope.com/textures/,
+  CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ (adapted)
+
+The lettering loads from Google Fonts (Archivo, SIL Open Font License 1.1). Without a connection it falls back to a system font.
+
+---- three.js ----
+
+The MIT License
+
+Copyright © 2010-2024 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+---- ez-tree ----
+
+MIT License
+
+Copyright (c) 2024 Daniel Greenheck
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

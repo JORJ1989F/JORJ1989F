@@ -19,6 +19,15 @@
       "size": 136276009
     },
     {
+      "id": "headcam-simulators",
+      "name": "HEADCAM",
+      "title": "Headcam Simulators",
+      "path": "games/headcam-simulators/index.html",
+      "readme": "Ski, surf, fly, dive and fight fires through a helmet camera: 42 first-person simulators in realistic 3D, up to 4K.",
+      "added": "2026-12-25",
+      "size": 47440812
+    },
+    {
       "id": "larkpost",
       "title": "Larkpost",
       "path": "games/larkpost/index.html",
