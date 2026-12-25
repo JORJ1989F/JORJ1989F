@@ -1123,6 +1123,15 @@
       "size": 729666
     },
     {
+      "id": "last-ferry-signal",
+      "name": "FERRY",
+      "title": "Last Ferry Signal",
+      "path": "games/last-ferry-signal/index.html",
+      "readme": "Hide a plush otter from badger wardens, mend a dead beacon and turn the last ferry back, with someone's lunch at stake.",
+      "added": "2026-12-25",
+      "size": 40555672
+    },
+    {
       "id": "last-warm-thing",
       "name": "LAST",
       "title": "The Last Warm Thing",
