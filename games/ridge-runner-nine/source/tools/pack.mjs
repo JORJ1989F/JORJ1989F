@@ -1,0 +1,3 @@
+import { packager } from '@electron/packager';
+const p = await packager({ dir: 'stage', out: 'out', name: 'RidgeRunnerNine', executableName: 'RidgeRunnerNine', platform: process.argv[2], arch: 'x64', electronVersion: '33.4.11', icon: 'electron/icon.ico', overwrite: true, asar: false, prune: false, appVersion: '1.0.0', appCopyright: 'Produced by Jack Orville Rose Jr', win32metadata: { CompanyName: 'Jack Orville Rose Jr', FileDescription: 'Ridge Runner Nine - Produced by Jack Orville Rose Jr', ProductName: 'Ridge Runner Nine', InternalName: 'RidgeRunnerNine', OriginalFilename: 'RidgeRunnerNine.exe' } });
+console.log(p);

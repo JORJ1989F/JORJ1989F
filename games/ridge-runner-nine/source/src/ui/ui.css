@@ -1,0 +1,101 @@
+/* Ridge Runner Nine UI. One idea everywhere: a mountain rescue radar strip of valley contour lines with warm dots.
+   Produced by Jack Orville Rose Jr */
+:root { --pine: #1C4437; --pine2: #12302a; --chalk: #F5F5F0; --ember: #F0643C; --coral: #F58A72; --ink: #0b1a16; --ts: 1; }
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html { font-size: max(16px, calc(1.76vh * var(--ts))); }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #060a09; color: var(--chalk); font-family: 'Exo 2', system-ui, sans-serif; user-select: none; -webkit-user-select: none; touch-action: none; cursor: default; }
+canvas#game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+#ui { position: fixed; inset: 0; pointer-events: none; }
+#ui > * { pointer-events: auto; }
+h1, h2, .t { font-family: 'Chakra Petch', sans-serif; font-weight: 700; letter-spacing: 0.04em; margin: 0; }
+.screen { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: radial-gradient(ellipse at 50% 40%, rgba(11,26,22,0.55), rgba(6,10,9,0.9)); }
+.screen.clear { background: linear-gradient(90deg, rgba(6,10,9,0.86) 0%, rgba(6,10,9,0.55) 42%, rgba(6,10,9,0) 70%); justify-content: flex-start; }
+.panel { position: relative; width: min(46rem, 94vw); max-height: 94vh; display: flex; flex-direction: column; background: var(--pine); border: 0.12rem solid rgba(245,245,240,0.25); border-radius: 0.5rem; padding: 1rem 1.2rem 0.8rem; box-shadow: 0 1rem 3rem rgba(0,0,0,0.6); overflow: hidden; }
+.panel::before { content: ''; position: absolute; inset: 0; background-image: var(--contour); background-size: 100% 100%; opacity: 0.5; pointer-events: none; }
+.panel > * { position: relative; }
+.panel.wide { width: min(62rem, 96vw); }
+.panel h2 { font-size: 1.5rem; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.6rem; }
+.panel h2::before { content: ''; width: 0.7rem; height: 0.7rem; border-radius: 50%; background: var(--ember); box-shadow: 0 0 0.6rem var(--ember); }
+.rows { overflow-y: auto; flex: 1; padding: 0.15rem; scrollbar-width: thin; }
+.row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.42rem 0.8rem; margin: 0.16rem 0; border-radius: 0.35rem; font-size: 1rem; background: rgba(11,26,22,0.45); border: 0.1rem solid transparent; min-height: 2.3rem; }
+.row .v { font-family: 'Chakra Petch', sans-serif; font-weight: 600; white-space: nowrap; }
+.row.focus { background: var(--ember); color: var(--ink); border-color: var(--chalk); transform: translateX(0.3rem) scale(1.015); font-weight: 700; box-shadow: 0 0 1rem rgba(240,100,60,0.6); }
+.row.hover:not(.focus) { background: rgba(245,245,240,0.14); }
+.row.pressed { transform: translateX(0.3rem) scale(0.98); }
+.row.chosen:not(.focus) { border-color: var(--ember); }
+.row.off { opacity: 0.45; }
+.row .arr { opacity: 0.7; padding: 0 0.4rem; }
+.desc { min-height: 2.6rem; font-size: 0.9rem; opacity: 0.9; padding: 0.45rem 0.3rem 0; border-top: 0.08rem solid rgba(245,245,240,0.2); margin-top: 0.3rem; }
+.tabs { display: flex; gap: 0.3rem; margin-bottom: 0.4rem; flex-wrap: wrap; }
+.tab { padding: 0.25rem 0.7rem; border-radius: 0.3rem; background: rgba(11,26,22,0.5); font-family: 'Chakra Petch'; font-size: 0.9rem; }
+.tab.on { background: var(--chalk); color: var(--ink); font-weight: 700; }
+.title { align-items: stretch; }
+.title .col { width: min(27rem, 92vw); margin-left: max(2rem, 6vw); display: flex; flex-direction: column; justify-content: center; }
+.logo { font-family: 'Chakra Petch'; font-weight: 700; font-size: 3.1rem; line-height: 0.95; letter-spacing: 0.03em; text-shadow: 0 0.2rem 1rem rgba(0,0,0,0.7); }
+.logo b { color: var(--ember); }
+.strip { height: 2.4rem; margin: 0.6rem 0 0.3rem; background: var(--pine); border-radius: 0.3rem; border: 0.08rem solid rgba(245,245,240,0.3); background-image: var(--contour); background-size: 100% 100%; }
+.tag { opacity: 0.9; margin-bottom: 0.7rem; font-size: 0.95rem; }
+.title .row { background: rgba(28,68,55,0.82); }
+.title .row.focus { background: var(--ember); }
+.foot { position: absolute; left: 0; right: 0; bottom: 0.5rem; text-align: center; font-size: 0.85rem; opacity: 0.85; text-shadow: 0 0 0.4rem #000; pointer-events: none; }
+.big { font-family: 'Chakra Petch'; font-weight: 700; font-size: 2.2rem; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.15rem 1.2rem; font-size: 0.95rem; margin: 0.4rem 0; }
+.grid2 span:nth-child(even) { text-align: right; font-family: 'Chakra Petch'; font-weight: 600; }
+.goal { display: flex; gap: 0.6rem; align-items: baseline; padding: 0.28rem 0.5rem; margin: 0.12rem 0; background: rgba(11,26,22,0.45); border-radius: 0.3rem; font-size: 0.9rem; }
+.goal .dot { width: 0.6rem; height: 0.6rem; border-radius: 50%; border: 0.1rem solid var(--chalk); flex: none; }
+.goal.done .dot { background: var(--ember); border-color: var(--ember); box-shadow: 0 0 0.5rem var(--ember); }
+.goal.done b { color: var(--coral); }
+.goal small { opacity: 0.8; display: block; }
+.score-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.score-table td { padding: 0.2rem 0.5rem; border-bottom: 0.06rem solid rgba(245,245,240,0.14); }
+.score-table td:nth-child(3) { text-align: right; font-family: 'Chakra Petch'; font-weight: 700; }
+.score-table tr.me td { color: var(--coral); }
+.card { max-width: 40rem; text-align: center; font-size: 1.5rem; line-height: 1.4; padding: 2rem; text-shadow: 0 0 1rem #000; font-family: 'Chakra Petch'; }
+.skip { position: absolute; bottom: 1.2rem; right: 1.5rem; font-size: 0.9rem; opacity: 0.8; }
+.creds { text-align: center; line-height: 1.9; font-size: 1.05rem; animation: roll 26s linear forwards; }
+@keyframes roll { from { transform: translateY(60vh); } to { transform: translateY(-110%); } }
+/* HUD: two or three numbers and the scanner, nothing else. The centre stays clear. */
+#hud { position: absolute; inset: 0; pointer-events: none; font-family: 'Chakra Petch', sans-serif; }
+#scan { position: absolute; top: 0.6rem; left: 50%; transform: translateX(-50%); width: min(46vw, 52rem); height: 3.4rem; border-radius: 0.3rem; }
+#hud .sc { position: absolute; top: 0.6rem; left: 1rem; font-size: 1.7rem; font-weight: 700; text-shadow: 0 0.1rem 0.5rem #000, 0 0 0.2rem #000; display: flex; align-items: center; gap: 0.7rem; }
+#hud .sc.p2 { left: auto; right: 1rem; flex-direction: row-reverse; }
+#hud .lives { display: flex; gap: 0.2rem; }
+#hud .lives i { width: 1.3rem; height: 0.6rem; background: var(--chalk); clip-path: polygon(0 50%, 30% 0, 100% 35%, 100% 65%, 30% 100%); filter: drop-shadow(0 0 0.15rem #000); }
+#hud .pips { display: flex; gap: 0.22rem; }
+#hud .pips i { width: 0.75rem; height: 0.75rem; border-radius: 50%; border: 0.12rem solid var(--chalk); box-shadow: 0 0 0.2rem #000; }
+#hud .pips i.on { background: #9fe0ff; border-color: #9fe0ff; box-shadow: 0 0 0.5rem #9fe0ff; }
+#hud .mult { color: var(--ember); font-size: 1.2rem; }
+#hud .sub { width: max-content; position: absolute; left: 50%; bottom: 1.3rem; transform: translateX(-50%); background: rgba(11,26,22,0.82); border-left: 0.3rem solid var(--ember); padding: 0.35rem 0.9rem; border-radius: 0.25rem; font-family: 'Exo 2'; font-size: 1.05rem; max-width: 80vw; transition: opacity 0.25s; white-space: nowrap; }
+#hud .sub b { color: var(--coral); margin-right: 0.5rem; font-family: 'Chakra Petch'; }
+#hud .banner { width: max-content; position: absolute; left: 50%; top: 4.6rem; transform: translateX(-50%); font-size: 1.15rem; font-weight: 700; letter-spacing: 0.12em; text-shadow: 0 0 0.5rem #000, 0 0 0.2rem #000; transition: opacity 0.4s; text-align: center; white-space: nowrap; }
+#hud .warn { position: absolute; left: 0; right: 0; top: 17%; padding: 0.6rem 0; text-align: center; background: linear-gradient(90deg, rgba(245,138,114,0), rgba(120,30,20,0.85) 20%, rgba(120,30,20,0.85) 80%, rgba(245,138,114,0)); border-top: 0.12rem solid var(--coral); border-bottom: 0.12rem solid var(--coral); transition: opacity 0.3s; }
+#hud .warn .w1 { font-size: 0.9rem; letter-spacing: 0.5em; color: var(--coral); animation: blink 0.5s steps(2) infinite; }
+#hud .warn .w2 { font-size: 2rem; font-weight: 700; }
+#hud .warn .w3 { font-family: 'Exo 2'; font-size: 0.95rem; opacity: 0.95; }
+@keyframes blink { 50% { opacity: 0.35; } }
+#hud .hint { position: absolute; left: 1rem; bottom: 0.7rem; font-family: 'Exo 2'; font-size: 0.88rem; opacity: 0.85; text-shadow: 0 0 0.3rem #000, 0 0 0.3rem #000; max-width: 34vw; }
+#hud .fps { position: absolute; right: 1rem; bottom: 0.7rem; font-size: 0.85rem; opacity: 0.8; text-shadow: 0 0 0.3rem #000; }
+#hud .timer { position: absolute; top: 4.4rem; left: 1rem; font-size: 1.3rem; font-weight: 700; text-shadow: 0 0 0.4rem #000; }
+.touch { position: absolute; inset: 0; pointer-events: none; display: none; }
+.touch.on { display: block; }
+.touch [data-touch] { position: absolute; pointer-events: auto; border-radius: 50%; border: 0.16rem solid rgba(245,245,240,0.7); background: rgba(28,68,55,0.45); display: flex; align-items: center; justify-content: center; font-family: 'Chakra Petch'; font-weight: 700; color: var(--chalk); }
+.touch [data-touch].act { background: var(--ember); color: var(--ink); }
+.touch .fire { right: 4vw; bottom: 8vh; width: 24vh; height: 24vh; font-size: 1.2rem; }
+.touch .rev { right: calc(4vw + 27vh); bottom: 6vh; width: 15vh; height: 15vh; font-size: 0.8rem; }
+.touch .bst { right: calc(4vw + 12vh); bottom: 35vh; width: 15vh; height: 15vh; font-size: 0.8rem; }
+.touch .pse { right: 1rem; top: 4.6rem; width: 10vh; height: 10vh; font-size: 0.8rem; border-radius: 0.4rem; }
+.touch .stick { position: absolute; width: 22vh; height: 22vh; border-radius: 50%; border: 0.14rem solid rgba(245,245,240,0.45); transform: translate(-50%, -50%); display: none; }
+.touch .stick i { position: absolute; left: 50%; top: 50%; width: 9vh; height: 9vh; margin: -4.5vh; border-radius: 50%; background: rgba(245,245,240,0.6); }
+#load { position: absolute; inset: 0; background: var(--pine2); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem; font-family: 'Chakra Petch'; font-size: 1.2rem; background-image: var(--contour); background-size: 100% 100%; transition: opacity 0.35s; }
+#load .dots { display: flex; gap: 0.5rem; } #load .dots i { width: 0.7rem; height: 0.7rem; border-radius: 50%; background: var(--ember); animation: blink 0.9s infinite; } #load .dots i:nth-child(2) { animation-delay: 0.3s; } #load .dots i:nth-child(3) { animation-delay: 0.6s; }
+.hide { opacity: 0 !important; pointer-events: none !important; }
+.gone { display: none !important; }
+@media (max-height: 520px) { .logo { font-size: 2.2rem; } .row { min-height: 2.1rem; padding: 0.3rem 0.7rem; } .title .row { margin: 0.1rem 0; } .tag { display: none; } }
+
+/* inside JORJ-DOS on a touch screen, its own Back button sits in the top left corner: keep clear of it */
+@media (pointer: coarse) { .in-lib #hud .sc:not(.p2) { top: 68px; } .in-lib #hud .timer { top: 108px; } }
+/* phones held sideways: the title menu in two columns so nothing is cut off */
+@media (max-height: 660px) { .title .col { display: grid; grid-template-columns: 1fr 1fr; gap: 0 0.5rem; align-content: center; width: min(32rem, 92vw); } .title .logo, .title .strip, .title .tag { grid-column: 1 / -1; } .title .strip { height: 1.6rem; } }
+@media (max-height: 520px) and (pointer: coarse) { .in-lib .title .col { padding-top: 56px; } }
+/* narrow windows: the control hint sits above the radio line, not under it */
+@media (max-width: 1400px) { #hud .hint { bottom: 3.7rem; max-width: 60vw; } }
