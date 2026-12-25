@@ -19,6 +19,33 @@
       "size": 150756767
     },
     {
+      "id": "chess-coach",
+      "name": "CHESS",
+      "title": "Chess Coach",
+      "path": "games/chess-coach/index.html",
+      "readme": "Play the computer, ask for hints and learn from every move",
+      "added": "2026-12-25",
+      "size": 362742
+    },
+    {
+      "id": "deep-current",
+      "name": "DEEPCURR",
+      "title": "Deep Current",
+      "path": "games/deep-current/index.html",
+      "readme": "Pilot a small submarine through four dives, riding currents and hiding from a leviathan",
+      "added": "2026-12-25",
+      "size": 825744
+    },
+    {
+      "id": "deep-signal",
+      "name": "DEEP",
+      "title": "Deep Signal",
+      "path": "games/deep-signal/index.html",
+      "readme": "Swim a sunken city you can only see by sonar, with a blind hunter listening",
+      "added": "2026-12-25",
+      "size": 861324
+    },
+    {
       "id": "doing-time-4k",
       "name": "DOING",
       "title": "DoingTime 4K",
@@ -45,6 +72,15 @@
       "size": 5227707
     },
     {
+      "id": "grapple-cat",
+      "name": "GRAPPLE",
+      "title": "Grapple Cat",
+      "path": "games/grapple-cat/index.html",
+      "readme": "Swing across city rooftops on a ball of yarn, home by dawn",
+      "added": "2026-12-25",
+      "size": 1105442
+    },
+    {
       "id": "harbor-battery",
       "name": "HARBOR",
       "title": "Harbor Battery",
@@ -52,6 +88,15 @@
       "readme": "Defend a stormy harbor as a plush otter gunner through 40 waves and ten giant sea machines, plus 128 rule-bending drills.",
       "added": "2026-12-25",
       "size": 92522439
+    },
+    {
+      "id": "homefix3d",
+      "name": "HOMEFIX",
+      "title": "HomeFix 3D",
+      "path": "games/3d-sims/homefix3d/index.html",
+      "readme": "Five house calls a day. Find the fault, fix it once, and keep your stars.",
+      "added": "2026-12-25",
+      "size": 1120932
     },
     {
       "id": "icebreaker-drift",
@@ -72,12 +117,39 @@
       "size": 48965792
     },
     {
+      "id": "lantern-run",
+      "name": "LANTERUN",
+      "title": "Lantern Run",
+      "path": "games/lantern-run/index.html",
+      "readme": "A 16-bit platformer about a lamplighter relighting five beacons",
+      "added": "2026-12-25",
+      "size": 1040684
+    },
+    {
+      "id": "lanternwake",
+      "name": "LANTERNW",
+      "title": "Lanternwake",
+      "path": "games/lanternwake/index.html",
+      "readme": "Row through a drowned city at night, lighting lamps and carrying lost voices home",
+      "added": "2026-12-25",
+      "size": 1088478
+    },
+    {
       "id": "larkpost",
       "title": "Larkpost",
       "path": "games/larkpost/index.html",
       "readme": "Carry one letter nobody can address across 30 places, with timed turn-based fights, four odd friends and 39 lost parcels.",
       "added": "2026-12-25",
       "size": 103205739
+    },
+    {
+      "id": "layershift",
+      "name": "LAYER",
+      "title": "Layer Shift",
+      "path": "games/3d-sims/layershift/index.html",
+      "readme": "Run a 3D print shop in first person. Rush Hour gives you five minutes and a queue at the door.",
+      "added": "2026-12-25",
+      "size": 1416979
     },
     {
       "id": "lodgepole",
@@ -89,6 +161,15 @@
       "size": 20060521
     },
     {
+      "id": "melody-steps",
+      "name": "MELODY",
+      "title": "Melody Steps",
+      "path": "games/melody-steps/index.html",
+      "readme": "A platformer where the floor moves to the beat and landing on it counts",
+      "added": "2026-12-25",
+      "size": 925380
+    },
+    {
       "id": "monsoon-orchid",
       "name": "MONSOON",
       "title": "Monsoon Orchid",
@@ -98,6 +179,24 @@
       "size": 110375894
     },
     {
+      "id": "night-keeper",
+      "name": "NIGHT",
+      "title": "Night Keeper",
+      "path": "games/night-keeper/index.html",
+      "readme": "Look after animals in a dark lodge by flashlight, in first person",
+      "added": "2026-12-25",
+      "size": 953947
+    },
+    {
+      "id": "offcut-workshop",
+      "name": "OFFCUT",
+      "title": "Offcut Workshop",
+      "path": "games/3d-sims/offcut-workshop/index.html",
+      "readme": "A woodshop you can walk around, with 525 plans and a stand to show off what you made.",
+      "added": "2026-12-25",
+      "size": 878091
+    },
+    {
       "id": "one-headlight-pass",
       "name": "HEADLITE",
       "title": "One Headlight Pass",
@@ -105,6 +204,42 @@
       "readme": "Drive a foggy mountain pass by one headlight and glowing posts, as a plush badger with medicine to deliver. 15 roads, 6 rivals.",
       "added": "2026-12-25",
       "size": 35064526
+    },
+    {
+      "id": "one-shot-e",
+      "name": "ONESHOTE",
+      "title": "OneShotE",
+      "path": "games/one-shot-e/index.html",
+      "readme": "Santa’s sleigh is grounded and twelve gifts are scattered across the land",
+      "added": "2026-12-25",
+      "size": 853522
+    },
+    {
+      "id": "paint-runner",
+      "name": "PAINT",
+      "title": "Paint Runner",
+      "path": "games/paint-runner/index.html",
+      "readme": "Paint the floor to bounce, run and climb through a white world",
+      "added": "2026-12-25",
+      "size": 488593
+    },
+    {
+      "id": "pelagic",
+      "name": "PELAGIC",
+      "title": "Pelagic",
+      "path": "games/pelagic/index.html",
+      "readme": "A creature made of light wakes the sleeping sea, one call at a time",
+      "added": "2026-12-25",
+      "size": 592645
+    },
+    {
+      "id": "pew-pew",
+      "name": "PEW",
+      "title": "Pew!-Pew!",
+      "path": "games/pew-pew/index.html",
+      "readme": "A neon arena shooter for one or two players",
+      "added": "2026-12-25",
+      "size": 774514
     },
     {
       "id": "play-something",
@@ -123,6 +258,24 @@
       "readme": "Get a teddy bear through mazes of live wire full of haywire stuffed animals, where the ducks want to know about grapes.",
       "added": "2026-12-25",
       "size": 7513135
+    },
+    {
+      "id": "printfarm",
+      "name": "PRINTFAR",
+      "title": "PrintFarm",
+      "path": "games/3d-sims/printfarm/index.html",
+      "readme": "Start with nine printers and a full order book. Clear the jams, make the deadlines, fill a warehouse.",
+      "added": "2026-12-25",
+      "size": 474001
+    },
+    {
+      "id": "printlab",
+      "name": "PRINTLAB",
+      "title": "PrintLab",
+      "path": "games/3d-sims/printlab/index.html",
+      "readme": "Build a 3D printer, take orders for it, and film every print as a time-lapse.",
+      "added": "2026-12-25",
+      "size": 2732452
     },
     {
       "id": "quiltwake",
@@ -151,12 +304,48 @@
       "size": 2114537
     },
     {
+      "id": "deep-archive",
+      "name": "DEEPARCH",
+      "title": "The Deep Archive",
+      "path": "games/deep-archive/index.html",
+      "readme": "Collect fallen stars in six drowned library halls, with one light and wraiths about",
+      "added": "2026-12-25",
+      "size": 1016265
+    },
+    {
+      "id": "hundred-nodes",
+      "name": "HUNDRED",
+      "title": "The Hundred Nodes",
+      "path": "games/hundred-nodes/index.html",
+      "readme": "A platformer in glowing text, with 100 worlds and 1,000 levels",
+      "added": "2026-12-25",
+      "size": 729666
+    },
+    {
       "id": "tidelost",
       "title": "Tidelost",
       "path": "games/tidelost/index.html",
       "readme": "Drive a ferry on wheels across the empty sea floor and win back the tide, in turn-based fights you push high or low.",
       "added": "2026-12-25",
       "size": 729
+    },
+    {
+      "id": "tidewright",
+      "name": "TIDEWRIG",
+      "title": "Tidewright",
+      "path": "games/tidewright/index.html",
+      "readme": "Keep a lighthouse lamp burning through the night",
+      "added": "2026-12-25",
+      "size": 322905
+    },
+    {
+      "id": "verdigris",
+      "name": "VERDIGRI",
+      "title": "Verdigris",
+      "path": "games/verdigris/index.html",
+      "readme": "Restore a soot-covered valley, one planting at a time",
+      "added": "2026-12-25",
+      "size": 259071
     },
     {
       "id": "windhusk",

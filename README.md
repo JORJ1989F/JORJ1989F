@@ -23,7 +23,8 @@ Put it in a folder with an `index.html`, such as `games/my-game/index.html`, and
 ## What is where
 
 - `dos/` is the whole computer. It doesn't depend on the front page, so `index.html` can be changed or replaced freely.
-- `games/` holds the games, each complete in its own folder.
+- `games/` holds the games. Some share code from `games/shared/`, `games/pets-shared/`, `games/twirl-engine/` and `games/3d-sims/`, and three load an engine or art from a sister game's folder.
+- The `game-data` branch holds the largest maps, music and 3D models, which games fetch as they need them. Do not delete it.
 - `games.json` holds titles and descriptions.
 
 To try it on your own computer, run `python -m http.server` in this folder and open http://localhost:8000. Opening the file directly won't work, because browsers block that.

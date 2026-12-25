@@ -19,7 +19,7 @@ export class Games {
   }
   // ask GitHub what files the repo has right now
   async scan() {
-    if (!this.repo) return null; const key = 'tree.' + this.repo, old = store.get(key); let t = old?.t; if (!old || Date.now() - old.at > TTL) try { const r = await fetch(`https://api.github.com/repos/${this.repo}/git/trees/HEAD?recursive=1`, { headers: old?.tag ? { 'If-None-Match': old.tag } : {}, signal: AbortSignal.timeout(6000) }); if (r.status == 304) store.set(key, { ...old, at: Date.now() }); else if (r.ok) { t = this.roots((await r.json()).tree); store.set(key, { at: Date.now(), tag: r.headers.get('etag'), t }); } } catch { /* offline: use what we knew */ } return t || null;
+    if (!this.repo) return null; const key = 'tree.' + this.repo, old = store.get(key); let t = old?.t; if (!old || Date.now() - old.at > TTL) try { const r = await fetch(`https://api.github.com/repos/${this.repo}/git/trees/HEAD?recursive=1`, { headers: old?.tag ? { 'If-None-Match': old.tag } : {}, signal: AbortSignal.timeout(6000) }); if (r.status == 304) store.set(key, { ...old, at: Date.now() }); else if (r.ok) { const j = await r.json(); if (j.truncated) t = null; /* too many files to list: go by games.json */ else { t = this.roots(j.tree); store.set(key, { at: Date.now(), tag: r.headers.get('etag'), t }); } } } catch { /* offline: use what we knew */ } return t || null;
   }
   roots(tree) {
     const blobs = tree.filter(f => f.type == 'blob' && !SKIP.test(f.path)), roots = blobs.filter(f => /\/index\.html$/i.test(f.path)).map(f => f.path.slice(0, -11)).sort((a, b) => a.length - b.length), keep = []; for (const r of roots) if (!keep.some(k => r.startsWith(k + '/'))) keep.push(r);
