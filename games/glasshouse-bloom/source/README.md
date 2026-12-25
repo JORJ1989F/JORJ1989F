@@ -28,6 +28,7 @@ Copy the game's `audio`, `env`, `models`, `pic`, `plates`, `tex` and `licenses` 
 
     node tools/sim.mjs      # whole seasons on each difficulty
     node tools/trays.mjs    # all 100 seed trays
+    node tools/pause2.mjs   # the pause menu, every button (needs `npx vite` running)
     node tools/modes.mjs    # boss rush, score attack, daily, two players, saves
 
 The scripts in `art` and `sound` use fixed folders at the top of each file. Change those first.
