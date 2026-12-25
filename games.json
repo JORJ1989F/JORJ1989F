@@ -27,6 +27,15 @@
       "size": 103205739
     },
     {
+      "id": "plush-voltage",
+      "name": "PLUSH",
+      "title": "Plush Voltage",
+      "path": "games/plush-voltage/index.html",
+      "readme": "Get a teddy bear through mazes of live wire full of haywire stuffed animals, where the ducks want to know about grapes.",
+      "added": "2026-12-25",
+      "size": 7513135
+    },
+    {
       "id": "ridge-runner-nine",
       "name": "RIDGE",
       "title": "Ridge Runner Nine",
