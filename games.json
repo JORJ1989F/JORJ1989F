@@ -28,6 +28,15 @@
       "size": 362742
     },
     {
+      "id": "critter-haven",
+      "name": "CRITTER",
+      "title": "Critter Haven",
+      "path": "games/critter-haven/index.html",
+      "readme": "Raise 394 breeds in a cottage garden, with a vet clinic, a kitchen and a parade",
+      "added": "2026-12-25",
+      "size": 1900296
+    },
+    {
       "id": "deep-current",
       "name": "DEEPCURR",
       "title": "Deep Current",
@@ -61,6 +70,15 @@
       "readme": "Relight a stuck sunset with four lamplighters, in a turn-based adventure where elements chain into chords.",
       "added": "2026-12-25",
       "size": 1773674
+    },
+    {
+      "id": "elk-river-harvest",
+      "name": "ELKHARV",
+      "title": "Elk River Harvest",
+      "path": "games/elk-river-harvest/index.html",
+      "readme": "Farm and explore a real map of the Elk River Valley",
+      "added": "2026-12-25",
+      "size": 2583051
     },
     {
       "id": "frizz",
@@ -135,6 +153,15 @@
       "size": 37078299
     },
     {
+      "id": "iron-perimeter",
+      "name": "IRON",
+      "title": "Iron Perimeter",
+      "path": "games/iron-perimeter/index.html",
+      "readme": "Hold the line from a desert gun turret all the way to the edge of a black hole.",
+      "added": "2026-12-25",
+      "size": 2730086
+    },
+    {
       "id": "ironbeam-rescue",
       "name": "IRONBEAM",
       "title": "Ironbeam Rescue",
@@ -153,6 +180,15 @@
       "size": 1523835
     },
     {
+      "id": "kart-kingdom",
+      "name": "KART",
+      "title": "Kart Kingdom",
+      "path": "games/kart-kingdom/index.html",
+      "readme": "Race, drift and throw things round eight tracks",
+      "added": "2026-12-25",
+      "size": 1742859
+    },
+    {
       "id": "kept",
       "name": "KEPT",
       "title": "KEPT",
@@ -160,6 +196,15 @@
       "readme": "An old house, 459 animals to keep, and something that dislikes the light",
       "added": "2026-12-25",
       "size": 1410228
+    },
+    {
+      "id": "lantern-lode",
+      "name": "LANTLODE",
+      "title": "Lantern Lode",
+      "path": "games/lantern-lode/index.html",
+      "readme": "Drop clasped gems down a lamplit mine and match four to free the critters, in 30 levels.",
+      "added": "2026-12-25",
+      "size": 2792083
     },
     {
       "id": "lantern-run",
@@ -195,6 +240,15 @@
       "readme": "Run a 3D print shop in first person. Rush Hour gives you five minutes and a queue at the door.",
       "added": "2026-12-25",
       "size": 1416979
+    },
+    {
+      "id": "liberty-95",
+      "name": "LIBERTY",
+      "title": "Liberty ’95",
+      "path": "games/liberty-95/index.html",
+      "readme": "Taxi and delivery jobs around Charleston, West Virginia, in 1995",
+      "added": "2026-12-25",
+      "size": 2771163
     },
     {
       "id": "lodgepole",
@@ -242,6 +296,24 @@
       "size": 878091
     },
     {
+      "id": "oxen-free",
+      "name": "OLLY",
+      "title": "Olly Olly Oxen Free",
+      "path": "games/oxen-free/index.html",
+      "readme": "A Backrooms horror story. It counts to a hundred, and then it comes looking for you.",
+      "added": "2026-12-25",
+      "size": 2639079
+    },
+    {
+      "id": "omni-race",
+      "name": "OMNI",
+      "title": "Omni Race",
+      "path": "games/omni-race/index.html",
+      "readme": "Every kind of race in one game, from karts to horses",
+      "added": "2026-12-25",
+      "size": 2021280
+    },
+    {
       "id": "one-headlight-pass",
       "name": "HEADLITE",
       "title": "One Headlight Pass",
@@ -267,6 +339,24 @@
       "readme": "Paint the floor to bounce, run and climb through a white world",
       "added": "2026-12-25",
       "size": 488593
+    },
+    {
+      "id": "patch",
+      "name": "PATCH",
+      "title": "Patch and the Broken Moon",
+      "path": "games/patch/index.html",
+      "readme": "A pumpkin kid and a nervous ghost go door to door to win back a moon made of candy.",
+      "added": "2026-12-25",
+      "size": 2585167
+    },
+    {
+      "id": "pawprint",
+      "name": "PAWPRINT",
+      "title": "PawPrint",
+      "path": "games/pawprint/index.html",
+      "readme": "Raise one pet by hand, from the first bowl of food to old age",
+      "added": "2026-12-25",
+      "size": 2205417
     },
     {
       "id": "pelagic",
@@ -323,6 +413,15 @@
       "size": 7513135
     },
     {
+      "id": "pocket-paws",
+      "name": "POCKET",
+      "title": "Pocket Paws Island",
+      "path": "games/pocket-paws/index.html",
+      "readme": "A cozy island for pets, with three-part tales and a vet clinic",
+      "added": "2026-12-25",
+      "size": 2515571
+    },
+    {
       "id": "printfarm",
       "name": "PRINTFAR",
       "title": "PrintFarm",
@@ -365,6 +464,15 @@
       "readme": "Four skateboarding games in one, starring teddy bears and other plush animals, across 33 giant places from the attic to the rooftops.",
       "added": "2026-12-25",
       "size": 2114537
+    },
+    {
+      "id": "steeped-500-doors",
+      "name": "STEEPED",
+      "title": "Steeped · 500 Doors",
+      "path": "games/steeped-500-doors/index.html",
+      "readme": "A first-person hallway of 500 doors into endless rooms, after a cup of tea",
+      "added": "2026-12-25",
+      "size": 2555521
     },
     {
       "id": "deep-archive",
@@ -438,6 +546,15 @@
       "size": 322905
     },
     {
+      "id": "time-served",
+      "name": "TIME",
+      "title": "Time Served",
+      "path": "games/time-served/index.html",
+      "readme": "Life inside the US justice system, from the courtroom to release, as a prisoner or as an officer.",
+      "added": "2026-12-25",
+      "size": 2000144
+    },
+    {
       "id": "tis-the-season",
       "name": "TIS",
       "title": "Tis the Season",
@@ -454,6 +571,15 @@
       "readme": "Restore a soot-covered valley, one planting at a time",
       "added": "2026-12-25",
       "size": 259071
+    },
+    {
+      "id": "verdigris-elsewhere",
+      "name": "VERDELSE",
+      "title": "Verdigris Elsewhere",
+      "path": "games/verdigris-elsewhere/index.html",
+      "readme": "Run a frontier field office and decide what the colony passes on",
+      "added": "2026-12-25",
+      "size": 2243452
     },
     {
       "id": "river-turns",
