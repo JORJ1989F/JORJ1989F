@@ -89,6 +89,24 @@
       "size": 20060521
     },
     {
+      "id": "monsoon-orchid",
+      "name": "MONSOON",
+      "title": "Monsoon Orchid",
+      "path": "games/monsoon-orchid/index.html",
+      "readme": "Race a monsoon as a plush red panda: 255 screens, vines, five bosses and 75 orchids to save.",
+      "added": "2026-12-25",
+      "size": 110375894
+    },
+    {
+      "id": "one-headlight-pass",
+      "name": "HEADLITE",
+      "title": "One Headlight Pass",
+      "path": "games/one-headlight-pass/index.html",
+      "readme": "Drive a foggy mountain pass by one headlight and glowing posts, as a plush badger with medicine to deliver. 15 roads, 6 rivals.",
+      "added": "2026-12-25",
+      "size": 35064526
+    },
+    {
       "id": "play-something",
       "name": "PLAYSOME",
       "title": "PlaySomething!",
@@ -147,15 +165,6 @@
       "readme": "Run, leap and glide as a caracal through 75 realistic 3D stages with 96 ways out, to free seven stolen winds.",
       "added": "2026-12-25",
       "size": 51033357
-    },
-    {
-      "id": "monsoon-orchid",
-      "name": "MONSOON",
-      "title": "Monsoon Orchid",
-      "path": "games/monsoon-orchid/index.html",
-      "readme": "Race a monsoon as a plush red panda: 255 screens, vines, five bosses and 75 orchids to save.",
-      "added": "2026-12-25",
-      "size": 110375894
     }
   ]
 }

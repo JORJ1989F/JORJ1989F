@@ -1,0 +1,4 @@
+import * as T from 'three';import {getPlush} from '../src/game/plush.js';
+const r=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});r.setSize(innerWidth,innerHeight);r.setClearColor(0,0);r.toneMapping=T.AgXToneMapping;r.toneMappingExposure=1.5;document.body.append(r.domElement);
+const s=new T.Scene();const k=new T.SpotLight('#ffd69a',46,0,.6,.7);k.position.set(1.6,1.9,2.6);s.add(k,k.target,new T.HemisphereLight('#8fa6d8','#3a2a1e',1.5));const b=new T.DirectionalLight('#7fa8ff',3);b.position.set(-3,2,-2);s.add(b);
+const kk=new URLSearchParams(location.search).get('k');const p=await getPlush(kk,{shells:18});p.group.rotation.y=.32;p.update(.016);p.group.scale.setScalar(1);s.add(p.group);const c=new T.PerspectiveCamera(22,1,.1,20);const tall={hare:.12,goat:.05,mouse:.05,owl:.03,hedgehog:.03}[kk]||0;c.position.set(0,.40+tall*.5,1.75+tall*1.7);c.lookAt(0,.34+tall*.6,0);r.render(s,c);document.title='ready';

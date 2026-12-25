@@ -1,0 +1,5 @@
+// Medal times. Every one is a time a robot really drove, so every medal can be won.
+import {Race} from '../src/game/race.js';import {ROADS} from '../src/data/places.js';import {LEVELS,CAST} from '../src/data/cast.js';import fs from 'fs';
+const R=JSON.parse(fs.readFileSync('src/data/roads.json'));const run=(def,car,up,skill,foot)=>{const r=new Race({def:{...def,event:null,traffic:0},road:R[def.id],mode:'trial',level:'hard',noCount:1,rivals:[],players:[{car,up}],autoLevel:{skill,foot},autopilot:'none',laps:2,seed:3});r.drivers[0].missT=1e9;let T=0;while(!r.finished&&T<900){r.step(1/120);T+=1/120}const c=r.players[0];return def.open?c.done:Math.min(...c.lapT)};
+const out={};for(const d of ROADS){const b=run(d,'postling',{},.80,.8),s=run(d,'postling',{},.93,1),g=run(d,'postling',{engine:2,tyres:2,brakes:2,springs:1},.985,1),m=run(d,'harrier',{engine:3,tyres:3,brakes:3,springs:3},1.03,1);out[d.id]=[b,s,g,m].map(v=>+(v+.004).toFixed(2));console.log(d.id.padEnd(12),out[d.id].join('  '))}
+fs.writeFileSync('src/data/medals.json',JSON.stringify(out));
