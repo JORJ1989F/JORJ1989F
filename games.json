@@ -73,6 +73,15 @@
       "size": 33339861
     },
     {
+      "id": "cafe-corner",
+      "name": "CAFE",
+      "title": "Cafe Corner",
+      "path": "games/cafe-corner/index.html",
+      "readme": "Run a corner cafe in realistic 3D: brew, bake, serve and decorate your way to Cafe of the Year",
+      "added": "2026-12-25",
+      "size": 45131180
+    },
+    {
       "id": "calculator-museum",
       "name": "CALCULAT",
       "title": "Calculator Museum",
@@ -154,6 +163,15 @@
       "size": 4798451
     },
     {
+      "id": "dab-4k",
+      "name": "DAB4K",
+      "title": "Dab and the Colourless Book 4K",
+      "path": "games/dab-4k/index.html",
+      "readme": "Dab's picture book again, with every page modelled in 3D and drawn for 4K screens",
+      "added": "2026-12-25",
+      "size": 38807436
+    },
+    {
       "id": "deep-current",
       "name": "DEEPCURR",
       "title": "Deep Current",
@@ -170,6 +188,15 @@
       "readme": "Swim a sunken city you can only see by sonar, with a blind hunter listening",
       "added": "2026-12-25",
       "size": 861324
+    },
+    {
+      "id": "desert-drift-4k",
+      "name": "DESERT4K",
+      "title": "Desert Drift 4K",
+      "path": "games/desert-drift-4k/index.html",
+      "readme": "Desert Drift in realistic 3D: the same five tracks, four cars and drift trials, up to 4K",
+      "added": "2026-12-25",
+      "size": 31928904
     },
     {
       "id": "doing-time",
@@ -241,6 +268,15 @@
       "readme": "Throw his arms, his legs and even his head to win back the friend a storm blew to pieces.",
       "added": "2026-12-25",
       "size": 7309522
+    },
+    {
+      "id": "freeplay",
+      "name": "FREEPLAY",
+      "title": "FreePlay",
+      "path": "games/freeplay/index.html",
+      "readme": "A 28-floor arcade tower with a different game on every floor, and a kart track out front.",
+      "added": "2026-12-25",
+      "size": 38172956
     },
     {
       "id": "frizz",
@@ -476,6 +512,15 @@
       "size": 2771163
     },
     {
+      "id": "living-rough",
+      "name": "LIVING",
+      "title": "Living Rough",
+      "path": "games/living-rough/index.html",
+      "readme": "What is in your pockets, and a leaflet with four addresses on it.",
+      "added": "2026-12-25",
+      "size": 37996114
+    },
+    {
       "id": "lockdown",
       "name": "LOCKDOWN",
       "title": "LockDown",
@@ -483,6 +528,15 @@
       "readme": "Keep four neighbours alive through a siege winter. By day you hold the flat together; by night the dark is all you have.",
       "added": "2026-12-25",
       "size": 12068552
+    },
+    {
+      "id": "lockdown-4k",
+      "name": "LOCKDO4K",
+      "title": "LockDown 4K",
+      "path": "games/lockdown-4k/index.html",
+      "readme": "The same siege winter, made real: every room, object, item and person modelled and lit in 3D, up to 4K.",
+      "added": "2026-12-25",
+      "size": 36410149
     },
     {
       "id": "lodgepole",
@@ -510,6 +564,24 @@
       "readme": "Race a monsoon as a plush red panda: 255 screens, vines, five bosses and 75 orchids to save.",
       "added": "2026-12-25",
       "size": 110375894
+    },
+    {
+      "id": "night-and-day",
+      "name": "NIGHTDAY",
+      "title": "Night and Day",
+      "path": "games/night-and-day/index.html",
+      "readme": "Switch the world between night and day to find the way through 96 levels.",
+      "added": "2026-12-25",
+      "size": 36712066
+    },
+    {
+      "id": "night-and-day-4k",
+      "name": "NIGHT4K",
+      "title": "Night and Day 4K",
+      "path": "games/night-and-day-4k/index.html",
+      "readme": "Night and Day in realistic 3D: the same 96 levels and 25th Hour in 24 lands with a moving sun and moon, up to 4K",
+      "added": "2026-12-25",
+      "size": 38323978
     },
     {
       "id": "night-keeper",
@@ -663,6 +735,15 @@
       "readme": "A cozy farming story made of felt and thread",
       "added": "2026-12-25",
       "size": 1329788
+    },
+    {
+      "id": "plush-valley-4k",
+      "name": "PLUSH4K",
+      "title": "Plush Valley 4K",
+      "path": "games/plush-valley-4k/index.html",
+      "readme": "The cozy farming story again, with every map, plushie, building and turnip rebuilt in realistic 3D, up to 4K",
+      "added": "2026-12-25",
+      "size": 38071058
     },
     {
       "id": "plush-voltage",
@@ -951,6 +1032,15 @@
       "size": 2243452
     },
     {
+      "id": "vesperine",
+      "name": "VESPERIN",
+      "title": "Vesperine",
+      "path": "games/vesperine/index.html",
+      "readme": "Climb, hide and grow your way out of a giant winter glasshouse as a small gecko, across 6 chapters and 30 rooms",
+      "added": "2026-12-25",
+      "size": 40252761
+    },
+    {
       "id": "river-turns",
       "name": "WHERE",
       "title": "Where the River Turns",
@@ -967,6 +1057,15 @@
       "readme": "First you put the bay to bed. Then you find out who took the morning.",
       "added": "2026-12-25",
       "size": 3946530
+    },
+    {
+      "id": "wild",
+      "name": "WILD",
+      "title": "Wild",
+      "path": "games/wild/index.html",
+      "readme": "Survive above a gas that rises every night. Follow the story in West Virginia, or pick from 1,566 real places on 16 maps.",
+      "added": "2026-12-25",
+      "size": 42769189
     },
     {
       "id": "wild-and-wonderful",
