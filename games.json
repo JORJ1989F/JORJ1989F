@@ -1371,6 +1371,15 @@
       "readme": "Aim bursts from three bases to save six lantern towns from a meteor storm, with a plush fox, five places and five bosses.",
       "added": "2026-12-25",
       "size": 45688754
+    },
+    {
+      "id": "workbench-war",
+      "name": "WORKBENCH",
+      "title": "Workbench War",
+      "path": "games/workbench-war/index.html",
+      "readme": "Homemade remote-control tanks and biplanes duel across a real workshop bench: 30 two-minute battles in five places, plush drivers, two bosses, a cat, and split screen for two. Loser sweeps the floor.",
+      "added": "2026-12-25",
+      "size": 146648059
     }
   ]
 }
