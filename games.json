@@ -1335,6 +1335,15 @@
       "readme": "A cozy 3D platformer trilogy starring a honey badger: 68 levels, 14 bosses and five art styles",
       "added": "2026-12-25",
       "size": 58980993
+    },
+    {
+      "id": "sunless-atlas",
+      "name": "ATLAS",
+      "title": "Sunless Atlas",
+      "path": "games/sunless-atlas/index.html",
+      "readme": "Map one giant sunken cavern with Rhea the plush pony and her dog Moss: 36 charts, five bosses, chases, time trials and a mirrored Second Survey. The line always reels you home.",
+      "added": "2026-12-25",
+      "size": 57634807
     }
   ]
 }

@@ -1,0 +1,9 @@
+// Sunless Atlas. Produced by Jack Orville Rose Jr. Saves: three slots, each with a spare copy, on this PC or in this browser only.
+import { freshSurvey } from '../core/sim.js';
+const desk = window.desk, K = 'sunless-atlas.'; const VER = 2;
+const get = n => { if (desk) return desk.load(n); for (const k of [K + n, K + n + '.bak']) try { const v = JSON.parse(localStorage.getItem(k)); if (v) return v; } catch { } return null; };
+const put = (n, v) => { if (desk) return desk.save(n, v); try { const o = localStorage.getItem(K + n); if (o) localStorage.setItem(K + n + '.bak', o); localStorage.setItem(K + n, JSON.stringify(v)); return true; } catch { return false; } };
+export const SET0 = { v: VER, vol: { master: .9, music: .7, fx: .85, voice: 1, menu: .8 }, quality: 'auto', mode: 'full', uncap: false, fps: false, shake: 1, bright: 1, hints: true, subs: true, big: false, nose: true, rumble: true, keys: null, pad: null, flip: false, tsize: 1, assist: { safe: false, slow: 1, glow: false, keep: false, loops: false }, last: -1, seen: false };
+export const store = { settings() { const s = get('settings') || {}; return { ...SET0, ...s, vol: { ...SET0.vol, ...s.vol }, assist: { ...SET0.assist, ...s.assist } }; }, saveSettings(s) { return put('settings', s); }, slot(i) { const s = get('slot' + i); return s ? upgrade(s) : null; }, saveSlot(i, s) { s.date = Date.now(); return put('slot' + i, s); }, clear(i) { return put('slot' + i, { empty: true }); }, mods() { return desk?.mods?.() || []; }, desk };
+export const freshSlot = (level = 'normal') => ({ v: VER, level, main: freshSurvey(), second: null, which: 'main', medals: {}, ghosts: {}, scarf: 0, date: Date.now() });
+function upgrade(s) { if (s.empty) return null; s.v = VER; s.main = { ...freshSurvey(), ...s.main }; s.medals ||= {}; s.ghosts ||= {}; return s; }

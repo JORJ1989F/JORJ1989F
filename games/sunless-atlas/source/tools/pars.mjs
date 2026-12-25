@@ -1,0 +1,4 @@
+// Sunless Atlas. Produced by Jack Orville Rose Jr. Times the robot from first knot to end mark, for fair medals.
+import { buildWorld } from '../src/core/world.js'; import { solve, newState } from '../src/core/solver.js'; import fs from 'fs'; const W = buildWorld(), o = {};
+for (const c of W.charts) { if (!c) continue; if (c.boss) { o[c.id] = 32; continue; } const s = W.stakes.find(s => s.chart == c.id && s.first), e = W.ends.find(e => e.chart == c.id), inside = (x, y) => x > c.x0 - 1.5 && x < c.x1 + 1.5 && y < c.y1 + 2 && y > c.y0 - 1.5; let st = newState(s.x, s.y), r = solve(W, st, { goal: e, inside, greedy: true, max: 400000 }); if (!r.ok) r = solve(W, st, { goal: e, inside, max: 700000 }); o[c.id] = r.ok ? +r.time.toFixed(1) : null; console.log(c.id, c.name, o[c.id]); }
+fs.writeFileSync('src/data/pars.js', '// Sunless Atlas. Produced by Jack Orville Rose Jr. Seconds the robot needs, first knot to end mark.\nexport const PARS = ' + JSON.stringify(o) + ';\n');
