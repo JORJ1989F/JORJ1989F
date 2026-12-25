@@ -867,6 +867,15 @@
       "readme": "Keep 301 exotic animals of 36 species in habitats that suit them",
       "added": "2026-12-25",
       "size": 1656512
+    },
+    {
+      "id": "bronze-hill-clans",
+      "name": "BRONZE",
+      "title": "Bronze Hill Clans",
+      "path": "games/bronze-hill-clans/index.html",
+      "readme": "Bounce a molten cannonball off bronze shields as one of four plush hill clans, in 25 events, a story and matches for up to four.",
+      "added": "2026-12-25",
+      "size": 33339861
     }
   ]
 }
