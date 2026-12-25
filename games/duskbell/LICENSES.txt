@@ -1,0 +1,5 @@
+Duskbell and Tidelost. Two games that share one engine; Tidelost starts from games/tidelost.
+Story, characters, monsters, maps, models, tunes and game code: original to these games.
+
+three.js: MIT, see lib/three-LICENSE.txt
+Alegreya Sans, Grenze Gotisch and Lilita One lettering: SIL Open Font License, see the fonts folder
