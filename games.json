@@ -63,6 +63,24 @@
       "size": 1773674
     },
     {
+      "id": "frizz",
+      "name": "FRIZZ",
+      "title": "Frizz and the Nine Sunshards",
+      "path": "games/frizz/index.html",
+      "readme": "The worst mail carrier on Wobble Atoll has to deliver the light back to a lighthouse.",
+      "added": "2026-12-25",
+      "size": 1557748
+    },
+    {
+      "id": "frostbite-frenzy",
+      "name": "FROSTBIT",
+      "title": "Frostbite Frenzy",
+      "path": "games/frostbite-frenzy/index.html",
+      "readme": "A 3D corridor platformer with a snowman who wants Christmas back",
+      "added": "2026-12-25",
+      "size": 1345571
+    },
+    {
       "id": "glazewick",
       "name": "GLAZE",
       "title": "Glazewick",
@@ -90,6 +108,15 @@
       "size": 92522439
     },
     {
+      "id": "hollow-paws",
+      "name": "HOLLOW",
+      "title": "Hollow Paws",
+      "path": "games/hollow-paws/index.html",
+      "readme": "Adopt 443 strange animals at a crooked house beside a graveyard",
+      "added": "2026-12-25",
+      "size": 1369554
+    },
+    {
       "id": "homefix3d",
       "name": "HOMEFIX",
       "title": "HomeFix 3D",
@@ -115,6 +142,24 @@
       "readme": "Climb a rain-soaked 1930s skyscraper as a plush fox riveter, dodge a runaway crane, and free your crew in 30 levels.",
       "added": "2026-12-25",
       "size": 48965792
+    },
+    {
+      "id": "jingle-jungle-jam",
+      "name": "JINGLE",
+      "title": "Jingle Jungle Jam",
+      "path": "games/jingle-jungle-jam/index.html",
+      "readme": "A clay Christmas platformer with six heroes and five worlds",
+      "added": "2026-12-25",
+      "size": 1523835
+    },
+    {
+      "id": "kept",
+      "name": "KEPT",
+      "title": "KEPT",
+      "path": "games/kept/index.html",
+      "readme": "An old house, 459 animals to keep, and something that dislikes the light",
+      "added": "2026-12-25",
+      "size": 1410228
     },
     {
       "id": "lantern-run",
@@ -233,6 +278,15 @@
       "size": 592645
     },
     {
+      "id": "petverse",
+      "name": "PETVERSE",
+      "title": "PetVerse",
+      "path": "games/petverse/index.html",
+      "readme": "A seaside house with room for 28 kinds of animal, each with a story",
+      "added": "2026-12-25",
+      "size": 1563231
+    },
+    {
       "id": "pew-pew",
       "name": "PEW",
       "title": "Pew!-Pew!",
@@ -249,6 +303,15 @@
       "readme": "263 games in one cupboard: cards, dice, chess, sudoku, puzzles, quizzes, reflexes and a full arcade, most of them on real-looking 3D tables.",
       "added": "2026-12-25",
       "size": 16690244
+    },
+    {
+      "id": "plush-valley",
+      "name": "PLUSVALL",
+      "title": "Plush Valley",
+      "path": "games/plush-valley/index.html",
+      "readme": "A cozy farming story made of felt and thread",
+      "added": "2026-12-25",
+      "size": 1329788
     },
     {
       "id": "plush-voltage",
@@ -313,6 +376,15 @@
       "size": 1016265
     },
     {
+      "id": "jollywobble-hollow",
+      "name": "GRUMBLE",
+      "title": "The Grumble of Jollywobble Hollow",
+      "path": "games/jollywobble-hollow/index.html",
+      "readme": "A grumpy green recluse sets out to ruin Christmas, and does not manage it",
+      "added": "2026-12-25",
+      "size": 1186912
+    },
+    {
       "id": "hundred-nodes",
       "name": "HUNDRED",
       "title": "The Hundred Nodes",
@@ -320,6 +392,33 @@
       "readme": "A platformer in glowing text, with 100 worlds and 1,000 levels",
       "added": "2026-12-25",
       "size": 729666
+    },
+    {
+      "id": "listening-dark",
+      "name": "LISTENIN",
+      "title": "The Listening Dark",
+      "path": "games/listening-dark/index.html",
+      "readme": "A bat finds its lost colony by echo, in caves where every sound is heard",
+      "added": "2026-12-25",
+      "size": 1299736
+    },
+    {
+      "id": "quiet-within",
+      "name": "QUIET",
+      "title": "The Quiet Within",
+      "path": "games/quiet-within/index.html",
+      "readme": "A reflective story of 60 chapters and 3,000 choices beside a changing road",
+      "added": "2026-12-25",
+      "size": 1327419
+    },
+    {
+      "id": "tide-of-cinders",
+      "name": "TIDE",
+      "title": "Tide of Cinders",
+      "path": "games/tide-of-cinders/index.html",
+      "readme": "Lead stranded colonists on an ocean with no shore",
+      "added": "2026-12-25",
+      "size": 1239552
     },
     {
       "id": "tidelost",
@@ -339,6 +438,15 @@
       "size": 322905
     },
     {
+      "id": "tis-the-season",
+      "name": "TIS",
+      "title": "Tis the Season",
+      "path": "games/tis-the-season/index.html",
+      "readme": "Walk through 101 Christmas light displays",
+      "added": "2026-12-25",
+      "size": 1454227
+    },
+    {
       "id": "verdigris",
       "name": "VERDIGRI",
       "title": "Verdigris",
@@ -348,12 +456,30 @@
       "size": 259071
     },
     {
+      "id": "river-turns",
+      "name": "WHERE",
+      "title": "Where the River Turns",
+      "path": "games/river-turns/index.html",
+      "readme": "A gentle adventure up a changing river, with 162 places and seasons",
+      "added": "2026-12-25",
+      "size": 1530695
+    },
+    {
       "id": "windhusk",
       "title": "Windhusk",
       "path": "games/windhusk/index.html",
       "readme": "Run, leap and glide as a caracal through 75 realistic 3D stages with 96 ways out, to free seven stolen winds.",
       "added": "2026-12-25",
       "size": 51033357
+    },
+    {
+      "id": "zoo-garden",
+      "name": "ZOO",
+      "title": "Zoo Garden",
+      "path": "games/zoo-garden/index.html",
+      "readme": "Keep 301 exotic animals of 36 species in habitats that suit them",
+      "added": "2026-12-25",
+      "size": 1656512
     }
   ]
 }
