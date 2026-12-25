@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Seamrippers</title>
+<meta name="claude:search" content="Seamrippers is four original 3D plush skateboarding games in one page, rendered at up to 4K. Soft toys skate nine household places after bedtime, eight more on the way home in Lost Luggage, eight dreams that change as you skate in Sleepwalking, and eight places in real weather in Hung Out to Dry. All have careers, judged competitions, free skate, split-screen modes, replays and high scores. There is also a plush maker, a room builder, a ghost race and a dream relay.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body>
+<canvas id="c" aria-label="Game view"></canvas>
+<div id="split" hidden></div>
+<div id="hud"></div>
+<div id="toast" aria-live="polite"></div>
+<div id="touch" hidden>
+  <div id="stick"><i></i></div>
+  <div id="pads"><button data-b="grind">Grind</button><button data-b="grab">Grab</button><button data-b="flip">Flip</button><button data-b="jump" class="big">Ollie</button></div>
+  <button id="tpause" aria-label="Pause">II</button>
+</div>
+<main id="ui"></main>
+<div id="boot"><h1>Seamrippers</h1><p id="bootmsg">Loading the toy chest</p><div class="thread"><i id="bootbar"></i></div></div>
+<script type="module" src="js/game.js"></script>
+</body>
+</html>

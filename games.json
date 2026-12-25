@@ -63,6 +63,15 @@
       "size": 1613876
     },
     {
+      "id": "seamrippers",
+      "name": "SEAM",
+      "title": "Seamrippers",
+      "path": "games/seamrippers/index.html",
+      "readme": "Four skateboarding games in one, starring teddy bears and other plush animals, across 33 giant places from the attic to the rooftops.",
+      "added": "2026-12-25",
+      "size": 1728980
+    },
+    {
       "id": "windhusk",
       "title": "Windhusk",
       "path": "games/windhusk/index.html",
