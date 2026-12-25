@@ -1,7 +1,7 @@
-# Large files for the games
+# Large files for the games and apps
 
-Games on `main` load these files from here (maps, music, 3D models and card sets), because GitHub Pages limits how big a site can be. Do not delete this branch.
+Games and apps on `main` load these files from here (maps, music, books, 3D models, song packs and card sets), because GitHub Pages limits how big a site can be. Do not delete this branch.
 
-Licences and credits are in each game's folder on `main`.
+Licences and credits are in each game's or app's folder on `main`.
 
 Produced by Jack Orville Rose Jr
