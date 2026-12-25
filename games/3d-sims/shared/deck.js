@@ -78,7 +78,7 @@ function draw() {
     if (O.shot) box.append(mi('Take a photo', 'Saves the view without the buttons', () => { D.close(); setTimeout(D.photo, 60); }));
     if (O.quality) seg({ label: 'Picture quality', seg: [['auto', 'Automatic'], ['high', 'High'], ['medium', 'Medium'], ['low', 'Low']], get: () => D.quality, set: v => D.setQuality(v) });
     if (document.fullscreenEnabled) box.append(mi(document.fullscreenElement ? 'Leave full screen' : 'Full screen', '', () => { D.close(); document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen().catch(() => {}); }));
-    box.append(mi('Back to the library', '', D.leave));
+    box.append(mi('Back to DOS', '', D.leave));
   }
   const f = box.querySelector('.mi'); f && f.focus({ preventScroll: true });
 }
@@ -208,6 +208,7 @@ D.init = function (o) {
   const tip = el('div'); tip.id = 'sd-tip'; tip.setAttribute('role', 'status'); const pick = el('div'); pick.id = 'sd-pick'; pick.append(el('div')); const fl = el('div'); fl.id = 'sd-flash';
   document.body.append(btn, root, cur, tip, pick, fl); if (O.noButton) btn.style.display = 'none';
   addEventListener('keydown', e => {
+    if (e.key === 'Escape' && e.shiftKey) return; // that one is for DOS: back to the prompt
     if (open) { if (e.key === 'Escape') { page === 'help' ? (page = 'main', draw()) : D.close(); } else if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { const l = [...box.querySelectorAll('button')], i = l.indexOf(document.activeElement); l[(i + (e.key === 'ArrowDown' ? 1 : -1) + l.length) % l.length].focus(); } else if (!/^(Enter| |Tab|Shift)$/.test(e.key)) { e.stopImmediatePropagation(); return; } else { e.stopImmediatePropagation(); return; } e.preventDefault(); e.stopImmediatePropagation(); return; }
     if (e.key === 'Escape' && !e.repeat && O.esc && O.esc()) { e.preventDefault(); e.stopImmediatePropagation(); D.open(); }
   }, true);
@@ -230,7 +231,7 @@ D.init = function (o) {
     const h = document.createElement('h1'), p = document.createElement('p'), b = document.createElement('button');
     h.textContent = '3D graphics are switched off'; h.style.cssText = 'margin:0;font:700 34px/1.15 system-ui,sans-serif;color:#fff';
     p.textContent = 'This needs WebGL. Turn on hardware acceleration in your browser settings and reload, or open it in an up-to-date Chrome, Edge, Firefox or Safari.'; p.style.cssText = 'margin:0;max-width:34em;color:#d5dbe0';
-    b.type = 'button'; b.textContent = 'Back to the library'; b.style.cssText = 'font:600 16px/1 system-ui,sans-serif;padding:14px 18px;border:0;background:#fff;color:#101418;cursor:pointer';
+    b.type = 'button'; b.textContent = 'Back to DOS'; b.style.cssText = 'font:600 16px/1 system-ui,sans-serif;padding:14px 18px;border:0;background:#fff;color:#101418;cursor:pointer';
     b.onclick = () => { if (parent !== window) parent.postMessage({ type: 'library:exit' }, location.origin); else location.href = new URL('../../' + (/3d-sims/.test(location.pathname) ? '../' : ''), location.href.replace(/[^/]*([?#].*)?$/, '')).href; };
     d.append(h, p, b); document.body.append(d); b.focus();
   };

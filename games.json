@@ -1398,6 +1398,457 @@
       "readme": "Watch 27 things being made in realistic 3D, from bricks and steel to an airship, or work the machines yourself: ten steps each.",
       "added": "2026-12-25",
       "size": 2541501
+    },
+    {
+      "id": "labsim",
+      "name": "LABSIM",
+      "title": "LabSim",
+      "path": "games/biosim-3d/index.html",
+      "readme": "One hundred and twenty 3D labs with 1,266 topics, and a field test that asks you to point.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 13232975
+    },
+    {
+      "id": "polyglot",
+      "name": "POLYGLOT",
+      "title": "Polyglot",
+      "path": "games/polyglot/index.html",
+      "readme": "Learn Spanish, French, Italian, German, Portuguese and Dutch side by side.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 5786148
+    },
+    {
+      "id": "bible-verses",
+      "name": "BIBLE",
+      "title": "Bible Verses",
+      "path": "games/bible-verses/index.html",
+      "readme": "A quiet King James Bible to read, search and mark, with devotionals and prayers.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 9498100
+    },
+    {
+      "id": "play-along-2",
+      "name": "ALONG2",
+      "title": "Play-Along Studio 2",
+      "path": "games/play-along-2/index.html",
+      "readme": "The chord now, the chord next, and where both sit on the neck, with a band behind you.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 12280574
+    },
+    {
+      "id": "chalktab",
+      "name": "CHALKTAB",
+      "title": "ChalkTab",
+      "path": "games/chalktab/index.html",
+      "readme": "Scrolling guitar and bass tab on a blackboard, with the whole song laid out on a neck.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 46306681
+    },
+    {
+      "id": "chalk-band",
+      "name": "CHALK",
+      "title": "Chalk Band",
+      "path": "games/chalk-band/index.html",
+      "readme": "A whole band drawn in chalk, every instrument played note by note.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 2303722
+    },
+    {
+      "id": "backing-tracks",
+      "name": "BACKING",
+      "title": "Backing Track Video Studio",
+      "path": "games/backing-tracks/index.html",
+      "readme": "A theory board for soloing. It shows the notes to land on before the chord changes.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 14902396
+    },
+    {
+      "id": "chord-charts",
+      "name": "CHARTS",
+      "title": "Chord Chart Studio",
+      "path": "games/chord-charts/index.html",
+      "readme": "A bar-by-bar chord chart on a 1920s newsreel, with the next shapes ready.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 20724813
+    },
+    {
+      "id": "play-along",
+      "name": "ALONG",
+      "title": "Play-Along Studio",
+      "path": "games/play-along/index.html",
+      "readme": "The tune on one big fretboard, with rings on the notes about to come.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 14637174
+    },
+    {
+      "id": "pocket-ref",
+      "name": "POCKREF",
+      "title": "Pocket Ref",
+      "path": "games/pocket-ref/index.html",
+      "readme": "A trades and science handbook that answers back: conversions, tap drills, wire sizes and sums.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 25064777
+    },
+    {
+      "id": "fretlab",
+      "name": "MANIC",
+      "title": "ManicRulesGuitar",
+      "path": "games/fretlab/live/index.html",
+      "readme": "Play along with a band and see which notes to land on.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 50480080
+    },
+    {
+      "id": "tabforge",
+      "name": "TABFORGE",
+      "title": "TabForge X",
+      "path": "games/tabforge/index.html",
+      "readme": "Write guitar tab, hear it played, then play along with it full screen.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 22007381
+    },
+    {
+      "id": "music-toolkit",
+      "name": "TOOLKIT",
+      "title": "Music Toolkit",
+      "path": "games/music-toolkit/index.html",
+      "readme": "157 music tools and a band that plays along in your key.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 3106553
+    },
+    {
+      "id": "fretly",
+      "name": "FRETLY",
+      "title": "Fretly",
+      "path": "games/fretly/index.html",
+      "readme": "Learn guitar, then get on stage. It listens to you play.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 1786310
+    },
+    {
+      "id": "easymix",
+      "name": "EASYMIX",
+      "title": "EasyMix Studio",
+      "path": "games/easymix/index.html",
+      "readme": "Open a song, pull it apart into voice, drums, bass and music, and mix it your way.",
+      "kind": "app",
+      "page": "full",
+      "added": "2026-12-25",
+      "size": 166719243
+    },
+    {
+      "id": "ledgerwell",
+      "name": "LEDGER",
+      "title": "Ledgerwell",
+      "path": "games/ledgerwell/index.html",
+      "readme": "Books for a small business: bills, invoices, stock, customers, suppliers and quality.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 1345960
+    },
+    {
+      "id": "popstudio-3",
+      "name": "POPSTU03",
+      "title": "PopStudio03",
+      "path": "games/popstudio-3/index.html",
+      "readme": "A shelf of 245 pop-up books that open, fold and move on a wooden desk.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 8302090
+    },
+    {
+      "id": "popstudio-5",
+      "name": "POPSTU05",
+      "title": "PopStudio05",
+      "path": "games/popstudio-5/index.html",
+      "readme": "Two hundred bedtime pop-ups under a warm lamp.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 4312227
+    },
+    {
+      "id": "popfold-studio",
+      "name": "POPFOLD",
+      "title": "PopFold Studio",
+      "path": "games/popfold-studio/index.html",
+      "readme": "Two hundred pop-up books on a sunny playroom table.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 16034417
+    },
+    {
+      "id": "budget",
+      "name": "BUDGET",
+      "title": "0h $hit",
+      "path": "games/budget/index.html",
+      "readme": "The one number that matters: what is safe to spend until payday.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 1976778
+    },
+    {
+      "id": "gsd",
+      "name": "GSD",
+      "title": "Get Stuff Done!",
+      "path": "games/gsd/index.html",
+      "readme": "Three things to do today, and 200 apps to do them with.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 5897163
+    },
+    {
+      "id": "newstart",
+      "name": "NEWSTART",
+      "title": "NewStart",
+      "path": "games/newstart/index.html",
+      "readme": "Rebuild your life one day at a time, and watch a valley grow while you do.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 954402
+    },
+    {
+      "id": "tidewatch",
+      "name": "TIDEWTCH",
+      "title": "Tidewatch",
+      "path": "games/tidewatch/index.html",
+      "readme": "The markets as a stretch of night water: red buoys lean sell, green ones lean buy.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 1405135
+    },
+    {
+      "id": "quiet-corner",
+      "name": "CORNER",
+      "title": "Quiet Corner",
+      "path": "games/quiet-corner/index.html",
+      "readme": "A window seat, rain on the glass, and three notebooks for the things on your mind.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 912328
+    },
+    {
+      "id": "recipe-book",
+      "name": "RECIPE",
+      "title": "Recipe Book",
+      "path": "games/recipe-book/index.html",
+      "readme": "Cook from big, clear steps with timers built in, then plan the week and get the shopping list.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 948613
+    },
+    {
+      "id": "gran-study",
+      "name": "GRAN",
+      "title": "Gran’s Study Time",
+      "path": "games/gran-study/index.html",
+      "readme": "Math and spelling practice with Gran, with Elk River Bandit as the reward.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 16275964
+    },
+    {
+      "id": "fretboard",
+      "name": "FRETS",
+      "title": "Fretboard",
+      "path": "games/fretboard/index.html",
+      "readme": "A quiet, dark fretboard explorer with fifty guided lessons.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 4490004
+    },
+    {
+      "id": "guitar-practice",
+      "name": "GUITAR",
+      "title": "Guitar Practice Suite",
+      "path": "games/guitar-practice/index.html",
+      "readme": "Ten practice tools in one place, from finger drills to a fretboard trainer.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 2250221
+    },
+    {
+      "id": "string-shapes",
+      "name": "STRINGS",
+      "title": "String Shapes",
+      "path": "games/string-shapes/index.html",
+      "readme": "One finger pattern at a time, on every string.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 324555
+    },
+    {
+      "id": "chord-practice",
+      "name": "CHORDS",
+      "title": "Chord Progression Practice",
+      "path": "games/chord-practice/index.html",
+      "readme": "A searchable set of chord progressions to play along with.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 1183247
+    },
+    {
+      "id": "chord-progression-pro",
+      "name": "CHORDPRO",
+      "title": "Chord Progression Pro",
+      "path": "games/chord-progression-pro/index.html",
+      "readme": "Type a progression to hear it, see its key and get variations.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 498608
+    },
+    {
+      "id": "training-center",
+      "name": "TRAINING",
+      "title": "Musician Training Center",
+      "path": "games/training-center/index.html",
+      "readme": "Ten music courses, from first chords to advanced harmony.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 695093
+    },
+    {
+      "id": "multicart",
+      "name": "MULTCART",
+      "title": "Multicart",
+      "path": "games/multicart/index.html",
+      "readme": "Piano pieces as falling notes over a full 88-key keyboard.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 1489605
+    },
+    {
+      "id": "paper-cutout",
+      "name": "CUTOUT",
+      "title": "Paper Cutout Cartoon Studio",
+      "path": "games/paper-cutout/index.html",
+      "readme": "Make a paper-cutout cartoon, with voices, and save it as video.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 1336943
+    },
+    {
+      "id": "claystudio-max",
+      "name": "CLAYMAX",
+      "title": "ClayStudioMax",
+      "path": "games/claystudio-max/index.html",
+      "readme": "A 3D claymation studio with props, places and stop motion.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 3474838
+    },
+    {
+      "id": "claystudio",
+      "name": "CLAYSTUD",
+      "title": "ClayStudio",
+      "path": "games/claystudio/index.html",
+      "readme": "Claymation made simple enough for a phone.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 3923265
+    },
+    {
+      "id": "origami-studio",
+      "name": "ORIGAMI",
+      "title": "OrigamiStudio",
+      "path": "games/origami-studio/index.html",
+      "readme": "Fold paper friends and make a stop-motion movie with them.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 4451435
+    },
+    {
+      "id": "clay-studio",
+      "name": "CLAY",
+      "title": "Clay Studio",
+      "path": "games/clay-studio/index.html",
+      "readme": "Shape clay models and save a stop-motion movie.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 794691
+    },
+    {
+      "id": "paint-3d",
+      "name": "PAINT3D",
+      "title": "Paint 3D",
+      "path": "games/paint-3d/index.html",
+      "readme": "Draw with brushes, shapes and text, flat or in 3D.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 328975
+    },
+    {
+      "id": "localtube",
+      "name": "LOCATUBE",
+      "title": "locatube",
+      "path": "games/localtube/index.html",
+      "readme": "Your own videos and music, arranged like a TV guide.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 546520
+    },
+    {
+      "id": "multipip",
+      "name": "MULTIPIP",
+      "title": "MultiPiP",
+      "path": "games/multipip/index.html",
+      "readme": "Watch several of your own videos in one floating window.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 284084
+    },
+    {
+      "id": "iso-9001",
+      "name": "ISO9001",
+      "title": "ISO 9001 Audit Kit",
+      "path": "games/iso-9001/index.html",
+      "readme": "Internal audits, checklists and dashboards for ISO 9001:2026.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 2729539
+    },
+    {
+      "id": "site-ready",
+      "name": "SITE",
+      "title": "Site Ready",
+      "path": "games/site-ready/index.html",
+      "readme": "See whether a new location is ready for your quality system.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 2877198
+    },
+    {
+      "id": "emulatorjs",
+      "name": "EMULATOR",
+      "title": "EmulatorJS",
+      "path": "games/emulatorjs/index.html",
+      "readme": "A player for your own homemade retro games.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 9743482
+    },
+    {
+      "id": "web-site-studio",
+      "name": "WEBSITE",
+      "title": "Web Site Studio",
+      "path": "games/web-site-studio/index.html",
+      "readme": "Build a website by dragging blocks, with a Kids mode and a Pro mode.",
+      "kind": "app",
+      "added": "2026-12-25",
+      "size": 535471
     }
   ]
 }

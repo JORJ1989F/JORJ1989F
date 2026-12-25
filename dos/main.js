@@ -15,10 +15,14 @@ const focus = () => { if (mode != 'game') kb.focus({ preventScroll: true }); };
 // ---------- a game from the repo ----------
 let leave = null;
 function play(g) {
+  if (g.full && !g.far) { const u = new URL(g.path, document.baseURI); u.searchParams.set('library', 'dos'); location.href = u.href; return new Promise(() => { }); } // needs a page of its own
   return new Promise(done => {
     const box = $('#play'), f = document.createElement('iframe'); f.title = g.title; f.allow = 'autoplay; fullscreen; gamepad; clipboard-write; accelerometer; gyroscope; xr-spatial-tracking'; f.allowFullscreen = true; const u = new URL(g.path, document.baseURI); u.searchParams.set('library', 'dos'); f.src = u.href; mode = 'game'; document.body.classList.add('game'); kb.blur(); box.hidden = false; box.classList.remove('in'); box.append(f); $('#out').textContent = 'Back to DOS'; requestAnimationFrame(() => box.classList.add('in'));
-    f.addEventListener('load', () => { f.focus(); try { const w = f.contentWindow; w.addEventListener('keydown', e => { if (e.key == 'Escape' && e.shiftKey) { e.preventDefault(); e.stopImmediatePropagation(); leave?.(); } }, true); w.addEventListener('pointermove', e => { if (e.clientX < 190 && e.clientY < 90) peek(); }, true); } catch { peek(); } });
-    leave = why => { leave = null; f.remove(); box.hidden = true; mode = 'shell'; document.body.classList.remove('game'); if (!touch) focus(); fit(); done(why || 'back'); }; peek(4200);
+    const esc = e => { if (e.key == 'Escape' && e.shiftKey) { e.preventDefault(); e.stopImmediatePropagation(); leave?.(); } };
+    const corner = e => { let x = e.clientX, y = e.clientY; for (let w = e.view; w && w != f.contentWindow && w.frameElement; w = w.parent) { const r = w.frameElement.getBoundingClientRect(); x += r.left; y += r.top; } if (x < 190 && y < 90) peek(); };
+    const listen = (w = f.contentWindow) => { try { w.addEventListener('keydown', esc, true); w.addEventListener('pointermove', corner, true); for (let i = 0; i < w.length; i++) listen(w[i]); return true; } catch { return false; } }; f.addEventListener('load', () => { f.focus(); if (!listen()) peek(); });
+    const again = setInterval(() => listen(), 1000); // reaches pages inside the page, and ones that write themselves over as they open; adding twice does nothing
+    leave = why => { leave = null; clearInterval(again); f.remove(); box.hidden = true; mode = 'shell'; document.body.classList.remove('game'); if (!touch) focus(); fit(); done(why || 'back'); }; peek(4200);
   });
 }
 let pk; function peek(ms = 1800) { const o = $('#out'); o.classList.add('on'); clearTimeout(pk); pk = setTimeout(() => o.classList.remove('on'), touch ? 1e9 : ms); }

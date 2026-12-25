@@ -8,8 +8,8 @@ Produced by Jack Orville Rose Jr
 
 | Type | What happens |
 | --- | --- |
-| `HELP` | Lists every game in this repo, then the commands |
-| a game's name | Starts that game |
+| `HELP` | Lists every game and app in this repo, then the commands |
+| a game or app's name | Starts it |
 | `PLASMA` | Runs a real DOS program on a 386 core |
 | `D:` then `DIR` | Opens the other library, [J@ck's Projects](https://jackrosejr.github.io/start/) |
 | `LOAD` | Opens your own DOS program (.exe, .com or .zip) |
@@ -18,13 +18,13 @@ Leave a game with Shift+Esc, or the button in the top left corner.
 
 ## Adding a game
 
-Put it in a folder with an `index.html`, such as `games/my-game/index.html`, and push it. HELP finds it by itself about a minute later, and its folder name is what you type. A line in `games.json` can give it a nicer title, a shorter name to type and a description, but it doesn't need one.
+Put it in a folder with an `index.html`, such as `games/my-game/index.html`, and push it. HELP finds it by itself about a minute later, and its folder name is what you type. A line in `games.json` can give it a nicer title, a shorter name to type and a description, but it doesn't need one. Add `"kind": "app"` to put it with the apps, and `"page": "full"` if it has to open as a page of its own.
 
 ## What is where
 
 - `dos/` is the whole computer. It doesn't depend on the front page, so `index.html` can be changed or replaced freely.
-- `games/` holds the games. Some share code from `games/shared/`, `games/pets-shared/`, `games/twirl-engine/` and `games/3d-sims/`, and three load an engine or art from a sister game's folder.
-- The `game-data` branch holds the largest maps, music and 3D models, which games fetch as they need them. Do not delete it.
+- `games/` holds the games and apps. Some share code from `games/shared/`, `games/pets-shared/`, `games/twirl-engine/`, `games/practice-deck/` and `games/3d-sims/`, and three load an engine or art from a sister game's folder.
+- The `game-data` branch holds the largest maps, music, books and 3D models, which games and apps fetch as they need them. Do not delete it.
 - `games.json` holds titles and descriptions.
 
 To try it on your own computer, run `python -m http.server` in this folder and open http://localhost:8000. Opening the file directly won't work, because browsers block that.
