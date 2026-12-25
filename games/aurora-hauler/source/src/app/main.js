@@ -89,5 +89,8 @@ class App {
     else if (this.mode === 'scene') { this.sceneTick?.(dt); if (this.shot) { v.rovers.forEach((r, i) => v.poseRover(r, { ...S.players[Math.min(i, S.players.length - 1)], vx: 0, rx: undefined }, S.road, dt, S)); v.update(S, dt, this.shot); } } else { v.t += dt; if (this.mode === 'pause' || this.mode === 'broke' || this.mode === 'results') { /* the picture holds still */ } }
   }
 }
-const app = new App(), q = new URLSearchParams(location.search); window.__ah = app; if (q.has('robot')) { app.test = q.get('robot') || 'slow'; app.auto = new Bot(); }
-app.boot().catch(e => { console.error(e); const l = $('.load .msg'); if (l) l.textContent = 'This game needs WebGL 2. Try another browser or update your graphics driver.'; });
+// if it cannot start, say why in plain words instead of sitting on the loading card
+(async () => {
+  try { const app = new App(), q = new URLSearchParams(location.search); window.__ah = app; if (q.has('robot')) { app.test = q.get('robot') || 'slow'; app.auto = new Bot(); } await app.boot(); }
+  catch (e) { console.error(e); let gl = null; try { gl = document.createElement('canvas').getContext('webgl2'); } catch { } const l = $('.load .msg'); if (l) l.textContent = gl ? 'Some of the game did not load. Close it and open it again.' : window.desk ? 'This game needs 3D graphics that this PC has turned off. Update the graphics driver, then open the game again.' : 'This game needs WebGL 2, and it is turned off here. Turn on hardware acceleration in the browser settings, update your graphics driver, or try another browser.'; }
+})();
