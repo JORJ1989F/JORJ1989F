@@ -1,0 +1,4 @@
+import { run, SKILL } from './bot.mjs';
+const J = { masher: (s, p, t, r) => ({ turn: r.range(-1, 1), thrust: r.chance(0.5) ? 1 : 0, fire: r.chance(0.7), jump: r.chance(0.02) }), pacifist: (s, p, t) => ({ turn: Math.sin(t), thrust: t % 2 < 1 ? 1 : 0 }), still: () => ({}) };
+for (const [n, b] of Object.entries(J)) for (const mode of ['campaign', 'endless', 'rush']) { const r = run({ seed: 3, difficulty: 'hard', mode, god: true }, b, 600); console.log(n, mode, r.reason, r.t + 's', 'zone', r.zone, r.stage, 'max shots', r.maxE, 'max rocks', r.maxR); }
+for (const [k, sd] of [['expert', 1], ['expert', 2], ['regular', 1], ['regular', 2], ['beginner', 1], ['beginner', 2]]) { const r = run({ seed: sd, difficulty: k === 'beginner' ? 'easy' : 'normal' }, SKILL[k]); console.log(k, r.reason, r.t + 's', 'zone', r.zone + 1, 'score', r.score, 'continues', r.conts, 'saves', r.stat.saves); }

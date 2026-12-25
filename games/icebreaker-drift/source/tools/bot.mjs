@@ -1,0 +1,26 @@
+// Headless robots: play the real rules with no graphics, to find crashes, dead ends and unfair spots.
+import { Sim } from '../src/core/sim.js'; import { CONFIG, CREW } from '../src/data/config.js'; import { ZONES, ENDLESS } from '../src/data/zones.js';
+import { wrapA, Rng, TAU } from '../src/core/util.js';
+export const DATA = { CONFIG, CREW, ZONES, ENDLESS };
+export function smart(s, p, skill, mem, rng) { // steers away from danger, aims at targets
+  if (!p.alive) return {}; mem.t = (mem.t || 0) - 1; const out = mem.out || (mem.out = {}); out.jump = false;
+  if (mem.t <= 0) { mem.t = skill.think; let ax = 0, ay = 0, tg = null, bd = 1e9; const see = (o, r, w, tgt, x = o.x, y = o.y) => { const dx = s.dx(x - p.x), dy = s.dy(y - p.y), d = Math.hypot(dx, dy) - r, vx = (o.vx || 0) - p.vx, vy = (o.vy || 0) - p.vy, L = Math.hypot(dx, dy) || 1, c = -(dx * vx + dy * vy) / L, u = c > 0.2 ? d / c : 9; if (d < 9) { const mx = dx + vx * Math.min(u, 1.2), my = dy + vy * Math.min(u, 1.2), miss = Math.hypot(mx, my) - r, k = w * (u < 1.6 && miss < 2.2 ? 9 / (0.25 + u) : 1.4 / (0.4 + d)); ax -= mx / (Math.hypot(mx, my) || 1) * k; ay -= my / (Math.hypot(mx, my) || 1) * k; } if (tgt && d < 24 && d * tgt < bd) { bd = d * tgt; tg = { x, y, vx: o.vx || 0, vy: o.vy || 0, d }; } };
+    for (let i = 0; i < s.rocks.n; i++) { const r = s.rocks.items[i]; if (!r.dead) see(r, r.r, 1, s.boss ? 3 : 1); } for (let i = 0; i < s.foes.n; i++) { const f = s.foes.items[i]; if (!f.dead) see(f, f.r, 1, 0.6); } for (let i = 0; i < s.eshots.n; i++) { const e = s.eshots.items[i]; if (!e.dead) see(e, e.r, 1.1, 0); }
+    if (s.boss) { for (const q of s.boss.parts) if (q.live) see(q, q.r, 1.3, q.armor ? 0 : 0.35, q.wx, q.wy); if (s.boss.id === 'lamp' && s.boss.phase === 1) for (let i = 0; i < s.fields.n; i++) { const g = s.fields.items[i]; if (g.type === 'gas' && !g.dead && Math.hypot(s.dx(g.x - s.boss.x), s.dy(g.y - s.boss.y)) < 14) { const d = Math.hypot(s.dx(g.x - p.x), s.dy(g.y - p.y)); if (d < 22) { tg = { x: g.x, y: g.y, vx: g.vx, vy: g.vy, d }; } } } if (!tg) { const d = Math.hypot(s.dx(s.boss.x - p.x), s.dy(s.boss.y - p.y)); if (d > 18) { ax += s.dx(s.boss.x - p.x) / d * 3; ay += s.dy(s.boss.y - p.y) / d * 3; } } }
+    for (let i = 0; i < s.fields.n; i++) { const w = s.fields.items[i]; if (w.dead) continue; if (w.type === 'cable') { const d = s.segDist(w, p.x, p.y); if (d < 6) { ax += s.nx / d * 6 / d * 3; ay += s.ny / d * 6 / d * 3; } } }
+    for (let i = 0; i < s.picks.n; i++) { const k = s.picks.items[i]; if (k.dead) continue; const dx = s.dx(k.x - p.x), dy = s.dy(k.y - p.y), d = Math.hypot(dx, dy); if (d < 16) { ax += dx / d * 1.6; ay += dy / d * 1.6; } }
+    if (s.escape) { ax += 5; const e = s.escape; let up = 0; ay += (s.dy((e.y0 || p.y) + e.mid - p.y)) * 0.35; }
+    const v = Math.hypot(p.vx, p.vy); if (v > 7 && !s.escape) { ax -= p.vx * 0.25; ay -= p.vy * 0.25; }
+    const need = Math.hypot(ax, ay); let want = p.a; out.thrust = 0; out.fire = false;
+    if (need > skill.flee) { want = Math.atan2(ay, ax); out.thrust = Math.abs(wrapA(want - p.a)) < 0.9 ? 1 : 0; out.fire = true; }
+    else if (tg) { const T = tg.d / 38; want = Math.atan2(s.dy(tg.y + (tg.vy - p.vy * 0.65) * T - p.y), s.dx(tg.x + (tg.vx - p.vx * 0.65) * T - p.x)); out.fire = Math.abs(wrapA(want - p.a)) < 0.3 && tg.d < 25; out.thrust = tg.d > 15 && Math.abs(wrapA(want - p.a)) < 0.4 ? 1 : 0; }
+    else if (s.boss) want = Math.atan2(s.dy(s.boss.y - p.y), s.dx(s.boss.x - p.x)); want += rng.range(-skill.err, skill.err); mem.want = want; }
+  const d = wrapA(mem.want - p.a); out.turn = p.latch > 0 ? 1 : Math.abs(d) < 0.05 ? 0 : Math.sign(d) * Math.min(1, Math.abs(d) * 5); if (p.latch > 0) out.thrust = 1; if (p.danger < 0.3 && p.jump >= 1 && p.safe <= 0) { if (rng.chance(skill.jump)) out.jump = true; } return out;
+}
+export const SKILL = { beginner: { think: 40, err: 0.28, flee: 4.5, jump: 0.02 }, regular: { think: 18, err: 0.12, flee: 3, jump: 0.12 }, expert: { think: 7, err: 0.04, flee: 2.4, jump: 0.6 } };
+export function run(o, skill, maxT = 2400, hook) {
+  const s = new Sim(DATA, o), rng = new Rng((o.seed || 1) * 7 + 3), mem = s.players.map(() => ({})), log = []; let t = 0, z = [], last = 0, maxE = 0, maxR = 0, conts = 0, reason = 'time';
+  while (t < maxT) { const inp = s.players.map((p, i) => (typeof skill === 'function' ? skill(s, p, t, rng) : smart(s, p, skill, mem[i], rng))); s.step(1 / 120, inp); t += 1 / 120; maxE = Math.max(maxE, s.eshots.n); maxR = Math.max(maxR, s.rocks.n); for (let i = 0; i < s.evN; i++) { const e = s.ev[i]; if (hook) hook(e, s, t); if (e.type === 'zone') { z.push([e.a, Math.round(t - last)]); last = t; } if (e.type === 'death') log.push([s.dir.zone, s.dir.stage + ':' + (s.dir.stage === 'wave' ? s.dir.waveName : s.boss ? s.boss.id + s.boss.phase : ''), e.b]); }
+    for (const p of s.players) if (!Number.isFinite(p.x + p.y + p.vx)) throw new Error('NaN player'); if (s.waiting) { if (s.continues > 0) { s.useContinue(); conts++; } else { s.giveUp(); } } if (s.over) { reason = s.won ? 'won' : 'over'; break; } }
+  return { reason, t: Math.round(t), score: s.score, zone: s.dir.zone, stage: s.dir.stage, name: s.dir.waveName, i: s.dir.i, conts, z, maxE, maxR, stat: s.stat, chain: Math.round(s.bestChain), log, sim: s };
+}
