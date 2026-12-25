@@ -19,6 +19,33 @@
       "size": 136276009
     },
     {
+      "id": "doing-time-4k",
+      "name": "DOING",
+      "title": "DoingTime 4K",
+      "path": "games/doing-time-4k/index.html",
+      "readme": "Serve a year across five realistic 3D jails with ninety-nine neighbours, or break out in person on the Big Night.",
+      "added": "2026-12-25",
+      "size": 34249508
+    },
+    {
+      "id": "glazewick",
+      "name": "GLAZE",
+      "title": "Glazewick",
+      "path": "games/glazewick/index.html",
+      "readme": "Paint in 4K, colour in, write tunes and make films in a midnight pottery studio, then catch glow-bugs with a ribbon of light.",
+      "added": "2026-12-25",
+      "size": 5227707
+    },
+    {
+      "id": "harbor-battery",
+      "name": "HARBOR",
+      "title": "Harbor Battery",
+      "path": "games/harbor-battery/index.html",
+      "readme": "Defend a stormy harbor as a plush otter gunner through 40 waves and ten giant sea machines, plus 128 rule-bending drills.",
+      "added": "2026-12-25",
+      "size": 92522439
+    },
+    {
       "id": "icebreaker-drift",
       "name": "ICE",
       "title": "Icebreaker Drift",
@@ -28,12 +55,30 @@
       "size": 37078299
     },
     {
+      "id": "ironbeam-rescue",
+      "name": "IRONBEAM",
+      "title": "Ironbeam Rescue",
+      "path": "games/ironbeam-rescue/index.html",
+      "readme": "Climb a rain-soaked 1930s skyscraper as a plush fox riveter, dodge a runaway crane, and free your crew in 30 levels.",
+      "added": "2026-12-25",
+      "size": 48965792
+    },
+    {
       "id": "larkpost",
       "title": "Larkpost",
       "path": "games/larkpost/index.html",
       "readme": "Carry one letter nobody can address across 30 places, with timed turn-based fights, four odd friends and 39 lost parcels.",
       "added": "2026-12-25",
       "size": 103205739
+    },
+    {
+      "id": "play-something",
+      "name": "PLAYSOME",
+      "title": "PlaySomething!",
+      "path": "games/play-something/index.html",
+      "readme": "263 games in one cupboard: cards, dice, chess, sudoku, puzzles, quizzes, reflexes and a full arcade, most of them on real-looking 3D tables.",
+      "added": "2026-12-25",
+      "size": 16690244
     },
     {
       "id": "plush-voltage",
@@ -52,6 +97,15 @@
       "readme": "Fly a rescue jet both ways over five valleys, shoot harvest drones and catch falling plush shepherds in mid-air.",
       "added": "2026-12-25",
       "size": 1613876
+    },
+    {
+      "id": "seamrippers",
+      "name": "SEAM",
+      "title": "Seamrippers",
+      "path": "games/seamrippers/index.html",
+      "readme": "Four skateboarding games in one, starring teddy bears and other plush animals, across 33 giant places from the attic to the rooftops.",
+      "added": "2026-12-25",
+      "size": 1728980
     },
     {
       "id": "windhusk",

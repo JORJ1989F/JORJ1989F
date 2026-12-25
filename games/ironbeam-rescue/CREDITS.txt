@@ -1,0 +1,8 @@
+IRONBEAM RESCUE - Produced by Jack Orville Rose Jr
+Made for this game: levels, story, plush animals, machines, props, all surface textures, icon, menus, music.
+Sound effects: Kenney (kenney.nl), CC0; OpenGameArt authors, CC0; collected in the npm package game-sound-effects 0.2.5.
+Motion: idle, run, climb, jump and other clips exported with ara3d 0.34.0 (MIT). Parts are from the CMU Graphics Lab Motion Capture Database.
+  The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
+Music instruments: FluidR3 GM soundfont, Frank Wen, MIT license.
+Fonts: Bungee (The Bungee Project Authors) and Rubik (The Rubik Project Authors), SIL Open Font License 1.1.
+Code libraries: Three.js 0.180.0 (MIT), Electron and Chromium (see LICENSE and LICENSES.chromium.html).

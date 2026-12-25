@@ -1,0 +1,26 @@
+/* Runs in every game before its own code. */
+(function(){
+/* the 3D card table arrives on the house deck; an older deck or background choice is one tap away in Cards and table */
+try{if(localStorage.getItem('deck.t3v')!=='1'){var dq=JSON.parse(localStorage.getItem('deck.v1')||'null');if(dq&&(dq.t!=='classic'||dq.bg!=='default')){dq.t='classic';dq.bg='default';dq.v6=1;localStorage.setItem('deck.v1',JSON.stringify(dq))}localStorage.setItem('deck.t3v','1')}}catch(x){}
+
+if(window.__qaEarly)return;window.__qaEarly=1;
+/* never pass a negative radius to canvas (crashed Chinese Checkers) */
+var C=window.CanvasRenderingContext2D&&CanvasRenderingContext2D.prototype;
+if(C){var arc=C.arc;C.arc=function(x,y,r,a,b,c){return arc.call(this,x,y,r<0?0:r,a,b,c)};
+ var rg=C.createRadialGradient;C.createRadialGradient=function(x0,y0,r0,x1,y1,r1){return rg.call(this,x0,y0,r0<0?0:r0,x1,y1,r1<0?0:r1)}}
+/* biggest card a table may use: grows with the screen, never below the old size */
+window.__cwx=function(n){if(innerWidth<760)return n;var h=innerHeight,c=window.__cur;if(h<480&&n<90)return Math.round(n*.72);return Math.max(n,Math.round(c==='war'?h*.165:c==='acesup'?h*.15:c==='gin'||c==='oldmaid'||c==='gofish'?h*.138:n===96?h*.17:h*.21))};
+/* audio: remember contexts so they can sleep with the tab and wake on touch */
+var list=window.__qaAudio=[];
+['AudioContext','webkitAudioContext'].forEach(function(n){var A=window[n];if(!A||!window.Reflect)return;
+ var W=function(o){var c=Reflect.construct(A,o===undefined?[]:[o],new.target||W);list.push(c);return c};
+ W.prototype=A.prototype;Object.setPrototypeOf(W,A);window[n]=W;});
+var P=(window.BaseAudioContext&&window.AudioContext)&&window.AudioContext.prototype;
+if(P&&P.suspend){var s=P.suspend,r=P.resume;P.suspend=function(){this.__held=1;return s.call(this)};P.resume=function(){this.__held=0;return r.call(this)};
+ var slept=[];
+ document.addEventListener('visibilitychange',function(){
+  if(document.hidden){list.forEach(function(c){if(c.state==='running'){slept.push(c);s.call(c)}})}
+  else{slept.splice(0).forEach(function(c){if(!c.__held)r.call(c)})}});
+ document.addEventListener('pointerdown',function(){list.forEach(function(c){if(c.state==='suspended'&&!c.__held)r.call(c)})},true);
+}
+})();
