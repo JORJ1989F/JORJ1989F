@@ -190,6 +190,15 @@
       "size": 38807436
     },
     {
+      "id": "dead-mile",
+      "name": "DEAD",
+      "title": "Dead Mile",
+      "path": "games/dead-mile/index.html",
+      "readme": "Outrun a zombie horde through 58 zones, while more of them come at you head-on.",
+      "added": "2026-12-25",
+      "size": 18905956
+    },
+    {
       "id": "deep-current",
       "name": "DEEPCURR",
       "title": "Deep Current",
@@ -477,6 +486,24 @@
       "size": 37078299
     },
     {
+      "id": "inkbound",
+      "name": "INKBOUND",
+      "title": "Inkbound",
+      "path": "games/inkbound/index.html",
+      "readme": "Draw your own platforms before the ink drips away.",
+      "added": "2026-12-25",
+      "size": 18642327
+    },
+    {
+      "id": "inkbound-4k",
+      "name": "INKBOU4K",
+      "title": "Inkbound 4K",
+      "path": "games/inkbound-4k/index.html",
+      "readme": "Inkbound again, with every page, creature and map modelled in 3D and drawn for 4K screens, and a 2D look that brings back the hand-drawn pages",
+      "added": "2026-12-25",
+      "size": 46583367
+    },
+    {
       "id": "iron-perimeter",
       "name": "IRON",
       "title": "Iron Perimeter",
@@ -529,6 +556,15 @@
       "readme": "Drop clasped gems down a lamplit mine and match four to free the critters, in 30 levels.",
       "added": "2026-12-25",
       "size": 2792083
+    },
+    {
+      "id": "lantern-row",
+      "name": "LANTERN",
+      "title": "Lantern Row",
+      "path": "games/lantern-row/index.html",
+      "readme": "Two lamplighters punch, kick and smash their way through a blacked-out harbour city full of clockwork machines.",
+      "added": "2026-12-25",
+      "size": 8550244
     },
     {
       "id": "lantern-run",
@@ -988,6 +1024,15 @@
       "size": 26890526
     },
     {
+      "id": "stuffing-showdown",
+      "name": "STUFFING",
+      "title": "Stuffing Showdown",
+      "path": "games/stuffing-showdown/index.html",
+      "readme": "Plush toys brawl in 109 realistic 3D kitchens and stranger places",
+      "added": "2026-12-25",
+      "size": 69541328
+    },
+    {
       "id": "sunday-driver",
       "name": "SUNDAY",
       "title": "Sunday Driver",
@@ -1031,6 +1076,15 @@
       "readme": "A platformer in glowing text, with 100 worlds and 1,000 levels",
       "added": "2026-12-25",
       "size": 729666
+    },
+    {
+      "id": "last-warm-thing",
+      "name": "LAST",
+      "title": "The Last Warm Thing",
+      "path": "games/last-warm-thing/index.html",
+      "readme": "Carry the last lantern through 15 frozen chapters, where warmth melts, grows and wakes whatever it touches",
+      "added": "2026-12-25",
+      "size": 19662395
     },
     {
       "id": "listening-dark",
@@ -1174,6 +1228,15 @@
       "readme": "Climb, hide and grow your way out of a giant winter glasshouse as a small gecko, across 6 chapters and 30 rooms",
       "added": "2026-12-25",
       "size": 40252761
+    },
+    {
+      "id": "wanderkith",
+      "name": "WANDERKI",
+      "title": "Wanderkith",
+      "path": "games/wanderkith/index.html",
+      "readme": "A creature-befriending adventure across a photo-real country, with 40 Kith, 11 towns and eight Lanterns to light",
+      "added": "2026-12-25",
+      "size": 53960816
     },
     {
       "id": "river-turns",
