@@ -629,6 +629,15 @@
       "size": 37996114
     },
     {
+      "id": "lock-and-barrel",
+      "name": "LOCK",
+      "title": "Lock and Barrel",
+      "path": "games/lock-and-barrel/index.html",
+      "readme": "Flip crabs by bumping the floor and kick them down the line as a plush badger or hare, in 36 levels with a rival who steals your lunch",
+      "added": "2026-12-25",
+      "size": 91123670
+    },
+    {
       "id": "lockdown",
       "name": "LOCKDOWN",
       "title": "LockDown",
