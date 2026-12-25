@@ -1,0 +1,16 @@
+import asyncio,json
+from playwright.async_api import async_playwright
+ARGS=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--autoplay-policy=no-user-gesture-required']
+async def main():
+    paths=json.load(open('dev/paths.json')); order=['fern','tar','gorge','caves','ridge']; P=[paths[f'{p}{k}'] for p in order for k in (1,2,3,4,5,'B')]; errs=[]
+    async with async_playwright() as p:
+        b=await p.chromium.launch(args=ARGS); pg=await b.new_page(viewport=dict(width=480,height=270)); pg.on('pageerror',lambda e:(errs.append(str(e)),print('ERR',str(e)[:700]))); pg.on('console',lambda m:(errs.append(m.text),print('>',m.text[:300])) if m.type=='error' else None)
+        off=[]; pg.on('request',lambda r:off.append(r.url) if not r.url.startswith(('http://localhost:5180','blob:','data:')) else None)
+        await pg.goto('http://localhost:5180/'); await pg.wait_for_function('window.__mo&&__mo.ready',timeout=200000)
+        await pg.evaluate('''P=>{const g=__mo;g.freeze=true;g.S=g.SAVE.fresh();g.gfx.__R=g.gfx.render;g.gfx.render=()=>{};const nap=(t=0)=>new Promise(r=>setTimeout(r,t));window.go=async(i,o={},T0=1e9)=>{if(i>=0)g.play(i);let q=0;while(g.mode!=='play'&&q++<4000){if(g.mode==='scene'||g.mode==='cheer')g.tick(.1);await nap(4)}const T=g.input.touch;let c=0;while(g.mode==='play'&&g.W.t<T0&&c++<90000){const seq=window.__q||(window.__q=[]);const W=g.W,li=g.lv.i;if(window.__li!==li||window.__W!==W){window.__li=li;window.__W=W;window.__s=[];for(const a of P[li])for(let k=0;k<a[4];k++)window.__s.push(a)}const a=o.idle?[0,0,0,0]:o.rand?[Math.random()<.8?1:-1,Math.random()<.1?-1:0,Math.random()<.5,Math.random()<.3]:window.__s[Math.min(Math.round(W.t*120),window.__s.length-1)];if(!o.rand||c%14===0){T.x=a[0];T.y=a[1];T.jump=!!a[2];T.grab=!!a[3]}g.tick(1/120*1.0000001);if(c%300===0)await nap()}return [g.mode,g.lv.d.id,g.W.t.toFixed(1),g.W.hits,g.W.downs,g.W.check]}}''',P)
+        print('clear',await pg.evaluate('go(0)')); print('ghost',await pg.evaluate("go(0,{},9).then(r=>[...r,__mo.ghost&&__mo.ghost.length,__mo.ghostToy&&__mo.ghostToy.group.visible])"))
+        for i in (0,3,7,10,14,19,22,24,28,5,11,17,23,29): print('random',await pg.evaluate("i=>go(i,{rand:1},i%6==5?40:70)",i),flush=True)
+        print('idle drown',await pg.evaluate("go(1,{idle:1},190).then(r=>[...r,__mo.W.water.toFixed(1),__mo.W.state])"))
+        r=await pg.evaluate('''async()=>{const g=__mo;g.S.levels.fernB={best:1,orch:0,score:1,medal:0,clean:0};g.UI.close();g.run={used:0,score:0,i:0,orchids:0};let n=0;g.play(0);while(g.run&&n++<34){await go(-1);let q=0;while(g.run&&g.mode!=='play'&&q++<3000){if(g.mode==='cheer')g.tick(.1);await new Promise(r=>setTimeout(r,4))}}return [n,g.mode,JSON.stringify(g.S.run),document.querySelector('.screen.on h2')?.innerText]}'''); print('monsoon run',r)
+        print('saved',await pg.evaluate("[localStorage.getItem('monsoon-orchid.slot1')?.length,localStorage.getItem('monsoon-orchid.slot1.bak')?.length]")); await pg.evaluate("localStorage.setItem('monsoon-orchid.slot1','{broken')"); print('recovers from a broken save',await pg.evaluate("Object.keys(__mo.SAVE.loadSlot(1).levels).length")); print('outside requests',off,'errors',len(errs)); await b.close()
+asyncio.run(main())

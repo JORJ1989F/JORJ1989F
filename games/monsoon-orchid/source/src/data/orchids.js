@@ -1,0 +1,6 @@
+// Monsoon Orchid. Produced by Jack Orville Rose Jr
+// Seventy-five invented orchids: three hidden in every level.
+const A = ['Lantern', 'Drizzle', 'Fernwife', 'Paper', 'Moonmilk', 'Thimble', 'Emberlip', 'Slow', 'Whistling', 'Velvet', 'Tinder', 'Sleeping', 'Copper', 'Widow\u2019s', 'Harlequin', 'Rainmaker\u2019s', 'Ink', 'Honeyed', 'Ghost', 'Button', 'Tigerstitch', 'Silver', 'Plum', 'Windward', 'Lost'], B = ['Slipper', 'Dancer', 'Bell'];
+export function orchid(n) { const h = (k) => { const s = Math.sin(n * 91.7 + k * 17.3) * 4375.5; return s - Math.floor(s); }, hue = (n * 0.381966) % 1; return { n, name: `${A[Math.floor(n / 3) % 25]} ${B[n % 3]}`, hue, hue2: (hue + 0.12 + h(1) * 0.35) % 1, sat: 0.45 + h(2) * 0.45, light: 0.62 + h(3) * 0.24, wide: 0.75 + h(4) * 0.7, lip: 0.8 + h(5) * 0.7, spots: h(6) > 0.45, frill: h(7), white: h(8) > 0.75 }; }
+export const QUESTS = { fern: ['vintage_electric_kettle', 'kettle', 'Nan Obi'], tar: ['vintage_pocket_watch', 'pocket watch', 'Old Bram'], gorge: ['wooden_bucket_01', 'bucket', 'Suri'], caves: ['round_spectacles', 'spectacles', 'Pod'], ridge: ['seadogs_compass', 'compass', 'Edda'] };
+export const LOCALS = { fern: 'tortoise', tar: 'otter', gorge: 'monkey', caves: 'mole', ridge: 'goat' };

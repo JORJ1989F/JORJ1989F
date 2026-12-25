@@ -147,6 +147,15 @@
       "readme": "Run, leap and glide as a caracal through 75 realistic 3D stages with 96 ways out, to free seven stolen winds.",
       "added": "2026-12-25",
       "size": 51033357
+    },
+    {
+      "id": "monsoon-orchid",
+      "name": "MONSOON",
+      "title": "Monsoon Orchid",
+      "path": "games/monsoon-orchid/index.html",
+      "readme": "Race a monsoon as a plush red panda: 255 screens, vines, five bosses and 75 orchids to save.",
+      "added": "2026-12-25",
+      "size": 110375894
     }
   ]
 }
