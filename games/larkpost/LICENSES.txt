@@ -1,0 +1,11 @@
+Larkpost. Produced by Jack Orville Rose Jr.
+Story, places, characters, tunes and game code: original to this game.
+
+three.js: MIT, see lib/LICENSE-three.txt
+MakeHuman bodies, clothes and skins (makehumancommunity.org): CC0
+Walking data: obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
+Poly Haven and ambientCG surfaces and scans: CC0
+EZ-Tree by Dan Greenheck: MIT
+Fluid (R3) SoundFont by Frank Wen, by way of midi-js-soundfonts: CC BY 3.0, used to play the score
+Bird, wind, water, fire and footstep recordings (freesound.org), CC0: newlocknew, kvgarlic, jasonm911, craiggroshek, jackstraton, TRP, Defelozedd94, SpaceJoe, HECKFRICKER, frnk_cnt, JW_Audio, PotatokingXII, HenKonen, sillygrizzlies, Nox_Sound, Vrymaa, savataivanov
+Caprasimo and Literata lettering: SIL Open Font License, see the f folder

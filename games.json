@@ -19,6 +19,14 @@
       "size": 136276009
     },
     {
+      "id": "larkpost",
+      "title": "Larkpost",
+      "path": "games/larkpost/index.html",
+      "readme": "Carry one letter nobody can address across 30 places, with timed turn-based fights, four odd friends and 39 lost parcels.",
+      "added": "2026-12-25",
+      "size": 103205739
+    },
+    {
       "id": "ridge-runner-nine",
       "name": "RIDGE",
       "title": "Ridge Runner Nine",
