@@ -1,6 +1,24 @@
 {
   "games": [
     {
+      "id": "platformer-62",
+      "name": "PLATFORM",
+      "title": "! platformer: 62 styles",
+      "path": "games/platformer-62/index.html",
+      "readme": "Thirty levels drawn in 62 looks, with 26 characters to play",
+      "added": "2026-12-25",
+      "size": 6504005
+    },
+    {
+      "id": "walk-in-the-woods",
+      "name": "WALK",
+      "title": "A Walk in the Woods",
+      "path": "games/walk-in-the-woods/index.html",
+      "readme": "A stroll through 500 places in living light or 355 painted styles, with furnished houses, a camera and field notes",
+      "added": "2026-12-25",
+      "size": 7792570
+    },
+    {
       "id": "acceptable-losses",
       "name": "ACCEPTAB",
       "title": "Acceptable Losses",
@@ -35,6 +53,15 @@
       "readme": "Seven rally games in one: over 11,200 stages and real roads, 505 vehicles, police chases, a garage and a county quilt.",
       "added": "2026-12-25",
       "size": 150756767
+    },
+    {
+      "id": "cardboard-hero",
+      "name": "CARDBOAR",
+      "title": "Cardboard Hero",
+      "path": "games/cardboard-hero/index.html",
+      "readme": "Fold yourself flat, round or square to post yourself across a cardboard world",
+      "added": "2026-12-25",
+      "size": 8211201
     },
     {
       "id": "cat-quest",
@@ -100,6 +127,15 @@
       "size": 861324
     },
     {
+      "id": "doing-time",
+      "name": "DOINGTIM",
+      "title": "DoingTime",
+      "path": "games/doing-time/index.html",
+      "readme": "One year, five jails, a hundred neighbours. Then break out with a bar of soap.",
+      "added": "2026-12-25",
+      "size": 5492574
+    },
+    {
       "id": "doing-time-4k",
       "name": "DOING",
       "title": "DoingTime 4K",
@@ -115,6 +151,15 @@
       "readme": "Relight a stuck sunset with four lamplighters, in a turn-based adventure where elements chain into chords.",
       "added": "2026-12-25",
       "size": 2291843
+    },
+    {
+      "id": "elk-river-bandit",
+      "name": "ELK",
+      "title": "Elk River Bandit",
+      "path": "games/elk-river-bandit/index.html",
+      "readme": "Run, jump and spell your way down the river as a trash-loving raccoon",
+      "added": "2026-12-25",
+      "size": 9340738
     },
     {
       "id": "elk-river-harvest",
@@ -135,6 +180,15 @@
       "size": 4588897
     },
     {
+      "id": "frankensteins-monster",
+      "name": "FRANKENS",
+      "title": "Frankenstein's Monster",
+      "path": "games/frankensteins-monster/index.html",
+      "readme": "Throw his arms, his legs and even his head to win back the friend a storm blew to pieces.",
+      "added": "2026-12-25",
+      "size": 7309522
+    },
+    {
       "id": "frizz",
       "name": "FRIZZ",
       "title": "Frizz and the Nine Sunshards",
@@ -151,6 +205,15 @@
       "readme": "A 3D corridor platformer with a snowman who wants Christmas back",
       "added": "2026-12-25",
       "size": 1345571
+    },
+    {
+      "id": "frostbound",
+      "name": "FROSTBOU",
+      "title": "Frostbound",
+      "path": "games/frostbound/index.html",
+      "readme": "Five Christmas games starring one determined snowman",
+      "added": "2026-12-25",
+      "size": 6519825
     },
     {
       "id": "gatepost-83",
@@ -196,6 +259,15 @@
       "readme": "Adopt 443 strange animals at a crooked house beside a graveyard",
       "added": "2026-12-25",
       "size": 1369554
+    },
+    {
+      "id": "hollowbrook-library",
+      "name": "HOLLOWBR",
+      "title": "Hollowbrook Library",
+      "path": "games/hollowbrook-library/index.html",
+      "readme": "Wander nine floors by day. After hours, find nine lost pages by flashlight.",
+      "added": "2026-12-25",
+      "size": 11653028
     },
     {
       "id": "homefix3d",
@@ -359,6 +431,24 @@
       "size": 953947
     },
     {
+      "id": "nuuk-drone",
+      "name": "NUUK",
+      "title": "Nuuk Drone Sim",
+      "path": "games/nuuk-drone/index.html",
+      "readme": "Fly a drone over the real Nuuk fjord in Greenland",
+      "added": "2026-12-25",
+      "size": 7875404
+    },
+    {
+      "id": "off-course-rally",
+      "name": "OFFCOURS",
+      "title": "OffCourseRally",
+      "path": "games/off-course-rally/index.html",
+      "readme": "Off-road rallying over moors, forests and fantasy land",
+      "added": "2026-12-25",
+      "size": 5356887
+    },
+    {
       "id": "offcut-workshop",
       "name": "OFFCUT",
       "title": "Offcut Workshop",
@@ -520,6 +610,15 @@
       "size": 738
     },
     {
+      "id": "racing-world",
+      "name": "RACING",
+      "title": "Racing World - The Big One",
+      "path": "games/racing-world/index.html",
+      "readme": "Stock cars, 54 ovals, 24-car draft packs, and the wreck everyone sees coming.",
+      "added": "2026-12-25",
+      "size": 8593755
+    },
+    {
       "id": "resident-not-nice",
       "name": "RESIDENT",
       "title": "Resident Not Nice",
@@ -536,6 +635,15 @@
       "readme": "Fly a rescue jet both ways over five valleys, shoot harvest drones and catch falling plush shepherds in mid-air.",
       "added": "2026-12-25",
       "size": 1613876
+    },
+    {
+      "id": "ridgeline-roads",
+      "name": "RIDGELIN",
+      "title": "Ridgeline Roads",
+      "path": "games/ridgeline-roads/index.html",
+      "readme": "Drive, walk or fly across six states on real map data",
+      "added": "2026-12-25",
+      "size": 5174000
     },
     {
       "id": "seamrippers",
@@ -679,6 +787,24 @@
       "readme": "Walk a dry riverbed from the sea to the mountain as a small stack of river stones, and bring the water home.",
       "added": "2026-12-25",
       "size": 3568834
+    },
+    {
+      "id": "tumblewick",
+      "name": "TUMBLEWI",
+      "title": "Tumblewick, Rainhare and Hourmouse",
+      "path": "games/tumblewick/index.html",
+      "readme": "Three platformers in one box: a pangolin with the post, a hare with a watering can and a dormouse who can stop the clock, in 72 stages with 18 bosses",
+      "added": "2026-12-25",
+      "size": 5060376
+    },
+    {
+      "id": "turf-war-rally",
+      "name": "TURFWARR",
+      "title": "TurfWarRally",
+      "path": "games/turf-war-rally/index.html",
+      "readme": "Rally golf carts, tanks and hoverboards round the world",
+      "added": "2026-12-25",
+      "size": 6082014
     },
     {
       "id": "updraft",
