@@ -1903,6 +1903,15 @@
       "readme": "Ski, surf, fly, dive and fight fires through a helmet camera: 42 first-person simulators in realistic 3D, up to 4K.",
       "added": "2026-12-25",
       "size": 47538690
+    },
+    {
+      "id": "lightning-rod",
+      "name": "ROD",
+      "title": "Lightning Rod",
+      "path": "games/lightning-rod/index.html",
+      "readme": "Fly a plush otter's little airship and lean the rod under it to land long slanted bolts on rogue weather towers: five places, ten bosses, endless, boss rush, score attack and two players.",
+      "added": "2026-12-25",
+      "size": 23176438
     }
   ]
 }
