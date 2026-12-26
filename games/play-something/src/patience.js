@@ -1,14 +1,14 @@
-/* Solitaire by hand: cards are clicked and dragged. A tap never plays a card unless "Tap to move" is switched on
-   (in the game menu, or under Cards and table). Stock piles, face-down cards, keys and the controller work as before.
-   The setting is kept in deck.tapmove: 'on' or 'off' (the default). */
+/* Solitaire by tap or by hand: a tap or click plays a card, and cards can be dragged too. With "Tap to move" switched off
+   (in the game menu, or under Cards and table) a tap plays nothing and cards move only by dragging. Stock piles, face-down cards, keys and the controller work as before.
+   The setting is kept in deck.tapmove: 'on' (the default) or 'off'. */
 (function(){
 var W=window,D=document,cur=W.__cur||'',$=function(i){return D.getElementById(i)},T=null;
 var OWN='klondike freecell'.split(' '),KIT='spider yukon thieves scorpion bakers canfield eightoff castle calc simon'.split(' '),CLICK='golf acesup pyramid tripeaks accordion'.split(' ');
 var fam=OWN.indexOf(cur)>=0?'own':KIT.indexOf(cur)>=0?'kit':CLICK.indexOf(cur)>=0?'click':'';
 T=$('table');if(!fam||!T||W.__pspat)return;W.__pspat=1;
-function on(){try{return localStorage.getItem('deck.tapmove')==='on'}catch(e){return false}}
+function on(){try{return localStorage.getItem('deck.tapmove')!=='off'}catch(e){return true}}
 function put(v){try{localStorage.setItem('deck.tapmove',v?'on':'off')}catch(e){}apply()}
-function apply(){var v=on();D.documentElement.classList.toggle('ps-drag',!v);
+function apply(){var v=on();D.documentElement.classList.add('ps-drag');
  var r=$('pstap');if(r)[].forEach.call(r.querySelectorAll('button'),function(b){var s=(b.dataset.tap==='1')===v;b.classList.toggle('sel',s);b.setAttribute('aria-pressed',s)});
  var k=$('menu')&&$('menu').querySelector('.seg[data-k=smart]');if(k)[].forEach.call(k.children,function(b){b.classList.toggle('sel',b.dataset.v===String(v))})}
 W.__pstap={on:on,put:put};
@@ -48,18 +48,18 @@ function pick(el){return PICK[cur]?PICK[cur](el):null}
 
 var d=null,hold=0;
 D.addEventListener('pointerdown',function(e){
- d=null;if(on()||!e.isTrusted||e.button>0||busy())return;var el=card(e.target);if(!el||!T.contains(el)||!playable(el))return;
+ d=null;if((on()&&fam!=='click')||!e.isTrusted||e.button>0||busy())return;var el=card(e.target);if(!el||!T.contains(el)||!playable(el))return;
  d={el:el,x:e.clientX,y:e.clientY,id:e.pointerId,go:false};
  if(fam==='click'){d.job=pick(el);d.tr=el.style.transform;d.z=el.style.zIndex;d.pos=el.style.position;d.k=el.offsetWidth?el.getBoundingClientRect().width/el.offsetWidth:1}
 },true);
 D.addEventListener('pointermove',function(e){
- if(!d||e.pointerId!==d.id)return;var x=e.clientX-d.x,y=e.clientY-d.y;if(!d.go&&Math.hypot(x,y)<8)return;
+ if(!d||e.pointerId!==d.id)return;var x=e.clientX-d.x,y=e.clientY-d.y;if(!d.go&&Math.hypot(x,y)<(on()?16:8))return;
  if(!d.go){d.go=true;if(fam==='click'){d.el.classList.add('drag');d.el.style.transition='none';d.el.style.zIndex=3000;if(getComputedStyle(d.el).position==='static')d.el.style.position='relative';try{T.setPointerCapture(d.id)}catch(z){}}}
  if(fam==='click'){e.preventDefault();var m=/translate\((-?[\d.]+)px, ?(-?[\d.]+)px\)/.exec(d.tr||'');d.el.style.transform='translate('+((m?+m[1]:0)+x/(d.k||1))+'px,'+((m?+m[2]:0)+y/(d.k||1))+'px)'}
 },true);
 function end(e){
  var k=d;if(!k||e.pointerId!==k.id)return;d=null;
- if(!k.go){if(e.type==='pointerup'){hold=Date.now();if(fam!=='click'){e.stopImmediatePropagation();T.dispatchEvent(new PointerEvent('pointercancel',{bubbles:true,pointerId:k.id}))}tell()}return}
+ if(!k.go){if(e.type==='pointerup'&&!on()){hold=Date.now();if(fam!=='click'){e.stopImmediatePropagation();T.dispatchEvent(new PointerEvent('pointercancel',{bubbles:true,pointerId:k.id}))}tell()}return}
  hold=Date.now();if(fam!=='click')return;
  var a=box(k.el),far=Math.hypot(e.clientX-k.x,e.clientY-k.y)>a.w*.8,ok=false;
  k.el.classList.remove('drag');if(e.type==='pointerup')try{ok=k.job.drop(a,far)}catch(z){}

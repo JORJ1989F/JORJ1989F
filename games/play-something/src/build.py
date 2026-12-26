@@ -12,7 +12,7 @@ Run:  python3 src/build.py      then bump the cache version in sw.js.
   deck3.js index3.json                        the casino deck: court cards, engraved backs (pictures in ../real/courts.json)
   table3d.js                                  the 3D card table: draws every card, chip and pile as a lit object (WebGL2)
   cards.js cards.css                          solitaire, card and casino-card tables
-  patience.js words.json                      solitaire is played by dragging; words.json holds the help texts that were changed for it
+  patience.js words.json                      dragging for solitaire, and the Tap to move switch; words.json: help texts to change
   real.js real.css                            wood, slate, felt, paper and rendered objects for the rest
   menus/                                      the look of every menu: menus.css, and the scripts that make its pictures (../real/u-*.webp)
   blocks3d/                                   Sudoku, Word Search and the Brain Teasers as real objects: engine.js draws, scenes.js lays each board out
