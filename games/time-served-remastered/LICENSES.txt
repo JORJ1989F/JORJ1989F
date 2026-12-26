@@ -2,6 +2,7 @@ Time Served Remastered
 Produced by Jack Orville Rose Jr. The buildings, furniture, trees, surfaces, skies, pictures and sounds are original and made in code. It shares its city kit, ../shared/city, with the city remasters.
 
 three.js, MIT License. The license is in ../shared/city/lib/LICENSE-three.txt.
+The stuffed animals are original and made in code, from the workshop of Seamrippers and Plush Bedlam '99.
 The people are shaped from the MakeHuman base mesh, CC0 1.0 (http://www.makehumancommunity.org).
 The way people walk, run and stand: motion-capture clips from Microsoft Rocketbox. Copyright 2020 Microsoft. MIT License, in ../shared/streetlife/LICENSE-people.txt.
 https://github.com/microsoft/Microsoft-Rocketbox

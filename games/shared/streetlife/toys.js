@@ -19,7 +19,7 @@ attribute vec4 fluff; uniform float uN, uLenK; varying vec3 vRest; varying float
  { float sh = uN < .5 ? 0. : pow( ( float( gl_InstanceID ) + 1. ) / uN, .85 ), fl = fluff.x * .14 * uLenK; vS = sh; vHair = fluff.x; vRest = position; vStuff = fluff.yzw;
  vec3 nn = normalize( objectNormal ); transformed += nn * sh * fl + vec3( 0., -1., 0. ) * sh * sh * fl * .35; }`;
 const FHEAD = `
-uniform float uN, uUnder; varying vec3 vRest; varying float vS, vHair; varying vec3 vStuff;
+uniform float uN, uUnder; uniform vec3 uDye; varying vec3 vRest; varying float vS, vHair; varying vec3 vStuff;
 vec3 h33( vec3 p ) { p = fract( p * vec3( .1031, .1030, .0973 ) ); p += dot( p, p.yxz + 33.33 ); return fract( ( p.xxy + p.yxx ) * p.zyx ); }`;
 const FCOL = `
  if ( vHair > .02 ) { vec3 dq = vRest * 118., q = dq + vec3( sin( dq.y * .55 + vS * 4. ), sin( dq.z * .5 + vS * 3.6 ), sin( dq.x * .6 + vS * 4.2 ) ) * vS * .3; float far = smoothstep( .55, 1.7, length( fwidth( dq ) ) * .62 );
@@ -27,18 +27,21 @@ const FCOL = `
   if ( vS > .001 && ( vS > L || d > .60 * ( 1. - pow( vS / L, 1.3 ) * .74 ) ) ) discard;
   float occ = uN > .5 ? mix( .5, 1.16, pow( clamp( vS * 1.05, 0., 1. ), .75 ) ) : mix( .94, .5, uUnder ); diffuseColor.rgb *= occ * ( .80 + .36 * rn.y ) * ( .88 + .22 * tuft ); diffuseColor.rgb = mix( diffuseColor.rgb, diffuseColor.rgb * vec3( 1.10, 1.02, .90 ), rn.z * .6 ); }
  else { if ( vS > .001 ) discard;
-  if ( vStuff.z > .7 && vStuff.z < .95 ) { float r = sin( ( atan( vRest.x, vRest.z ) + vRest.y * .15 ) * 78. ), s = sin( vRest.y * 228. + r * 1.2 ); diffuseColor.rgb *= .78 + .22 * smoothstep( -.8, .7, r ) * ( .75 + .25 * s ); } else if ( vStuff.z > .2 && vStuff.z < .95 ) diffuseColor.rgb *= .86 + .20 * h33( floor( vRest * 250. ) ).x; }`;
+  if ( vStuff.z > .55 && vStuff.z < .65 ) diffuseColor.rgb *= uDye * ( .90 + .14 * h33( floor( vRest * 420. ) ).x );
+  else if ( vStuff.z > .7 && vStuff.z < .95 ) { float r = sin( ( atan( vRest.x, vRest.z ) + vRest.y * .15 ) * 78. ), s = sin( vRest.y * 228. + r * 1.2 ); diffuseColor.rgb *= .78 + .22 * smoothstep( -.8, .7, r ) * ( .75 + .25 * s ); } else if ( vStuff.z > .2 && vStuff.z < .95 ) diffuseColor.rgb *= .86 + .20 * h33( floor( vRest * 250. ) ).x; }`;
 const FEND = `{ float ndv = 1. - abs( dot( normalize( vViewPosition ), normal ) ), ff = step( .02, vHair ); outgoingLight += diffuseColor.rgb * ( pow( ndv, 2.6 ) * ( .35 + .65 * vS ) ) * ( reflectedLight.indirectDiffuse * 1.2 + reflectedLight.directDiffuse * .7 ) * ff; }
 #include <opaque_fragment>`;
-function cloth(patch, n, under) {
+function cloth(patch, n, under, dye = '#ffffff') {
   const m = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 1, metalness: 1 }); m.name = 'toy' + n + (under ? 'u' : ''); const mat = patch(m) || m, was = mat.onBeforeCompile, key = mat.customProgramCacheKey?.bind(mat); let k0 = ''; try { k0 = key?.() || ''; } catch (e) { /* none */ }
-  const U = { uN: { value: n }, uUnder: { value: under ? 1 : 0 }, uLenK: { value: 1 } };
+  const U = { uN: { value: n }, uUnder: { value: under ? 1 : 0 }, uLenK: { value: 1 }, uDye: { value: new THREE.Color(dye) } };
   mat.onBeforeCompile = function (s, r) { was?.call(this, s, r); Object.assign(s.uniforms, U); s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>' + VHEAD).replace('#include <skinning_vertex>', '#include <skinning_vertex>' + VBODY);
     s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>' + FHEAD).replace('#include <color_fragment>', '#include <color_fragment>' + FCOL).replace('#include <roughnessmap_fragment>', 'float roughnessFactor = vStuff.x;').replace('#include <metalnessmap_fragment>', 'float metalnessFactor = vStuff.y;').replace('#include <opaque_fragment>', FEND); };
-  mat.customProgramCacheKey = () => k0 + '|toy' + (n ? 'n' : ''); return mat;
+  mat.customProgramCacheKey = () => k0 + '|toy' + (n ? 'n' : ''); mat._obc = mat.onBeforeCompile; return mat;
 }
 let kit = null; export const STEPS = [[3.2, 18], [6, 12], [10, 7], [17, 4]];
-const mats = patch => kit ||= { bare: cloth(patch, 0, 0), under: cloth(patch, 0, 1), fur: Object.fromEntries(STEPS.map(([, n]) => [n, cloth(patch, n, 0)])) };
+/** a set of materials: bare skin, skin under fur, and the fur itself; the uniform can be dyed */
+export const tailor = (patch, dye) => ({ bare: cloth(patch, 0, 0, dye), under: cloth(patch, 0, 1, dye), fur: Object.fromEntries(STEPS.map(([, n]) => [n, cloth(patch, n, 0, dye)])) });
+const mats = patch => kit ||= tailor(patch);
 /* ---------- one animal ---------- */
 function geo(n, t, vb, ib) {
   const S = 28, a = new Uint8Array(n * S), i = new Uint32Array(t * 3); MeshoptDecoder.decodeVertexBuffer(a, n, S, vb); MeshoptDecoder.decodeIndexBuffer(new Uint8Array(i.buffer), t * 3, 4, ib);
@@ -57,7 +60,7 @@ const q1 = new THREE.Quaternion(), q2 = new THREE.Quaternion(), q3 = new THREE.Q
 /** fur layers: more of them the nearer you are */
 export function coat(p, b) { const f = p.fur = new THREE.SkinnedMesh(b.shell.clone ? shell(b.shell) : b.shell, b.M.fur[18]); f.bind(p.sk, new THREE.Matrix4()); f.frustumCulled = false; f.castShadow = false; f.receiveShadow = true; f.userData.noAO = 1; f.userData.fur = 1; f.renderOrder = 1; f.visible = false; p.in.add(f); p.far_ = 99; p.near.onBeforeRender = (r, s, c) => { if (c.isPerspectiveCamera) p.far_ = v.setFromMatrixPosition(c.matrixWorld).distanceTo(w.setFromMatrixPosition(p.g.matrixWorld)); }; }
 const shell = g => { const n = new THREE.InstancedBufferGeometry(); n.index = g.index; for (const k in g.attributes) n.setAttribute(k, g.attributes[k]); n.instanceCount = 18; return n; };
-let most = 18; export const setFur = n => { most = n; };
+let most = 18; export const setFur = n => { most = n; }, furry = () => most;
 export function trimCoat(p) { let n = 0; if (p.near.visible && most) for (const [d, k] of STEPS) if (p.far_ < d) { n = k; break; } n = Math.min(n, most); if (n && !p.b.M.fur[n]) n = STEPS.map(s => s[1]).find(k => k <= n) || 0; if (n === p.coat_) return; p.coat_ = n; p.fur.visible = n > 0; p.near.material = n ? p.b.M.under : p.b.M.bare; if (n) { p.fur.material = p.b.M.fur[n]; p.fur.geometry.instanceCount = n; } }
 /** ears, tail, a waddle, arms held clear of a round belly, and feet on the ground */
 export function pose(p, dt) {

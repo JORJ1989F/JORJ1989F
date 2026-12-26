@@ -1,6 +1,7 @@
 // Time Served Remastered: the prison, its people, 125 cameras and every screen. Produced by Jack Orville Rose Jr.
 import * as THREE from 'three';
-import { person, copyMat, pose, SKIN, setUniforms, setWalls } from './cast.js';
+import { person, copyMat, pose, SKIN, setUniforms, setWalls, plush, ANIMALS } from './cast.js';
+import { wire as whoSwitch, setFur } from '../shared/streetlife/toys.js';
 import { pbr, weld, loadLight, U as LIGHT, Shop } from './world.js';
 import { furnish, pictures, initKit, courtroom, COURT, K as KIT, SEATS, TABLES, doorSolid, doorBars, sign } from './rooms.js';
 import { grounds, prepare, skyDome as makeSky, nightLights } from './outside.js';
@@ -255,7 +256,7 @@ const UNI_COL={orange:0xcf6a2c,khaki:0xb9a77a,tan:0xc8ad86,gray:0x8a8f94,green:0
 function uniColor(){const k=S.facility==='jail'?TS.rv(S,'uniformJail'):TS.rv(S,'uniformPrison');return UNI_COL[Object.keys(UNI_COL).find(c=>String(k).includes(c))||'orange']}
 let player=person({color:0xcf6a2c,skin:2,hair:'short'});scene.add(player);player.position.set(1.5,0,-7.6);
 let yaw=Math.PI,pitch=0;
-const lookOf=()=>{const l=S&&S.char.look;return l?{hair:l.hair,build:l.build||undefined,facial:l.facial,height:l.height*.0254}:{hair:'short',height:1.75}};
+const lookOf=()=>{const l=S&&S.char.look;return l?{hair:l.hair,build:l.build||undefined,facial:l.facial,animal:l.animal,height:l.height*.0254}:{hair:'short',height:1.75}};
 function rebuildPlayer(){const p=player.position.clone();scene.remove(player);player=person({color:isGuard()?0x23324a:uniColor(),skin:S.char.skin??2,gender:S.char.gender,fine:true,exact:true,...lookOf()});player.position.copy(p);scene.add(player)}
 
 // ---------- NPCs ----------
@@ -971,7 +972,7 @@ let setTab='camera';
 function openSettings(tab){if(tab)setTab=tab;const rng=(l,k,a,b,s)=>`<div class="srow"><label>${l}</label><input type="range" min=${a} max=${b} step=${s} value="${CFG[k]}" data-cfg="${k}"><em>${CFG[k]}</em></div>`;
   const chk=(l,k)=>`<div class="srow"><label>${l}</label><input type="checkbox" data-cfgb="${k}" ${CFG[k]?'checked':''}></div>`;
   const T={
-   camera:`<div class="srow"><label>Picture</label>${[['auto','Automatic'],['4k','4K, 3840 wide'],['light','Light, for slower machines']].map(([k,l])=>`<button data-pic="${k}" class="${CFG.picture===k?'on':''}">${l}</button>`).join('')}</div>`+rng('Camera smoothing','camSmooth',0,1,.05)+rng('Global FOV offset','fov',-20,25,1)+rng('Shake intensity','shake',0,2,.1)+rng('Orbit speed','orbitSpeed',0,1.5,.05)+rng('Free-fly FOV','flyFov',15,110,1)+chk('Head bob (first person)','bob')+chk('Fade walls between camera and you','wallFade')+chk('Auto-recentre behind you','recentre')+chk('Top-down rotates with you','topRotate')+chk('Side-scroller orthographic','sideOrtho')+chk('Rule-of-thirds grid (photo cam)','thirds')+chk('Camera debug info','camInfo'),
+   camera:`<div class="srow"><label>Picture</label>${[['auto','Automatic'],['4k','4K, 3840 wide'],['light','Light, for slower machines']].map(([k,l])=>`<button data-pic="${k}" class="${CFG.picture===k?'on':''}">${l}</button>`).join('')}</div><div class="srow" data-who><label>Everyone (starts again from the title)</label><button value="plush" class="${plush?'on':''}">Plush animals</button><button value="real" class="${plush?'':'on'}">People</button></div>`+rng('Camera smoothing','camSmooth',0,1,.05)+rng('Global FOV offset','fov',-20,25,1)+rng('Shake intensity','shake',0,2,.1)+rng('Orbit speed','orbitSpeed',0,1.5,.05)+rng('Free-fly FOV','flyFov',15,110,1)+chk('Head bob (first person)','bob')+chk('Fade walls between camera and you','wallFade')+chk('Auto-recentre behind you','recentre')+chk('Top-down rotates with you','topRotate')+chk('Side-scroller orthographic','sideOrtho')+chk('Rule-of-thirds grid (photo cam)','thirds')+chk('Camera debug info','camInfo'),
    controls:`<div class="srow"><label>Scheme</label>${['classic','tank','click'].map(s=>`<button data-preset="${s}" class="${CFG.scheme===s?'on':''}">${{classic:'Classic',tank:'Tank',click:'Click-to-move'}[s]}</button>`).join('')}</div>`+
      rng('Mouse sensitivity','sens',.0005,.008,.0005)+rng('Vertical sensitivity ×','sensY',.3,2,.1)+rng('Mouse smoothing','mouseSmooth',0,1,.05)+rng('Move speed ×','moveSpeed',.6,1.6,.05)+rng('Interact range (m)','range',1,3,.1)+
      chk('Capture mouse on click (off = drag to look)','captureMouse')+chk('Invert Y','invertY')+chk('Strafe (face camera direction)','strafe')+chk('Toggle sprint (instead of hold)','toggleSprint')+chk('Toggle crouch (instead of hold)','toggleCrouch')+chk('NPC name tags','tags')+chk('Minimap','minimap')+chk('Auto-save each in-game day','autosave')+chk('Pause when window loses focus','pauseOnBlur'),
@@ -980,7 +981,7 @@ function openSettings(tab){if(tab)setTab=tab;const rng=(l,k,a,b,s)=>`<div class=
    access:chk('Day-change animations','dayAnim')+chk('Reduce motion (no bob, shake, handheld sway)','reduceMotion')+chk('High-contrast prompts','hiContrast')+chk('Subtitles','subs')+rng('Text size','text',12,24,1)+rng('Master volume','vol',0,1,.05)+rng('Music','music',0,1,.05)+rng('Effects','sfx',0,1,.05)+`<p><button data-preset="oneHanded">One-handed keyboard preset</button></p>`,
    keys:`<p class="dim">Click to rebind, right-click to reset one key. Conflicts are swapped automatically.</p><div class="grid3">${Object.entries(CFG.keys).map(([k,v])=>`<button data-k="${k}">${k}: <b>${rebinding===k?'press a key…':keyName(v)}</b></button>`).join('')}</div><button id="kreset">Reset all keys</button>`};
   showModal('Settings',`<div class="tabs">${Object.keys(T).map(t=>`<button data-st="${t}" class="${t===setTab?'on':''}">${t}</button>`).join('')}</div>${T[setTab]}`,true);
-  bind('[data-st]',b=>openSettings(b.dataset.st));bind('[data-pic]',b=>{setPicture(b.dataset.pic);openSettings('camera')});if($('#tfull2'))$('#tfull2').onclick=toggleFull;if($('#tgyro'))$('#tgyro').onclick=()=>{enableGyro(!gyro.on);setTimeout(()=>openSettings('touch'),300)};
+  bind('[data-st]',b=>openSettings(b.dataset.st));bind('[data-pic]',b=>{setPicture(b.dataset.pic);openSettings('camera')});whoSwitch();if($('#tfull2'))$('#tfull2').onclick=toggleFull;if($('#tgyro'))$('#tgyro').onclick=()=>{enableGyro(!gyro.on);setTimeout(()=>openSettings('touch'),300)};
   document.querySelectorAll('[data-cfg]').forEach(el=>el.oninput=()=>{CFG[el.dataset.cfg]=+el.value;el.nextElementSibling.textContent=el.value;if(audio.music)audio.music.gain.value=CFG.music;saveCfg();applyTouchCfg()});
   document.querySelectorAll('[data-cfgb]').forEach(el=>el.onchange=()=>{CFG[el.dataset.cfgb]=el.checked;saveCfg();applyTouchCfg()});
   bind('[data-preset]',b=>{const p=PRESETS[b.dataset.preset];if(p.keys)CFG.keys={...CFG.keys,...p.keys};if(p.scheme)CFG.scheme=p.scheme;saveCfg();toast('Preset applied: '+b.textContent);openSettings()});
@@ -1386,7 +1387,7 @@ function sitDown(m,h,ry){const u=m.userData;u.seat=1;m.rotation.y=ry;m.position.
 function activityAnim(n,t){const u=n.mesh.userData;if(!u.armL||n.react>0)return;if(SIT_H[n.activity]&&n.seat){sitDown(n.mesh,SIT_H[n.activity],n.seat[2]);const p=t*.9+n.id*1.7,w=Math.sin(p),A=u.armL.rotation,B=u.armR.rotation,a=u.elbowL.rotation,b=u.elbowR.rotation;A.x=-.62;B.x=-.62;a.x=-1.0;b.x=-1.0;u.leanF=.2;
    if(n.activity==='eat'){const q=Math.max(0,Math.sin(t*1.5+n.id*2.3))**2;B.x=-.55-.55*q;b.x=-1.0-1.15*q;u.head.rotation.x=.22-.16*q}else if(n.activity==='cards'){B.x=-.70+.10*w;b.x=-.95-.15*w;u.head.rotation.x=.25;u.head.rotation.y=Math.sin(p*.5)*.35}else if(n.activity==='read'||n.activity==='class'){u.head.rotation.x=n.activity==='read'?.38:.15+.12*w;b.x=-1.05+.05*Math.sin(t*5+n.id)}else{u.head.rotation.y=w*.18;B.x=-.62-.25*Math.max(0,w);u.leanF=.12}return}
   switch(n.activity){
-  case'tv':n.mesh.rotation.y=Math.PI;u.head.rotation.x=-0.15;break;case'workout':{const s=Math.sin(t*3+n.id);if(n.id%2){const q=.5+.5*s,r=1.24+.2*q;n.mesh.rotation.order='YXZ';n.mesh.rotation.x=r;n.mesh.position.y=.05;u.armL.rotation.x=u.armR.rotation.x=-r+.55*q;u.elbowL.rotation.x=u.elbowR.rotation.x=-1.25*q;u.head.rotation.x=-.5}else{u.armL.rotation.z=2.6*Math.max(0,s);u.armR.rotation.z=-u.armL.rotation.z}break}
+  case'tv':n.mesh.rotation.y=Math.PI;u.head.rotation.x=-0.15;break;case'workout':{const s=Math.sin(t*3+n.id);if(n.id%2){const q=.5+.5*s,r=1.24+.2*q;n.mesh.rotation.order='YXZ';n.mesh.rotation.x=r;n.mesh.position.y=plush?.19:.05;u.armL.rotation.x=u.armR.rotation.x=-r+.55*q;u.elbowL.rotation.x=u.elbowR.rotation.x=-1.25*q;u.head.rotation.x=-.5}else{u.armL.rotation.z=2.6*Math.max(0,s);u.armR.rotation.z=-u.armL.rotation.z}break}
   case'chat':if(n.face)n.mesh.rotation.y=Math.atan2(n.face[0]-n.mesh.position.x,n.face[1]-n.mesh.position.z);u.armR.rotation.x=-0.4+Math.sin(t*3+n.id)*0.4;u.head.rotation.y=Math.sin(t*0.8+n.id)*0.4;break;case'hoops':u.armR.rotation.x=-1.2+Math.abs(Math.sin(t*4+n.id))*0.8;break}}
 // classification panel
 function openClassification(){const c=S.class;if(!c){toast('Not classified yet.');return}const ca=S.state==='CA';
@@ -1784,7 +1785,7 @@ const HOLD_=new URLSearchParams(location.search).has('hold');function loop(step)
   pathRing.rotation.z+=dt;tRing.rotation.z-=dt*0.6;
   ambT+=dt;if(ambT>9+Math.random()*10){ambT=0;Math.random()<0.5?voices():clang()}
   computeCam(dt,t);funCam(dt,t);funOverlay(dt,t);{const cd=camera.position.distanceTo(player.position);scene.fog.near=40+cd;scene.fog.far=950+cd*2.2}slideDoors(dt);compoundLights(TS.mod(S)>=1140||TS.mod(S)<390);if(demo){LABELS.forEach(l=>l.visible=false);bubbles.forEach(b=>b.s.visible=false);tags.forEach(s=>s.visible=false)}else if(LABELS[0]&&!LABELS[0].visible)LABELS.forEach(l=>l.visible=true);drawGrain();const ovr=!!(cine||replay||photo||(MG&&(MG.k==='hoop'||MG.k==='push'))||(funFocus&&modalOpen()&&CFG.fun.dialogcam));
-  pose(dt,activeCam().position,QUAL.tier>1?46:26,camIdx===8&&!photo?null:activeCam());
+  setFur(QUAL.tier>1?18:4);pose(dt,activeCam().position,QUAL.tier>1?46:26,camIdx===8&&!photo?null:activeCam());
   if(camIdx===8&&!ovr){renderer.setScissorTest(true);const w=innerWidth/2,h=innerHeight/2;const ks=GRID_KEYS();const here=areaAt(player.position.x,player.position.z).key;
     document.querySelectorAll('[data-feed]').forEach((el,i)=>{el.classList.toggle('live',ks[i]===here);el.querySelector('span').textContent='CAM '+(i+1)+' — '+areaByKey(ks[i]).name+(ks[i]===here?' ● YOU':'')});
     ks.forEach((k,i)=>{const a=areaByKey(k);const s=secCam(a,t);const c=auxCams[i];c.aspect=w/h;c.position.copy(s.pos);c.lookAt(k===here?head():s.look);c.updateProjectionMatrix();const x=(i%2)*w,y=(1-Math.floor(i/2))*h;renderer.setViewport(x+2,y+2,w-4,h-4);renderer.setScissor(x+2,y+2,w-4,h-4);renderer.render(scene,c)});
@@ -1832,11 +1833,11 @@ let keysShown=0;function hudV3(){const pl=mode==='play';document.body.classList.
 setInterval(hudV3,1000);
 // ---------- booking screen ----------
 const HAIRS=[['short','Short'],['buzz','Buzz cut'],['bald','Shaved'],['long','Long'],['curly','Curly'],['braids','Braids'],['ponytail','Ponytail']],BUILDS=[['','Average'],['slim','Slim'],['muscular','Muscular'],['heavy','Heavy']];
-const LOOK={hair:'short',build:'',facial:false,height:70};try{Object.assign(LOOK,JSON.parse(localStorage.getItem('tsr_look')||'{}'))}catch(e){}
+const LOOK={hair:'short',build:'',facial:false,height:70,animal:'bear'};try{Object.assign(LOOK,JSON.parse(localStorage.getItem('tsr_look')||'{}'))}catch(e){}
 const bookNo=()=>String(TS.fnv?TS.fnv($('#nm').value||'Alex Doe')%900000+100000:480217);
 function hashNo(s){let h=7;for(const c of s)h=(h*31+c.charCodeAt(0))%900000;return 100000+h}
-function lineupSync(){const guard=$('#role').value==='guard';const o={fine:true,exact:true,gender:$('#gd').value,skin:+$('#sk').value,hair:LOOK.hair,build:LOOK.build||undefined,facial:LOOK.facial,height:LOOK.height*.0254,color:guard?0x23324a:UNI_COL.orange};
-  const key=JSON.stringify(o);if(key!==LU.key){LU.key=key;if(LU.p)lineup.remove(LU.p);LU.p=person(o);LU.p.traverse(m=>{if(m.isMesh)m.receiveShadow=true});lineup.add(LU.p);if(!guard){LU.p.add(placard);placard.position.set(0,1.165,.36);placard.rotation.x=-.1}}
+function lineupSync(){const guard=$('#role').value==='guard';const o={fine:true,exact:true,gender:$('#gd').value,skin:+$('#sk').value,hair:LOOK.hair,build:LOOK.build||undefined,facial:LOOK.facial,animal:LOOK.animal,height:LOOK.height*.0254,color:guard?0x23324a:UNI_COL.orange};
+  const key=JSON.stringify(o);if(key!==LU.key){LU.key=key;if(LU.p)lineup.remove(LU.p);LU.p=person(o);LU.p.traverse(m=>{if(m.isMesh)m.receiveShadow=true});lineup.add(LU.p);if(!guard){LU.p.add(placard);placard.position.set(0,plush?.84:1.165,plush?.455:.36);placard.scale.setScalar(plush?.86:1);placard.rotation.x=-.1}}
   if(!guard){const f=TS.FAC[$('#fac_j').value];const d=new Date(startMs());drawPlacard([f?f.n.replace(/\s*\(.*\)/,''):'County jail',$('#nm').value||'Alex Doe',String(hashNo($('#nm').value||'Alex Doe')),(d.getMonth()+1)+' '+d.getDate()+' '+d.getFullYear()])}
   const ft=Math.floor(LOOK.height/12),inch=LOOK.height%12;$('#hto').textContent=ft+' ft '+inch+' in'}
 function lineupLeave(){if(!LU.on)return;LU.on=false;fillLights.forEach(l=>l.visible=false);camera.clearViewOffset();lineup.visible=false;renderer.toneMappingExposure=1.55}
@@ -1855,6 +1856,7 @@ function titleTab(k){document.querySelectorAll('#tform .tb').forEach(b=>{const o
 function titleV3(){const $$=s=>[...document.querySelectorAll(s)];
   const pick=(box,opts,cur,fn)=>{const e=$(box);e.innerHTML=opts.map(([v,l])=>`<button type="button" data-v="${v}" aria-pressed="${v===cur}">${l}</button>`).join('');e.onclick=ev=>{const b=ev.target.closest('button');if(!b)return;e.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));fn(b.dataset.v);save()}};
   const save=()=>{try{localStorage.setItem('tsr_look',JSON.stringify(LOOK))}catch(e){}lineupSync()};
+  if(plush){pick('#panimal',ANIMALS,LOOK.animal,v=>LOOK.animal=v);$('#panimal').parentNode.hidden=false;for(const q of['#pskin','#phair','#pbeard'])$(q).parentNode.style.display='none'}
   pick('#phair',HAIRS,LOOK.hair,v=>LOOK.hair=v);pick('#pbuild',BUILDS,LOOK.build,v=>LOOK.build=v);
   $('#pskin').innerHTML=SKIN.map((h,i)=>`<button type="button" data-v="${i}" aria-label="Skin tone ${i+1}" aria-pressed="${i===+$('#sk').value}" style="background:#${h.toString(16).padStart(6,'0')}"></button>`).join('');$('#pskin').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('#sk').value=b.dataset.v;$('#pskin').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));save()};
   $('#pbeard').checked=LOOK.facial;$('#pbeard').onchange=e=>{LOOK.facial=e.target.checked;save()};$('#pht').value=LOOK.height;$('#pht').oninput=e=>{LOOK.height=+e.target.value;save()};
