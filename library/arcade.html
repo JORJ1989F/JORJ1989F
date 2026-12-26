@@ -8,6 +8,7 @@
 <meta name="description" content="Walk round the library as a 3D arcade: a machine for every game and a desk for every app. Walk up to one and play it.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" href="data:,">
+<link rel="stylesheet" href="spines.css">
 <script type="importmap">{"imports":{"three":"./arcade/lib/three.module.min.js","three/addons/":"./arcade/lib/jsm/"}}</script>
 <style>
 @font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%;font-display:swap}
@@ -24,7 +25,7 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}[hidden]{display:n
 #card{position:fixed;left:50%;bottom:max(18px,env(safe-area-inset-bottom));transform:translateX(-50%);width:min(620px,calc(100vw - 24px));background:var(--card);border-radius:6px;padding:16px 18px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:center}
 #c-title{margin:0;font-size:24px;line-height:1.1;font-weight:800;font-stretch:112%;overflow-wrap:anywhere}#c-line{margin:0;grid-column:1;color:var(--mute);font-size:15px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 #c-play{grid-column:2;grid-row:1/3;min-height:52px;padding:0 26px;border:0;border-radius:4px;background:var(--hot);color:var(--hotink);font-weight:800;font-size:18px;white-space:nowrap}#c-play:hover{background:#ff765c}#c-play kbd{font:inherit;font-size:14px;margin-left:10px;opacity:.75}
-.row{grid-column:1/-1;display:flex;gap:8px;margin-top:8px}.row .b{background:var(--card2);min-height:44px}.row .b:hover{background:#3a3549}
+.row{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.row .b{background:var(--card2);min-height:44px}.row .b:hover{background:#3a3549}
 #hint{position:fixed;left:50%;width:max-content;bottom:max(22px,env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--card);border-radius:4px;padding:10px 16px;font-size:15px;color:var(--ink);text-align:center;max-width:calc(100vw - 24px);transition:opacity .4s}#hint.gone{opacity:0;pointer-events:none}#card:not([hidden])~#hint{display:none}
 #find-box{position:fixed;inset:0 0 0 auto;width:min(420px,100vw);background:#14121b;display:flex;flex-direction:column;gap:12px;padding:max(14px,env(safe-area-inset-top)) 14px 0}
 .fh{display:flex;gap:8px}#q{flex:1;height:48px;border:0;border-radius:4px;background:var(--card2);padding:0 14px;-webkit-user-select:text;user-select:text}#q::placeholder{color:var(--mute)}
@@ -47,14 +48,14 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}[hidden]{display:n
 </style>
 </head>
 <body>
-<canvas id="view" tabindex="0" aria-label="A 3D arcade. Every machine is a game or app in the library. Use Find to get to one by name."></canvas>
+<canvas id="view" tabindex="0" aria-label="A 3D arcade. Every machine is a game or app in the library. Off the lobby are bookcases of game cases and a wall of posters. Use Find to get to one by name."></canvas>
 <header id="top">
   <div id="views" role="group" aria-label="View"><a href="index.html" data-to>Shelf</a><a href="steam.html" data-to>Steam</a><a href="arcade.html" aria-current="page">Arcade</a></div>
   <span class="sp"></span>
   <button id="b-find" class="b">Find a machine</button><button id="b-sound" class="b">Sound on</button><button id="dos" class="b">Back to DOS</button>
 </header>
 <aside id="find-box" hidden aria-label="Find a machine"><div class="fh"><input id="q" type="search" placeholder="Search every machine" aria-label="Search every machine" autocomplete="off"><button id="find-close" class="b">Close</button></div><div id="tag-on" hidden><b></b><button id="tag-off" class="b">Show all tags</button></div><div id="pick"><div id="rooms" role="group" aria-label="Rooms"></div><div id="tags" role="group" aria-label="Tags"></div><div id="hits"></div></div></aside>
-<section id="card" hidden aria-live="polite"><h2 id="c-title"></h2><p id="c-line"></p><div id="c-tags" role="group" aria-label="Tags"></div><button id="c-play"><span>Play</span><kbd>E</kbd></button><div class="row"><button id="c-fav" class="b" aria-pressed="false">☆ Favorite</button><a id="c-more" class="b" href="steam.html">Details</a></div></section>
+<section id="card" hidden aria-live="polite"><h2 id="c-title"></h2><p id="c-line"></p><div id="c-tags" role="group" aria-label="Tags"></div><button id="c-play"><span>Play</span><kbd>E</kbd></button><div class="row"><button id="c-turn" class="b" hidden>Turn it over</button><button id="c-back" class="b" hidden>Put it back</button><button id="c-next" class="b" hidden>Next poster</button><button id="c-fav" class="b" aria-pressed="false">☆ Favorite</button><a id="c-more" class="b" href="steam.html">Details</a></div></section>
 <p id="hint" hidden></p>
 <div id="tagbar" hidden><b id="t-name"></b><button id="t-next" class="b">Walk to the next one</button><button id="t-list" class="b">List</button><button id="t-off" class="b">Clear</button></div>
 <div id="stick" aria-hidden="true"><i></i></div>
