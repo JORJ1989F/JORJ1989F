@@ -1,0 +1,28 @@
+logo WINDMILL / ISLES
+code windmill
+band #8ccbea
+frame #4a2f20
+deep #14284b
+icon wind
+save The game saves by itself every five minutes and when you sleep.
+warn Contains lightning. Flashes and camera shake can be turned off in Settings.
+= story Nothing But Your Boots
+The boat broke up in the dark. You came ashore with nothing, on an island where a town used to be.
+All you want is a warm place to stay. The beasts have been here longer than you, and they are watching.
+# Your First Day
++ hand Gather: Walk close to things on the ground and pick them up.
++ hammer Make: Open the bag. Touching something new gives you ideas for it.
++ flag Goals: The slip in the corner says what comes next.
+Build a room with a roof before the first storm. A fire and a bed inside will see you through.
+# Making Friends
+Every beast has a food it likes. Walk, do not run, and offer it. When it trusts you, give it a harness tag.
+Up to three beasts walk with you. The others live in town and choose jobs from the board by themselves.
+$ Comb a woolly beast once a day for wool.
+# The Five Lands
++ wind Windmill Beach: When the tide is out, a road appears.
++ cloud Tea Hills: Kite posts throw you into the wind.
++ sun Salt Desert: Wear a hat. Mind the clock at noon.
++ snow Frost Forest: In a whiteout, walk toward the bells.
++ fire Volcano Ranch: If the ground hums, get behind stone.
+# On the Job Board
+Press a job once to make it a beast's first choice, and again to forbid it.

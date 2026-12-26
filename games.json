@@ -2059,6 +2059,24 @@
       "readme": "A plush red panda catches flaming soufflés thrown off a clock tower by a furious plush chef: five places, eight speeds, 24 quick events, one to four players, up to 4K.",
       "added": "2026-12-26",
       "size": 37238429
+    },
+    {
+      "id": "walls-that-move",
+      "name": "WALLS",
+      "title": "Walls That Move",
+      "path": "games/walls-that-move/index.html",
+      "readme": "Build by day and defend by night in a realistic 3D wilderness, where quiet wooden neighbors keep moving your walls",
+      "added": "2026-12-26",
+      "size": 89697759
+    },
+    {
+      "id": "windmill-isles",
+      "name": "WINDMILL",
+      "title": "Windmill Isles",
+      "path": "games/windmill-isles/index.html",
+      "readme": "Survival and building with beasts who choose to work beside you, on one island with five lands",
+      "added": "2026-12-26",
+      "size": 5388493
     }
   ]
 }

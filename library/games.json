@@ -25922,6 +25922,298 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr."
+  },
+  {
+   "id": "walls-that-move",
+   "title": "Walls That Move",
+   "path": "../games/walls-that-move/index.html",
+   "manual": "manuals/books/walls-that-move.txt",
+   "tagline": "Joan Pike wants a house that stays put. Her night neighbors keep moving the walls.",
+   "kind": "game",
+   "categories": [
+    "Action and strategy"
+   ],
+   "tags": [
+    "Survival",
+    "Crafting",
+    "First-Person",
+    "Open World",
+    "Story"
+   ],
+   "keywords": [
+    "3D",
+    "survival",
+    "crafting",
+    "base building",
+    "forest",
+    "caves",
+    "weather",
+    "snow",
+    "storm",
+    "wolves",
+    "4k",
+    "voice acting",
+    "offline",
+    "peaceful mode",
+    "creative mode"
+   ],
+   "genres": [
+    "Survival"
+   ],
+   "version": "0.9",
+   "added": "2026-12-26",
+   "input": [
+    "Keyboard and mouse",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../games/walls-that-move/art/cover.jpg",
+   "spine": {
+    "bg": "#1c4437",
+    "ink": "#fff4dc",
+    "font": "../games/walls-that-move/fonts/kalam-latin-700-normal.woff2",
+    "size": 0.95
+   },
+   "hero": "../games/walls-that-move/art/hero.jpg",
+   "shots": [
+    [
+     "../games/walls-that-move/art/shot1.jpg",
+     "The inside-out cabin in Pine Wood"
+    ],
+    [
+     "../games/walls-that-move/art/shot2.jpg",
+     "Three neighbors in the mist"
+    ],
+    [
+     "../games/walls-that-move/art/shot3.jpg",
+     "The frozen lake"
+    ],
+    [
+     "../games/walls-that-move/art/shot4.jpg",
+     "A small copy of the house you built"
+    ],
+    [
+     "../games/walls-that-move/art/shot5.jpg",
+     "The Builders' Hall"
+    ],
+    [
+     "../games/walls-that-move/art/shot6.jpg",
+     "The road to the Relay Nine mast"
+    ],
+    [
+     "../games/walls-that-move/art/shot7.jpg",
+     "The bag and the crafting mat"
+    ]
+   ],
+   "about": [
+    "Joan Pike is a tree surveyor whose supply boat wrecks on a wooded peninsula. All she wants is a house that stays put. Every night, something quiet and wooden moves her walls.",
+    "Gather, craft and build by day. Keep warm and stand guard by night. Search five caves for the pieces of a door, and find out why the neighbors do it. They remember which side you guard and how you fight, and they change what they do."
+   ],
+   "features": [
+    "60 items and 40 building parts that need real support",
+    "Neighbors that watch, copy and learn",
+    "Five caves and a hall whose rooms change",
+    "Changing weather, from sun to blizzard",
+    "Four difficulties, plus peaceful and creative modes",
+    "Full voices and subtitles",
+    "3 save slots and an autosave"
+   ],
+   "controls": [
+    [
+     "Move",
+     "Left stick",
+     "W A S D"
+    ],
+    [
+     "Look",
+     "Right stick",
+     "Mouse"
+    ],
+    [
+     "Swing or place",
+     "RT",
+     "Left click"
+    ],
+    [
+     "Block",
+     "LT",
+     "Right click"
+    ],
+    [
+     "Jump",
+     "A",
+     "Space"
+    ],
+    [
+     "Open, take, use",
+     "X",
+     "E"
+    ],
+    [
+     "Lighter",
+     "RB",
+     "Q"
+    ],
+    [
+     "Crouch",
+     "B",
+     "C"
+    ],
+    [
+     "Build",
+     "LB",
+     "B"
+    ],
+    [
+     "Bag and crafting",
+     "Y",
+     "Tab"
+    ],
+    [
+     "Map",
+     "View",
+     "M"
+    ],
+    [
+     "Journal",
+     "D-pad down",
+     "J"
+    ],
+    [
+     "Knock",
+     "D-pad up",
+     "K"
+    ],
+    [
+     "Pause",
+     "Menu",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. Story, world, models, textures, sounds and music were made for this game. Voices are synthetic, made with Kokoro-82M (Apache License 2.0). Kalam and Nunito Sans are under the SIL Open Font License 1.1. 3D graphics by three.js (MIT).",
+   "readme": "Build by day and defend by night in a realistic 3D wilderness, where quiet wooden neighbors keep moving your walls"
+  },
+  {
+   "id": "windmill-isles",
+   "title": "Windmill Isles",
+   "path": "../games/windmill-isles/index.html",
+   "manual": "manuals/books/windmill-isles.txt",
+   "tagline": "Wash ashore with nothing, earn the trust of real-looking beasts, and let them help you raise a windmill town.",
+   "kind": "game",
+   "categories": [
+    "Walking and exploring"
+   ],
+   "tags": [
+    "Survival",
+    "Crafting",
+    "3D",
+    "Animals",
+    "Exploration"
+   ],
+   "keywords": [
+    "survival",
+    "crafting",
+    "building",
+    "creatures",
+    "farming",
+    "windmill",
+    "island",
+    "open world",
+    "peaceful",
+    "offline"
+   ],
+   "version": "0.9",
+   "added": "2026-12-26",
+   "input": [
+    "Keyboard",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../games/windmill-isles/art/cover.jpg",
+   "spine": {
+    "bg": "#14284b",
+    "ink": "#8ccbea",
+    "size": 1.1
+   },
+   "hero": "../games/windmill-isles/art/hero.jpg",
+   "shots": [
+    [
+     "../games/windmill-isles/art/shot1.jpg",
+     "Windmill Beach, where the boat broke up"
+    ],
+    [
+     "../games/windmill-isles/art/shot2.jpg",
+     "A storm over the town"
+    ],
+    [
+     "../games/windmill-isles/art/shot3.jpg",
+     "The Tea Hills in the morning"
+    ],
+    [
+     "../games/windmill-isles/art/shot4.jpg",
+     "Noon House in the Salt Desert"
+    ]
+   ],
+   "about": [
+    "Beasts are never caught here. Bring one its favorite food, walk softly, and offer it a harness tag. Then it takes jobs from the board: chopping, digging, farming, hauling, milling and standing guard.",
+    "Five lands ring a volcano, each with its own weather, danger and secret. Build for the storms, dress for the frost, and find out why the last settlers left."
+   ],
+   "features": [
+    "135 kinds of beast",
+    "Five lands and one ending",
+    "Snap building with walls, roofs and real shelter",
+    "Peaceful and creative worlds",
+    "Works offline"
+   ],
+   "controls": [
+    [
+     "Move",
+     "Left stick",
+     "W A S D"
+    ],
+    [
+     "Look",
+     "Right stick",
+     "Mouse"
+    ],
+    [
+     "Jump",
+     "A",
+     "Space"
+    ],
+    [
+     "Attack or fire",
+     "RT",
+     "Left click"
+    ],
+    [
+     "Aim",
+     "LT",
+     "Right click"
+    ],
+    [
+     "Interact",
+     "Y",
+     "E"
+    ],
+    [
+     "Call your beast",
+     "RB",
+     "Q"
+    ],
+    [
+     "Dodge",
+     "B",
+     "Shift"
+    ],
+    [
+     "Pause",
+     "Menu",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. Models, textures, music and sound are original and made in code. 3D drawing uses three.js (MIT). Chakra Petch and Exo 2 are under the SIL Open Font License 1.1.",
+   "readme": "Survival and building with beasts who choose to work beside you, on one island with five lands"
   }
  ]
 }

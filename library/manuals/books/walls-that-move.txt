@@ -1,0 +1,25 @@
+logo WALLS / THAT MOVE
+code walls
+band #f0643c
+frame #1c4437
+deep #10261f
+icon flag
+save The game saves by itself in this browser every five minutes and when you sleep. There are three slots as well. Choose Continue to carry on.
+= story A House That Stays Put
+Joan Pike came to measure trees. The supply boat had other plans.
+She wants dry wood, a roof and a night's sleep. In the morning, one wall is not where she left it.
+" "Nothing stolen. Just... moved."
+= quest Find Out Why
+Build a shelter, ride out the first storm, and follow the clues through Pine Wood, the Cliff Caves and the Frozen Lake to the Builders' Hall.
+# Before You Start
++ flag Play: The hatchet is in the wreck, right in front of you.
++ gears Settings: Picture, sound, buttons, subtitles and hints.
++ clock The day: Food, warmth and rest fall slowly. Sleep after dusk.
+## Difficulty
+| Setting | What it is like |
+| Easy | Slower needs and softer hits |
+| Normal | The peninsula as it is |
+| Hard | They learn faster and come in pairs |
+| Brutal | They ignore light and bait every swing |
+# Using the Controller
+controls
