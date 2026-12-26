@@ -128,7 +128,7 @@ function hookTitle() {                                                    // aft
     const s = Sign.on(3, t); ctx.save(); ctx.globalCompositeOperation = 'soft-light'; const g = ctx.createLinearGradient(0, 180, 0, 380); g.addColorStop(0, 'rgba(255,150,70,' + 0.75 * s + ')'); g.addColorStop(1, 'rgba(255,120,60,0)'); ctx.fillStyle = g; ctx.fillRect(80, 180, 376, 200); ctx.restore();
     txt(ctx, 'A quiet winter in Greywater', 613, 98, 18, G.bone, 'left', { serif: true, normal: true, outline: false });
     this.menu.render(ctx); drawTip(ctx, this.tip, H - 12);
-    txt(ctx, (Real.on() ? 'Version 4.0, Realistic 4K' : 'Version 4.0'), W - 14, H - 12, 9.5, G.pewter, 'right', { normal: true, outline: false }); if (!Save.ok) txt(ctx, 'Playing without storage', W - 14, H - 26, 9.5, G.pewter, 'right', { normal: true, outline: false });
+     if (!Save.ok) txt(ctx, 'Playing without storage', W - 14, H - 26, 9.5, G.pewter, 'right', { normal: true, outline: false });
     const d = Save.data; txt(ctx, d.embers + ' embers', W - 14, 24, 11, G.bone, 'right', { outline: false }); setFont(ctx, 11); UI.icon(ctx, 'ember', W - 26 - ctx.measureText(d.embers + ' embers').width, 20, 11, '#f0a94e');
     Render.post(ctx, {});
   };

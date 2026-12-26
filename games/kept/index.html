@@ -344,7 +344,7 @@ body.mobile .attrs { grid-template-columns: 1fr; }
   <div id="menu"></div>
   <div id="ui"></div>
   <div id="fader"></div>
-  <div id="loading"><div><h1>KEPT</h1><p id="loadmsg">Loading three.js&hellip;</p></div></div>
+  <div id="loading"><div><h1>KEPT</h1><p id="loadmsg">Opening the door&hellip;</p></div></div>
 </div>
 <div id="splash"><div class="sp-eyes"><i></i><i></i></div><div class="sp-c"><h1>KEPT</h1><div class="sp-sub">a first-person horror pet simulator</div><div class="sp-bar"><u></u></div><div class="sp-go">Loading…</div></div><div class="sp-cr">Produced by Jack Orville Rose Jr</div></div>
 <script>
@@ -7457,13 +7457,13 @@ window.K = window.K || {};
       sl('bright', 'Brightness', 0.7, 1.8, 0.05) + sl('contrast', 'Contrast', 0.7, 1.6, 0.05) + sl('sat', 'Saturation', 0, 1.6, 0.05) +
       tog('hc', 'High-contrast UI') + tog('dys', 'Dyslexia-friendly font') + tog('big', 'Larger text') + tog('clock24', '24-hour clock') + tog('fahr', 'Fahrenheit in vet exams') +
       tog('reduce', 'Reduced-motion UI') + tog('muteBlur', 'Mute when tab hidden') + tog('critical', 'Critical alert toasts') + tog('hud', 'Show HUD (F9)') +
-      '<div class="row"><button class="small" data-new>What\'s new in this expansion</button><button class="small" data-def>Reset these options</button></div></div>';
+      '<div class="row"><button class="small" data-def>Reset these options</button></div></div>';
     const m = UI.modal('Options+', html, { cls: 'wide' });
     const changed = () => { st(); Z.optChanges = (Z.optChanges || 0) + 1; if (Z.optChanges >= 5) Z.unlock('tinkerer'); saveOpts(); Z.apply(); };
     m.querySelectorAll('select[data-k]').forEach(s => s.onchange = () => { const k = s.dataset.k, v = s.value; o[k] = (k === 'cb' || k === 'xcol') ? v : +v; changed(); });
     m.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { const k = b.dataset.t; o[k] = !o[k]; b.classList.toggle('on', o[k]); b.textContent = o[k] ? 'On' : 'Off'; changed(); });
     m.querySelectorAll('input[data-s]').forEach(s => s.oninput = () => { o[s.dataset.s] = +s.value; changed(); });
-    m.querySelector('[data-new]').onclick = Z.openWhatsNew;
+    
     m.querySelector('[data-def]').onclick = () => { Object.assign(o, { cb: 'off', hc: false, dys: false, big: false, xcol: 'white', xsize: 1, clock24: false, fahr: false, diff: 1, reduce: false, bright: 1, contrast: 1, sat: 1, muteBlur: true, autosave: 0, critical: true, hud: true }); saveOpts(); Z.apply(); Z.openOptions(); };
   };
   Z.openWhatsNew = function () {

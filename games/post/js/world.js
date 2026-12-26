@@ -177,7 +177,7 @@ W.step = dt => {
   if (W.carry) { P.x += W.carry.mvx || 0; P.z += W.carry.mvz || 0; }
   if (!W.busy) {
     let l = Math.hypot(In.x, In.y); if (l > 1) l = 1; if (l > .12) { const a = Math.atan2(In.y, In.x), [x, z] = flat(Math.cos(a) * l, Math.sin(a) * l); mx = x * 4.7; mz = z * 4.7; P.face = Math.atan2(mx, mz); }
-    if (In.take('a') && (P.ground || P.coy > 0)) { P.vy = JV; P.ground = false; P.coy = 0; P.sq = .2; Snd.play('jump'); W.bits.puff(P.x, P.y + .05, P.z, '#ffffff', 3, 1.2); } else if (In.take('b')) { const e = W.near(); if (e) W.run(() => Stage.play(() => KIND[e.t].use ? KIND[e.t].use(e) : e.use(e), true)); }
+    if (In.take('a')) P.want = .12; else P.want = (P.want || 0) - dt; if (P.want > 0 && (P.ground || P.coy > 0)) { P.vy = JV; P.ground = false; P.coy = 0; P.want = 0; P.sq = .2; Snd.play('jump'); W.bits.puff(P.x, P.y + .05, P.z, '#ffffff', 3, 1.2); } else if (In.take('b')) { const e = W.near(); if (e) W.run(() => Stage.play(() => KIND[e.t].use ? KIND[e.t].use(e) : e.use(e), true)); }
   }
   if (mx || mz) { const nx = P.x + mx * dt, nz = P.z + mz * dt; if (!W.blocked(nx, P.z, P.y)) P.x = nx; else if (P.stuck != null) P.stuck++; if (!W.blocked(P.x, nz, P.y)) P.z = nz; }
   const was = P.ground, [fl, mv] = W.floor(P.x, P.z, P.y); P.vy -= GR * dt; P.y += P.vy * dt; W.carry = null;

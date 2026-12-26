@@ -784,7 +784,7 @@ const _tick=Game.tick.bind(Game);Game.tick=function(dt){if(V.paused||!this.S)ret
 function secondTick(){const S=Game.S,p=Game.cur();if(!S)return;migrate(S);
  if(V.lastMoney!=null&&S.money>V.lastMoney&&S.mode!=="sandbox")S.st.earned+=S.money-V.lastMoney;V.lastMoney=S.money;
  const oldT=S.time;S.time+=2;if(S.time>=1440){S.time-=1440;S.day++;newDay()}if(oldT<360&&S.time>=360)rollWeather();
- if(S.lastDaily!==today()){const y=new Date(Date.now()-864e5).toISOString().slice(0,10);S.streak=S.lastDaily===y?S.streak+1:1;S.lastDaily=today();const r=40+S.streak*10;if(S.mode!=="sandbox")S.money+=r;UI.toast(`Daily reward: +$${r} (streak ${S.streak})`);SFX.coin();log(`Claimed daily reward $${r}.`)}
+ if(S.lastDaily!==today()){S.lastDaily=today();const r=100;if(S.mode!=="sandbox")S.money+=r;UI.toast(`Welcome back! +$${r}`);SFX.coin();log(`Pocket money $${r}.`)}
  if(!p){checkAch();return}
  const T=breedTraits(p.sp,p.breed),k=.12+T.diff*.09,P=PERS[p.pers],d=(s,v)=>p.s[s]=clamp(p.s[s]+v,0,100),frozen=S.mode==="sandbox"&&S.noDecay;
  if(!frozen){if(P.hunger)d("hunger",-k*(P.hunger-1));if(P.happy)d("happy",-k*.5*(P.happy-1));if(P.energy&&!p.sleeping)d("energy",k*.6*(1-P.energy));if(P.hygiene)d("hygiene",k*.7*(1-P.hygiene));
@@ -1740,10 +1740,10 @@ ACH.push(["laser","Red Dot Hunter","Play laser chase",S=>(S.favToy==="_laser")],
 
 /* ---------- UI hooks ---------- */
 const _open5=UI.open.bind(UI);UI.open=function(w){if(w==="boutique")return boutique();if(w==="attrs")return attrsUI();if(w==="about")return about();_open5(w);const b=$("mbox");
- if(w==="hub")b.querySelector(".hubg").insertAdjacentHTML("afterbegin",`<button onclick="UI.open('boutique')"><b>🛍 Boutique</b><span>500 toys · 500 beds · 500 outfits</span></button><button onclick="UI.open('attrs')"><b>🧬 Personality</b><span>20 attributes</span></button><button onclick="UI.open('about')"><b>ℹ About</b><span>Version ${RELEASE} · credits</span></button>`);
+ if(w==="hub")b.querySelector(".hubg").insertAdjacentHTML("afterbegin",`<button onclick="UI.open('boutique')"><b>🛍 Boutique</b><span>500 toys · 500 beds · 500 outfits</span></button><button onclick="UI.open('attrs')"><b>🧬 Personality</b><span>20 attributes</span></button><button onclick="UI.open('about')"><b>ℹ About</b><span>Credits</span></button>`);
  if(w==="store")b.querySelector("h1").insertAdjacentHTML("afterend",`<div class="card" style="border-left:3px solid var(--acc);margin-bottom:10px;cursor:pointer" onclick="UI.open('boutique')"><b>🛍 Visit the Boutique →</b><span class="m">500 toys incl. laser pointers, 500 beds, 500 costumes, outfits, bows & accessories</span></div>`);
  if(w==="pets"&&Game.S)b.querySelectorAll(".card").forEach((c,i)=>{const p=Game.S.pets[i];if(!p.attr)return;const top=ATTRS.map(([k,n])=>[n,p.attr[k]]).sort((x,y)=>y[1]-x[1]).slice(0,3).map(x=>x[0]).join(", ");c.insertAdjacentHTML("beforeend",`<div class="m" style="font-size:11px">Strongest traits: ${top}</div>`)});
- if(w==="title"){const tg=b.querySelector(".tag");const cr=b.querySelector(".credit");if(cr)cr.innerHTML=`Version ${RELEASE} · Produced by Jack Orville Rose Jr · <a href="#" onclick="UI.open('about');return false" style="color:inherit">About</a>`}};
+ if(w==="title"){const tg=b.querySelector(".tag");const cr=b.querySelector(".credit");if(cr)cr.innerHTML=`Produced by Jack Orville Rose Jr · <a href="#" onclick="UI.open('about');return false" style="color:inherit">About</a>`}};
 function about(){UI.show(`<h1>PawPrint</h1><p style="margin:14px 0;line-height:1.7">A hands-on 3D virtual pet simulator with ${Object.keys(SPECIES).reduce((s,k)=>s+breedList(k).length,0)} animals across ${Object.keys(SPECIES).length} species, Story, Sandbox, Classic Care and Vet modes, an animal encyclopedia, and a boutique of ${TOYS.length+BEDS.length+WEAR.length} items.</p>
  <div class="lgrid"><div><span>Produced by</span>Jack Orville Rose Jr</div><div><span>Version</span>${RELEASE}</div><div><span>Engine</span>three.js (WebGL)</div><div><span>Platforms</span>Desktop & mobile browsers</div></div>
  <p class="m" style="margin-top:14px;font-size:12px">Animal information is educational. Primates and other wild animals appear in a sanctuary-keeper role; they are not suitable pets in real life. © 2026 Jack Orville Rose Jr. All rights reserved.</p>`)}

@@ -6906,7 +6906,7 @@ PS.UI = (function () {
   /* ---------------- about ---------------- */
   function aboutHTML() {
     return `<h2>About PetVerse </h2><div class="about"><div class="sp-logo small"><span class="sp-paw">🐾</span><span class="sp-name">PetVerse</span></div>
-      <div class="kv"><span>Version</span><b>${PS.RELEASE} · v${PS.VERSION}</b></div><div class="kv"><span>Produced by</span><b>${PS.PRODUCER}</b></div>
+      <div class="kv"><span>Produced by</span><b>${PS.PRODUCER}</b></div>
       <div class="kv"><span>Content</span><b>${D.SPECIES_ORDER.length} species · ${Object.values(D.BREEDS).reduce((a, b) => a + b.length, 0)} breeds · ${D.RECIPES.length} recipes · ${D.DISEASES.length} vet conditions</b></div>
       <div class="kv"><span>Engine</span><b>three.js · procedural models, fur, audio</b></div>
       <p class="dim sm">Recipes and veterinary content are for education and fun, not professional advice.</p></div>`;
@@ -6948,7 +6948,7 @@ PS.UI = (function () {
   UI.showMenu = function () {
     baseMenu(); setModeClass('menu');
     const btns = document.querySelector('.menu-btns'); if (btns && !btns.querySelector('[data-act=ency]')) { const b = document.createElement('button'); b.className = 'big'; b.dataset.act = 'ency'; b.innerHTML = '<b>📚 Encyclopedia</b><small>Learn about every species and breed</small>'; btns.appendChild(b); }
-    const foot = document.querySelector('.menu-card .foot'); if (foot) foot.innerHTML = `${UI.isMobile() ? 'One finger: orbit · two fingers: pinch-zoom & pan · tap a pet to select' : 'Drag: orbit · right/shift-drag: pan · scroll or ＋/－: zoom · click a pet to select'}<br><span class="credit">${PS.RELEASE} · v${PS.VERSION} · Produced by ${PS.PRODUCER} · <a href="#" data-act="about">About</a></span>`;
+    const foot = document.querySelector('.menu-card .foot'); if (foot) foot.innerHTML = `${UI.isMobile() ? 'One finger: orbit · two fingers: pinch-zoom & pan · tap a pet to select' : 'Drag: orbit · right/shift-drag: pan · scroll or ＋/－: zoom · click a pet to select'}<br><span class="credit">Produced by ${PS.PRODUCER} · <a href="#" data-act="about">About</a></span>`;
   };
   // settings additions (append a section after the modal renders)
   const mo = new MutationObserver(() => {
@@ -6958,7 +6958,7 @@ PS.UI = (function () {
       d.innerHTML = `<h4>📱 Mobile & touch</h4><div class="pills">${['auto', 'on', 'off'].map(m => `<button class="pill ${G.settings.mobileMode === m ? 'on' : ''}" data-act="s_mobile" data-id="${m}">${{ auto: 'Auto-detect', on: 'Mobile mode ON', off: 'Desktop layout' }[m]}</button>`).join('')}</div>
         <label class="tog"><input type="checkbox" data-act="s_camPad" ${G.settings.camPad ? 'checked' : ''}> Show on-screen camera & zoom pad</label>
         <label class="tog"><input type="checkbox" data-act="s_haptics" ${G.settings.haptics ? 'checked' : ''}> Vibration feedback (phones)</label>
-        <h4>ℹ️ About</h4><p class="dim sm">${PS.RELEASE} · v${PS.VERSION} · Produced by ${PS.PRODUCER} · <a href="#" data-act="about">More</a></p>`;
+        <h4>ℹ️ About</h4><p class="dim sm">Produced by ${PS.PRODUCER} · <a href="#" data-act="about">More</a></p>`;
       tools.appendChild(d);
     }
     // "learn more" on adopt preview

@@ -996,7 +996,7 @@ THE TEN ENDINGS (chosen in this order, first match wins):
 10. SHOWED: Everything else.
 
 THE BOT SPEED RUN: from the start screen choose "Watch Bot Speed Run" to watch a bot play Week 1 at up to 12x. Keys 1-4 change speed, Space pauses, Esc stops. It never touches your save.`},
-{n:'WK6',t:'FARMING & TOOLS 2.0: 25 IMPROVEMENTS',b:`Every number below is checked by an automated test.
+{n:'WK6',t:'FARMING AND TOOLS',b:`
 TOOLS
 1. Four tiers per tool: Basic, Copper, Silver, Gold (hoe, can, sickle, axe, hammer). Buy upgrades from Brothers Lumber: 400g+5 wood, 1000g+10 wood, 2500g+20 wood.
 2. Stamina cost drops 25% per tier: hoe 3/2/2/1, axe 4/3/2/1.
@@ -1025,7 +1025,7 @@ CROPS
 24. Every harvest has a 15% chance to drop one free seed.
 25. The hotbar shows tier badges (Cu, Ag, Au), the can charges, and AUTO when Auto-tool is on.
 Keys: T auto-tool, [ ] cycle, X eat, F fertilize, P sprinkler, K stats.`},
-{n:'WK7',t:'UI 2.0: 50 IMPROVEMENTS',b:`50 UI IMPROVEMENTS (all covered by automated checks)
+{n:'WK7',t:'SCREENS AND MENUS',b:`
 TOP BAR
 1. Time-of-day bar under the clock. 2. Weather icons. 3. Floating +/- gold popups. 4. Stamina shown as 80/100. 5. Stamina bar flashes below 20. 6. Date colored by season. 7. Festival badge on festival days. 8. Tomorrow's forecast icon.
 MAP AND GOALS
@@ -1065,7 +1065,7 @@ Dog: collars and a mouth item (bone, ball, stick, slipper, carrot). Cat: ear bow
 Open the Wardrobe from the pause menu, your house or the cottage. Switching to a human farmer in the picker swaps you back.
 SIX PICKER PAGES
 There are now 300 characters over six tabs: Story I, Everyday I, Animals I, then Story II, Everyday II and Animals II (50 each). Two more tabs, Themed I and Themed II, hold 70 themed characters in seven rows of ten: Rednecks, Halloween, Christmas, Easter, City folk, Country folk and Funny.`},
-{n:'WK10',t:'GAMEPLAY 2.0: 50 IMPROVEMENTS',b:`FRIENDS (keys: talk with E, gift from the talk menu)
+{n:'WK10',t:'FRIENDS AND SEASONS',b:`FRIENDS (keys: talk with E, gift from the talk menu)
 Birthdays: Marlowe Spr 8, Annika Sum 14, Nadia Fall 5, Ellery Win 17, Evie Sum 27 (gifts count extra). Gift tastes: everyone loves, likes or hates different things. One gift per day. Birthdays show on the calendar. Heart events fire at 2, 4, 6 and 8 hearts. Ask for news in the talk menu. A second chat each day gives +1. Hearts fade after 8 days of silence. Friends at 4+ hearts mail you packages. Attending a festival gives +3 affection and 50g.
 TOWN AND MONEY
 Town hall: request board (deliver for gold), bank (deposit and weekly interest), loans, difficulty setting, calendar. Sell wood, flowers and cows. Seed coupons after 10 seeds; Wednesday seed sale (-10%). Shipping milestones pay bonuses. Silo (400g + 20 wood) raises fodder cap from 40 to 100.
@@ -4065,7 +4065,7 @@ function lsRows(){const T=LS.tab,R=[];
   bt('Check for updates','CHECK',lsUpdate,'Looks for a newer version.');bt('Report a bug','OPEN',lsBug,'Opens a prefilled GitHub issue.');
   bt('Share the game','SHARE',lsShare,'Share a link with a friend.');bt('Privacy policy','OPEN',()=>lsOpenUrl(LWSITE+'privacy.html'),'Short version: no accounts, no tracking, saves stay on your device.',LWSITE+'privacy.html');
   bt('Source code and license','OPEN',()=>lsOpenUrl('https://github.com/'+LWREPO),'MIT licensed code. All art original.',null);
-  bt('Credits','VIEW',()=>{LS.msg={t:'Credits',l:['LANTERN WOODS: THE LAST LIGHT','Design, code, art and music: made with Claude','All sprites and sounds are original and drawn or','generated in code. No outside assets.','','Thank you for playing.','v'+LWVER]}},'')}
+  bt('Credits','VIEW',()=>{LS.msg={t:'Credits',l:['LANTERN WOODS: THE LAST LIGHT','Produced by Jack Orville Rose Jr','','Thank you for playing.']}},'')}
  return R}
 function lsFirst(){const R=lsRows();const i=R.findIndex(r=>r.ty!='in');return i<0?0:i}
 function lsMove(d){const R=lsRows();let i=LS.sel;for(let n=0;n<R.length;n++){i=(i+d+R.length)%R.length;if(R[i].ty!='in')break}LS.sel=i}

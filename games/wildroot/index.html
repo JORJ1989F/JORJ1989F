@@ -8,7 +8,7 @@
 <!-- Set owner/repo so the Downloads tab links to your releases. On github.io project pages it is detected automatically. -->
 <meta name="wildroot-repo" content="">
 <meta name="wildroot-ios" content="">
-<title>Wildroot — 3D Survival (v5.1)</title>
+<title>Wildroot</title>
 <meta name="author" content="Jack Orville Rose Jr">
 <!-- Produced by Jack Orville Rose Jr -->
 <style>
@@ -2312,7 +2312,7 @@ document.addEventListener('input',e=>{if(e.target.id==='denIn'){ui.density=+e.ta
 function showTitle(){
  screen='title';$('title').classList.remove('hidden');$('hud').classList.add('hidden');$('touch').classList.add('hidden');$('death').classList.add('hidden');
  const m=ui.mode,sv=['story','survival','sandbox'].filter(hasSave);
- $('title').innerHTML=`<h1>WILDROOT<small>A 3D SURVIVAL GAME · v${VERSION}</small><small style="text-transform:none;margin-top:5px">Produced by Jack Orville Rose Jr</small></h1>
+ $('title').innerHTML=`<h1>WILDROOT<small>A SURVIVAL GAME</small><small style="text-transform:none;margin-top:5px">Produced by Jack Orville Rose Jr</small></h1>
  <h3>Choose a mode</h3><div class="cards">${Object.keys(MODES).map(k=>`<div class="card ${m===k?'on':''}" data-mode="${k}"><b>${MODES[k][0]}</b>${MODES[k][1]}${hasSave(k)?'<div class="perk">● Save found</div>':''}</div>`).join('')}</div>
  <h3>Choose your character</h3><div class="cards">${CHARS.map(c=>`<div class="card ${ui.char===c.id?'on':''}" data-char="${c.id}" style="width:155px"><canvas data-ch="${c.id}" width="90" height="92"></canvas><b>${c.name} · ${c.role}</b><div class="perk">${c.perk}</div></div>`).join('')}</div>
  <div class="row" style="margin-top:6px"><label style="color:var(--dim);font-size:13px;display:flex;align-items:center;gap:10px">Item density <input type="range" id="denIn" min="25" max="200" step="5" value="${ui.density}" style="width:240px;accent-color:#c8a840"> <b id="denVal" style="color:var(--ink);min-width:150px">${denLabel(ui.density)}</b></label></div>
@@ -2512,7 +2512,7 @@ function renderPause(){
  <label><input type="checkbox" data-set="hostile" ${st.hostile?'checked':''}> Hostile creatures (predators, snakes, bees, bugs)</label>
  <label><input type="checkbox" data-set="mute" ${st.mute?'checked':''}> Mute sound</label>
  <label>Time speed <select data-set="timeScale" style="background:#0b0e09;color:var(--ink);border:2px solid var(--line);padding:3px">${[1,2,4,8].map(v=>`<option ${st.timeScale===v?'selected':''}>${v}</option>`).join('')}</select> ×</label></div>
- <div class="h3" style="margin-top:22px">ABOUT</div><p style="color:var(--dim);font-size:13px;line-height:1.5">Wildroot v${VERSION}. ${ITEM_COUNT} items · ${RECIPES.length} craft plans. Progress is saved in this browser. Mode: ${MODES[G.mode][0]}.</p></div>
+ <div class="h3" style="margin-top:22px">ABOUT</div><p style="color:var(--dim);font-size:13px;line-height:1.5">${ITEM_COUNT} items · ${RECIPES.length} craft plans. Progress is saved in this browser. Mode: ${MODES[G.mode][0]}.</p></div>
  <div class="pr"><div class="h3">CONTROLS</div>WASD move · Shift run<br>Drag right button or [ ] look around · O view<br>Mouse aim · Click/Space use<br>E interact · F eat/drink<br>Z sleep · R rest<br>V sneak · T remove leeches/ticks<br>1-9 / wheel hotbar<br>I pack · N notebook<br>J journal · M map<br>Right-click / X pick up built things<br><div class="h3">TIPS</div><span style="color:var(--dim)">Sneak up on prey by standing still. Hold food and skittish animals relax. Fence your tamed animals and keep a trough of hay. Raw food spoils: cook, dry or smoke it. Light a torch to smoke out bee hives. Wear boots against snakes. Gloves stop rashes. Tundra nights freeze: wear a coat and sit by a fire. Desert noon overheats.</span></div>`;
 }
 $('panel').addEventListener('click',e=>{
@@ -5726,7 +5726,6 @@ function toggleHelp24(){const o=document.getElementById('helpX');if(o){o.remove(
  <tr><td><kbd>I</kbd> <kbd>N</kbd> <kbd>J</kbd> <kbd>M</kbd></td><td>Pack · Notebook (crafting) · Journal · Map</td></tr>
  <tr><td><kbd>Esc</kbd></td><td>Menu (settings, save, interface options)</td></tr>
  <tr><td><kbd>F1</kbd> / <kbd>?</kbd></td><td>This help</td></tr>
- <tr><td><kbd>F3</kbd></td><td>Debug readout</td></tr>
  <tr><td><kbd>F10</kbd></td><td>Hide or show the HUD</td></tr>
  <tr><td>Minimap</td><td>Click to open the full map</td></tr>
  <tr><td>Quest panel</td><td>Click its title to fold it</td></tr></table>
@@ -5769,7 +5768,7 @@ showTitle=function(){
  _showTitleV24.apply(null,arguments);
  const t=document.getElementById('title');if(!t||t.querySelector('#verChip'))return;
  const c=document.createElement('div');c.id='verChip';c.style.cssText='margin-top:14px;font-size:12px;color:var(--dim);text-align:center';
- c.innerHTML=`v${VERSION} · press <kbd>F1</kbd> in game for controls · interface options live in the Esc menu`;t.appendChild(c)};
+ c.innerHTML=`Press <kbd>F1</kbd> in game for controls · interface options live in the Esc menu`;t.appendChild(c)};
 if(typeof screen!=='undefined'&&screen==='title')showTitle();
 // ================= v2.5 : MAP OVERHAUL (50 changes, numbered in comments) =================
 const ML25K='wildroot_maplayers';
@@ -7876,7 +7875,7 @@ renderPause=function(){
  _rp34.apply(null,arguments);
  const pl=document.querySelector('#pbody .pl');if(!pl||panelName!=='pause'||pl.querySelector('#spX'))return;
  const b=document.createElement('div');b.id='spX';b.style.cssText='margin-top:12px;border:2px solid var(--line);border-radius:0;padding:8px 10px;background:#141b12';
- b.innerHTML=`<h4 style="color:var(--accent);font-size:13px;margin-bottom:6px;letter-spacing:1px">SPRITE STYLE</h4><div style="font-size:13px;margin:4px 0">Art style <select id="spSel"><option value="new" ${SP34.style==='new'?'selected':''}>New (v3.4)</option><option value="classic" ${SP34.style==='classic'?'selected':''}>Classic</option></select> <span style="color:var(--dim)">characters, trees, plants, animals, structures, tools</span></div>`;
+ b.innerHTML=`<h4 style="color:var(--accent);font-size:13px;margin-bottom:6px;letter-spacing:1px">SPRITE STYLE</h4><div style="font-size:13px;margin:4px 0">Art style <select id="spSel"><option value="new" ${SP34.style==='new'?'selected':''}>Detailed</option><option value="classic" ${SP34.style==='classic'?'selected':''}>Classic</option></select> <span style="color:var(--dim)">characters, trees, plants, animals, structures, tools</span></div>`;
  pl.appendChild(b);
  b.querySelector('#spSel').onchange=e=>{SP34.style=e.target.value;sp34Save();SC34.clear()};
 };
@@ -8127,7 +8126,7 @@ renderPause=function(){
  const pl=document.querySelector('#pbody .pl');if(!pl||panelName!=='pause'||pl.querySelector('#fx35'))return;
  const b=document.createElement('div');b.id='fx35';b.style.cssText='margin-top:12px;border:2px solid var(--line);border-radius:0;padding:8px 10px;background:#141b12';
  const ck=(k,l)=>`<label style="display:block;font-size:13px;margin:3px 0"><input type="checkbox" data-fx="${k}" ${SP35[k]?'checked':''}> ${l}</label>`;
- b.innerHTML=`<h4 style="color:var(--accent);font-size:13px;margin-bottom:6px;letter-spacing:1px">EXPEDITION &amp; EFFECTS</h4>${G&&G.chron?'<button id="exlBtn" style="margin-bottom:6px">📒 Open '+CHNAME()+' Log</button>':''}${ck('arrow','Objective arrow and distance (story modes)')}${ck('jfx','Jungle effects: light shafts, leaves, fireflies, parrots')}${ck('ripple','Water ripples when wading')}${ck('fps','Debug overlay (F3)')}<div style="font-size:13px;margin:4px 0">Wind sway <input type="range" min="0" max="2" step=".1" value="${SP35.sway}" data-fxr="sway" style="vertical-align:middle"></div>`;
+ b.innerHTML=`<h4 style="color:var(--accent);font-size:13px;margin-bottom:6px;letter-spacing:1px">EXPEDITION &amp; EFFECTS</h4>${G&&G.chron?'<button id="exlBtn" style="margin-bottom:6px">📒 Open '+CHNAME()+' Log</button>':''}${ck('arrow','Objective arrow and distance (story modes)')}${ck('jfx','Jungle effects: light shafts, leaves, fireflies, parrots')}${ck('ripple','Water ripples when wading')}<div style="font-size:13px;margin:4px 0">Wind sway <input type="range" min="0" max="2" step=".1" value="${SP35.sway}" data-fxr="sway" style="vertical-align:middle"></div>`;
  pl.appendChild(b)};
 document.addEventListener('change',e=>{const k=e.target&&e.target.dataset&&e.target.dataset.fx;if(k){SP35[k]=e.target.checked?1:0;sp35Save()}});
 document.addEventListener('input',e=>{if(e.target&&e.target.dataset&&e.target.dataset.fxr){SP35[e.target.dataset.fxr]=+e.target.value;sp35Save()}});
@@ -8182,7 +8181,7 @@ renderPause=function(){
  b.appendChild(d)};
 document.addEventListener('change',e=>{const k=e.target&&e.target.dataset&&e.target.dataset.f36;if(k){SP36[k]=e.target.checked?1:0;sp36Save()}});
 // guide additions
-if(typeof GUIDE32!=='undefined'){const g=GUIDE32.find(x=>x[0]==='weather');if(g)g[2]+='<p class="gd-note"><b>v3.6 atmosphere.</b> The screen edge pulses red when health is low and turns blue when you are freezing. At night there are stars and the odd shooting star; sand, snow and mud keep your footprints for a while, and running kicks up dust. All of these can be turned off in the Esc menu under Expedition &amp; Effects.</p>'}
+if(typeof GUIDE32!=='undefined'){const g=GUIDE32.find(x=>x[0]==='weather');if(g)g[2]+='<p class="gd-note">The screen edge pulses red when health is low and turns blue when you are freezing. At night there are stars and the odd shooting star; sand, snow and mud keep your footprints for a while, and running kicks up dust. All of these can be turned off in the Esc menu under Expedition &amp; Effects.</p>'}
 if(typeof screen!=='undefined'&&screen==='title')showTitle();
 // ===== v3.7 =====
 // --- 1. new dishes, drinks and a salve (20 items, 21 plans incl. salve)
@@ -8287,7 +8286,7 @@ const TIPS37=['Taste unknown plants from the Pack before you rely on them.','Boi
 const _st37=showTitle;showTitle=function(){const r=_st37.apply(null,arguments);try{let d=document.getElementById('tip37');if(!d){d=document.createElement('div');d.id='tip37';d.style.cssText='position:fixed;left:0;right:0;bottom:14px;text-align:center;font-size:13px;color:#cfd8b0;text-shadow:0 1px 2px #000;z-index:5;pointer-events:none';document.body.appendChild(d)}d.textContent='Tip: '+TIPS37[Math.floor(Math.random()*TIPS37.length)];d.style.display='block'}catch(e){}return r};
 const _bp37=beginPlay;beginPlay=function(){const d=document.getElementById('tip37');if(d)d.style.display='none';return _bp37.apply(null,arguments)};
 // --- 6. guide
-if(typeof GUIDE32!=='undefined'){const i=GUIDE32.findIndex(g=>g[0]==='tips');GUIDE32.splice(i<0?GUIDE32.length:i,0,['v37','New in v3.7','<p>Twenty new dishes (flatbread, honey cake, chowder, pies, skewers, porridges, stews, broths, curd, honey tea and more), a herbal salve, 42 new achievements and a set of atmosphere effects. Open <b>Adventure Stats</b> from the Esc menu to see your totals. Every effect has a checkbox in Esc under Expedition &amp; Effects.</p>'])}
+if(typeof GUIDE32!=='undefined'){const i=GUIDE32.findIndex(g=>g[0]==='tips');GUIDE32.splice(i<0?GUIDE32.length:i,0,['v37','More food and records','<p>Twenty new dishes (flatbread, honey cake, chowder, pies, skewers, porridges, stews, broths, curd, honey tea and more), a herbal salve, 42 new achievements and a set of atmosphere effects. Open <b>Adventure Stats</b> from the Esc menu to see your totals. Every effect has a checkbox in Esc under Expedition &amp; Effects.</p>'])}
 if(typeof screen!=='undefined'&&screen==='title')showTitle();
 // ===== v3.8: fairer start, calmer insects, small quality-of-life =====
 // Story mode: predators and insects ignore you during the first daylight hours
@@ -8328,7 +8327,7 @@ v10Overlay=function(dt){
  if(G.settings&&G.settings.hostile&&now-warn38>45000){for(const a of animals){const D=ANIMALS[a.d];if(D&&D.beh==='a'&&a.agro>0&&Math.hypot(a.x-P.x,a.y-P.y)<9){warn38=now;toast('⚠ '+D.name+' is hunting you! Roll (G) or fight back.','bad');break}}}
 };
 // 4. guide
-if(typeof GUIDE32!=='undefined'){const i=GUIDE32.findIndex(g=>g[0]==='v37');GUIDE32.splice(i<0?GUIDE32.length:i+1,0,['v38','New in v3.8','<p><b>Fairer start.</b> No insects or dangerous animals spawn close to where you wake, and in Story mode predators ignore you during the first day. A few sticks, stones and flint are always lying near the start. Bees, hornets and ants now only attack when you stand very close or hurt one of them, and a sting is milder and not guaranteed. A poultice still cures it.</p><p><b>Well rested.</b> Sleeping until your energy is high gives +8% speed for 3 minutes. <b>Sparkles</b> show loose sticks and stones, and the game warns you when a predator starts hunting you.</p>'])}
+if(typeof GUIDE32!=='undefined'){const i=GUIDE32.findIndex(g=>g[0]==='v37');GUIDE32.splice(i<0?GUIDE32.length:i+1,0,['v38','A fair start','<p><b>Fairer start.</b> No insects or dangerous animals spawn close to where you wake, and in Story mode predators ignore you during the first day. A few sticks, stones and flint are always lying near the start. Bees, hornets and ants now only attack when you stand very close or hurt one of them, and a sting is milder and not guaranteed. A poultice still cures it.</p><p><b>Well rested.</b> Sleeping until your energy is high gives +8% speed for 3 minutes. <b>Sparkles</b> show loose sticks and stones, and the game warns you when a predator starts hunting you.</p>'])}
 if(typeof screen!=='undefined'&&screen==='title')showTitle();
 // ===== v3.9: mobile start page + more =====
 const MOBK='wildroot_mobile';
@@ -8370,7 +8369,7 @@ function mobRender(){
  if(st){const off=CHOFF(m),cnt=CHTOT(m),max=chMax(m);if(ui[cur]-off>max)ui[cur]=off+max;
   chap=`<h3>Start at chapter</h3><select id="mChap">${STATIC_MAPS.slice(off,off+cnt).map((mp,j)=>{const i=j+off,c=j+1;return `<option value="${i+1}" ${c>max?'disabled':''} ${ui[cur]===i+1?'selected':''}>${c}. ${mp.name}${c>max?' (locked)':''}</option>`}).join('')}</select>`}
  const touchOn=TC.mode==='on';
- h.innerHTML=`<div class="mw"><h1>WILDROOT</h1><div class="sub">MOBILE · v${VERSION}</div>
+ h.innerHTML=`<div class="mw"><h1>WILDROOT</h1>
  ${sv.length?`<h3>Continue</h3>${sv.map(k=>`<button class="primary big" data-cont="${k}">▶ Continue ${MODES[k][0]}</button>`).join('')}`:''}
  <h3>Mode</h3>${Object.keys(MODES).map(k=>`<div class="mc ${m===k?'on':''}" data-mm="${k}"><i>${MOBICON[k]||'🎮'}</i><div><b>${MODES[k][0]}</b><span>${MODES[k][1]}</span></div></div>`).join('')}
  ${chap}
@@ -8469,7 +8468,7 @@ document.documentElement.style.overscrollBehavior='none';document.body.style.ove
  for(const [id,n,d,v] of [['a39_day150','Five Seasons','Survive to day 150.',150],['a39_day250','Old Hand','Survive to day 250.',250]])ACH.push([id,n,d,()=>dayNum()>=v]);
 })();
 if(typeof TIPS37!=='undefined')TIPS37.push('On a phone, tap the 📱 Mobile Version button for a touch-friendly start page.','Wool cloak and socks keep you warm in winter.','Honey Milk and Berry Tea are quick warm drinks.','Curd comes from heating milk at a fire.','A rested sleep gives a short speed boost.','Sparkles mark loose sticks and stones.');
-if(typeof GUIDE32!=='undefined'){const i=GUIDE32.findIndex(g=>g[0]==='v38');GUIDE32.splice(i<0?GUIDE32.length:i+1,0,['v39','New in v3.9 and the mobile page','<p><b>Mobile start page.</b> On the home screen press <b>📱 Mobile Version</b> (phones and tablets open it automatically the first time). It has big mode cards, a chapter picker, a character strip, touch / left-handed / battery-saver switches, full screen, a seed and density control, and guide and index buttons. Use <b>Switch to desktop view</b> at the bottom to go back.</p><p>On a phone the game keeps the screen awake, pauses and saves when you switch apps, blocks the long-press menu and pull-to-refresh, and suggests landscape if you hold the phone upright.</p><p><b>New gear and food.</b> Ten clothing pieces (wool cloak, cap, mittens, socks, lined boots, reed rain cloak, straw hat, bone bracers, leather cap, hide poncho), ten dishes and drinks, and 30 more achievements.</p>'])}
+if(typeof GUIDE32!=='undefined'){const i=GUIDE32.findIndex(g=>g[0]==='v38');GUIDE32.splice(i<0?GUIDE32.length:i+1,0,['v39','Playing on a phone','<p><b>Mobile start page.</b> On the home screen press <b>📱 Mobile Version</b> (phones and tablets open it automatically the first time). It has big mode cards, a chapter picker, a character strip, touch / left-handed / battery-saver switches, full screen, a seed and density control, and guide and index buttons. Use <b>Switch to desktop view</b> at the bottom to go back.</p><p>On a phone the game keeps the screen awake, pauses and saves when you switch apps, blocks the long-press menu and pull-to-refresh, and suggests landscape if you hold the phone upright.</p><p><b>New gear and food.</b> Ten clothing pieces (wool cloak, cap, mittens, socks, lined boots, reed rain cloak, straw hat, bone bracers, leather cap, hide poncho), ten dishes and drinks, and 30 more achievements.</p>'])}
 if(typeof screen!=='undefined'&&screen==='title')showTitle();
 // ===== v4.0 audio: mixer, 100+ synthesized sound effects, 20 generative songs =====
 const SA=Object.assign({music:.55,sfx:.8,musicOn:1,song:'auto',amb:1},(()=>{try{return JSON.parse(localStorage.getItem('wildroot_audio')||'{}')}catch(e){return {}}})());
@@ -12040,7 +12039,7 @@ const HELP=[
  ['Survival basics','<div class="card">Hunger, thirst, warmth and rest all drain. Forage berries and roots first, find clean water, and build a campfire before night. Sticks and stones craft your first tools in the Notebook <kbd>N</kbd>. Check the Journal <kbd>J</kbd> Body tab when you feel unwell: it names each ailment and its cure.</div>'],
  ['FAQ','<details><summary>How do I save?</summary>The game autosaves about every 45 seconds, when you leave the tab, and when you choose Save &amp; quit. Load game on the start screen can export a copy.</details><details><summary>My progress vanished.</summary>Saves live in this browser. Clearing site data, private windows and some privacy modes remove them. Export a save file to keep a copy.</details><details><summary>The game runs slowly.</summary>Open Settings, then Picture, and lower the quality or the resolution. The classic 2D look runs on almost anything.</details><details><summary>Can I share a world?</summary>Yes. Pause, open This world and copy the link. Or start a new game, open Place and use today’s world, which is the same for everyone.</details><details><summary>Is anything sent to a server?</summary>No. Wildroot runs entirely in your browser and has no accounts or tracking.</details>']];
 function renderHub(tab){
- const tabs=[['settings','Settings'],['demo','Demo'],['dl','Downloads'],['saves','Saves'],['help','Help'],['stats','Stats'],['new','What\'s new'],['about','About']];
+ const tabs=[['settings','Settings'],['demo','Demo'],['dl','Downloads'],['saves','Saves'],['help','Help'],['stats','Stats'],['about','About']];
  let body='';
  if(tab==='settings'){
   const sel=(k,opts)=>'<select data-k="'+k+'">'+opts.map(o=>'<option value="'+o[0]+'"'+(String(SET[k])===String(o[0])?' selected':'')+'>'+o[1]+'</option>').join('')+'</select>';
@@ -12081,7 +12080,7 @@ function renderHub(tab){
  }else if(tab==='new'){
   body='<h3>WHAT\'S NEW</h3>'+CHG.map(c=>'<div class="card"><b>v'+c[0]+' · '+c[1]+'</b><br>'+c[2]+'</div>').join('');
  }else{
-  body='<h3>ABOUT</h3><div class="card"><b style="font-size:20px">WILDROOT</b> v'+VERSION+'<br>A realistic 3D survival game for the browser.</div><div class="card"><b>Credits</b><br>Design and direction: Jeck<br>Programming, art and sound: Claude (Anthropic)<br>3D people from MakeHuman (CC0), walking from the CMU motion capture library, ground and rock photographs from Poly Haven and ambientCG (CC0), tree pictures from EZ-Tree (MIT), drawn with three.js (MIT). The full list is in LICENSES.txt next to the game.</div><div class="card"><b>Privacy</b><br>Wildroot loads only its own files from this site, has no accounts and collects no data. Saves, settings and statistics stay in this browser\'s local storage.</div><div class="card"><b>Support</b><br>How to play has a Copy report button.</div>';
+  body='<h3>ABOUT</h3><div class="card"><b style="font-size:20px">WILDROOT</b><br>A realistic 3D survival game for the browser.</div><div class="card"><b>Credits</b><br>Produced by Jack Orville Rose Jr<br>3D people from MakeHuman (CC0), walking from the CMU motion capture library, ground and rock photographs from Poly Haven and ambientCG (CC0), tree pictures from EZ-Tree (MIT), drawn with three.js (MIT). The full list is in LICENSES.txt next to the game.</div><div class="card"><b>Privacy</b><br>Wildroot loads only its own files from this site, has no accounts and collects no data. Saves, settings and statistics stay in this browser\'s local storage.</div><div class="card"><b>Support</b><br>How to play has a Copy report button.</div>';
  }
  $e('hb416').innerHTML='<div class="th" role="tablist">'+tabs.map(t=>'<button role="tab" data-tab="'+t[0]+'" class="'+(t[0]===tab?'on':'')+'">'+t[1]+'</button>').join('')+'<button class="x" data-close="1" aria-label="Close">✕ Close</button></div><div class="bd">'+body+'</div>';
  L.tab=tab}

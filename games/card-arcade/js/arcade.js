@@ -31,7 +31,7 @@
     let shown=0;
     for(const [title,all]of groups){if(view==='shelves'&&!query&&title!==category)continue;const games=all.filter(e=>!query||(e.t+' '+e.d+' '+title).toLowerCase().includes(query));if(!games.length)continue;shown+=games.length;html+='<section class="hub-collection'+(!query&&title==='Solitaire'?' featured-collection':'')+'"><div class="collection-heading"><h3 class="hub-label">'+title+'</h3><span class="collection-count">'+games.length+' games</span></div><div class="arcade-grid">'+games.map(tile).join('')+'</div></section>'}
     if(query&&!shown)html+='<p class="hub-empty">No matching games.</p>';
-    html+='<div class="hub-tools"><button class=alt data-a=carousel>Carousel view</button><button class=alt data-a=guides>How to Play</button><button class=alt data-a=io>Save / Load</button><button class=alt data-a=about>About</button><button class=alt data-a=notes>Release Notes</button></div>';modal(html);
+    html+='<div class="hub-tools"><button class=alt data-a=carousel>Carousel view</button><button class=alt data-a=guides>How to Play</button><button class=alt data-a=io>Save / Load</button><button class=alt data-a=about>About</button></div>';modal(html);
   };
   menu=gridMenu;
   A.menu=menu;

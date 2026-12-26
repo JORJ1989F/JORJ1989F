@@ -416,7 +416,7 @@ export class UI{
       mk('p','dim','This page is deliberately general. Services differ by country and city, and this game does not want to give you a wrong phone number.'),
       this.opts([{label:'Back',run:()=>this.back()}])]);
   }
-  credits(){this.show('help','Credits','',[mk('p','','Living Rough. Produced by Jack Orville Rose Jr. Design, code and writing made with Claude. Built on Three.js. Every model, texture and sound effect is made in code as the game loads. Type: Barlow and Kalam, under the SIL Open Font License.'),mk('p','dim','With respect to everyone for whom this is not a game.'),this.opts([{label:'Back',run:()=>this.back()}])]);}
+  credits(){this.show('help','Credits','',[mk('p','','Living Rough. Produced by Jack Orville Rose Jr. Uses Three.js (MIT). Type: Barlow and Kalam, under the SIL Open Font License.'),mk('p','dim','With respect to everyone for whom this is not a game.'),this.opts([{label:'Back',run:()=>this.back()}])]);}
   ending(id){
     const g=this.g,s=g.sim.s,E=ENDINGS[id],n=[mk('p','big',E.text)],ep=mk('div','epi');
     for(const k in NPCS)if(s.known['npc_'+k])ep.appendChild(mk('p','',(s.rel[k]||0)>=30?NPCS[k].epiGood:NPCS[k].epiOk));

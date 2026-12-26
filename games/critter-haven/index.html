@@ -303,6 +303,13 @@ body.mobile .mob-only { display: inherit; }
 .mob-only { display: none; }
 #mobileMenu { position: fixed; top: var(--hdr); right: 0; z-index: 45; width: min(320px, 90vw); display: flex; flex-direction: column; }
 #mobileMenu button { text-align: left; padding: 16px; border: 0; border-bottom: 1px solid var(--line); font-size: 13px; text-transform: none; letter-spacing: 0; }
+/* phone held sideways: narrow panels at the edges, so the garden stays in view */
+@media (orientation: landscape) and (max-height: 520px) {
+  html body.mobile #petPanel { left: 0; right: auto; top: calc(var(--hdr) + 4px); bottom: calc(var(--dock) + 4px); width: 232px; max-height: none; overflow-y: auto; }
+  html body.mobile #petPanel.mini { bottom: auto; }
+  html body.mobile #storyPanel { left: auto; right: 60px; top: calc(var(--hdr) + 4px); width: 216px; max-height: 42vh; overflow-y: auto; }
+  html body.mobile #zoomCtl { top: calc(var(--hdr) + 4px); }
+}
 @media (max-width: 860px) { body:not(.mobile) #petPanel { width: 240px; } body:not(.mobile) #petList { display: none; } }
 
 /* ---------- release 1: gear, traits ---------- */

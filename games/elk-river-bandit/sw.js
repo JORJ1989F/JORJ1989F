@@ -1,9 +1,9 @@
 /* Elk River Bandit service worker — VERSION is stamped by scripts/build-web.js on release. */
-const VERSION="1.0.0";
+const VERSION="1.0.1";
 const CACHE="erb-"+VERSION;
 const CORE=["./","index.html","style.css","launch.css","app.js","launch.js","config.js","version.js","manifest.webmanifest","favicon.ico",
 "icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","icons/apple-touch-icon.png","icons/favicon-32.png",
-"info/how-to-play.html","info/support.html","info/privacy.html","info/terms.html","info/credits.html","info/changelog.html","info/info.css"];
+"info/how-to-play.html","info/support.html","info/privacy.html","info/terms.html","info/credits.html","info/info.css"];
 const BIG=["img/dumpster.png","img/mode-free.png","img/mode-platformer.png","img/mode-runner.png","img/mode-spelling.png",
 "audio/jump.mp3","audio/slide.mp3","audio/spin.mp3","audio/coin.mp3","audio/hit.mp3","audio/100-womps.mp3","audio/intro-polka.mp3","audio/funky-soundtrack.mp3",
 "audio/boardwalk-bounce.mp3","audio/campfire-jig.mp3","audio/cattail-shuffle.mp3","audio/dumpster-dive.mp3","audio/fireflies.mp3","audio/frog-chorus.mp3","audio/lazy-river.mp3","audio/midnight-ferry.mp3","audio/moonlit-trash-run.mp3","audio/night-heist.mp3","audio/old-mill-waltz.mp3","audio/pine-tree-parade.mp3","audio/raccoon-polka.mp3","audio/rapids.mp3","audio/sneaky-possum.mp3","audio/snowy-banks.mp3","audio/sunrise-paddle.mp3","audio/sunset-cruise.mp3","audio/turbo-trash.mp3","audio/victory-lap.mp3"];

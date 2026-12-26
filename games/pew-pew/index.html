@@ -413,7 +413,7 @@ const CUTSCENES = {
   win: [{ who: 'ann', text: 'The new champion! Everyone say "Over... clack"!' }, { who: 'rival', text: 'Good duel. I will be in my shed.' }, { who: 'you', text: 'Same time next season?' }],
   flawless: [{ who: 'mascot', text: 'FLAWLESS. I made a new sign.' }, { who: 'ann', text: 'Not one point lost! The League is renaming a trophy after you!' }, { who: 'you', text: 'Can it be a small trophy? For the hat shelf.' }]
 };
-const CREDITS = ['PEW!-PEW!', 'A one-file neon arena shooter', '', 'Design, code, sound, art', 'All generated in code', '', 'Fighters', 'Volt  -  Bulwark  -  Zip', 'Sniper Sue  -  Scatter  -  Ricochet', '', 'Special thanks', 'The tiny mascot with the sign', 'Everyone who said "one more match"', '', 'No blood. No brands. No problem.', 'v' + VERSION];
+const CREDITS = ['PEW!-PEW!', 'A neon arena shooter', '', 'Produced by', 'Jack Orville Rose Jr', '', 'Fighters', 'Volt  -  Bulwark  -  Zip', 'Sniper Sue  -  Scatter  -  Ricochet', '', 'Special thanks', 'The tiny mascot with the sign', 'Everyone who said "one more match"', '', 'No blood. No brands. No problem.'];
 
 /* =====================================================================
    2b. BATTLERS: 6 originals + 100 generated, each a unique combination of
@@ -3290,7 +3290,7 @@ class TitleScene {
     label(c, 'NEON ARENA SHOOTER', L.w / 2, ly + sz * 0.78, 14, '#8fd8ff');
     for (const p of this.pews) if (!p.bullet) { const k = p.t / 0.8, sc = Ease.outBack(clamp(k * 3, 0, 1)); c.save(); c.globalAlpha = 1 - k * k; c.translate(p.x, p.y - k * 30); c.rotate(p.r); c.scale(sc, sc); c.fillStyle = '#fff'; c.beginPath(); for (let i = 0; i < 14; i++) { const a = i / 14 * TAU, r = i % 2 ? 22 : 36; c.lineTo(Math.cos(a) * r * 1.4, Math.sin(a) * r); } c.closePath(); c.fill(); label(c, p.txt, 0, 0, 20, p.col); c.restore(); }
     this.menu.render(c);
-    label(c, 'v' + VERSION + (Save.memOnly ? '  (progress not saved)' : ''), 10 + L.safe.l / L.s, L.h - 12 - L.safe.b / L.s, 12, '#8fa3d6', 'left');
+    label(c, (Save.memOnly ? 'Progress not saved' : ''), 10 + L.safe.l / L.s, L.h - 12 - L.safe.b / L.s, 12, '#8fa3d6', 'left');
     if (!Input.coarse) label(c, Input.prompt('ok') + ' = SELECT    ' + Input.prompt('back') + ' = BACK    M = MUTE', L.w - 10, L.h - 12, 12, '#8fa3d6', 'right');
     label(c, 'Produced by Jack Orville Rose Jr', L.w / 2, L.h - 12 - L.safe.b / L.s, 13, '#cfe0ff');
     drawFxStage(c);

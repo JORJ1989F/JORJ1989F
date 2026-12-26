@@ -3028,7 +3028,7 @@ class SplashScene extends Scene {
     txt(ctx, 'Preheating the oven...', W / 2, by + 52, { size: 16, col: '#fff4e0', alpha: .9 });
     const blink = .5 + .5 * Math.sin(this.t * 4);
     txt(ctx, 'Press any key or tap to start', W / 2, H - 40, { size: 16, col: '#fff4e0', alpha: .35 + .6 * blink });
-    txt(ctx, 'v' + VERSION, 20, H - 14, { size: 12, align: 'left', noScale: true, lw: 3 });
+    
   }
 }
 
@@ -3065,7 +3065,7 @@ class TitleScene extends Scene {
     ctx.restore(); this.hit(120, 100, 580, 200, () => { this.taps++; G.audio.sfx('squeak'); if (this.taps >= 7) { this.taps = 0; G.toggleChicken(); } });
     if (!real) { const ps = this.puppets.slice().sort((a, b) => a.y - b.y); for (const p of ps) drawPlushie(ctx, p, p.x, p.y - 40, 1.5); }
     this.menu.render(ctx, this);
-    txt(ctx, 'v' + VERSION + (Save.mem ? '  (saves off)' : '') + '   ✦ ' + G.save.data.stitches + ' Golden Stitches', 20, H - 14, { size: 12, align: 'left', noScale: true, lw: 3 });
+    txt(ctx, (Save.mem ? 'Saves off   ' : '') + '✦ ' + G.save.data.stitches + ' Golden Stitches', 20, H - 14, { size: 12, align: 'left', noScale: true, lw: 3 });
     txt(ctx, 'Produced by Jack Orville Rose Jr', W - 20, H - 14, { size: 14, align: 'right', noScale: true, lw: 3 });
     hint(ctx, G.input.last === 'pad' ? 'D-pad / stick to choose, (A) to select' : G.input.last === 'touch' ? 'Tap to choose' : 'Arrows / WASD + Enter.  M = mute');
   }

@@ -71,7 +71,7 @@ function draw() {
     (O.help || []).forEach(r => { const tr = el('tr'); r.forEach(x => tr.append(el('td', '', x))); t.append(tr); });
     box.append(t, mi('Back', '', () => { page = 'main'; draw(); }, true));
   } else {
-    box.append(el('p', 'v', O.version || ''), el('p', 'cr', 'Produced by Jack Orville Rose Jr'));
+    box.append(el('p', 'cr', 'Produced by Jack Orville Rose Jr'));
     box.append(mi(O.resume || 'Resume', '', () => D.close(), true));
     (typeof O.items === 'function' ? O.items() : O.items || []).forEach(i => { if (i.seg) seg(i); else box.append(mi(i.label, i.sub, () => { if (!i.stay) D.close(); i.fn(); if (i.stay) draw(); })); });
     if (O.help) box.append(mi('Controls', '', () => { page = 'help'; draw(); }));

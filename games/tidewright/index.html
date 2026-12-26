@@ -93,7 +93,7 @@ function settings(ret,k){const pc=v=>Math.round(v*100)+"%";menu("<h2>Settings</h
 ["Screen shake",()=>{save.shake=+!save.shake;sv();settings(ret,bi)},save.shake?"On":"Off"],["Controller vibration",()=>{save.rumble=+!save.rumble;sv();settings(ret,bi)},save.rumble?"On":"Off"],
 ["Erase saved voyage",()=>{save.run=null;sv();settings(ret,bi)},save.run?"Wave "+save.run.wave+" will be lost":"Nothing saved"],["Back",ret]],k,ret)}
 function controls(ret){menu("<h2>Controls</h2>",'Mouse or touch: move or drag to turn the lamp, hold to focus the beam. Space or the Flare button fires a ring. P pauses, M mutes.<br><br>Keyboard: left and right arrows turn the lamp, Shift focuses.<br><br>Gamepad: stick aims, RT or A focuses, X, LB or RB fires a flare, Start pauses, D-pad and A move through menus, B goes back.',[["Back",ret]],0,ret)}
-function credits(ret){menu("<h2>Credits</h2>","Design, code, art and synthesised music by Claude. No external assets, fonts or libraries. Your save stays in this browser.",[["Back",ret]],0,ret)}
+function credits(ret){menu("<h2>Credits</h2>","Produced by Jack Orville Rose Jr",[["Back",ret]],0,ret)}
 function pauseUI(){menu("<h2>Paused</h2>","",[["Resume",resume],["Settings",()=>settings(pauseUI)],["Controls",()=>controls(pauseUI)],["Leave the rock",title,"Wave progress is saved"]],0,resume)}
 function resume(){sc="play";hide();fb.style.display=pb.style.display="block"}
 function pause(){if(sc==="play"){sc="pause";pauseUI()}else if(sc==="pause")resume()}

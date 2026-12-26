@@ -2666,7 +2666,7 @@ const UI = {
         </nav>
       </div>
       <div class="t-meta"><p class="hp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15v-3a8 8 0 0 1 16 0v3M4 15h3v6H4zM17 15h3v6h-3z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Best with headphones</p>
-      <p>v${VERSION}${Store.persistent ? '' : ' · this browser is not keeping saves'}${Store.recovered ? ' · save restored from backup' : ''}</p></div>`,
+      <p>${Store.persistent ? '' : 'This browser is not keeping saves'}${Store.recovered ? ' · save restored from backup' : ''}</p></div>`,
     { redo: () => this.title(true), footer: [['nav', 'Move'], ['confirm', 'Select']], keepFocus: re });
   },
   story(re) {
@@ -2847,8 +2847,7 @@ const UI = {
       <p class="kicker">Credits</p>
       <h2>The Listening Dark</h2>
       <dl class="cred">
-        <dt>Design, code, writing, art, sound and music</dt><dd>Claude (Anthropic)</dd>
-        <dt>Made of</dt><dd>Canvas 2D and the Web Audio API. No image files, no audio files, no third-party code. Every echo is drawn and every sound is synthesized as you play.</dd>
+        <dt>Produced by</dt><dd>Jack Orville Rose Jr</dd>
         <dt>Type</dt><dd>EB Garamond by Georg Duffner and Octavio Pardo, SIL Open Font License. Loaded from Google Fonts when online; Georgia when not.</dd>
         <dt>Thanks</dt><dd>To you, for listening.</dd>
       </dl>

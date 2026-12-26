@@ -5556,11 +5556,10 @@ typeof THREE !== 'undefined' && (function () {
   // ---------- login streak (real-world days) ----------
   P.login = function () {
     const s = st(); if (!s || PS.game.isSandbox()) return;
-    const today = new Date().toDateString(), yest = new Date(Date.now() - 864e5).toDateString();
+    const today = new Date().toDateString();
     if (s.login.last === today) return;
-    s.login.streak = s.login.last === yest ? s.login.streak + 1 : 1; s.login.last = today;
-    const reward = Math.min(200, 20 * s.login.streak);
-    setTimeout(() => PS.game.earn(reward, `Daily login · ${s.login.streak}-day streak!`), 1500);
+    s.login.last = today;
+    setTimeout(() => PS.game.earn(100, 'Welcome back!'), 1500);
   };
 
   // ---------- Pet Show ----------
