@@ -32,7 +32,7 @@ Everything shared by the games and the home screen lives in `src/`:
 | `boards.js` | Board games in wood, stone, glass, chalk and paper, with moving pieces |
 | `deck.js`, `glyphs.json` | The house deck: faces, court portraits, card backs, robot opponents, all drawn as vectors |
 | `cards.js`, `cards.css` | Solitaire, card and casino-card tables, gliding cards, the Cards and table chooser |
-| `patience.js`, `words.json` | Solitaire by hand: a tap never plays a card unless Tap to move is on (`deck.tapmove`). Golf, Aces Up, Pyramid, TriPeaks and Accordion only knew taps; `PICK` says what may be picked up there and where it may be dropped. `words.json` holds help texts that `build.py` changes inside the stored games |
+| `patience.js`, `words.json` | Solitaire by tap or by hand: a tap plays a card unless Tap to move is off (`deck.tapmove`). Golf, Aces Up, Pyramid, TriPeaks and Accordion only knew taps; `PICK` says what may be picked up there and where it may be dropped. `words.json` holds any help texts that `build.py` changes inside the stored games (none at present) |
 | `menus/` | The look of every menu: `menus.css`, and the scripts that make its pictures in `real/u-*.webp`: `materials.py` (walnut, mahogany, leather, baize, paper, brushed brass) and `parts.py` (frame, buttons, wells, plates, label holders, shelf, rendered in Blender) |
 | `slab.woff2` | Display font, a subset of Alfa Slab One (SIL Open Font License 1.1), renamed PS Slab |
 
