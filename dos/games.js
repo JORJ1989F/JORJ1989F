@@ -2,9 +2,9 @@
 // by itself a minute after it is pushed. games.json can add a title and a line about it, but nothing has to be listed there.
 // A line with "kind": "app" goes in the APPS list, and one with "page": "full" opens as a page of its own.
 // Produced by Jack Orville Rose Jr
-const SKIP = /^(dos|library|_[^/]*|\.[^/]*|node_modules)(\/|$)/i, squash = s => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g, '');
+const SKIP = /^(dos|library|archive|_[^/]*|\.[^/]*|node_modules)(\/|$)/i, squash = s => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g, '');
 const HOME = 'JORJ1989F/JORJ1989F', TTL = 6e4;
-export const LIBRARY = 'https://jackrosejr.github.io/start/';
+export const LIBRARY = new URL('../library/', import.meta.url).href;
 const store = { get(k) { try { return JSON.parse(localStorage.getItem('jorj-dos.' + k)); } catch { return null; } }, set(k, v) { try { localStorage.setItem('jorj-dos.' + k, JSON.stringify(v)); } catch { /* no room */ } } };
 // which repo this page came from
 export function repo() { const q = new URLSearchParams(location.search).get('repo'); if (q && /^[\w.-]+\/[\w.-]+$/.test(q)) return q; const m = location.hostname.match(/^([\w-]+)\.github\.io$/i); if (m) { const p = location.pathname.split('/')[1]; return m[1].toUpperCase() + '/' + (p && !p.includes('.') ? p : location.hostname); } return null; }
