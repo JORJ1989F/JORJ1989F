@@ -1,7 +1,7 @@
 /* Neon Borough in 3D: Baybell City after dark, built block for block on the original map.
    Produced by Jack Orville Rose Jr. */
 import * as G from './kit/gfx.js'; import * as N from './kit/nature.js'; import * as C from './kit/city.js'; import * as A from './kit/actors.js'; import { streets } from './streets.js'; import { curtain, settings, run, hint } from './kit/app.js';
-import { world as W, game, view } from './game.js';
+import { world as W, game, view } from './game.js'; import { group as whoGroup } from '../shared/streetlife/toys.js';
 const { THREE, U, lerp, clamp, ss, damp, rng, col, PI, TAU, h2, surf, plain } = G, { V, mesh, many } = N, S = game.state, K = .17, MID = W.MAP / 2, X = x => (x - MID) * K, Z = y => (y - MID) * K, B = W.STEP * K, HALF = MID * K;
 const cur = curtain('Neon Borough', 'Raising Baybell City', 'art/cover.jpg');
 const FILM = { exposure: 1.32, vol: .25, volG: .5, volD: 80, volOut: 1, lampFog: 1.0, bloom: .10, sat: 1.32, con: 1.24, gain: [1.0, 1, 1.03], shade: [.95, .97, 1.1], ab: .08, grain: .024, vig: .42 };
@@ -91,6 +91,6 @@ const px_ = v => v / K + MID, getMoving = () => { const k = S.keys; return k.w |
 let paused = false; const draw = dt => st.draw(dt); window.frame = (dt = 1 / 60, n = 1) => { for (let i = 0; i < n; i++) step(dt); draw(dt); return st.r.info.render; }; Object.assign(window, { game, setView, setMood, snapCam: () => { snap = true; }, reg_: () => { const r = W.worldRegionId(S.player.x, S.player.y); regK = regK.map((_, i) => i === r ? 1 : 0); applyMood(); st.dirty = 2; } });
 try {
   await build(); const q = new URLSearchParams(location.search).get('t'); setMood(MOODS[q] ? q : mood); await G.ready(k => cur.say('', .8 + k * .18)); step(.016); draw(.016); cur.lift();
-  settings(st, { title: 'Neon Borough', original: 'https://jorj1989f.github.io/JORJ1989F08/games/neon-borough/', place: { left: '12px', bottom: '12px' }, frame: () => { step(.0001); draw(.0001); }, onOpen: () => paused = true, onClose: () => { paused = false; }, groups: [{ title: 'Sky', items: Object.keys(MOODS).map(k => ({ name: MOODS[k].name, note: '', on: () => mood === k, set: () => { setMood(k); try { localStorage.setItem('neonborough-time', k); } catch (e) { } } })) }, { title: 'View', items: Object.keys(VIEWS).map(k => ({ name: VIEWS[k].name, note: VIEWS[k].note, on: () => camK === k, set: () => setView(k) })) }] });
+  settings(st, { title: 'Neon Borough', original: 'https://jorj1989f.github.io/JORJ1989F08/games/neon-borough/', place: { left: '12px', bottom: '12px' }, frame: () => { step(.0001); draw(.0001); }, onOpen: () => paused = true, onClose: () => { paused = false; }, groups: [{ title: 'Sky', items: Object.keys(MOODS).map(k => ({ name: MOODS[k].name, note: '', on: () => mood === k, set: () => { setMood(k); try { localStorage.setItem('neonborough-time', k); } catch (e) { } } })) }, { title: 'View', items: Object.keys(VIEWS).map(k => ({ name: VIEWS[k].name, note: VIEWS[k].note, on: () => camK === k, set: () => setView(k) })) }, whoGroup()] });
   addEventListener('keydown', e => { if (e.key.toLowerCase() === 'c' && !e.repeat) { const l = Object.keys(VIEWS); setView(l[(l.indexOf(camK) + 1) % l.length]); hint(VIEWS[camK].name); } }); if (!window.__test) run(st, dt => { step(dt); draw(dt); }); window.__ready = true;
 } catch (e) { console.error(e.stack || e); cur.fail(e); window.__fail = 1; }

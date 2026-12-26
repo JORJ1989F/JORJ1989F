@@ -1,7 +1,7 @@
 /* Liberty '95 in 3D: Charleston, West Virginia, built from the same map the original game drives on.
    Produced by Jack Orville Rose Jr. */
 import * as G from './kit/gfx.js'; import * as N from './kit/nature.js'; import * as C from './kit/city.js'; import { curtain, settings, run, hint } from './kit/app.js';
-import { world as W, game, view } from './game.js'; import { streets } from './streets.js';
+import { world as W, game, view } from './game.js'; import { group as whoGroup } from '../shared/streetlife/toys.js'; import { streets } from './streets.js';
 const { THREE, U, lerp, clamp, ss, damp, rng, fbm, col, PI, TAU, h2 } = G, { V, mesh, many, surf_ } = { ...N, surf_: G.surf }, surf = G.surf, plain = G.plain;
 const K = .125, X = x => (x - 2400) * K, Z = y => (y - 1800) * K, px = x => x / K + 2400, py = z => z / K + 1800;
 const cur = curtain('Liberty ’95', 'Building Charleston', 'art/cover.jpg');
@@ -114,6 +114,6 @@ function step(dt) {
 let paused = false; function draw(dt) { st.draw(dt); } window.frame = (dt = 1 / 60, n = 1) => { for (let i = 0; i < n; i++) step(dt); draw(dt); return st.r.info.render; }; window.game = game; window.setView = setView; window.setMood = setMood; window.snapCam = () => { snap = true; };
 try {
   await build(); setMood(mood); if (/[?&]t=/.test(location.search)) setMood(new URLSearchParams(location.search).get('t')); cur.say('Loading the photographed surfaces', .9); await G.ready(k => cur.say('', .8 + k * .18)); step(.016); draw(.016); cur.lift();
-  settings(st, { title: 'Liberty ’95', original: 'https://jorj1989f.github.io/JORJ1989F03/games/liberty-95/', place: { left: '12px', bottom: '12px' }, frame: () => { step(.0001); draw(.0001); }, onOpen: () => paused = true, onClose: () => { paused = false; }, groups: [{ title: 'Time of day', items: Object.keys(MOODS).map(k => ({ name: MOODS[k].name, note: '', on: () => mood === k, set: () => { setMood(k); try { localStorage.setItem('liberty95-time', k); } catch (e) { } } })) }, { title: 'View', items: Object.keys(VIEWS).map(k => ({ name: VIEWS[k].name, note: VIEWS[k].note, on: () => camK === k, set: () => setView(k) })) }] });
+  settings(st, { title: 'Liberty ’95', original: 'https://jorj1989f.github.io/JORJ1989F03/games/liberty-95/', place: { left: '12px', bottom: '12px' }, frame: () => { step(.0001); draw(.0001); }, onOpen: () => paused = true, onClose: () => { paused = false; }, groups: [{ title: 'Time of day', items: Object.keys(MOODS).map(k => ({ name: MOODS[k].name, note: '', on: () => mood === k, set: () => { setMood(k); try { localStorage.setItem('liberty95-time', k); } catch (e) { } } })) }, { title: 'View', items: Object.keys(VIEWS).map(k => ({ name: VIEWS[k].name, note: VIEWS[k].note, on: () => camK === k, set: () => setView(k) })) }, whoGroup()] });
   addEventListener('keydown', e => { if (e.key.toLowerCase() === 'c' && !e.repeat) { const l = Object.keys(VIEWS); setView(l[(l.indexOf(camK) + 1) % l.length]); hint(VIEWS[camK].name); } }); document.querySelector('#start-btn').focus({ preventScroll: true }); if (!window.__test) run(st, dt => { step(dt); draw(dt); }); window.__ready = true;
 } catch (e) { console.error(e); cur.fail(e); window.__fail = 1; }
