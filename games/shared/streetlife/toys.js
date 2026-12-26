@@ -2,9 +2,10 @@
    The toys come from the workshop of Seamrippers and Plush Bedlam '99 (plushsculpt.js), baked onto this skeleton. Produced by Jack Orville Rose Jr. */
 import * as THREE from 'three';
 import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
-const HERE = new URL('./toys/', import.meta.url).href, KEY = 'jack-people';
-/** plush or real: ?people=real, or the switch in the settings */
-export const who = () => { let v = new URLSearchParams(location.search).get('people'); try { v ||= localStorage.getItem(KEY); } catch (e) { /* private window */ } return v === 'real' ? 'real' : 'plush'; };
+/* the Beta versions open with stuffed animals, the others with people; both have the switch, and each remembers its own */
+const HERE = new URL('./toys/', import.meta.url).href, BETA = /-beta\//.test(location.pathname), KEY = 'jack-people' + (BETA ? '-beta' : '');
+/** plush or real: ?people=real or ?people=plush, or the switch in the settings */
+export const who = () => { let v = new URLSearchParams(location.search).get('people'); try { v ||= localStorage.getItem(KEY); } catch (e) { /* private window */ } return v === 'real' || v === 'plush' ? v : BETA ? 'plush' : 'real'; };
 export const setWho = v => { try { localStorage.setItem(KEY, v); } catch (e) { /* private window */ } };
 export const CROWD = ['juniper', 'domino', 'clover', 'moss', 'lion', 'pickle', 'zip', 'cow', 'waffles', 'mouse', 'tuba', 'sheep', 'polar', 'elsie', 'tiger', 'nap', 'hippo', 'raccoon', 'wolf', 'duck', 'pig', 'squirrel', 'monkey', 'deer', 'owl', 'badger', 'thread'];
 export const ALIAS = { vin: 'biscuit', cop: 'patrol', m03: 'rook', f08: 'elsie', g01: 'duck', b05: 'sheep' }; // the parts people played, and who plays them now
@@ -33,10 +34,10 @@ const FEND = `{ float ndv = 1. - abs( dot( normalize( vViewPosition ), normal ) 
 #include <opaque_fragment>`;
 function cloth(patch, n, under, dye = '#ffffff') {
   const m = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 1, metalness: 1 }); m.name = 'toy' + n + (under ? 'u' : ''); const mat = patch(m) || m, was = mat.onBeforeCompile, key = mat.customProgramCacheKey?.bind(mat); let k0 = ''; try { k0 = key?.() || ''; } catch (e) { /* none */ }
-  const U = { uN: { value: n }, uUnder: { value: under ? 1 : 0 }, uLenK: { value: 1 }, uDye: { value: new THREE.Color(dye) } };
+  const U = { uN: { value: n }, uUnder: { value: under ? 1 : 0 }, uLenK: { value: { 4: .34, 7: .6, 12: .85 }[n] || 1 }, /* fewer layers, shorter fur, or the layers come apart */ uDye: { value: new THREE.Color(dye) } };
   mat.onBeforeCompile = function (s, r) { was?.call(this, s, r); Object.assign(s.uniforms, U); s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>' + VHEAD).replace('#include <skinning_vertex>', '#include <skinning_vertex>' + VBODY);
     s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>' + FHEAD).replace('#include <color_fragment>', '#include <color_fragment>' + FCOL).replace('#include <roughnessmap_fragment>', 'float roughnessFactor = vStuff.x;').replace('#include <metalnessmap_fragment>', 'float metalnessFactor = vStuff.y;').replace('#include <opaque_fragment>', FEND); };
-  mat.customProgramCacheKey = () => k0 + '|toy' + (n ? 'n' : ''); mat._obc = mat.onBeforeCompile; return mat;
+  mat.customProgramCacheKey = () => k0 + '|toy' + (n ? 'n' : ''); mat._obc = mat.onBeforeCompile; mat.alphaTest = .004; /* so pop.js draws no dark line round loose fur */ return mat;
 }
 let kit = null; export const STEPS = [[3.2, 18], [6, 12], [10, 7], [17, 4]];
 /** a set of materials: bare skin, skin under fur, and the fur itself; the uniform can be dyed */
