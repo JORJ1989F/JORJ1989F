@@ -13,19 +13,21 @@ document.body.classList.toggle('touch', touch);
 function fit() { const v = window.visualViewport, bar = touch ? $('#keys').offsetHeight : 0; sc.vh = Math.max(120, Math.round((v ? v.height : innerHeight) - bar)); const [c, r] = sc.layout(); if (c != sc.cols || r != sc.rows) { sc.resizeGrid(c, r); sh?.t.resize(); if (editing) editing.draw(); } sc.need = true; }
 const focus = () => { if (mode != 'game') kb.focus({ preventScroll: true }); };
 // ---------- a game from the repo ----------
-let leave = null;
+let leave = null, own = false;
+// true while the library is playing something of its own, so Select and Start close that first
+const inner = () => { try { return own && !!$('#play iframe').contentWindow.libraryPlaying?.(); } catch { return false; } };
 function play(g) {
   if (g.full && !g.far) { const u = new URL(g.path, document.baseURI); u.searchParams.set('library', 'dos'); location.href = u.href; return new Promise(() => { }); } // needs a page of its own
   return new Promise(done => {
-    const box = $('#play'), f = document.createElement('iframe'); f.title = g.title; f.allow = 'autoplay; fullscreen; gamepad; clipboard-write; accelerometer; gyroscope; xr-spatial-tracking'; f.allowFullscreen = true; const u = new URL(g.path, document.baseURI); u.searchParams.set('library', 'dos'); f.src = u.href; mode = 'game'; document.body.classList.add('game'); kb.blur(); box.hidden = false; box.classList.remove('in'); box.append(f); $('#out').textContent = 'Back to DOS'; requestAnimationFrame(() => box.classList.add('in'));
+    const box = $('#play'), f = document.createElement('iframe'); f.title = g.title; f.allow = 'autoplay; fullscreen; gamepad; clipboard-write; accelerometer; gyroscope; xr-spatial-tracking'; f.allowFullscreen = true; const u = new URL(g.path, document.baseURI); u.searchParams.set('library', 'dos'); f.src = u.href; mode = 'game'; document.body.classList.add('game'); kb.blur(); box.hidden = false; box.classList.remove('in'); box.append(f); $('#out').textContent = 'Back to DOS'; requestAnimationFrame(() => box.classList.add('in')); own = !!g.own; $('#out').classList.remove('on');
     const esc = e => { if (e.key == 'Escape' && e.shiftKey) { e.preventDefault(); e.stopImmediatePropagation(); leave?.(); } };
     const corner = e => { let x = e.clientX, y = e.clientY; for (let w = e.view; w && w != f.contentWindow && w.frameElement; w = w.parent) { const r = w.frameElement.getBoundingClientRect(); x += r.left; y += r.top; } if (x < 190 && y < 90) peek(); };
     const listen = (w = f.contentWindow) => { try { w.addEventListener('keydown', esc, true); w.addEventListener('pointermove', corner, true); for (let i = 0; i < w.length; i++) listen(w[i]); return true; } catch { return false; } }; f.addEventListener('load', () => { f.focus(); if (!listen()) peek(); });
     const again = setInterval(() => listen(), 1000); // reaches pages inside the page, and ones that write themselves over as they open; adding twice does nothing
-    leave = why => { leave = null; clearInterval(again); f.remove(); box.hidden = true; mode = 'shell'; document.body.classList.remove('game'); if (!touch) focus(); fit(); done(why || 'back'); }; peek(4200);
+    leave = why => { leave = null; clearInterval(again); f.remove(); box.hidden = true; mode = 'shell'; document.body.classList.remove('game'); if (!touch) focus(); fit(); done(why || 'back'); }; if (!own) peek(4200);
   });
 }
-let pk; function peek(ms = 1800) { const o = $('#out'); o.classList.add('on'); clearTimeout(pk); pk = setTimeout(() => o.classList.remove('on'), touch ? 1e9 : ms); }
+let pk; function peek(ms = 1800) { if (mode == 'game' && own) return; const o = $('#out'); o.classList.add('on'); clearTimeout(pk); pk = setTimeout(() => o.classList.remove('on'), touch ? 1e9 : ms); }
 $('#out').addEventListener('click', () => { if (mode == 'game') leave?.(); else if (mode == 'real') real.stop?.(); });
 addEventListener('message', e => { if (e.data?.type == 'library:exit' && mode == 'game' && e.source == $('#play iframe')?.contentWindow) leave?.(); });
 // ---------- a real DOS program ----------
@@ -75,9 +77,9 @@ const full = () => { if (document.fullscreenElement) document.exitFullscreen(); 
 // ---------- controllers ----------
 let was = {}, gi = -1, sel = 0; function pads(now) {
   const g = [...(navigator.getGamepads?.() || [])].find(Boolean); if (!g) return; const on = i => !!g.buttons[i]?.pressed, y = g.axes[1] || 0, x = g.axes[0] || 0, n = { up: on(12) || y < -.5, down: on(13) || y > .5, left: on(14) || x < -.5, right: on(15) || x > .5, a: on(0), b: on(1), x: on(2), y: on(3), start: on(9), back: on(8) && on(9) };
-  if (n.back) { if (!sel) sel = now; else if (now - sel > 900) { sel = now + 1e6; if (mode == 'game') leave?.(); else if (mode == 'real') real.stop?.(); } } else sel = 0; const hit = k => n[k] && !was[k];
+  if (n.back) { if (!sel || mode == 'game' && inner()) sel = now; else if (now - sel > 900) { sel = now + 1e6; if (mode == 'game') leave?.(); else if (mode == 'real') real.stop?.(); } } else sel = 0; const hit = k => n[k] && !was[k];
   if (mode == 'boot') { if (Object.values(n).some(Boolean)) sh.hurry?.(); } else if (mode == 'real') for (const [k, c] of [['up', 'ArrowUp'], ['down', 'ArrowDown'], ['left', 'ArrowLeft'], ['right', 'ArrowRight'], ['a', 'Space'], ['b', 'Escape'], ['x', 'ControlLeft'], ['y', 'AltLeft'], ['start', 'Enter']]) { if (n[k] != !!was[k]) real.key(c, n[k]); }
-  else if (mode == 'shell') { if (sh.t.waiting) { if (hit('a')) sh.t.give(' '); if (hit('b')) sh.t.give('Escape'); } else if (sh.line.on) { const l = ['HELP', ...sh.games.c.map(g => g.short), 'DIR D:']; if (hit('down') || hit('up')) { gi = gi < 0 ? (hit('down') ? 0 : l.length - 1) : (gi + (hit('down') ? 1 : -1) + l.length) % l.length; sh.line.set(l[gi]); } if ((hit('a') || hit('start')) && !n.back) { if (sh.line.s.length) sh.line.enter(); else sh.enter('HELP'); gi = -1; } if (hit('b')) { sh.line.set(''); gi = -1; } } } was = n;
+  else if (mode == 'shell') { if (sh.t.waiting) { if (hit('a')) sh.t.give(' '); if (hit('b')) sh.t.give('Escape'); } else if (sh.line.on) { const l = ['LIBRARY', 'HELP', ...sh.games.c.map(g => g.short), 'DIR D:']; if (hit('down') || hit('up')) { gi = gi < 0 ? (hit('down') ? 0 : l.length - 1) : (gi + (hit('down') ? 1 : -1) + l.length) % l.length; sh.line.set(l[gi]); } if ((hit('a') || hit('start')) && !n.back) { if (sh.line.s.length) sh.line.enter(); else sh.enter('HELP'); gi = -1; } if (hit('b')) { sh.line.set(''); gi = -1; } } } was = n;
 }
 // ---------- start ----------
 function tick(now) { requestAnimationFrame(tick); const dt = now - last; last = now; pads(now); if (mode == 'game' || document.hidden) return; if (sc.draw(now) && dt < 200) { sc.pace(dt); if (sc.need) sc.draw(now); } }

@@ -9,16 +9,16 @@
 <link rel="stylesheet" href="dos/style.css"></head>
 <body>
 <canvas id="view" aria-label="DOS screen"></canvas>
-<textarea id="kb" aria-label="Type a command, then press Enter. HELP lists every game." autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" rows="1">&#8203;</textarea>
+<textarea id="kb" aria-label="Type a command, then press Enter. LIBRARY opens the library, HELP lists every game." autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" rows="1">&#8203;</textarea>
 <div id="log" role="log" aria-live="polite"></div>
 <div id="play" hidden><button id="out">Back to DOS</button></div>
-<div id="keys"><button class="s" data-k="kb">Keys</button><button class="s" data-cmd="HELP">HELP</button><button class="s" data-k="ArrowUp" aria-label="Last command">↑</button><button class="s" data-k="Tab">Tab</button><button class="s" data-k="Enter">Enter</button><button class="r" data-c="ArrowLeft" aria-label="Left">←</button><button class="r" data-c="ArrowUp" aria-label="Up">↑</button><button class="r" data-c="ArrowDown" aria-label="Down">↓</button><button class="r" data-c="ArrowRight" aria-label="Right">→</button><button class="r" data-c="ControlLeft">Ctrl</button><button class="r" data-c="Space">Space</button><button class="r" data-c="Enter">Enter</button><button class="r" data-c="Escape">Esc</button><button class="r" data-k="kb">Keys</button></div>
+<div id="keys"><button class="s" data-k="kb">Keys</button><button class="s lib" data-cmd="LIBRARY">LIBRARY</button><button class="s" data-cmd="HELP">HELP</button><button class="s" data-k="ArrowUp" aria-label="Last command">↑</button><button class="s" data-k="Tab">Tab</button><button class="s" data-k="Enter">Enter</button><button class="r" data-c="ArrowLeft" aria-label="Left">←</button><button class="r" data-c="ArrowUp" aria-label="Up">↑</button><button class="r" data-c="ArrowDown" aria-label="Down">↓</button><button class="r" data-c="ArrowRight" aria-label="Right">→</button><button class="r" data-c="ControlLeft">Ctrl</button><button class="r" data-c="Space">Space</button><button class="r" data-c="Enter">Enter</button><button class="r" data-c="Escape">Esc</button><button class="r" data-k="kb">Keys</button></div>
 <div id="sad" hidden><p>This computer needs WebGL 2 graphics to light its screen. Try a current Chrome, Edge, Firefox or Safari.</p></div>
 <noscript>JORJ-DOS needs JavaScript.</noscript>
-<div id="stamp">Last updated Dec 25, 2026 · 7:20 AM EST</div>
+<div id="stamp">Last updated Dec 25, 2026 · 8:32 PM EST</div>
 <script>
 // GitHub Pages dates every file to the latest push, so a newly added game moves this on by itself
-(() => { const s = document.getElementById('stamp'), m = new Date(document.lastModified), written = Date.parse('2026-12-25T07:20:00-05:00'), z = { timeZone: 'America/New_York' };
+(() => { const s = document.getElementById('stamp'), m = new Date(document.lastModified), written = Date.parse('2026-12-25T20:32:00-05:00'), z = { timeZone: 'America/New_York' };
   if (m > written && Date.now() - m > 6e4) s.textContent = 'Last updated ' + m.toLocaleDateString('en-US', { ...z, month: 'short', day: 'numeric', year: 'numeric' }) + ' · ' + m.toLocaleTimeString('en-US', { ...z, hour: 'numeric', minute: '2-digit', timeZoneName: 'short' }); })();
 </script>
 <script type="module" src="dos/main.js"></script>

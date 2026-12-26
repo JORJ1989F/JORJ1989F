@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>J@ck's Projects</title>
+<meta name="author" content="Jack Orville Rose Jr">
+<!-- Produced by Jack Orville Rose Jr -->
+<meta name="claude:search" content="A shelf and launcher for browser apps and games. Every one is a box standing in a pile, spine out, in its own colour and lettering. Apps come first, then games, each A to Z, with categories and keywords to search. Point at a spine to see the front of the box, open its page for screenshots, controls and play time, mark favorites, filter and sort, then press Play. Works with a controller, keyboard, mouse or touch, and new games are added through one small file.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="J@ck's Projects"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="mobile/icon-180.png"><link rel="icon" type="image/png" href="mobile/icon-180.png"><link rel="manifest" href="mobile/library.webmanifest">
+<link rel="stylesheet" href="mobile/shell.css">
+<link rel="stylesheet" href="spines.css">
+<style>
+@font-face{font-family:'Radio Canada';src:url(fonts/radio-canada.woff2) format('woff2');font-weight:300 700;font-stretch:75% 100%;font-display:swap}
+/* A painted wall, a white shelf, ink, and one yellow shop sticker. The boxes bring the rest of the colour. */
+:root{color-scheme:light dark;
+  --wall:#c3d0d3;--board:#f4f7f7;--edge:#9fb0b5;--ink:#14232a;--quiet:#40545d;--field:#e4ebec;--sticker:#ffd02e;--on-sticker:#1d1a08;
+  --s1:4px;--s2:8px;--s3:16px;--s4:28px;--s5:52px;
+  --t-small:14px;--t-body:16px;--t-lead:19px;--t-head:24px;--t-name:clamp(38px,5.4vw,76px);
+  --spine:44px;--print:2px;--key:6px}
+@media (prefers-color-scheme:dark){:root{--wall:#22343c;--board:#40565f;--edge:#16242a;--ink:#eef4f4;--quiet:#afc0c6;--field:#314650}}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--wall);color:var(--ink);font:var(--t-body)/1.5 'Radio Canada',system-ui,sans-serif;display:grid;grid-template-rows:auto minmax(0,1fr);overflow:hidden}
+h1,h2,h3{margin:0;font-weight:700;line-height:1.1}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+a{color:inherit}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:1640px;margin:0 auto;padding-inline:clamp(16px,3vw,44px)}
+.small{font-size:var(--t-small);color:var(--quiet)}
+
+/* Counter: name and search */
+#rail{display:flex;align-items:center;gap:var(--s3);padding:10px clamp(16px,3vw,44px);background:var(--board);border-bottom:1px solid var(--edge)}
+#home{background:none;border:0;font-weight:700;font-size:20px;min-height:44px;padding:0 var(--s2) 0 0;flex:none}
+#dos{flex:none}
+#find{width:min(420px,100%);height:44px;border:0;border-bottom:2px solid var(--ink);background:var(--field);padding:0 12px;border-radius:0}#find::placeholder{color:var(--quiet)}
+#books{display:flex;align-items:center;gap:var(--s2);flex:none;min-height:44px;padding:0 var(--s2);border:0;background:none;font-weight:600}#books:hover span{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}#books svg{width:22px;height:22px;flex:none}
+#pad{font-size:var(--t-small);color:var(--quiet);margin-left:auto}
+main{overflow-y:auto;overflow-x:hidden}
+
+/* The room: one box in hand, the shelves beside it */
+.room{display:grid;grid-template-columns:270px minmax(0,1fr);gap:clamp(28px,4vw,72px);padding-block:var(--s4) var(--s5);align-items:start}
+#top{position:sticky;top:var(--s4)}
+.box{position:relative;aspect-ratio:2.09/3;padding-left:12px;background:var(--c);border-radius:var(--print);box-shadow:0 1px 0 #0003,0 14px 18px -12px #0008;overflow:hidden}
+.box::before{content:"";position:absolute;left:11px;top:0;bottom:0;width:1px;background:#0004}
+.box img,.box .gen{width:100%;height:100%;object-fit:cover}
+.gen{display:grid;align-content:end;padding:8%;font-weight:700;font-size:28px;line-height:1.02;color:#fff;overflow:hidden;overflow-wrap:anywhere}
+.said{padding-top:var(--s3)}.said h2{font-size:var(--t-head);text-wrap:balance}.said p{margin:6px 0 0}
+.said .acts{display:flex;align-items:center;gap:var(--s2);margin-top:var(--s3)}
+.play{background:var(--sticker);color:var(--on-sticker);border:0;border-radius:var(--key);font-weight:700;font-size:20px;min-height:52px;padding:0 30px;text-decoration:none;display:inline-flex;align-items:center;gap:10px;box-shadow:inset 0 -3px 0 #0003}
+.play:hover{background:#ffdd66}.play:active{box-shadow:none;transform:translateY(1px)}.play svg{width:14px;height:16px}
+.btn{background:none;border:2px solid var(--ink);border-radius:var(--key);min-height:44px;padding:0 16px;font-weight:600}.btn:hover{background:var(--ink);color:var(--wall)}
+
+/* Shelves */
+.tools{display:flex;flex-wrap:wrap;gap:var(--s2);align-items:center;margin-bottom:var(--s4)}
+select{height:44px;border:0;border-bottom:2px solid var(--ink);border-radius:0;background:var(--field);padding:0 10px}
+.view{display:flex;margin-left:auto}.view button{min-height:44px;padding:0 14px;border:2px solid var(--ink);background:none;font-weight:600}
+.view button:first-child{border-radius:var(--key) 0 0 var(--key);border-right:0}.view button:last-child{border-radius:0 var(--key) var(--key) 0}.view [aria-pressed=true]{background:var(--ink);color:var(--wall)}
+.kind{margin-bottom:var(--s5)}
+.kind>header{display:flex;flex-wrap:wrap;align-items:center;gap:4px var(--s3);margin-bottom:var(--s3)}
+.kind h2{font-size:var(--t-head)}.kind h2 span{font-weight:400;color:var(--quiet);margin-left:6px}
+.az{display:flex;flex-wrap:wrap}.az button{min-width:32px;height:44px;padding:0 6px;border:0;background:none;font-weight:600;color:var(--quiet)}.az button:hover{color:var(--ink);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
+/* Piles stand on the board, so they fill from the bottom like real ones */
+.unit{display:grid;grid-template-columns:repeat(var(--piles,1),minmax(0,1fr));align-items:end;column-gap:var(--s3);position:relative;border-bottom:14px solid var(--board);padding:0 var(--s2)}
+.unit::after,.near::after{content:"";position:absolute;left:0;right:0;top:calc(100% + 14px);height:9px;background:linear-gradient(#0003,#0000);pointer-events:none}
+.pile{list-style:none;margin:0;padding:0 0 0 22px;display:grid;gap:2px}
+.pile li{position:relative;scroll-margin:80px}
+.pile .l{position:absolute;left:-22px;top:0;width:20px;line-height:var(--spine);font-weight:700;text-align:center;font-size:var(--t-small)}
+.spine{display:flex;align-items:center;gap:10px;width:100%;height:var(--spine);padding:0 10px 0 14px;border:0;border-radius:var(--print);text-align:left;background:var(--c);color:var(--k);box-shadow:inset 0 1px 0 #fff3,inset 0 -2px 0 #0003;transition:transform .14s}
+.spine .t{flex:1;font-family:var(--f),'Radio Canada',sans-serif;font-size:calc(20px*var(--z,1)*var(--fit,1));line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.spine:hover,.spine:focus-visible,.spine.on{transform:translateX(12px)}
+.star{flex:none;width:26px;height:26px;border-radius:50%;background:var(--sticker);color:var(--on-sticker);display:grid;place-items:center;font:700 15px/1 system-ui;box-shadow:0 0 0 1px #0004}
+.gap{display:flex;align-items:center;width:100%;height:var(--spine);padding:0 14px;border:2px dashed var(--quiet);border-radius:var(--print);background:none;font-weight:600;color:var(--quiet)}.gap:hover{color:var(--ink);border-color:var(--ink)}
+.faces{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:var(--s4) var(--s3)}
+.faces li{scroll-margin:80px}.face{display:block;width:100%;padding:0;border:0;background:none;text-align:left}.face b{display:flex;gap:6px;align-items:center;margin-top:var(--s2);line-height:1.2}.face .star{width:20px;height:20px;font-size:12px}
+.faces .gap{height:auto;aspect-ratio:2.09/3;text-align:left}
+html:not(.phone) .unit.bare{min-height:calc(var(--spine)*4)}.room.bare{grid-template-columns:minmax(0,1fr)}.room.bare #top{display:none}
+.none p{font-size:var(--t-lead);margin:0 0 var(--s3)}
+
+/* One game's page: the picture, then the box set down in front of it */
+.scene{position:relative;height:clamp(220px,46vh,480px);background:var(--c)}.scene img{width:100%;height:100%;object-fit:cover}
+.scene .btn{position:absolute;left:clamp(16px,3vw,44px);top:var(--s3);background:var(--board);border-color:var(--board)}.scene .btn:hover{background:var(--ink);border-color:var(--ink)}
+.sheet{display:grid;grid-template-columns:minmax(180px,250px) minmax(0,1fr);gap:clamp(20px,3.4vw,52px);align-items:start}
+.sheet>.box{margin-top:-150px}
+.name{padding-top:var(--s4)}.name h1{font-family:var(--f),'Radio Canada',sans-serif;font-size:calc(var(--t-name)*var(--z,1));font-weight:400;line-height:1.02;text-wrap:balance;overflow-wrap:anywhere}
+.name>p{font-size:var(--t-lead);max-width:56ch;margin:var(--s2) 0 0}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3);margin-top:var(--s3)}.bar .small{flex:1 1 160px}
+.fav[aria-pressed=true]{background:var(--sticker);border-color:var(--sticker);color:var(--on-sticker)}
+.part{margin-top:var(--s5)}.part h2{font-size:var(--t-head);margin-bottom:var(--s3)}
+.shots{display:flex;gap:var(--s3);overflow-x:auto;scroll-snap-type:x proximity;padding:4px 4px 12px;margin:-4px}
+.shots button{flex:none;width:min(420px,78vw);padding:0;border:0;background:none;scroll-snap-align:start;text-align:left;font-size:var(--t-small);color:var(--quiet)}
+.shots img{width:100%;aspect-ratio:16/9;object-fit:cover;margin-bottom:6px}
+.back{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:0 clamp(28px,5vw,80px)}
+.back p{margin:0 0 14px;max-width:66ch}
+.read{display:inline-flex;align-items:center;gap:var(--s2)}.read svg{width:20px;height:20px}
+.film{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,300px);gap:var(--s3) var(--s4);align-items:start}
+.film video{width:100%;aspect-ratio:16/9;background:#000;display:block}
+.film ol{list-style:none;margin:0;padding:2px;overflow-y:auto;max-height:min(56vh,480px)}.film li{margin:0}
+.film li button{display:flex;gap:12px;width:100%;min-height:44px;align-items:center;padding:4px 10px;border:0;background:none;text-align:left;line-height:1.25}.film li button:hover{background:var(--field)}.film li button.on{background:var(--ink);color:var(--wall)}
+.film time{flex:none;min-width:52px;font-variant-numeric:tabular-nums;color:var(--quiet);font-size:var(--t-small)}.film .on time{color:inherit}.film+p{margin:12px 0 0;max-width:80ch}.part h2 .small{font-weight:400;margin-left:6px}
+ul.feat{margin:var(--s3) 0 0;padding-left:18px;columns:2 220px;column-gap:var(--s4)}ul.feat li{padding:3px 0;break-inside:avoid}
+table{width:100%;border-collapse:collapse}td,th{padding:9px 12px 9px 0;border-top:1px solid var(--edge);text-align:left;vertical-align:top}th[scope=row]{font-weight:600}thead th{border:0;font-weight:400;color:var(--quiet);font-size:var(--t-small);padding-top:0}
+.words{margin:0;line-height:44px}.words button{border:0;background:none;padding:0;min-height:44px;margin-right:var(--s3);text-decoration:underline;text-decoration-color:var(--quiet);text-underline-offset:4px}.words button:hover{text-decoration-thickness:3px}
+.near{position:relative;max-width:420px;border-bottom:14px solid var(--board);padding:0 var(--s2)}
+.end{height:var(--s5)}
+pre{background:var(--field);padding:14px 16px;overflow-x:auto;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;margin:0 0 12px}
+ol{padding-left:22px;margin:0 0 14px}ol li{margin-bottom:6px}
+
+dialog{border:0;border-radius:var(--print);background:var(--board);color:var(--ink);padding:24px;width:min(680px,calc(100vw - 32px));max-height:calc(100vh - 40px)}dialog::backdrop{background:#0b161bcc}
+dialog h2{font-size:var(--t-head);margin-bottom:12px}dialog.pic{padding:10px;width:min(1280px,calc(100vw - 32px),calc((100vh - 150px)*16/9))}dialog.pic img{width:100%}dialog.pic p{display:inline-block;margin:10px 16px 0 4px}
+
+/* A game in play */
+#stage{position:fixed;inset:0;z-index:10;background:#000;color:#fff}#stage iframe{border:0;width:100%;height:100%;display:block}
+#leave{position:absolute;left:14px;bottom:14px;z-index:2;background:#f4f7f7;color:#14232a;border:0;border-radius:var(--key);min-height:44px;padding:0 16px;font-weight:700;transition:opacity .3s}#leave.dim{opacity:0;pointer-events:none}
+#stage p{position:absolute;inset:0;margin:0;display:grid;place-items:center;font-size:20px;pointer-events:none}
+
+@media (max-width:1240px){.film{grid-template-columns:minmax(0,1fr)}.film ol{max-height:260px}}
+@media (max-width:900px){
+  #books{width:44px;padding:0;justify-content:center}#books span{display:none}#rail{gap:var(--s2)}
+  .room{grid-template-columns:minmax(0,1fr);gap:var(--s4);padding-top:var(--s3)}#top{position:static}#top.busy{display:none}
+  #top .hand{display:grid;grid-template-columns:112px minmax(0,1fr);gap:var(--s3);align-items:center}.said{padding:0}.said h2{font-size:22px}.said p:first-of-type{font-size:15px;line-height:1.35}
+  .tools{margin-bottom:var(--s3)}.tools select{flex:1 1 130px}.view{margin:0;flex:1 1 100%}.view button{flex:1}
+  .az{flex-wrap:nowrap;overflow-x:auto;flex-basis:100%;margin-inline:-6px}.az button{flex:none;min-width:40px}
+  .back{grid-template-columns:minmax(0,1fr)}.back>*+*{margin-top:var(--s4)}
+  .sheet{grid-template-columns:112px minmax(0,1fr);column-gap:var(--s3)}.sheet>.box{margin-top:-56px}.name{padding-top:var(--s3)}.name h1{font-size:calc(32px*var(--z,1))}.name>p,.name .bar{font-size:var(--t-body)}
+  .scene{height:210px}.part{margin-top:36px}.near{max-width:none}
+  #home{font-size:17px}#pad{display:none}.faces{grid-template-columns:repeat(auto-fill,minmax(104px,1fr))}
+  .spine:hover{transform:none}.spine:focus-visible,.spine.on{transform:translateX(8px)}
+}
+@media (max-width:560px){#dos span{display:none}.sheet{grid-template-columns:96px minmax(0,1fr)}.name{display:contents}.name h1{align-self:center;padding-top:var(--s2)}.name>p,.name .bar{grid-column:1/-1;margin-top:0}.sheet{row-gap:var(--s3)}}
+
+/* Phones, either way up: clear of the notch and the home bar */
+html.phone{-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+html.phone body{position:fixed;inset:0;height:auto}html.phone main{padding-bottom:env(safe-area-inset-bottom);overscroll-behavior:contain}
+html.phone body::before{content:"";position:fixed;z-index:9;left:0;right:0;top:0;height:env(safe-area-inset-top);background:#14232a}
+html.phone #rail{padding:calc(8px + env(safe-area-inset-top)) calc(16px + env(safe-area-inset-right)) 8px calc(16px + env(safe-area-inset-left))}
+html.phone .wrap{padding-left:calc(16px + env(safe-area-inset-left));padding-right:calc(16px + env(safe-area-inset-right))}html.phone .scene .btn{left:calc(16px + env(safe-area-inset-left))}
+html.phone .bar .play{flex:1 1 100%;justify-content:center}html.phone .kb{display:none}html.phone dialog{max-height:calc(100dvh - 40px)}
+html.phone :is(.shots,.az){scrollbar-width:none}html.phone :is(.shots,.az)::-webkit-scrollbar{display:none}
+
+/* boxes on the shelf, one kind at a time, picked above the shelf. No makers' names or marks. */
+.spine.atari,.spine.nes,.spine.snes,.spine.ps1,.spine.ps2{gap:0;padding:0;overflow:hidden;position:relative;color:var(--k)}
+.spine:is(.atari,.nes,.snes,.ps1,.ps2)::before,.spine:is(.atari,.nes,.snes,.ps1,.ps2)::after{content:"";align-self:stretch;flex:none}
+.spine:is(.atari,.nes,.snes,.ps1,.ps2) .t{align-self:stretch;display:block;line-height:calc(var(--spine) - 12px);margin:6px 0;padding:0 10px;min-width:0}
+.spine:is(.atari,.nes,.snes,.ps1,.ps2)>svg{flex:none;margin-right:6px}
+/* black cartridge: ridged plastic, a striped label, a strip of wood grain */
+.spine.atari{border-radius:3px 3px 6px 6px;background:repeating-linear-gradient(0deg,#0000 0 2px,#ffffff0a 2px 3px),linear-gradient(180deg,#3a3734,#141312 30%,#0b0a0a);box-shadow:inset 0 1px 0 #ffffff30,inset 0 -3px 0 #0008,0 1px 2px #0006}
+.spine.atari::before{width:22px;background:repeating-linear-gradient(90deg,#000 0 3px,#4a4642 3px 4px,#1c1a18 4px 6px);border-right:1px solid #000}
+.spine.atari::after{width:26px;background:repeating-linear-gradient(178deg,#8a5a2c 0 2px,#6d4320 2px 3px,#9a6a34 3px 6px,#5c3718 6px 7px);box-shadow:inset 1px 0 0 #000,inset 0 2px 3px #0007}
+.spine.atari .t{background:#0d0c0c;border-top:2px solid var(--c);border-bottom:2px solid var(--c);color:#f4ead2;line-height:calc(var(--spine) - 16px);text-transform:uppercase;letter-spacing:.06em;font-size:calc(17px*var(--z,1)*var(--fit,1))}
+/* grey 8-bit cartridge: grooved grip at each end, the label let into the middle */
+.spine.nes{border-radius:2px;background:linear-gradient(180deg,#c3c3c6,#96969b 35%,#77777c);box-shadow:inset 0 1px 0 #fff8,inset 0 -3px 0 #0005,0 1px 2px #0006}
+.spine.nes::before{width:32px;background:repeating-linear-gradient(180deg,#0000 0 4px,#3b3b40 4px 6px,#d8d8dc 6px 7px);margin:3px 4px}
+.spine.nes::after{width:14px;background:repeating-linear-gradient(180deg,#0000 0 4px,#3b3b40 4px 6px,#d8d8dc 6px 7px);margin:3px 4px}
+.spine.nes .t{background:linear-gradient(180deg,#ffffff26,#0000 45%,#00000030),var(--c);border:2px solid #2b2b30;border-radius:2px;line-height:calc(var(--spine) - 16px)}
+/* 16-bit cartridge: pale rounded shell with a lilac-grey grip at each end */
+.spine.snes{border-radius:14px / 12px;background:linear-gradient(180deg,#e2e0e4,#c4c1c9 40%,#a29fa9);box-shadow:inset 0 1px 0 #fff,inset 0 -3px 0 #0003,0 1px 2px #0005}
+.spine.snes::before,.spine.snes::after{width:28px;background:radial-gradient(circle at 50% 50%,#7d749b 0 6px,#9a92b4 6px 7px,#0000 8px),repeating-linear-gradient(90deg,#0000 0 3px,#00000022 3px 4px,#ffffff66 4px 5px)}
+.spine.snes::after{width:16px;background:repeating-linear-gradient(90deg,#0000 0 3px,#00000022 3px 4px,#ffffff66 4px 5px)}
+.spine.snes .t{background:linear-gradient(180deg,#ffffff1f,#0000 40%,#00000038),var(--c);border-radius:4px;box-shadow:inset 0 1px 3px #0008;line-height:calc(var(--spine) - 12px)}
+/* first disc case: thin jewel case, ribbed hinge, clear glossy lid */
+.spine.ps1{border-radius:1px;background:#0e0e11;border:1px solid #c9d3dc;box-shadow:inset 0 0 0 1px #ffffff30,0 1px 2px #0007}
+.spine.ps1::before{width:22px;background:repeating-linear-gradient(180deg,#d7dee6 0 1px,#5b626c 1px 3px,#9aa3ad 3px 4px);border-right:2px solid #000}
+.spine.ps1::after{width:8px;background:linear-gradient(90deg,#aab4bf66,#fff9,#aab4bf33)}
+.spine.ps1 .t{margin:3px 0 3px 3px;line-height:calc(var(--spine) - 8px);background:linear-gradient(180deg,#ffffff38,#ffffff0d 42%,#0000 43%),linear-gradient(90deg,#000 0 34px,var(--c) 34px 38px,#141418 38px);padding-left:46px;color:#f5f5f7}
+/* second disc case: black plastic sleeve, deeper, with a coloured tab under the clear film */
+.spine.ps2{border-radius:5px 3px 3px 5px;background:linear-gradient(180deg,#3d3f45,#121318 22%,#08090c 80%,#22242a);box-shadow:inset 0 1px 0 #ffffff4d,inset 0 -2px 0 #000a,0 1px 3px #0008}
+.spine.ps2::before{width:30px;margin:3px 0 3px 5px;border-radius:2px;background:linear-gradient(180deg,#ffffff55,#0000 45%),linear-gradient(100deg,#1d3f8f,#2f6fd0 60%,#1d3f8f)}
+.spine.ps2::after{width:10px;background:linear-gradient(90deg,#0000,#ffffff1c,#0000)}
+.spine.ps2 .t{margin:3px 0;line-height:calc(var(--spine) - 6px);background:linear-gradient(180deg,#ffffff24,#ffffff08 45%,#0000 46%),linear-gradient(90deg,var(--c) 0 6px,#0000 6px);padding-left:16px;color:#fff}
+#box[hidden]{display:none}
+</style>
+</head>
+<body>
+<script src="mobile/decks.js"></script>
+<script src="mobile/shell.js"></script>
+<script>window.PhoneView = window.PhoneView || { on: false }; if (PhoneView.on) document.documentElement.classList.add('phone');</script>
+<nav id="rail" aria-label="Library">
+  <button id="dos" class="btn" aria-label="Back to DOS"><span>Back to </span>DOS</button>
+  <button id="home">J@ck's Projects</button>
+  <input id="find" type="search" placeholder="Find a game or app" aria-label="Search apps and games by name, category or keyword" autocomplete="off">
+  <button id="books" hidden aria-label="Instruction books"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2 4c4-1.500 7-1 9 .8V21c-2-1.700-5-2.200-9-.8zM22 4c-4-1.500-7-1-9 .8V21c2-1.700 5-2.200 9-.8z"/></svg><span>Instruction books</span></button>
+  <div id="pad" role="status"></div>
+</nav>
+<main id="main" tabindex="-1"><div class="wrap" style="padding-top:40px">Opening the library</div></main>
+<div id="stage" hidden><p id="wait">Starting</p><button id="leave">Back to library</button></div>
+<dialog id="dlg"></dialog>
+
+<script>
+{
+const $ = id => document.getElementById(id), main = $('main'), dlg = $('dlg');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const KEY = 'game-library', state = { games: [], name: "J@ck's Projects", q: '', cat: '', sort: 'name', cur: '', view: 'spines', box: 'ps2' };
+let log = {}; try { log = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { /* starts empty */ }
+const VIEW = KEY + '-view'; try { if (localStorage.getItem(VIEW) === 'covers') state.view = 'covers'; } catch (e) { /* starts with spines */ }
+const BOXES = [['atari', 'Atari cartridges'], ['nes', 'NES cartridges'], ['snes', 'SNES cartridges'], ['ps1', 'PS1 cases'], ['ps2', 'PS2 cases']], BOX = KEY + '-box'; try { const b = localStorage.getItem(BOX); if (BOXES.some(x => x[0] === b)) state.box = b; } catch (e) { /* starts with PS2 cases */ }
+document.addEventListener('change', e => { if (e.target.id !== 'box') return; state.box = e.target.value; try { localStorage.setItem(BOX, state.box); } catch (x) { /* not kept */ } for (const b of document.querySelectorAll('.spine')) { b.classList.remove(...BOXES.map(x => x[0])); b.classList.add(state.box); } fit(); });
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(log)); } catch (e) { /* not kept */ } };
+const rec = id => log[id] || (log[id] = { secs: 0, runs: 0, last: 0, fav: false });
+// On claude.ai a game with a page of its own ("claude" in games.json) opens there. The rest play here.
+const HOSTED = !!window.claude || /claude/.test(location.hostname);
+
+const played = s => s < 60 ? 'under a minute' : s < 5400 ? Math.round(s / 60) + ' minutes' : (s / 3600).toFixed(1) + ' hours';
+const when = t => { const d = new Date(t), n = new Date(), day = x => new Date(x.getFullYear(), x.getMonth(), x.getDate()), k = Math.round((day(n) - day(d)) / 864e5); return k === 0 ? 'today' : k === 1 ? 'yesterday' : d.toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: d.getFullYear() === n.getFullYear() ? undefined : 'numeric' }); };
+// Games without artwork, or without a spine in games.json, get a flat colour of their own.
+const FLAT = ['#c8452b', '#1f6f78', '#7a4fb0', '#b5832a', '#2f6db3', '#a83a63', '#4c7a3a', '#5b5f6b'], tone = id => FLAT[[...id].reduce((a, c) => a * 31 + c.charCodeAt(0) >>> 0, 7) % FLAT.length];
+const art = (g, k, alt = '') => g[k] ? `<img src="${esc(g[k])}" alt="${esc(alt)}">` : `<div class="gen" style="background:${tone(g.id)}">${esc(g.title)}</div>`;
+const paint = g => { const s = g.spine || {}; return `--c:${esc(s.bg || tone(g.id))};--k:${esc(s.ink || '#fff')};--f:'spine-${esc(g.id)}';--z:${+s.size || 1}`; };
+const STAR = '<span class="star" role="img" aria-label="Favorite">★</span>', box = g => `<div class="box" style="${paint(g)}">${art(g, 'cover')}</div>`;
+const ICON = '<svg viewBox="0 0 18 20" aria-hidden="true"><path fill="currentColor" d="M0 0l18 10L0 20z"/></svg>';
+
+// An entry says whether it is an app or a game; without that, one with its own button word counts as an app.
+const KINDS = [['app', 'Apps'], ['game', 'Games']], kindOf = g => g.kind === 'app' || g.kind === 'game' ? g.kind : g.action ? 'app' : 'game';
+const cats = g => g.categories && g.categories.length ? g.categories : ['Other'];
+// Filed the way a library does it: marks and a leading "The" or "A" don't count, and numbers come before A.
+const fileAs = g => { const t = g.title.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/^[^a-z0-9]+/i, ''); return t.replace(/^(the|an?)\s+(?=\S)/i, '') || g.title; };
+const letter = g => { const c = fileAs(g)[0].toUpperCase(); return c >= 'A' && c <= 'Z' ? c : '0–9'; };
+const byName = (a, b) => (letter(b) === '0–9') - (letter(a) === '0–9') || fileAs(a).localeCompare(fileAs(b), 'en', { numeric: true });
+const plain = t => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f'’]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+// Every word typed has to turn up: anywhere in the name, or at the start of a word in the category, genre or keywords.
+const matches = g => { const name = plain(g.title), rest = ' ' + plain([kindOf(g), ...cats(g), ...(g.genres || []), ...(g.keywords || [])].join(' ')); return plain(state.q).split(' ').every(w => name.includes(w) || rest.includes(' ' + w)); };
+const inCat = g => !state.cat || (state.cat === '*fav' ? rec(g.id).fav : state.cat === '*film' ? !!g.playthrough : cats(g).includes(state.cat));
+
+const newest = (a, b) => String(b.added || '').localeCompare(a.added || ''), ORDER = { name: byName, recent: (a, b) => (rec(b.id).last - rec(a.id).last) || newest(a, b), time: (a, b) => rec(b.id).secs - rec(a.id).secs || byName(a, b), added: newest };
+// Apps, then games. By name each splits into letters; the other orders are one run with favorites in front.
+function sections() {
+  const all = state.games.filter(g => inCat(g) && matches(g));
+  return KINDS.map(([k, name]) => { const l = all.filter(g => kindOf(g) === k).sort(state.sort === 'name' ? byName : (a, b) => rec(b.id).fav - rec(a.id).fav || ORDER[state.sort](a, b)), groups = []; for (const g of l) { const t = state.sort === 'name' ? letter(g) : ''; if (!groups.length || groups[groups.length - 1][0] !== t) groups.push([t, []]); groups[groups.length - 1][1].push(g); } return { k, name, n: l.length, groups }; }).filter(s => s.n);
+}
+
+const playBtn = g => HOSTED && g.claude ? `<a class="play" data-ext="${esc(g.id)}" href="${esc(g.claude)}" target="_blank" rel="noopener">${ICON}${esc(g.action || 'Play')}</a>` : `<button class="play" data-play="${esc(g.id)}">${ICON}${esc(g.action || 'Play')}</button>`;
+// Each game's instruction book opens over the library, like a game does.
+const BOOK = $('books').querySelector('svg').outerHTML, bookBtn = g => g.manual && !HOSTED ? `<button class="btn read" data-book="${esc(g.id)}">${BOOK}Instruction book</button>` : '';
+const history = g => { const r = rec(g.id); if (!r.last) return g.action ? 'Not opened yet' : 'Not played yet'; return `Last ${g.action ? 'opened' : 'played'} ${when(r.last)}${HOSTED || g.action ? '' : `, ${played(r.secs)} in all`}`; };
+
+/* ---------- the shelves ---------- */
+const spine = (g, on) => `<button class="spine ${state.box}${on ? ' on' : ''}" ${on ? 'aria-current="page" ' : ''}data-open="${esc(g.id)}" style="${paint(g)}"><span class="t">${esc(g.title)}</span>${rec(g.id).fav ? STAR : ''}</button>`;
+const face = g => `<button class="face" data-open="${esc(g.id)}">${box(g).replace('<img ', '<img loading="lazy" ')}<b>${rec(g.id).fav ? STAR : ''}${esc(g.title)}</b></button>`;
+function shelf() {
+  const all = sections(), whole = !state.q && !state.cat, covers = state.view === 'covers';
+  // Nothing filed yet: the shelves stand empty, with room for the first box.
+  if (!state.games.length && whole) return KINDS.map(([k, name]) => `<section class="kind" aria-label="${name}"><header><h2>${name}<span>0</span></h2></header><div class="unit bare"><ul class="pile"><li><button class="gap" data-add="${k}">Room for the first ${k}</button></li></ul></div></section>`).join('');
+  if (!all.length) return `<div class="none"><p>${state.cat === '*fav' && !state.q ? 'No favorites yet. Open a game and press Add to favorites, and it will be kept here.' : `Nothing on the shelf matches${state.q ? ` “${esc(state.q)}”` : ''}. Try a shorter word, or another category.`}</p><button class="btn" data-clear>Show everything</button></div>`;
+  return all.map((s, i) => {
+    const li = s.groups.flatMap(([t, l]) => l.map((g, n) => `<li${t && !n ? ` id="${s.k}-${t}"` : ''}>${t && !n && !covers ? `<span class="l" aria-hidden="true">${t === '0–9' ? '#' : t}</span>` : ''}${covers ? face(g) : spine(g)}</li>`));
+    if (whole && i === all.length - 1) li.push('<li><button class="gap" data-add>Room for one more</button></li>');
+    return `<section class="kind" aria-label="${s.name}"><header><h2>${s.name}<span>${s.n}</span></h2>${s.groups.length > 2 ? `<div class="az" role="group" aria-label="${s.name} by letter">${s.groups.map(([t]) => `<button data-jump="${s.k}-${t}" aria-label="${s.name}, ${t}">${t}</button>`).join('')}</div>` : ''}</header>${covers ? `<ul class="faces">${li.join('')}</ul>` : `<div class="unit"><ul class="pile">${li.join('')}</ul></div>`}</section>`;
+  }).join('');
+}
+// Shares each shelf out into as many piles as fit, and never leaves a pile of one or two.
+function stack() {
+  for (const u of main.querySelectorAll('.unit')) {
+    const li = [...u.querySelectorAll('li')], n = Math.max(1, Math.min(5, Math.floor(u.clientWidth / 236), Math.ceil(li.length / 5))); if (+u.dataset.n === n) continue;
+    const f = document.activeElement; u.dataset.n = n; u.style.setProperty('--piles', Math.max(n, Math.min(3, Math.floor(u.clientWidth / 236)))); let at = 0;
+    u.replaceChildren(...Array.from({ length: n }, (_, i) => { const p = document.createElement('ul'), k = Math.ceil((li.length - at) / (n - i)); p.className = 'pile'; p.append(...li.slice(at, at += k)); return p; })); if (f && f !== document.activeElement && u.contains(f)) f.focus({ preventScroll: true });
+  }
+  fit();
+}
+// A long name is set smaller until it fits its spine.
+function fit() { const t = [...main.querySelectorAll('.spine .t')]; for (const e of t) e.style.removeProperty('--fit'); const w = t.map(e => e.clientWidth / e.scrollWidth); t.forEach((e, i) => { if (w[i] < 1) e.style.setProperty('--fit', Math.max(.62, w[i] * .98).toFixed(3)); }); }
+let wide = 0; new ResizeObserver(() => { if (main.clientWidth !== wide) { wide = main.clientWidth; stack(); } }).observe(main);
+if (document.fonts) document.fonts.addEventListener('loadingdone', fit);
+
+const filtering = () => !!(state.q.trim() || state.cat);
+function catMenu() {
+  const n = {}, first = {}; for (const [k] of KINDS) for (const g of state.games) if (kindOf(g) === k) for (const c of cats(g)) { n[c] = (n[c] || 0) + 1; }
+  for (const g of state.games) first[cats(g)[0]] = first[cats(g)[0]] === 'app' ? 'app' : kindOf(g);
+  const opt = (v, t) => `<option value="${esc(v)}" ${v === state.cat ? 'selected' : ''}>${esc(t)}</option>`, names = Object.keys(n).sort((a, b) => a.localeCompare(b));
+  return `<select id="cat" aria-label="Category">${opt('', 'All categories')}${opt('*fav', '★ Favorites')}${state.games.some(g => g.playthrough) ? opt('*film', `▶ With a playthrough (${state.games.filter(g => g.playthrough).length})`) : ''}${KINDS.map(([k, name]) => { const l = names.filter(c => (first[c] || 'game') === k); return l.length ? `<optgroup label="${name}">${l.map(c => opt(c, `${c} (${n[c]})`)).join('')}</optgroup>` : ''; }).join('')}</select>`;
+}
+const refresh = () => { const s = $('shelf'); if (!s) return; s.innerHTML = shelf(); $('top').classList.toggle('busy', filtering()); stack(); };
+// The box in hand: the last one played, or the front of whichever spine is being pointed at.
+let ready = null;
+const hold = (g, look) => { const h = $('top'); if (h && g) h.innerHTML = `<div class="hand">${box(g)}<div class="said"><h2>${esc(g.title)}</h2><p>${esc(g.tagline)}</p>${look ? `<p class="small">${esc(cats(g).join(', '))}. ${history(g)}.</p>` : `<div class="acts">${playBtn(g)}<button class="btn" data-open="${esc(g.id)}">Details</button></div><p class="small">${rec(g.id).last ? history(g) : 'Newest on the shelf'}</p>`}</div></div>`; };
+const look = e => { const b = e.target.closest && e.target.closest('.spine'); if (b && $('top') && main.clientWidth > 900) hold(state.games.find(g => g.id === b.dataset.open), true); };
+main.addEventListener('mouseover', look); main.addEventListener('focusin', e => { if (e.target.matches('.spine') ) look(e); else if ($('top') && !e.target.closest('#top')) hold(ready); });
+main.addEventListener('mouseout', e => { if ($('top') && e.target.closest('.unit') && !(e.relatedTarget && e.relatedTarget.closest && e.relatedTarget.closest('.unit'))) hold(ready); });
+function home() {
+  state.cur = ''; const used = [...state.games].sort((a, b) => rec(b.id).last - rec(a.id).last)[0]; ready = used && rec(used.id).last ? used : [...state.games].reverse().sort((a, b) => (kindOf(b) === 'app') - (kindOf(a) === 'app') || newest(a, b))[0];
+  main.innerHTML = `<div class="wrap room${state.games.length ? '' : ' bare'}"><aside id="top" aria-label="In hand"></aside><div id="lib"><div class="tools">${catMenu()}<select id="sort" aria-label="Sort">${[['name', 'A to Z'], ['recent', 'Recently used'], ['time', 'Most played'], ['added', 'Newest']].map(([v, n]) => `<option value="${v}" ${v === state.sort ? 'selected' : ''}>${n}</option>`).join('')}</select><div class="view" role="group" aria-label="Show">${[['spines', 'Spines'], ['covers', 'Covers']].map(([v, n]) => `<button data-view="${v}" aria-pressed="${v === state.view}">${n}</button>`).join('')}</div><select id="box" aria-label="Case style" ${state.view === 'covers' ? 'hidden' : ''}>${BOXES.map(([v, n]) => `<option value="${v}" ${v === state.box ? 'selected' : ''}>${n}</option>`).join('')}</select></div><div id="shelf"></div><p class="small">Produced by Jack Orville Rose Jr</p></div></div>`;
+  hold(ready); refresh();
+}
+// A playthrough is one or more films shown as one, with chapters. Times in the list count from the start of the first film.
+const clock = s => { s = Math.floor(s); const h = s / 3600 | 0, m = (s / 60 | 0) % 60, x = String(s % 60).padStart(2, '0'); return h ? `${h}:${String(m).padStart(2, '0')}:${x}` : `${m}:${x}`; };
+const long = s => { const m = Math.max(1, Math.round(s / 60)), h = m / 60 | 0; return h ? `${h} h ${m % 60} min` : `${m} min`; };
+const film = p => { const at = []; let t = 0; for (const [, len] of p.films) { at.push(t); t += len; } return { at, total: t }; };
+function filmHtml(g) {
+  const p = g.playthrough; if (!p) return ''; const f = film(p);
+  return `<section id="film" class="part"><h2>${esc(p.label || 'Full playthrough')} <span class="small">${long(f.total)}</span></h2>${HOSTED ? `<p><a href="${esc(p.films[0][0])}" target="_blank" rel="noopener">Open the video</a></p>` : `<div class="film"><video controls playsinline preload="none" poster="${esc(p.poster || g.hero || '')}" src="${esc(p.films[0][0])}" aria-label="Playthrough of ${esc(g.title)}"></video>
+    <ol aria-label="Chapters">${p.chapters.map(([n, s, t], i) => `<li><button data-chap="${i}"><time>${clock(f.at[n] + s)}</time><span>${esc(t)}</span></button></li>`).join('')}</ol></div>`}${p.note ? `<p class="small">${esc(p.note)}</p>` : ''}</section>`;
+}
+function filmStart(g) {
+  const v = main.querySelector('.film video'); if (!v) return; const p = g.playthrough, bs = [...main.querySelectorAll('[data-chap]')], b = main.querySelector('[data-watch]'); let n = 0, want = 0, on = -1;
+  const load = (k, s, play) => { want = s; if (k !== n || v.error) { n = k; v.src = p.films[k][0]; } else if (v.readyState) { v.currentTime = s; want = 0; } if (play) { v.preload = 'auto'; v.play().catch(() => {}); } };
+  v.addEventListener('loadedmetadata', () => { if (want) { v.currentTime = want; want = 0; } });
+  v.addEventListener('timeupdate', () => { let k = -1; p.chapters.forEach(([a, s], i) => { if (a < n || a === n && s <= v.currentTime + .3) k = i; }); if (k !== on) { if (bs[on]) bs[on].classList.remove('on'); on = k; if (bs[k]) { bs[k].classList.add('on'); const l = bs[k].closest('ol'); l.scrollTop = bs[k].offsetTop - l.offsetTop - l.clientHeight / 3; } } });
+  v.addEventListener('ended', () => { if (n + 1 < p.films.length) load(n + 1, 0, true); });
+  const say = () => { if (b) b.textContent = v.paused ? 'Watch the playthrough' : 'Pause the playthrough'; }; v.addEventListener('play', say); v.addEventListener('pause', say);
+  // Some browsers will not stream a video that GitHub sends without a type. Then the whole film is fetched and played from memory.
+  const say2 = t => { let e = main.querySelector('.film .bad'); if (!t) return e && e.remove(); if (!e) { v.insertAdjacentHTML('afterend', '<p class="bad small" role="status"></p>'); e = main.querySelector('.film .bad'); } e.textContent = t; };
+  v.addEventListener('error', async () => {
+    if (v.src.startsWith('blob:') || v.busy) return; v.busy = true; const k = n; want = want || v.currentTime || 0;
+    try { say2('Loading the film'); const r = await fetch(p.films[k][0]); if (!r.ok) throw 0; const all = +r.headers.get('content-length') || 0, rd = r.body.getReader(), bits = []; let got = 0; for (;;) { const { done, value } = await rd.read(); if (done) break; bits.push(value); got += value.length; say2(all ? `Loading the film, ${Math.round(got / all * 100)}%` : `Loading the film, ${Math.round(got / 1e6)} MB`); if (!v.isConnected) return rd.cancel(); }
+      say2(''); if (k === n) { v.src = URL.createObjectURL(new Blob(bits, { type: 'video/mp4' })); v.play().catch(() => {}); } }
+    catch (e) { say2('The video could not load. Check your connection, then pick a chapter to try again.'); } v.busy = false;
+  });
+  main.querySelector('.film').chap = i => load(p.chapters[i][0], p.chapters[i][1], true);
+  if (b) b.addEventListener('click', () => { if (v.paused) { $('film').scrollIntoView({ block: 'nearest' }); load(n, v.currentTime || 0, true); } else v.pause(); });
+}
+// On a phone, say what its own controls do before listing the controller's.
+const phoneKeys = g => { const d = (window.PHONE_DECKS || {})[g.id] || {}, l = [...(d.aim ? [d.aim] : []), ...(d.keys || []), ...(d.more || [])].map(k => k[1].toLowerCase()); return l.length ? `<p>On this phone the game fills the screen, with a small controller in the corners: ${d.move === 'stick' || d.move === 'steer' ? 'a stick' : 'a D-pad'}, and buttons for ${esc(l.slice(0, -1).join(', '))}${l.length > 1 ? ' and ' : ''}${esc(l[l.length - 1])}.${d.look2 ? ' The right stick looks around.' : d.look ? ' Swipe across the picture to look around.' : ''}</p>` : ''; };
+function page(id) {
+  const g = state.games.find(x => x.id === id); if (!g) return home(); state.cur = id; const r = rec(id);
+  const row = state.games.filter(x => kindOf(x) === kindOf(g)).sort(byName), at = row.indexOf(g), from = Math.max(0, Math.min(at - 3, row.length - 7));
+  main.innerHTML = `<div class="scene" style="${paint(g)}">${g.hero ? art(g, 'hero') : ''}<button class="btn" data-open="">Back to the shelf</button></div>
+    <div class="wrap"><div class="sheet" style="${paint(g)}">${box(g)}<div class="name"><h1>${esc(g.title)}</h1><p>${esc(g.tagline)}</p><div class="bar">${playBtn(g)}${bookBtn(g)}${g.playthrough && !HOSTED ? '<button class="btn" data-watch>Watch the playthrough</button>' : ''}<button class="btn fav" data-fav="${esc(id)}" aria-pressed="${!!r.fav}">${r.fav ? '★ Favorite' : '☆ Add to favorites'}</button><span class="small">${history(g)}</span></div></div></div>
+    ${filmHtml(g)}${(g.shots || []).length ? `<section class="part"><h2>Screenshots</h2><div class="shots">${g.shots.map(([s, c], i) => `<button data-shot="${i}"><img src="${esc(s)}" alt="${esc(c)}" loading="lazy">${esc(c)}</button>`).join('')}</div></section>` : ''}
+    <div class="part back"><section>${(g.about || []).length || (g.features || []).length ? '<h2>About</h2>' : ''}${(g.about || []).map(p => `<p>${esc(p)}</p>`).join('')}${(g.features || []).length ? `<ul class="feat">${g.features.map(f => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}</section>
+    <section>${(g.controls || []).length ? `<h2>Controls</h2>${PhoneView.on ? phoneKeys(g) : ''}<table><thead><tr><th></th><th>Controller</th><th class="kb">Keyboard</th></tr></thead><tbody>${g.controls.filter(c => !PhoneView.on || c[1]).map(c => `<tr>${c.map((x, i) => i ? `<td${i > 1 ? ' class="kb"' : ''}>${esc(x)}</td>` : `<th scope="row">${esc(x)}</th>`).join('')}</tr>`).join('')}</tbody></table>` : ''}</section></div>
+    <div class="part back"><section><h2>Details</h2><table><tbody>${[['Type', kindOf(g) === 'app' ? 'App' : 'Game'], ['Genre', (g.genres || []).join(', ')], ['Works with', (g.input || []).join(', ')], ['Version', g.version], ['Added', g.added && new Date(g.added + 'T12:00').toLocaleDateString(undefined, { dateStyle: 'long' })], ['Credits', g.credits]].filter(x => x[1]).map(([a, b]) => `<tr><th scope="row" style="width:130px">${a}</th><td>${esc(b)}</td></tr>`).join('')}</tbody></table>
+    ${(g.keywords || []).length || (g.categories || []).length ? `<h2 style="margin-top:28px">More like this</h2><p class="words">${(g.categories || []).map(c => `<button data-cat="${esc(c)}">${esc(c)}</button> `).join('')}${(g.keywords || []).map(k => `<button data-word="${esc(k)}">${esc(k)}</button> `).join('')}</p>` : ''}</section>
+    <section><h2>Next to it on the shelf</h2><div class="near"><ul class="pile">${row.slice(from, from + 7).map(x => `<li>${spine(x, x === g)}</li>`).join('')}</ul></div></section></div><div class="end"></div></div>`;
+  main.scrollTop = 0; fit(); filmStart(g);
+}
+const route = () => { let h = location.hash.slice(1); if (h.startsWith('play=')) { h = h.slice(5); window.history.replaceState(null, '', '#' + h); page(h); if (PhoneView.on) play(h); return; } h && h !== 'library' ? page(h) : home(); };
+const go = id => { location.hash = id || 'library'; };
+
+/* ---------- playing ---------- */
+let live = null, tick = 0, hush = 0;
+function play(id) {
+  const g = state.games.find(x => x.id === id); if (!g || live) return; const r = rec(id); r.runs++; r.last = Date.now(); save();
+  if (g.page === 'full') { location.href = g.path; return; }   // needs a page of its own instead of a frame
+  const src = g.path + (g.path.includes('?') ? '&' : '?') + 'library';
+  // On a phone the game gets the picture and its controls sit beside it: see mobile/shell.js. Swiping back leaves the game.
+  if (PhoneView.on) { const de = document.documentElement; if (de.requestFullscreen && !document.fullscreenElement) de.requestFullscreen({ navigationUI: 'hide' }).catch(() => {}); document.title = g.title; $('wait').hidden = $('leave').hidden = true; $('stage').hidden = false; const f = PhoneView.open(g, src, $('stage'), leave); f.addEventListener('load', () => f.focus()); live = { f, id, phone: true, t: Date.now() }; window.history.pushState({ playing: id }, '', location.href); clearInterval(tick); tick = setInterval(count, 5000); return; }
+  const f = document.createElement('iframe'); f.allow = 'gamepad; fullscreen; autoplay'; f.title = g.title; f.src = src; f.addEventListener('load', () => { $('wait').hidden = true; f.focus(); try { for (const e of ['mousemove', 'touchstart']) f.contentWindow.addEventListener(e, wake, { passive: true }); } catch (e) { /* a game from another site */ } });
+  $('wait').hidden = false; $('wait').textContent = 'Starting ' + g.title; $('stage').prepend(f); $('stage').hidden = false; $('leave').hidden = g.exit === 'own'; document.title = g.title; live = { f, id, t: Date.now() }; wake();
+  clearInterval(tick); tick = setInterval(count, 5000);
+}
+function book(id) {
+  if (live) return; const g = state.games.find(x => x.id === id), f = document.createElement('iframe'); f.allow = 'gamepad; fullscreen'; f.title = g ? g.title + ' instruction book' : 'Instruction books'; f.src = 'manuals/index.html?library' + (g ? '&book=' + encodeURIComponent(g.id) : ''); f.addEventListener('load', () => { $('wait').hidden = true; f.focus(); });
+  $('wait').hidden = false; $('wait').textContent = g ? 'Opening the ' + g.title + ' book' : 'Opening the instruction books'; $('stage').prepend(f); $('stage').hidden = false; $('leave').hidden = true; document.title = f.title; live = { f, id, book: true, t: Date.now() };
+}
+function count() { if (!live || live.book) return; const n = Date.now(); if (!document.hidden) rec(live.id).secs += Math.min(10, (n - live.t) / 1000); live.t = n; rec(live.id).last = n; save(); }
+function leave() { if (!live) return; count(); clearInterval(tick); if (live.phone) { PhoneView.close(); if (window.history.state && window.history.state.playing) window.history.back(); } live.f.remove(); const { id, book: wasBook } = live; live = null; $('stage').hidden = true; document.title = state.name; if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); route(); const b = wasBook ? main.querySelector('[data-book]') || $('books') : main.querySelector('.play'); if (b) b.focus(); void id; }
+function wake() { if (live && (live.quiet || live.book)) return; $('leave').classList.remove('dim'); clearTimeout(hush); hush = setTimeout(() => $('leave').classList.add('dim'), 2600); }
+$('leave').addEventListener('click', leave); $('stage').addEventListener('mousemove', wake);
+addEventListener('message', e => { if (live && e.source === live.f.contentWindow && e.data && e.data.type === 'library:exit') leave(); else if (live && e.source === live.f.contentWindow && e.data && e.data.type === 'library:back') { live.quiet = e.data.show === false; if (live.quiet) { clearTimeout(hush); $('leave').classList.add('dim'); } } });
+addEventListener('pagehide', count);
+// The computer in ../dos/ opens this page from its LIBRARY command. This is the way back to its prompt.
+window.libraryPlaying = () => !!live;
+$('dos').addEventListener('click', () => { if (parent !== window && new URLSearchParams(location.search).get('library') === 'dos') parent.postMessage({ type: 'library:exit' }, '*'); else location.href = '../index.html'; });
+
+/* ---------- clicks ---------- */
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-open],[data-play],[data-book],[data-fav],[data-shot],[data-add],[data-ext],[data-close],[data-jump],[data-cat],[data-word],[data-clear],[data-view],[data-chap]'); if (!t) return; const d = t.dataset;
+  if (d.view !== undefined) { state.view = d.view; try { localStorage.setItem(VIEW, d.view); } catch (x) { /* not kept */ } for (const b of main.querySelectorAll('[data-view]')) b.setAttribute('aria-pressed', b.dataset.view === d.view); $('box').hidden = d.view === 'covers'; refresh(); }
+  else if (d.chap !== undefined) t.closest('.film').chap(+d.chap);
+  else if (d.jump !== undefined) { const s = document.getElementById(d.jump); s.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); s.querySelector('.spine,.face').focus({ preventScroll: true }); }
+  else if (d.cat !== undefined || d.word !== undefined || d.clear !== undefined) { state.cat = d.cat || ''; state.q = $('find').value = d.word || ''; main.scrollTop = 0; if (state.cur) go(''); else home(); }
+  else if (d.open !== undefined) go(d.open); else if (d.play !== undefined) play(d.play); else if (d.book !== undefined) book(d.book); else if (d.ext !== undefined) { const r = rec(d.ext); r.runs++; r.last = Date.now(); save(); }
+  else if (d.fav !== undefined) { const r = rec(d.fav); r.fav = !r.fav; save(); t.setAttribute('aria-pressed', r.fav); t.textContent = r.fav ? '★ Favorite' : '☆ Add to favorites'; const n = main.querySelector('.spine.on'); if (n) n.outerHTML = spine(state.games.find(g => g.id === d.fav), true); fit(); }
+  else if (d.shot !== undefined) { const [s, c] = state.games.find(g => g.id === state.cur).shots[d.shot]; dlg.className = 'pic'; dlg.innerHTML = `<img src="${esc(s)}" alt="${esc(c)}"><p>${esc(c)}</p><button class="btn" data-close>Close</button>`; dlg.showModal(); }
+  else if (d.add !== undefined) { dlg.className = ''; dlg.innerHTML = `<h2>Add an app or game</h2><ol><li>Put it in its own folder, such as <code>library/games/my-game/</code>, with an <code>index.html</code> inside.</li><li>Add an entry to <code>library/games.json</code>. This is enough:</li></ol><pre>{ "id": "my-game",
+  "title": "My game",
+  "path": "games/my-game/index.html",
+  "kind": "${d.add === 'app' ? 'app' : 'game'}",
+  "categories": ["Adventure"],
+  "keywords": ["cave", "treasure"] }</pre><p>Use <code>"app"</code> for something that is not a game. It files itself under its letter. Cover art, a spine, screenshots, controls and the rest are optional. The README lists every field.</p><button class="btn" data-close>Got it</button>`; dlg.showModal(); }
+  else if (d.close !== undefined) dlg.close();
+});
+dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+$('home').addEventListener('click', () => go('')); $('books').addEventListener('click', () => book('')); addEventListener('hashchange', route); addEventListener('popstate', () => { if (live && live.phone) leave(); });
+$('find').addEventListener('input', e => { state.q = e.target.value; if (state.cur) return go(''); refresh(); });
+main.addEventListener('input', e => { if (e.target.id === 'sort') { state.sort = e.target.value; refresh(); } else if (e.target.id === 'cat') { state.cat = e.target.value; refresh(); } });
+
+/* ---------- controller ---------- */
+const was = {}; let held = 0, dirWas = '', rep = 0;
+function pads() { try { return [...(navigator.getGamepads ? navigator.getGamepads() : [])].filter(p => p && p.connected); } catch (e) { return []; } }
+function move(dir) {
+  const root = dlg.open ? dlg : document, els = [...root.querySelectorAll('button,a[href],select,input')].filter(e => e.offsetParent && !e.closest('#stage')), c = document.activeElement, a = els.includes(c) ? c.getBoundingClientRect() : null; if (!a) { const p = main.querySelector('.play') || els[0]; p && p.focus(); return; }
+  if (c.tagName === 'SELECT' && (dir === 'left' || dir === 'right')) { c.selectedIndex = Math.max(0, Math.min(c.options.length - 1, c.selectedIndex + (dir === 'right' ? 1 : -1))); c.dispatchEvent(new Event('input', { bubbles: true })); return; }
+  const v = { up: [0, -1], down: [0, 1], left: [-1, 0], right: [1, 0] }[dir], x = a.left + a.width / 2, y = a.top + a.height / 2; let best = null, bd = 1e9;
+  for (const e of els) { if (e === c) continue; const b = e.getBoundingClientRect(), dx = Math.max(b.left - x, 0, x - b.right) * Math.sign(b.left + b.width / 2 - x), dy = Math.max(b.top - y, 0, y - b.bottom) * Math.sign(b.top + b.height / 2 - y), f = v[0] ? b.left + b.width / 2 - x : b.top + b.height / 2 - y, along = f * (v[0] || v[1]); if (along < 6) continue; const side = Math.abs(v[0] ? dy : dx), q = along + side * 3; if (q < bd) { bd = q; best = e; } }
+  if (best) { best.focus({ preventScroll: true }); best.scrollIntoView({ block: 'nearest', inline: 'nearest' }); } else if (v[1]) main.scrollBy(0, v[1] * 260);
+}
+function poll(now) {
+  requestAnimationFrame(poll); const l = pads(), p = l[0]; if (!!p !== !!was.on) { was.on = !!p; $('pad').textContent = p ? 'Controller ready. A selects, B goes back.' : ''; } if (!p) return; const bt = i => !!(p.buttons[i] && p.buttons[i].pressed);
+  if (live) { held = bt(8) && bt(9) ? held || now : 0; if (held && now - held > 900) { held = 0; for (const i of [0, 1, 8, 9]) was[i] = true; leave(); } return; }
+  if (!document.hasFocus()) return; const ax = p.axes[0] || 0, ay = p.axes[1] || 0, d = bt(12) || ay < -.6 ? 'up' : bt(13) || ay > .6 ? 'down' : bt(14) || ax < -.6 ? 'left' : bt(15) || ax > .6 ? 'right' : '';
+  if (d && (d !== dirWas || now > rep)) { move(d); rep = now + (d !== dirWas ? 380 : 120); } dirWas = d; const hit = i => { const n = bt(i), r = n && !was[i]; was[i] = n; return r; };
+  if (hit(0)) { const c = document.activeElement; if (c && c.click && c !== document.body) c.click(); } if (hit(1)) { if (dlg.open) dlg.close(); else if (state.cur) go(''); } if (hit(3)) { const f = main.querySelector('[data-fav]'); f && f.click(); }
+}
+requestAnimationFrame(poll);
+
+fetch('games.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(j => {
+  state.name = j.library || state.name; document.title = state.name; state.games = (j.games || []).filter(g => g && g.id && g.title && g.path); $('books').hidden = HOSTED || !state.games.some(g => g.manual); route(); }).catch(e => { main.innerHTML = `<div class="wrap" style="padding-top:40px"><h2>The library could not load</h2><p>${location.protocol === 'file:' ? 'Browsers block this when the page is opened straight from a folder. Start a small web server there, for example <code>python3 -m http.server</code>, and open the address it prints.' : 'Check that <code>games.json</code> is next to this page and has no typing mistakes. A missing comma is the usual cause.'}</p></div>`; console.error(e); });
+}
+</script>
+</body>
+</html>
