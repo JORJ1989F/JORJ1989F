@@ -59,7 +59,7 @@ Read this first. One line per game: the first stage from the game-making prompts
 | Duskbell | 8 Fluff | Credit added in Settings. |
 | Elk River Bandit | 3 Feel | A jump pressed up to 0.12 s before landing now counts. What's New page removed. No key list on phones. |
 | Elk River Bandit 4K | 3 Feel | Same early-jump fix. |
-| Elk River Harvest | 2 Playable | Phone: there was no way to walk. Added a stick, drag to look, and Jump, Run, View and Use buttons. Start screen fits. Tool wording removed. |
+| Elk River Harvest | 2 Playable | Phone: there was no way to walk. Added a stick, drag to look, and Jump, Run, View and Use buttons. Farm tools, seeds, calendar, sleep and pack have buttons too, and instructions name them. Start screen fits. Maker wording removed. |
 | Ember Sky | 2 Playable | A very quick tap on a stick no longer raises an error. |
 | Factory Floor Simulator | 6 UI | A menu taller than the screen can now be scrolled to its top. |
 | Farm | 6 UI | Menu can always be scrolled to the top. |
