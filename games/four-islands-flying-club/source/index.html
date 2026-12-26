@@ -1,0 +1,15 @@
+<!doctype html>
+<!-- FOUR ISLANDS FLYING CLUB. Produced by Jack Orville Rose Jr. -->
+<html lang="en"><head><meta charset="utf-8"><title>Four Islands Flying Club</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="author" content="Produced by Jack Orville Rose Jr">
+<meta name="description" content="Four Islands Flying Club is a calm, realistic 3D flying game. A plush rabbit joins a scruffy flying club, earns her licences across four islands, and flies the Rim at sunrise. Seven aircraft with working cockpits, forty missions, free flight, keyboard, mouse, controller, flight stick and touch.">
+<link rel="icon" href="./icon.png"><link rel="stylesheet" href="./src/ui/style.css"></head>
+<body data-dev="keys"><canvas id="view" aria-label="Four Islands Flying Club game view"></canvas>
+<div id="hud" hidden><canvas id="radar" width="320" height="320"></canvas>
+<div id="chips"><div class="chip" id="cThr"><svg viewBox="0 0 24 24"><path d="M12 21V9M8 21h8"/><circle cx="12" cy="6" r="3"/></svg><b></b><small></small></div><div class="chip" id="cSpd"><svg viewBox="0 0 24 24"><path d="M3 17a9 9 0 1 1 18 0M12 17l5-6"/></svg><b></b><small></small></div><div class="chip" id="cAlt"><svg viewBox="0 0 24 24"><path d="M2 19 9 7l4 7 3-4 6 9zM18 3v5M16 5l2-2 2 2"/></svg><b></b><small></small></div><div class="chip" id="cFuel"><svg viewBox="0 0 24 24"><path d="M5 20V5h8v15zM5 11h8M13 9l4 2v6a2 2 0 0 0 4 0V9l-3-3"/></svg><b></b><small></small></div></div>
+<div id="obj"><span></span><i></i></div><div id="mark" hidden><i></i><b></b></div><div id="alert" hidden></div><div id="hint" hidden></div><div id="banner" hidden></div></div>
+<div id="touch" hidden></div>
+<div id="radio" hidden><div class="pic" id="pic"><canvas></canvas></div><p><b></b><span></span></p></div>
+<div id="screen"></div><div id="toast"></div><div id="bar2" hidden></div><div id="skip" hidden></div><div id="shut"></div><div id="boot"><div class="logo"><small>Four Islands</small>Flying Club</div><i><u id="bar"></u></i></div>
+<noscript>This game needs JavaScript.</noscript><script type="module" src="./src/app/main.js"></script></body></html>
