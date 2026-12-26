@@ -11,6 +11,13 @@
    "categories": [
     "Platformers"
    ],
+   "tags": [
+    "Platformer",
+    "2D",
+    "Side-Scroller",
+    "Art Styles",
+    "Arcade"
+   ],
    "keywords": [
     "art styles",
     "exclamation mark",
@@ -98,6 +105,13 @@
    "kind": "game",
    "categories": [
     "Walking and exploring"
+   ],
+   "tags": [
+    "Walking Sim",
+    "3D",
+    "First-Person",
+    "Relaxing",
+    "Art Styles"
    ],
    "keywords": [
     "forest",
@@ -215,6 +229,13 @@
    "kind": "game",
    "categories": [
     "Action and strategy"
+   ],
+   "tags": [
+    "RTS",
+    "Strategy",
+    "3D",
+    "Comedy",
+    "Tanks"
    ],
    "keywords": [
     "real-time strategy",
@@ -370,6 +391,13 @@
    "categories": [
     "More games"
    ],
+   "tags": [
+    "Arcade",
+    "Maze",
+    "3D",
+    "Plush",
+    "Underground"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F03/games/amberdeep/art/cover.jpg",
    "hero": "../../JORJ1989F03/games/amberdeep/art/hero.jpg",
@@ -401,6 +429,13 @@
    "kind": "game",
    "categories": [
     "Racing"
+   ],
+   "tags": [
+    "Rally Racing",
+    "Racing",
+    "3D",
+    "Cars",
+    "Championship"
    ],
    "keywords": [
     "rally",
@@ -541,6 +576,13 @@
    "kind": "game",
    "categories": [
     "Racing"
+   ],
+   "tags": [
+    "Rally Racing",
+    "Racing",
+    "3D",
+    "Police Chase",
+    "West Virginia"
    ],
    "keywords": [
     "rally",
@@ -720,6 +762,13 @@
    "categories": [
     "More games"
    ],
+   "tags": [
+    "Shooter",
+    "Side-Scroller",
+    "3D",
+    "Plush",
+    "Multiplayer"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F08/games/aurora-hauler/art/cover.jpg",
    "hero": "../../JORJ1989F08/games/aurora-hauler/art/hero.jpg",
@@ -752,6 +801,13 @@
    "kind": "game",
    "categories": [
     "Action and strategy"
+   ],
+   "tags": [
+    "Wrestling",
+    "Fighting",
+    "3D",
+    "Retro",
+    "Multiplayer"
    ],
    "keywords": [
     "wrestling",
@@ -952,6 +1008,13 @@
    "categories": [
     "More games"
    ],
+   "tags": [
+    "Party Game",
+    "Brick Breaker",
+    "3D",
+    "Plush",
+    "Multiplayer"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F04/games/bronze-hill-clans/art/cover.jpg",
    "hero": "../../JORJ1989F04/games/bronze-hill-clans/art/hero.jpg",
@@ -980,6 +1043,13 @@
    "kind": "game",
    "categories": [
     "Life sims"
+   ],
+   "tags": [
+    "Management",
+    "Cooking",
+    "3D",
+    "First-Person",
+    "Cozy"
    ],
    "keywords": [
     "bakery",
@@ -1131,6 +1201,13 @@
     "Walking and exploring",
     "Learning and reference"
    ],
+   "tags": [
+    "Calculators",
+    "Math",
+    "Exploration",
+    "3D",
+    "First-Person"
+   ],
    "keywords": [
     "calculators",
     "museum",
@@ -1253,6 +1330,13 @@
    "categories": [
     "Arcade and collections"
    ],
+   "tags": [
+    "Cards",
+    "Solitaire",
+    "Board Games",
+    "Word Games",
+    "2D"
+   ],
    "keywords": [
     "cards",
     "solitaire",
@@ -1309,6 +1393,13 @@
    "kind": "game",
    "categories": [
     "Platformers"
+   ],
+   "tags": [
+    "Puzzle Platformer",
+    "Platformer",
+    "Side-Scroller",
+    "Papercraft",
+    "Story"
    ],
    "keywords": [
     "cardboard",
@@ -1422,6 +1513,13 @@
     "Platformers",
     "Arcade and collections"
    ],
+   "tags": [
+    "Platformer",
+    "Mini-Games",
+    "Cats",
+    "Arcade",
+    "Maze"
+   ],
    "keywords": [
     "cats",
     "mini games",
@@ -1516,6 +1614,13 @@
    "categories": [
     "More games"
    ],
+   "tags": [
+    "Brick Breaker",
+    "Arcade",
+    "3D",
+    "Plush",
+    "Multiplayer"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F06/games/cathedral-of-light/art/cover.jpg",
    "hero": "../../JORJ1989F06/games/cathedral-of-light/art/hero.jpg",
@@ -1557,6 +1662,13 @@
    "categories": [
     "Action and strategy",
     "Racing"
+   ],
+   "tags": [
+    "Open World",
+    "Driving",
+    "3D",
+    "Story",
+    "West Virginia"
    ],
    "keywords": [
     "3D",
@@ -1754,6 +1866,13 @@
     "Learning and reference",
     "Arcade and collections"
    ],
+   "tags": [
+    "Chess",
+    "Board Games",
+    "Strategy",
+    "Educational",
+    "2D"
+   ],
    "keywords": [
     "chess",
     "board game",
@@ -1806,6 +1925,13 @@
    "kind": "game",
    "categories": [
     "Action and strategy"
+   ],
+   "tags": [
+    "Brawler",
+    "3D",
+    "Dinosaurs",
+    "Boss Fights",
+    "Adventure"
    ],
    "keywords": [
     "dinosaur",
@@ -1959,6 +2085,13 @@
    "kind": "game",
    "categories": [
     "Action and strategy"
+   ],
+   "tags": [
+    "FPS",
+    "Shooter",
+    "3D",
+    "Sci-Fi",
+    "Story"
    ],
    "keywords": [
     "3D",
@@ -2166,6 +2299,13 @@
    "categories": [
     "Pets and animals"
    ],
+   "tags": [
+    "Pet Sim",
+    "Life Sim",
+    "3D",
+    "Animals",
+    "Cozy"
+   ],
    "keywords": [
     "pets",
     "cats",
@@ -2263,6 +2403,13 @@
    "categories": [
     "Platformers"
    ],
+   "tags": [
+    "Platformer",
+    "2D",
+    "Side-Scroller",
+    "Hand-Drawn",
+    "Boss Fights"
+   ],
    "keywords": [
     "paint",
     "watercolour",
@@ -2355,6 +2502,13 @@
    "kind": "game",
    "categories": [
     "Platformers"
+   ],
+   "tags": [
+    "Platformer",
+    "3D",
+    "Side-Scroller",
+    "Realistic",
+    "Boss Fights"
    ],
    "keywords": [
     "4k",
@@ -2458,6 +2612,13 @@
    "kind": "game",
    "categories": [
     "Action and strategy"
+   ],
+   "tags": [
+    "Endless Runner",
+    "Shooter",
+    "3D",
+    "Zombies",
+    "Realistic"
    ],
    "keywords": [
     "zombies",
@@ -2593,6 +2754,13 @@
    "categories": [
     "Adventure"
    ],
+   "tags": [
+    "Adventure",
+    "3D",
+    "Underwater",
+    "Exploration",
+    "Chase"
+   ],
    "keywords": [
     "submarine",
     "underwater",
@@ -2698,6 +2866,13 @@
    "kind": "game",
    "categories": [
     "Adventure"
+   ],
+   "tags": [
+    "Stealth",
+    "Adventure",
+    "3D",
+    "Underwater",
+    "First-Person"
    ],
    "keywords": [
     "sonar",
@@ -2805,6 +2980,13 @@
    "categories": [
     "Racing"
    ],
+   "tags": [
+    "Racing",
+    "Drifting",
+    "Top-Down",
+    "2D",
+    "Cars"
+   ],
    "keywords": [
     "drifting",
     "desert",
@@ -2856,6 +3038,13 @@
    "kind": "game",
    "categories": [
     "Racing"
+   ],
+   "tags": [
+    "Racing",
+    "Drifting",
+    "3D",
+    "Realistic",
+    "Cars"
    ],
    "keywords": [
     "4k",
@@ -2988,6 +3177,13 @@
    "kind": "game",
    "categories": [
     "Life sims"
+   ],
+   "tags": [
+    "Life Sim",
+    "Prison",
+    "Stealth",
+    "Fighting",
+    "3D"
    ],
    "keywords": [
     "prison",
@@ -3125,6 +3321,13 @@
    "kind": "game",
    "categories": [
     "Life sims"
+   ],
+   "tags": [
+    "Life Sim",
+    "Prison",
+    "Fighting",
+    "3D",
+    "Realistic"
    ],
    "keywords": [
     "4K",
@@ -3281,6 +3484,13 @@
    "categories": [
     "More games"
    ],
+   "tags": [
+    "RPG",
+    "Turn-Based",
+    "3D",
+    "Story",
+    "Lanterns"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F02/games/duskbell/art/cover.jpg",
    "hero": "../../JORJ1989F02/games/duskbell/art/hero.jpg",
@@ -3312,6 +3522,13 @@
    "categories": [
     "Platformers",
     "Arcade and collections"
+   ],
+   "tags": [
+    "Platformer",
+    "Endless Runner",
+    "2D",
+    "Spelling",
+    "West Virginia"
    ],
    "keywords": [
     "raccoon",
@@ -3386,6 +3603,13 @@
    "categories": [
     "Platformers",
     "Arcade and collections"
+   ],
+   "tags": [
+    "Platformer",
+    "3D",
+    "Realistic",
+    "Spelling",
+    "West Virginia"
    ],
    "keywords": [
     "4k",
@@ -3524,6 +3748,13 @@
     "Life sims",
     "Walking and exploring"
    ],
+   "tags": [
+    "Open World",
+    "Farming",
+    "3D",
+    "Real Maps",
+    "West Virginia"
+   ],
    "keywords": [
     "farming",
     "west virginia",
@@ -3615,6 +3846,13 @@
    "kind": "game",
    "categories": [
     "Action and strategy"
+   ],
+   "tags": [
+    "Shooter",
+    "Vehicle Combat",
+    "3D",
+    "Aliens",
+    "Flight"
    ],
    "keywords": [
     "3D",
@@ -3765,6 +4003,13 @@
    "kind": "game",
    "categories": [
     "Life sims"
+   ],
+   "tags": [
+    "Farming",
+    "Life Sim",
+    "RPG",
+    "3D",
+    "Cozy"
    ],
    "keywords": [
     "farm",
@@ -3924,6 +4169,13 @@
    "categories": [
     "Walking and exploring",
     "Pets and animals"
+   ],
+   "tags": [
+    "Dinosaurs",
+    "Photography",
+    "Exploration",
+    "3D",
+    "Realistic"
    ],
    "keywords": [
     "dinosaurs",
@@ -4135,6 +4387,13 @@
     "Arcade and collections",
     "Racing"
    ],
+   "tags": [
+    "Delivery",
+    "Bikes",
+    "Arcade",
+    "3D",
+    "Realistic"
+   ],
    "keywords": [
     "bicycle",
     "bike",
@@ -4320,6 +4579,13 @@
    "kind": "game",
    "categories": [
     "Arcade and collections"
+   ],
+   "tags": [
+    "Road Crossing",
+    "Arcade",
+    "3D",
+    "Animals",
+    "Realistic"
    ],
    "keywords": [
     "salamander",
@@ -4513,6 +4779,13 @@
    "categories": [
     "More games"
    ],
+   "tags": [
+    "Shooter",
+    "Maze",
+    "3D",
+    "Plush",
+    "Multiplayer"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F08/games/foundry-nine/art/cover.jpg",
    "hero": "../../JORJ1989F08/games/foundry-nine/art/hero.jpg",
@@ -4549,6 +4822,13 @@
    "kind": "game",
    "categories": [
     "Platformers"
+   ],
+   "tags": [
+    "Platformer",
+    "Side-Scroller",
+    "3D",
+    "Spooky",
+    "Boss Fights"
    ],
    "keywords": [
     "frankenstein",
@@ -4703,6 +4983,13 @@
     "Arcade and collections",
     "Walking and exploring"
    ],
+   "tags": [
+    "Arcade",
+    "Mini-Games",
+    "3D",
+    "First-Person",
+    "Kart Racing"
+   ],
    "keywords": [
     "arcade",
     "tower",
@@ -4830,6 +5117,13 @@
    "kind": "game",
    "categories": [
     "Platformers"
+   ],
+   "tags": [
+    "3D Platformer",
+    "Platformer",
+    "3D",
+    "Animals",
+    "Boss Fights"
    ],
    "keywords": [
     "lizard",
@@ -4966,6 +5260,13 @@
     "Platformers",
     "Christmas"
    ],
+   "tags": [
+    "3D Platformer",
+    "Platformer",
+    "3D",
+    "Christmas",
+    "Retro"
+   ],
    "keywords": [
     "christmas",
     "snowman",
@@ -5045,6 +5346,13 @@
    "categories": [
     "Arcade and collections",
     "Christmas"
+   ],
+   "tags": [
+    "Christmas",
+    "Mini-Games",
+    "Platformer",
+    "3D",
+    "Snow"
    ],
    "keywords": [
     "christmas",
@@ -5126,6 +5434,13 @@
    "kind": "game",
    "categories": [
     "Racing"
+   ],
+   "tags": [
+    "Rally Racing",
+    "Racing",
+    "3D",
+    "Cars",
+    "Retro"
    ],
    "keywords": [
     "rally",
@@ -5271,6 +5586,13 @@
    "categories": [
     "More games"
    ],
+   "tags": [
+    "Shooter",
+    "Arcade",
+    "3D",
+    "Plush",
+    "Boss Fights"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F07/games/glasshouse-bloom/art/cover.jpg",
    "hero": "../../JORJ1989F07/games/glasshouse-bloom/art/hero.jpg",
@@ -5309,6 +5631,13 @@
     "Art and animation",
     "Arcade and collections",
     "Music"
+   ],
+   "tags": [
+    "Drawing",
+    "Animation",
+    "Music Maker",
+    "Creative",
+    "Arcade"
    ],
    "keywords": [
     "painting",
@@ -5484,6 +5813,13 @@
    "categories": [
     "Arcade and collections"
    ],
+   "tags": [
+    "Arcade",
+    "2D",
+    "Ocean",
+    "Lanterns",
+    "Night"
+   ],
    "keywords": [
     "lantern",
     "sea",
@@ -5550,6 +5886,13 @@
    "categories": [
     "More games"
    ],
+   "tags": [
+    "Platformer",
+    "Side-Scroller",
+    "3D",
+    "Plush",
+    "Swinging"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F04/games/gorge-nurse/art/cover.jpg",
    "hero": "../../JORJ1989F04/games/gorge-nurse/art/hero.jpg",
@@ -5581,6 +5924,13 @@
    "kind": "game",
    "categories": [
     "Platformers"
+   ],
+   "tags": [
+    "Platformer",
+    "Swinging",
+    "3D",
+    "Cats",
+    "Night"
    ],
    "keywords": [
     "cat",
@@ -5685,6 +6035,13 @@
    "categories": [
     "More games"
    ],
+   "tags": [
+    "Shooter",
+    "Defense",
+    "3D",
+    "Plush",
+    "Boss Fights"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F03/games/harbor-battery/art/cover.jpg",
    "hero": "../../JORJ1989F03/games/harbor-battery/art/hero.jpg",
@@ -5716,6 +6073,13 @@
    "categories": [
     "Walking and exploring",
     "Survival and horror"
+   ],
+   "tags": [
+    "Survival",
+    "Hiking",
+    "3D",
+    "Real Maps",
+    "Exploration"
    ],
    "keywords": [
     "hiking",
@@ -5818,6 +6182,13 @@
    "categories": [
     "More games"
    ],
+   "tags": [
+    "Arcade",
+    "Flight",
+    "3D",
+    "Plush",
+    "Multiplayer"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F06/games/heron-knights/art/cover.jpg",
    "hero": "../../JORJ1989F06/games/heron-knights/art/hero.jpg",
@@ -5854,6 +6225,13 @@
    "categories": [
     "Pets and animals",
     "Survival and horror"
+   ],
+   "tags": [
+    "Pet Sim",
+    "Life Sim",
+    "3D",
+    "Animals",
+    "Spooky"
    ],
    "keywords": [
     "pets",
@@ -5946,6 +6324,13 @@
    "kind": "game",
    "categories": [
     "Platformers"
+   ],
+   "tags": [
+    "Platformer",
+    "2D",
+    "Side-Scroller",
+    "Silhouette",
+    "Spooky"
    ],
    "keywords": [
     "dark forest",
@@ -6061,6 +6446,13 @@
    "kind": "game",
    "categories": [
     "Platformers"
+   ],
+   "tags": [
+    "Puzzle Platformer",
+    "Platformer",
+    "2D",
+    "Side-Scroller",
+    "Silhouette"
    ],
    "keywords": [
     "dark forest",
@@ -6194,6 +6586,13 @@
     "Walking and exploring",
     "Survival and horror"
    ],
+   "tags": [
+    "Exploration",
+    "Horror",
+    "3D",
+    "First-Person",
+    "Books"
+   ],
    "keywords": [
     "library",
     "books",
@@ -6314,6 +6713,13 @@
    "kind": "game",
    "categories": [
     "Work simulators"
+   ],
+   "tags": [
+    "Simulator",
+    "Work Sim",
+    "DIY",
+    "3D",
+    "First-Person"
    ],
    "keywords": [
     "home repair",
@@ -6439,6 +6845,13 @@
    "categories": [
     "More games"
    ],
+   "tags": [
+    "Shooter",
+    "Arcade",
+    "3D",
+    "Space",
+    "Plush"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F03/games/icebreaker-drift/art/cover.jpg",
    "hero": "../../JORJ1989F03/games/icebreaker-drift/art/hero.jpg",
@@ -6470,6 +6883,13 @@
    "kind": "game",
    "categories": [
     "Platformers"
+   ],
+   "tags": [
+    "Platformer",
+    "2D",
+    "Side-Scroller",
+    "Hand-Drawn",
+    "Drawing"
    ],
    "keywords": [
     "ink",
@@ -6601,6 +7021,13 @@
    "kind": "game",
    "categories": [
     "Platformers"
+   ],
+   "tags": [
+    "Platformer",
+    "3D",
+    "Side-Scroller",
+    "Realistic",
+    "Drawing"
    ],
    "keywords": [
     "4k",
@@ -6743,6 +7170,13 @@
    "kind": "game",
    "categories": [
     "Action and strategy"
+   ],
+   "tags": [
+    "Shooter",
+    "Vehicle Combat",
+    "3D",
+    "Aliens",
+    "Space"
    ],
    "keywords": [
     "shooter",
@@ -6889,6 +7323,13 @@
    "categories": [
     "More games"
    ],
+   "tags": [
+    "Platformer",
+    "Climbing",
+    "Arcade",
+    "3D",
+    "Plush"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F03/games/ironbeam-rescue/art/cover.jpg",
    "hero": "../../JORJ1989F03/games/ironbeam-rescue/art/hero.jpg",
@@ -6912,6 +7353,13 @@
    "categories": [
     "Platformers",
     "Christmas"
+   ],
+   "tags": [
+    "Platformer",
+    "Side-Scroller",
+    "3D",
+    "Christmas",
+    "Claymation"
    ],
    "keywords": [
     "christmas",
@@ -6997,6 +7445,13 @@
    "categories": [
     "Racing"
    ],
+   "tags": [
+    "Kart Racing",
+    "Racing",
+    "Top-Down",
+    "2D",
+    "Arcade"
+   ],
    "keywords": [
     "karts",
     "items",
@@ -7058,6 +7513,13 @@
    "categories": [
     "Pets and animals",
     "Survival and horror"
+   ],
+   "tags": [
+    "Horror",
+    "Pet Sim",
+    "3D",
+    "First-Person",
+    "Animals"
    ],
    "keywords": [
     "pets",
@@ -7161,6 +7623,13 @@
    "kind": "game",
    "categories": [
     "Arcade and collections"
+   ],
+   "tags": [
+    "Puzzle",
+    "Arcade",
+    "3D",
+    "Lanterns",
+    "Multiplayer"
    ],
    "keywords": [
     "puzzle",
@@ -7297,6 +7766,13 @@
    "categories": [
     "Action and strategy"
    ],
+   "tags": [
+    "Brawler",
+    "Side-Scroller",
+    "3D",
+    "Lanterns",
+    "Multiplayer"
+   ],
    "keywords": [
     "beat em up",
     "brawler",
@@ -7432,6 +7908,13 @@
    "categories": [
     "Platformers"
    ],
+   "tags": [
+    "Platformer",
+    "Pixel Art",
+    "2D",
+    "Side-Scroller",
+    "Lanterns"
+   ],
    "keywords": [
     "pixel art",
     "16-bit",
@@ -7525,6 +8008,13 @@
    "categories": [
     "Life sims"
    ],
+   "tags": [
+    "Farming",
+    "Life Sim",
+    "Pixel Art",
+    "2D",
+    "Maze"
+   ],
    "keywords": [
     "farming",
     "story",
@@ -7609,6 +8099,13 @@
    "kind": "game",
    "categories": [
     "Adventure"
+   ],
+   "tags": [
+    "Adventure",
+    "3D",
+    "Boats",
+    "Lanterns",
+    "Night"
    ],
    "keywords": [
     "rowing",
@@ -7711,6 +8208,13 @@
    "categories": [
     "More games"
    ],
+   "tags": [
+    "RPG",
+    "Turn-Based",
+    "3D",
+    "Story",
+    "Mini-Games"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F07/games/larkpost/art/cover.jpg",
    "hero": "../../JORJ1989F07/games/larkpost/art/hero.jpg",
@@ -7742,6 +8246,13 @@
    "kind": "game",
    "categories": [
     "Work simulators"
+   ],
+   "tags": [
+    "3D Printing",
+    "Simulator",
+    "Work Sim",
+    "3D",
+    "First-Person"
    ],
    "keywords": [
     "3d printing",
@@ -7851,6 +8362,13 @@
     "Racing",
     "Action and strategy"
    ],
+   "tags": [
+    "Driving",
+    "Taxi",
+    "Top-Down",
+    "2D",
+    "West Virginia"
+   ],
    "keywords": [
     "taxi",
     "delivery",
@@ -7905,6 +8423,13 @@
    "categories": [
     "Survival and horror",
     "Life sims"
+   ],
+   "tags": [
+    "Survival",
+    "Life Sim",
+    "Open World",
+    "3D",
+    "Choices"
    ],
    "keywords": [
     "homeless",
@@ -8048,6 +8573,13 @@
    "categories": [
     "More games"
    ],
+   "tags": [
+    "Arcade",
+    "Platformer",
+    "3D",
+    "Plush",
+    "Multiplayer"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F04/games/lock-and-barrel/art/cover.jpg",
    "hero": "../../JORJ1989F04/games/lock-and-barrel/art/hero.jpg",
@@ -8075,6 +8607,13 @@
    "kind": "game",
    "categories": [
     "Survival and horror"
+   ],
+   "tags": [
+    "Survival",
+    "Stealth",
+    "2D",
+    "Side-Scroller",
+    "Story"
    ],
    "keywords": [
     "siege",
@@ -8216,6 +8755,13 @@
    "kind": "game",
    "categories": [
     "Survival and horror"
+   ],
+   "tags": [
+    "Survival",
+    "Stealth",
+    "3D",
+    "Realistic",
+    "Story"
    ],
    "keywords": [
     "4K",
@@ -8363,6 +8909,13 @@
    "categories": [
     "Survival and horror",
     "Pets and animals"
+   ],
+   "tags": [
+    "Survival",
+    "Crafting",
+    "Hunting",
+    "3D",
+    "First-Person"
    ],
    "keywords": [
     "wilderness",
@@ -8611,6 +9164,13 @@
    "categories": [
     "Work simulators"
    ],
+   "tags": [
+    "Factory",
+    "Management",
+    "Simulator",
+    "Work Sim",
+    "3D"
+   ],
    "keywords": [
     "factory",
     "manufacturing",
@@ -8737,6 +9297,13 @@
     "Platformers",
     "Music"
    ],
+   "tags": [
+    "Platformer",
+    "Rhythm",
+    "Music",
+    "3D",
+    "Arcade"
+   ],
    "keywords": [
     "rhythm",
     "beat",
@@ -8827,6 +9394,13 @@
    "categories": [
     "More games"
    ],
+   "tags": [
+    "Platformer",
+    "Side-Scroller",
+    "3D",
+    "Plush",
+    "Realistic"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F04/games/monsoon-orchid/art/cover.jpg",
    "hero": "../../JORJ1989F04/games/monsoon-orchid/art/hero.jpg",
@@ -8862,6 +9436,13 @@
    "categories": [
     "Racing",
     "Adventure"
+   ],
+   "tags": [
+    "Driving",
+    "Taxi",
+    "Top-Down",
+    "2D",
+    "Police Chase"
    ],
    "keywords": [
     "taxi",
@@ -8928,6 +9509,13 @@
    "kind": "game",
    "categories": [
     "Platformers"
+   ],
+   "tags": [
+    "Puzzle Platformer",
+    "Platformer",
+    "2D",
+    "Side-Scroller",
+    "Chase"
    ],
    "keywords": [
     "day and night",
@@ -9056,6 +9644,13 @@
    "kind": "game",
    "categories": [
     "Platformers"
+   ],
+   "tags": [
+    "Puzzle Platformer",
+    "Platformer",
+    "3D",
+    "Side-Scroller",
+    "Realistic"
    ],
    "keywords": [
     "day and night",
@@ -9195,6 +9790,13 @@
     "Pets and animals",
     "Survival and horror"
    ],
+   "tags": [
+    "Horror",
+    "Pet Sim",
+    "3D",
+    "First-Person",
+    "Night"
+   ],
    "keywords": [
     "pets",
     "night shift",
@@ -9295,6 +9897,13 @@
    "categories": [
     "Arcade and collections"
    ],
+   "tags": [
+    "Cards",
+    "Solitaire",
+    "Board Games",
+    "Cats",
+    "2D"
+   ],
    "keywords": [
     "cards",
     "cats",
@@ -9350,6 +9959,13 @@
    "kind": "game",
    "categories": [
     "Walking and exploring"
+   ],
+   "tags": [
+    "Flight",
+    "Simulator",
+    "3D",
+    "Real Maps",
+    "Snow"
    ],
    "keywords": [
     "drone",
@@ -9474,6 +10090,13 @@
    "categories": [
     "Racing"
    ],
+   "tags": [
+    "Rally Racing",
+    "Racing",
+    "3D",
+    "Off-Road",
+    "Golf Carts"
+   ],
    "keywords": [
     "rally",
     "golf cart",
@@ -9543,6 +10166,13 @@
    "kind": "game",
    "categories": [
     "Work simulators"
+   ],
+   "tags": [
+    "Simulator",
+    "Work Sim",
+    "DIY",
+    "3D",
+    "First-Person"
    ],
    "keywords": [
     "woodworking",
@@ -9661,6 +10291,13 @@
    "kind": "game",
    "categories": [
     "Survival and horror"
+   ],
+   "tags": [
+    "Horror",
+    "Backrooms",
+    "3D",
+    "First-Person",
+    "Stealth"
    ],
    "keywords": [
     "backrooms",
@@ -9792,6 +10429,13 @@
    "categories": [
     "Racing"
    ],
+   "tags": [
+    "Racing",
+    "Kart Racing",
+    "3D",
+    "Drifting",
+    "Multiplayer"
+   ],
    "keywords": [
     "circuit",
     "drift",
@@ -9878,6 +10522,13 @@
    "categories": [
     "More games"
    ],
+   "tags": [
+    "Racing",
+    "3D",
+    "First-Person",
+    "Plush",
+    "Night"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F09/games/one-headlight-pass/art/cover.jpg",
    "hero": "../../JORJ1989F09/games/one-headlight-pass/art/hero.jpg",
@@ -9905,6 +10556,13 @@
    "categories": [
     "Adventure",
     "Christmas"
+   ],
+   "tags": [
+    "Adventure",
+    "Christmas",
+    "2D",
+    "Top-Down",
+    "Exploration"
    ],
    "keywords": [
     "christmas",
@@ -9988,6 +10646,13 @@
    "kind": "game",
    "categories": [
     "Platformers"
+   ],
+   "tags": [
+    "Puzzle Platformer",
+    "Platformer",
+    "3D",
+    "Puzzle",
+    "Sandbox"
    ],
    "keywords": [
     "paint",
@@ -10095,6 +10760,13 @@
    "kind": "game",
    "categories": [
     "Platformers"
+   ],
+   "tags": [
+    "3D Platformer",
+    "Platformer",
+    "3D",
+    "Spooky",
+    "Boss Fights"
    ],
    "keywords": [
     "halloween",
@@ -10249,6 +10921,13 @@
    "categories": [
     "Pets and animals"
    ],
+   "tags": [
+    "Pet Sim",
+    "Life Sim",
+    "3D",
+    "Animals",
+    "Simulator"
+   ],
    "keywords": [
     "pets",
     "adopt",
@@ -10349,6 +11028,13 @@
    "categories": [
     "Adventure"
    ],
+   "tags": [
+    "Adventure",
+    "Underwater",
+    "Relaxing",
+    "Animals",
+    "Exploration"
+   ],
    "keywords": [
     "ocean",
     "underwater",
@@ -10440,6 +11126,13 @@
    "kind": "game",
    "categories": [
     "Pets and animals"
+   ],
+   "tags": [
+    "Pet Sim",
+    "Life Sim",
+    "3D",
+    "Animals",
+    "Cozy"
    ],
    "keywords": [
     "pets",
@@ -10538,6 +11231,13 @@
     "Action and strategy",
     "Arcade and collections"
    ],
+   "tags": [
+    "Shooter",
+    "Arena",
+    "2D",
+    "Arcade",
+    "Multiplayer"
+   ],
    "keywords": [
     "shooter",
     "arena",
@@ -10599,6 +11299,13 @@
    "categories": [
     "Action and strategy",
     "Arcade and collections"
+   ],
+   "tags": [
+    "Shooter",
+    "Arena",
+    "3D",
+    "Robots",
+    "Multiplayer"
    ],
    "keywords": [
     "4k",
@@ -10781,6 +11488,13 @@
    "kind": "game",
    "categories": [
     "Arcade and collections"
+   ],
+   "tags": [
+    "Cards",
+    "Solitaire",
+    "Board Games",
+    "Puzzle",
+    "Word Games"
    ],
    "keywords": [
     "solitaire",
@@ -11155,6 +11869,13 @@
    "categories": [
     "Life sims"
    ],
+   "tags": [
+    "Farming",
+    "Cozy",
+    "2D",
+    "Plush",
+    "Story"
+   ],
    "keywords": [
     "farming",
     "cozy",
@@ -11221,6 +11942,13 @@
    "kind": "game",
    "categories": [
     "Life sims"
+   ],
+   "tags": [
+    "Farming",
+    "Cozy",
+    "3D",
+    "Plush",
+    "Realistic"
    ],
    "keywords": [
     "4K",
@@ -11383,6 +12111,13 @@
     "Arcade and collections",
     "Action and strategy"
    ],
+   "tags": [
+    "Shooter",
+    "Maze",
+    "Arcade",
+    "Top-Down",
+    "Plush"
+   ],
    "keywords": [
     "teddy",
     "teddy bear",
@@ -11516,6 +12251,13 @@
    "categories": [
     "Pets and animals"
    ],
+   "tags": [
+    "Pet Sim",
+    "Life Sim",
+    "3D",
+    "Animals",
+    "Cozy"
+   ],
    "keywords": [
     "pets",
     "island",
@@ -11613,6 +12355,13 @@
    "kind": "game",
    "categories": [
     "Adventure"
+   ],
+   "tags": [
+    "RPG",
+    "Turn-Based",
+    "3D",
+    "Isometric",
+    "Boss Fights"
    ],
    "keywords": [
     "role-playing",
@@ -11748,6 +12497,13 @@
    "categories": [
     "Work simulators"
    ],
+   "tags": [
+    "3D Printing",
+    "Management",
+    "Work Sim",
+    "Simulator",
+    "3D"
+   ],
    "keywords": [
     "3d printing",
     "print farm",
@@ -11865,6 +12621,13 @@
    "categories": [
     "Work simulators"
    ],
+   "tags": [
+    "3D Printing",
+    "Simulator",
+    "Work Sim",
+    "DIY",
+    "3D"
+   ],
    "keywords": [
     "3d printing",
     "3d printer",
@@ -11971,6 +12734,13 @@
    "categories": [
     "More games"
    ],
+   "tags": [
+    "RPG",
+    "Turn-Based",
+    "3D",
+    "Adventure",
+    "Story"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F02/games/quiltwake/art/cover.jpg",
    "hero": "../../JORJ1989F02/games/quiltwake/art/hero.jpg",
@@ -11998,6 +12768,13 @@
    "kind": "game",
    "categories": [
     "Racing"
+   ],
+   "tags": [
+    "Stock Cars",
+    "Racing",
+    "Cars",
+    "3D",
+    "Championship"
    ],
    "keywords": [
     "stock car",
@@ -12150,6 +12927,13 @@
    "kind": "game",
    "categories": [
     "Walking and exploring"
+   ],
+   "tags": [
+    "Walking Sim",
+    "3D",
+    "First-Person",
+    "Relaxing",
+    "Nature"
    ],
    "keywords": [
     "rain",
@@ -12513,6 +13297,13 @@
    "categories": [
     "Racing"
    ],
+   "tags": [
+    "Rally Racing",
+    "Racing",
+    "3D",
+    "Real Maps",
+    "West Virginia"
+   ],
    "keywords": [
     "rally",
     "west virginia",
@@ -12674,6 +13465,13 @@
    "categories": [
     "Survival and horror"
    ],
+   "tags": [
+    "Horror",
+    "Survival",
+    "3D",
+    "First-Person",
+    "Spooky"
+   ],
    "keywords": [
     "horror",
     "first person",
@@ -12768,6 +13566,13 @@
    "categories": [
     "More games"
    ],
+   "tags": [
+    "Shooter",
+    "Flight",
+    "Side-Scroller",
+    "3D",
+    "Plush"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F07/games/ridge-runner-nine/art/cover.jpg",
    "hero": "../../JORJ1989F07/games/ridge-runner-nine/art/hero.jpg",
@@ -12799,6 +13604,13 @@
    "categories": [
     "Racing",
     "Walking and exploring"
+   ],
+   "tags": [
+    "Open World",
+    "Driving",
+    "3D",
+    "Real Maps",
+    "West Virginia"
    ],
    "keywords": [
     "driving",
@@ -12860,6 +13672,13 @@
    "categories": [
     "Arcade and collections",
     "Racing"
+   ],
+   "tags": [
+    "Sports",
+    "Skateboarding",
+    "Racing",
+    "3D",
+    "Plush"
    ],
    "keywords": [
     "skateboard",
@@ -13293,6 +14112,13 @@
    "categories": [
     "Adventure"
    ],
+   "tags": [
+    "Adventure",
+    "Climbing",
+    "Puzzle",
+    "3D",
+    "Lanterns"
+   ],
    "keywords": [
     "tomb",
     "temple",
@@ -13466,6 +14292,13 @@
    "categories": [
     "Racing"
    ],
+   "tags": [
+    "Rally Racing",
+    "Racing",
+    "3D",
+    "Cars",
+    "West Virginia"
+   ],
    "keywords": [
     "rally",
     "west virginia",
@@ -13555,6 +14388,13 @@
    "categories": [
     "Survival and horror",
     "Walking and exploring"
+   ],
+   "tags": [
+    "Horror",
+    "Backrooms",
+    "3D",
+    "First-Person",
+    "Exploration"
    ],
    "keywords": [
     "backrooms",
@@ -13654,6 +14494,13 @@
    "kind": "game",
    "categories": [
     "Racing"
+   ],
+   "tags": [
+    "Rally Racing",
+    "Racing",
+    "3D",
+    "Police Chase",
+    "Golf Carts"
    ],
    "keywords": [
     "golf cart",
@@ -13788,6 +14635,13 @@
    "categories": [
     "Arcade and collections"
    ],
+   "tags": [
+    "Brawler",
+    "Party Game",
+    "3D",
+    "Plush",
+    "Multiplayer"
+   ],
    "keywords": [
     "plush",
     "toys",
@@ -13921,6 +14775,13 @@
    "categories": [
     "Racing"
    ],
+   "tags": [
+    "Open World",
+    "Driving",
+    "Taxi",
+    "3D",
+    "West Virginia"
+   ],
    "keywords": [
     "driving",
     "rideshare",
@@ -13978,6 +14839,13 @@
    "kind": "game",
    "categories": [
     "Life sims"
+   ],
+   "tags": [
+    "Farming",
+    "Life Sim",
+    "3D",
+    "Cozy",
+    "Story"
    ],
    "keywords": [
     "farm",
@@ -14162,6 +15030,13 @@
    "categories": [
     "Adventure"
    ],
+   "tags": [
+    "Adventure",
+    "Puzzle",
+    "3D",
+    "Underwater",
+    "Maze"
+   ],
    "keywords": [
     "underwater",
     "library",
@@ -14253,6 +15128,13 @@
     "Adventure",
     "Christmas"
    ],
+   "tags": [
+    "Adventure",
+    "Open World",
+    "3D",
+    "Christmas",
+    "Comedy"
+   ],
    "keywords": [
     "christmas",
     "open world",
@@ -14343,6 +15225,13 @@
    "kind": "game",
    "categories": [
     "Platformers"
+   ],
+   "tags": [
+    "Platformer",
+    "2D",
+    "Side-Scroller",
+    "Retro",
+    "Boss Fights"
    ],
    "keywords": [
     "ascii",
@@ -14443,6 +15332,13 @@
    "categories": [
     "More games"
    ],
+   "tags": [
+    "Stealth",
+    "Adventure",
+    "Puzzle",
+    "3D",
+    "Plush"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F05/games/last-ferry-signal/art/cover.jpg",
    "hero": "../../JORJ1989F05/games/last-ferry-signal/art/hero.jpg",
@@ -14475,6 +15371,13 @@
    "kind": "game",
    "categories": [
     "Platformers"
+   ],
+   "tags": [
+    "Puzzle Platformer",
+    "Platformer",
+    "3D",
+    "Side-Scroller",
+    "Snow"
    ],
    "keywords": [
     "stoat",
@@ -14646,6 +15549,13 @@
    "categories": [
     "Adventure"
    ],
+   "tags": [
+    "Stealth",
+    "Adventure",
+    "2D",
+    "Animals",
+    "Underground"
+   ],
    "keywords": [
     "bat",
     "cave",
@@ -14743,6 +15653,13 @@
    "categories": [
     "More games"
    ],
+   "tags": [
+    "Adventure",
+    "Puzzle",
+    "3D",
+    "Plush",
+    "Boss Fights"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F04/games/the-quiet-crown/art/cover.jpg",
    "hero": "../../JORJ1989F04/games/the-quiet-crown/art/hero.jpg",
@@ -14775,6 +15692,13 @@
    "categories": [
     "Adventure",
     "Books and stories"
+   ],
+   "tags": [
+    "Story",
+    "Choices",
+    "Books",
+    "Adventure",
+    "Relaxing"
    ],
    "keywords": [
     "interactive story",
@@ -14862,6 +15786,13 @@
    "kind": "game",
    "categories": [
     "Adventure"
+   ],
+   "tags": [
+    "Adventure",
+    "Pixel Art",
+    "2D",
+    "Top-Down",
+    "Boss Fights"
    ],
    "keywords": [
     "pixel art",
@@ -14997,6 +15928,13 @@
    "categories": [
     "Platformers"
    ],
+   "tags": [
+    "Platformer",
+    "2D",
+    "Side-Scroller",
+    "Silhouette",
+    "Boss Fights"
+   ],
    "keywords": [
     "rabbit",
     "stuffed toy",
@@ -15100,6 +16038,13 @@
    "categories": [
     "Action and strategy"
    ],
+   "tags": [
+    "Strategy",
+    "Turn-Based",
+    "Colony",
+    "Sci-Fi",
+    "Survival"
+   ],
    "keywords": [
     "strategy",
     "turn-based",
@@ -15155,6 +16100,13 @@
    "categories": [
     "More games"
    ],
+   "tags": [
+    "RPG",
+    "Turn-Based",
+    "3D",
+    "Boats",
+    "Story"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F02/games/tidelost/art/cover.jpg",
    "hero": "../../JORJ1989F02/games/tidelost/art/hero.jpg",
@@ -15177,6 +16129,13 @@
    "kind": "game",
    "categories": [
     "Arcade and collections"
+   ],
+   "tags": [
+    "Arcade",
+    "2D",
+    "Ocean",
+    "Night",
+    "Lanterns"
    ],
    "keywords": [
     "lighthouse",
@@ -15231,6 +16190,13 @@
    "kind": "game",
    "categories": [
     "Life sims"
+   ],
+   "tags": [
+    "Life Sim",
+    "Prison",
+    "Simulator",
+    "3D",
+    "Story"
    ],
    "keywords": [
     "prison",
@@ -15353,6 +16319,13 @@
     "Walking and exploring",
     "Christmas"
    ],
+   "tags": [
+    "Christmas",
+    "Walking Sim",
+    "3D",
+    "Exploration",
+    "Mini-Games"
+   ],
    "keywords": [
     "christmas",
     "lights",
@@ -15437,6 +16410,13 @@
    "kind": "game",
    "categories": [
     "Adventure"
+   ],
+   "tags": [
+    "RPG",
+    "Turn-Based",
+    "3D",
+    "Puzzle",
+    "Story"
    ],
    "keywords": [
     "rpg",
@@ -15575,6 +16555,13 @@
    "kind": "game",
    "categories": [
     "Platformers"
+   ],
+   "tags": [
+    "Platformer",
+    "Side-Scroller",
+    "3D",
+    "Animals",
+    "Boss Fights"
    ],
    "keywords": [
     "3D",
@@ -15729,6 +16716,13 @@
    "categories": [
     "Racing"
    ],
+   "tags": [
+    "Rally Racing",
+    "Racing",
+    "3D",
+    "Golf Carts",
+    "Off-Road"
+   ],
    "keywords": [
     "rally",
     "golf cart",
@@ -15798,6 +16792,13 @@
    "kind": "game",
    "categories": [
     "Arcade and collections"
+   ],
+   "tags": [
+    "Basketball",
+    "Sports",
+    "Arcade",
+    "3D",
+    "Multiplayer"
    ],
    "keywords": [
     "basketball",
@@ -15933,6 +16934,13 @@
    "categories": [
     "Adventure"
    ],
+   "tags": [
+    "Puzzle",
+    "Adventure",
+    "2D",
+    "Nature",
+    "Story"
+   ],
    "keywords": [
     "puzzle",
     "restoration",
@@ -16002,6 +17010,13 @@
     "Adventure",
     "Action and strategy"
    ],
+   "tags": [
+    "Strategy",
+    "Colony",
+    "Choices",
+    "Story",
+    "Management"
+   ],
    "keywords": [
     "strategy",
     "story",
@@ -16059,6 +17074,13 @@
    "categories": [
     "Platformers",
     "Survival and horror"
+   ],
+   "tags": [
+    "Stealth",
+    "Puzzle Platformer",
+    "Climbing",
+    "3D",
+    "Spooky"
    ],
    "keywords": [
     "fig",
@@ -16227,6 +17249,13 @@
     "Adventure",
     "Pets and animals"
    ],
+   "tags": [
+    "RPG",
+    "Turn-Based",
+    "Creature Collecting",
+    "3D",
+    "Open World"
+   ],
    "keywords": [
     "3d",
     "4k",
@@ -16375,6 +17404,13 @@
    "categories": [
     "Adventure"
    ],
+   "tags": [
+    "RPG",
+    "Adventure",
+    "3D",
+    "Puzzle",
+    "Cozy"
+   ],
    "keywords": [
     "river",
     "seasons",
@@ -16489,6 +17525,13 @@
    "kind": "game",
    "categories": [
     "Adventure"
+   ],
+   "tags": [
+    "RPG",
+    "Turn-Based",
+    "Isometric",
+    "Claymation",
+    "Comedy"
    ],
    "keywords": [
     "rpg",
@@ -16676,6 +17719,13 @@
    "kind": "game",
    "categories": [
     "Survival and horror"
+   ],
+   "tags": [
+    "Survival",
+    "Crafting",
+    "3D",
+    "First-Person",
+    "West Virginia"
    ],
    "keywords": [
     "gas",
@@ -17069,6 +18119,13 @@
    "categories": [
     "Racing"
    ],
+   "tags": [
+    "Rally Racing",
+    "Racing",
+    "3D",
+    "Golf Carts",
+    "West Virginia"
+   ],
    "keywords": [
     "golf cart",
     "west virginia",
@@ -17202,6 +18259,13 @@
    "categories": [
     "Survival and horror"
    ],
+   "tags": [
+    "Survival",
+    "Crafting",
+    "Sandbox",
+    "3D",
+    "Realistic"
+   ],
    "keywords": [
     "survival",
     "crafting",
@@ -17331,6 +18395,13 @@
    "kind": "game",
    "categories": [
     "Platformers"
+   ],
+   "tags": [
+    "Platformer",
+    "Side-Scroller",
+    "3D",
+    "Realistic",
+    "Animals"
    ],
    "keywords": [
     "3D",
@@ -17505,6 +18576,13 @@
    "categories": [
     "Pets and animals"
    ],
+   "tags": [
+    "Pet Sim",
+    "Life Sim",
+    "3D",
+    "Animals",
+    "Management"
+   ],
    "keywords": [
     "zoo",
     "exotic animals",
@@ -17606,6 +18684,13 @@
    "kind": "game",
    "categories": [
     "Platformers"
+   ],
+   "tags": [
+    "3D Platformer",
+    "Platformer",
+    "3D",
+    "Retro",
+    "Boss Fights"
    ],
    "keywords": [
     "3D",
@@ -17759,6 +18844,13 @@
    "categories": [
     "More games"
    ],
+   "tags": [
+    "Platformer",
+    "Side-Scroller",
+    "3D",
+    "Plush",
+    "Underground"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F05/games/sunless-atlas/art/cover.jpg",
    "hero": "../../JORJ1989F05/games/sunless-atlas/art/hero.jpg",
@@ -17790,6 +18882,13 @@
    "added": "2026-12-25",
    "categories": [
     "More games"
+   ],
+   "tags": [
+    "Racing",
+    "Cars",
+    "3D",
+    "Plush",
+    "Championship"
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F06/games/volcano-ring-1974/art/cover.jpg",
@@ -17823,6 +18922,13 @@
    "categories": [
     "More games"
    ],
+   "tags": [
+    "Shooter",
+    "Defense",
+    "Arcade",
+    "3D",
+    "Plush"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F08/games/six-lantern-towns/art/cover.jpg",
    "hero": "../../JORJ1989F08/games/six-lantern-towns/art/hero.jpg",
@@ -17854,6 +18960,13 @@
    "added": "2026-12-25",
    "categories": [
     "More games"
+   ],
+   "tags": [
+    "Tanks",
+    "Vehicle Combat",
+    "3D",
+    "Plush",
+    "Multiplayer"
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F07/games/workbench-war/art/cover.jpg",
@@ -17891,6 +19004,13 @@
    "categories": [
     "More games"
    ],
+   "tags": [
+    "Factory",
+    "Simulator",
+    "Educational",
+    "3D",
+    "Realistic"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F06/games/factory-floor/art/cover.jpg",
    "hero": "../../JORJ1989F06/games/factory-floor/art/hero.jpg",
@@ -17923,6 +19043,13 @@
    "kind": "app",
    "categories": [
     "Learning and reference"
+   ],
+   "tags": [
+    "Science",
+    "Educational",
+    "3D",
+    "Quiz",
+    "Reference"
    ],
    "keywords": [
     "science",
@@ -18058,6 +19185,13 @@
    "categories": [
     "Learning and reference"
    ],
+   "tags": [
+    "Languages",
+    "Educational",
+    "Lessons",
+    "Spelling",
+    "Quiz"
+   ],
    "keywords": [
     "languages",
     "spanish",
@@ -18130,6 +19264,13 @@
    "categories": [
     "Books and stories"
    ],
+   "tags": [
+    "Bible",
+    "Books",
+    "Reference",
+    "Notes",
+    "Offline"
+   ],
    "keywords": [
     "bible",
     "king james",
@@ -18195,6 +19336,13 @@
    "kind": "app",
    "categories": [
     "Music"
+   ],
+   "tags": [
+    "Guitar",
+    "Play-Along",
+    "Chords",
+    "MIDI",
+    "Video Maker"
    ],
    "keywords": [
     "guitar",
@@ -18331,6 +19479,13 @@
    "categories": [
     "Music"
    ],
+   "tags": [
+    "Guitar",
+    "Guitar Tab",
+    "Play-Along",
+    "MIDI",
+    "Video Maker"
+   ],
    "keywords": [
     "guitar",
     "bass",
@@ -18462,6 +19617,13 @@
    "categories": [
     "Music"
    ],
+   "tags": [
+    "Band",
+    "Play-Along",
+    "Piano",
+    "MIDI",
+    "Video Maker"
+   ],
    "keywords": [
     "band",
     "guitar",
@@ -18592,6 +19754,13 @@
    "kind": "app",
    "categories": [
     "Music"
+   ],
+   "tags": [
+    "Guitar",
+    "Play-Along",
+    "Scales",
+    "Music Theory",
+    "Video Maker"
    ],
    "keywords": [
     "guitar",
@@ -18725,6 +19894,13 @@
    "categories": [
     "Music"
    ],
+   "tags": [
+    "Guitar",
+    "Chords",
+    "Play-Along",
+    "MIDI",
+    "Video Maker"
+   ],
    "keywords": [
     "guitar",
     "chords",
@@ -18856,6 +20032,13 @@
    "categories": [
     "Music"
    ],
+   "tags": [
+    "Guitar",
+    "Play-Along",
+    "Practice",
+    "MIDI",
+    "Video Maker"
+   ],
    "keywords": [
     "guitar",
     "melody",
@@ -18986,6 +20169,13 @@
    "categories": [
     "Learning and reference"
    ],
+   "tags": [
+    "Reference",
+    "Calculators",
+    "Science",
+    "Math",
+    "Tools"
+   ],
    "keywords": [
     "handbook",
     "trades",
@@ -19067,6 +20257,13 @@
    "kind": "app",
    "categories": [
     "Music"
+   ],
+   "tags": [
+    "Guitar",
+    "Scales",
+    "Play-Along",
+    "Band",
+    "Offline"
    ],
    "keywords": [
     "guitar",
@@ -19175,6 +20372,13 @@
    "kind": "app",
    "categories": [
     "Music"
+   ],
+   "tags": [
+    "Guitar",
+    "Guitar Tab",
+    "MIDI",
+    "Practice",
+    "Visualizer"
    ],
    "keywords": [
     "guitar",
@@ -19308,6 +20512,13 @@
    "categories": [
     "Music"
    ],
+   "tags": [
+    "Music Maker",
+    "Songwriting",
+    "Rhythm",
+    "Ear Training",
+    "Band"
+   ],
    "keywords": [
     "music tools",
     "jam band",
@@ -19424,6 +20635,13 @@
    "categories": [
     "Music",
     "Learning and reference"
+   ],
+   "tags": [
+    "Guitar",
+    "Lessons",
+    "Practice",
+    "Ear Training",
+    "Play-Along"
    ],
    "keywords": [
     "guitar",
@@ -19549,6 +20767,13 @@
    "categories": [
     "Music"
    ],
+   "tags": [
+    "Audio Editor",
+    "Music Maker",
+    "MIDI",
+    "Creative",
+    "Tools"
+   ],
    "keywords": [
     "audio editor",
     "mixer",
@@ -19667,6 +20892,13 @@
    "categories": [
     "Money and business"
    ],
+   "tags": [
+    "Business",
+    "Money",
+    "Quality",
+    "Productivity",
+    "Tools"
+   ],
    "keywords": [
     "small business",
     "accounting",
@@ -19742,6 +20974,13 @@
    "kind": "app",
    "categories": [
     "Books and stories"
+   ],
+   "tags": [
+    "Books",
+    "Kids",
+    "Pop-Up Books",
+    "Read-Aloud",
+    "Christmas"
    ],
    "keywords": [
     "pop-up books",
@@ -19833,6 +21072,13 @@
    "categories": [
     "Books and stories"
    ],
+   "tags": [
+    "Books",
+    "Kids",
+    "Pop-Up Books",
+    "Read-Aloud",
+    "3D"
+   ],
    "keywords": [
     "pop-up books",
     "kids",
@@ -19921,6 +21167,13 @@
    "kind": "app",
    "categories": [
     "Books and stories"
+   ],
+   "tags": [
+    "Books",
+    "Kids",
+    "Pop-Up Books",
+    "Read-Aloud",
+    "Papercraft"
    ],
    "keywords": [
     "pop-up books",
@@ -20011,6 +21264,13 @@
    "categories": [
     "Money and business"
    ],
+   "tags": [
+    "Money",
+    "Planner",
+    "Goals",
+    "Shopping",
+    "Tools"
+   ],
    "keywords": [
     "budget",
     "bills",
@@ -20097,6 +21357,13 @@
    "kind": "app",
    "categories": [
     "Planning and home"
+   ],
+   "tags": [
+    "Productivity",
+    "Planner",
+    "Notes",
+    "Tools",
+    "Offline"
    ],
    "keywords": [
     "to-do list",
@@ -20190,6 +21457,13 @@
    "categories": [
     "Planning and home"
    ],
+   "tags": [
+    "Planner",
+    "Wellbeing",
+    "Journal",
+    "Goals",
+    "Productivity"
+   ],
    "keywords": [
     "daily planner",
     "habits",
@@ -20277,6 +21551,13 @@
    "categories": [
     "Money and business"
    ],
+   "tags": [
+    "Stocks",
+    "Money",
+    "Business",
+    "Lessons",
+    "Tools"
+   ],
    "keywords": [
     "stocks",
     "markets",
@@ -20363,6 +21644,13 @@
    "kind": "app",
    "categories": [
     "Planning and home"
+   ],
+   "tags": [
+    "Journal",
+    "Wellbeing",
+    "Relaxing",
+    "Notes",
+    "Cozy"
    ],
    "keywords": [
     "journal",
@@ -20461,6 +21749,13 @@
    "categories": [
     "Planning and home"
    ],
+   "tags": [
+    "Cooking",
+    "Planner",
+    "Shopping",
+    "Books",
+    "Tools"
+   ],
    "keywords": [
     "recipes",
     "cooking",
@@ -20547,6 +21842,13 @@
    "categories": [
     "Learning and reference"
    ],
+   "tags": [
+    "Educational",
+    "Kids",
+    "Math",
+    "Spelling",
+    "Practice"
+   ],
    "keywords": [
     "kids",
     "math",
@@ -20604,6 +21906,13 @@
    "action": "Open",
    "categories": [
     "Music"
+   ],
+   "tags": [
+    "Guitar",
+    "Scales",
+    "Chords",
+    "Lessons",
+    "Music Theory"
    ],
    "keywords": [
     "guitar",
@@ -20671,6 +21980,13 @@
    "categories": [
     "Music"
    ],
+   "tags": [
+    "Guitar",
+    "Practice",
+    "Finger Drills",
+    "Music Maker",
+    "Tools"
+   ],
    "keywords": [
     "guitar",
     "finger drills",
@@ -20731,6 +22047,13 @@
    "categories": [
     "Music"
    ],
+   "tags": [
+    "Guitar",
+    "Practice",
+    "Finger Drills",
+    "Music",
+    "Lessons"
+   ],
    "keywords": [
     "guitar",
     "finger exercises",
@@ -20782,6 +22105,13 @@
    "action": "Open",
    "categories": [
     "Music"
+   ],
+   "tags": [
+    "Chords",
+    "Guitar",
+    "Piano",
+    "Practice",
+    "Play-Along"
    ],
    "keywords": [
     "guitar",
@@ -20835,6 +22165,13 @@
    "categories": [
     "Music"
    ],
+   "tags": [
+    "Chords",
+    "Songwriting",
+    "Music Theory",
+    "Music",
+    "Tools"
+   ],
    "keywords": [
     "chords",
     "key finder",
@@ -20887,6 +22224,13 @@
    "categories": [
     "Music",
     "Learning and reference"
+   ],
+   "tags": [
+    "Lessons",
+    "Music Theory",
+    "Piano",
+    "Guitar",
+    "Ear Training"
    ],
    "keywords": [
     "courses",
@@ -20944,6 +22288,13 @@
    "categories": [
     "Music"
    ],
+   "tags": [
+    "Piano",
+    "Classical Music",
+    "MIDI",
+    "Music",
+    "Visualizer"
+   ],
    "keywords": [
     "piano",
     "midi",
@@ -20997,6 +22348,13 @@
    "action": "Open",
    "categories": [
     "Art and animation"
+   ],
+   "tags": [
+    "Animation",
+    "Papercraft",
+    "Video Maker",
+    "Creative",
+    "2D"
    ],
    "keywords": [
     "cartoon",
@@ -21052,6 +22410,13 @@
    "action": "Open",
    "categories": [
     "Art and animation"
+   ],
+   "tags": [
+    "Animation",
+    "Stop-Motion",
+    "Claymation",
+    "3D",
+    "Video Maker"
    ],
    "keywords": [
     "claymation",
@@ -21114,6 +22479,13 @@
    "categories": [
     "Art and animation"
    ],
+   "tags": [
+    "Animation",
+    "Stop-Motion",
+    "Claymation",
+    "Kids",
+    "Video Maker"
+   ],
    "keywords": [
     "claymation",
     "stop motion",
@@ -21173,6 +22545,13 @@
    "categories": [
     "Art and animation"
    ],
+   "tags": [
+    "Animation",
+    "Stop-Motion",
+    "Papercraft",
+    "Kids",
+    "Video Maker"
+   ],
    "keywords": [
     "origami",
     "paper",
@@ -21231,6 +22610,13 @@
    "categories": [
     "Art and animation"
    ],
+   "tags": [
+    "Animation",
+    "Stop-Motion",
+    "Claymation",
+    "Creative",
+    "Video Maker"
+   ],
    "keywords": [
     "claymation",
     "stop motion",
@@ -21284,6 +22670,13 @@
    "categories": [
     "Art and animation"
    ],
+   "tags": [
+    "Drawing",
+    "Creative",
+    "2D",
+    "3D",
+    "Tools"
+   ],
    "keywords": [
     "drawing",
     "painting",
@@ -21335,6 +22728,13 @@
    "action": "Open",
    "categories": [
     "Planning and home"
+   ],
+   "tags": [
+    "Media Player",
+    "Video",
+    "Music",
+    "Offline",
+    "Tools"
    ],
    "keywords": [
     "video",
@@ -21388,6 +22788,13 @@
    "categories": [
     "Planning and home"
    ],
+   "tags": [
+    "Media Player",
+    "Video",
+    "Productivity",
+    "Tools",
+    "Picture-in-Picture"
+   ],
    "keywords": [
     "video",
     "picture in picture",
@@ -21437,6 +22844,13 @@
    "action": "Open",
    "categories": [
     "Money and business"
+   ],
+   "tags": [
+    "Quality",
+    "Audits",
+    "Business",
+    "Reports",
+    "Tools"
    ],
    "keywords": [
     "iso",
@@ -21492,6 +22906,13 @@
    "categories": [
     "Money and business"
    ],
+   "tags": [
+    "Quality",
+    "Audits",
+    "Business",
+    "Reports",
+    "Tools"
+   ],
    "keywords": [
     "audit",
     "readiness",
@@ -21544,6 +22965,13 @@
    "action": "Open",
    "categories": [
     "Arcade and collections"
+   ],
+   "tags": [
+    "Emulator",
+    "Retro",
+    "Arcade",
+    "Offline",
+    "Tools"
    ],
    "keywords": [
     "emulator",
@@ -21603,6 +23031,13 @@
     "Planning and home",
     "Art and animation"
    ],
+   "tags": [
+    "Web Design",
+    "Creative",
+    "Business",
+    "Kids",
+    "Tools"
+   ],
    "keywords": [
     "website",
     "builder",
@@ -21656,6 +23091,13 @@
    "categories": [
     "More games"
    ],
+   "tags": [
+    "Shooter",
+    "Arcade",
+    "3D",
+    "Plush",
+    "Boss Fights"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F09/games/mothglass/art/cover.jpg",
    "hero": "../../JORJ1989F09/games/mothglass/art/hero.jpg",
@@ -21688,6 +23130,13 @@
    "categories": [
     "More games"
    ],
+   "tags": [
+    "Simulator",
+    "First-Person",
+    "3D",
+    "Sports",
+    "Bikes"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F05/games/headcam-simulators/art/cover.jpg",
    "hero": "../../JORJ1989F05/games/headcam-simulators/art/hero.jpg",
@@ -21715,6 +23164,13 @@
    "added": "2026-12-25",
    "categories": [
     "More games"
+   ],
+   "tags": [
+    "Shooter",
+    "Arcade",
+    "Flight",
+    "3D",
+    "Plush"
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F02/games/lightning-rod/art/cover.jpg",
@@ -21746,6 +23202,13 @@
    "kind": "game",
    "categories": [
     "Racing"
+   ],
+   "tags": [
+    "Fighting",
+    "Kart Racing",
+    "Racing",
+    "3D",
+    "Robots"
    ],
    "keywords": [
     "trilogy",
@@ -21801,6 +23264,13 @@
    "categories": [
     "Action and strategy",
     "Arcade and collections"
+   ],
+   "tags": [
+    "Shooter",
+    "Flight",
+    "Side-Scroller",
+    "Plush",
+    "Comedy"
    ],
    "keywords": [
     "biplane",
@@ -21952,6 +23422,13 @@
    "categories": [
     "Racing"
    ],
+   "tags": [
+    "Racing",
+    "Puzzle",
+    "Science",
+    "3D",
+    "Plush"
+   ],
    "keywords": [
     "4k",
     "science",
@@ -22008,6 +23485,13 @@
    "categories": [
     "Walking and exploring",
     "Pets and animals"
+   ],
+   "tags": [
+    "Hunting",
+    "Simulator",
+    "3D",
+    "First-Person",
+    "West Virginia"
    ],
    "keywords": [
     "deer",
@@ -22169,6 +23653,13 @@
    "categories": [
     "Action and strategy"
    ],
+   "tags": [
+    "Wrestling",
+    "Fighting",
+    "3D",
+    "Plush",
+    "Multiplayer"
+   ],
    "keywords": [
     "wrestling",
     "plush",
@@ -22305,6 +23796,13 @@
    "categories": [
     "Platformers"
    ],
+   "tags": [
+    "3D Platformer",
+    "Platformer",
+    "3D",
+    "Exploration",
+    "Animals"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F08/games/kitefur/art/cover.jpg",
    "hero": "../../JORJ1989F08/games/kitefur/art/hero.jpg",
@@ -22341,6 +23839,13 @@
    "categories": [
     "Arcade and collections"
    ],
+   "tags": [
+    "Road Crossing",
+    "Arcade",
+    "3D",
+    "Plush",
+    "Multiplayer"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F02/games/goose-gate/art/cover.jpg",
    "hero": "../../JORJ1989F02/games/goose-gate/art/hero.jpg",
@@ -22373,6 +23878,13 @@
    "categories": [
     "Arcade and collections"
    ],
+   "tags": [
+    "Shooter",
+    "Arcade",
+    "3D",
+    "Plush",
+    "Boss Fights"
+   ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F08/games/amber-orchard/art/cover.jpg",
    "hero": "../../JORJ1989F08/games/amber-orchard/art/hero.jpg",
@@ -22404,6 +23916,13 @@
    "added": "2026-12-25",
    "categories": [
     "Platformers"
+   ],
+   "tags": [
+    "3D Platformer",
+    "Platformer",
+    "3D",
+    "Plush",
+    "Animals"
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F09/games/volcano-resort/art/cover.jpg",
@@ -22448,6 +23967,13 @@
    "added": "2026-12-25",
    "categories": [
     "Walking and exploring"
+   ],
+   "tags": [
+    "Flight",
+    "Simulator",
+    "3D",
+    "Plush",
+    "Exploration"
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../../JORJ1989F07/games/four-islands-flying-club/art/cover.jpg",
