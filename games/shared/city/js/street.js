@@ -16,6 +16,8 @@ class Spray {
     const o = new THREE.Mesh(g, m); o.frustumCulled = false; this.s = new THREE.Scene(); this.s.add(o); this.cam = new THREE.Camera();
   }
   clear() { this.n = 0; }
+  /** the lamp nearest to a point goes out */
+  out(x, z, r = 3) { let b = -1, d = r; for (let i = 0; i < this.n; i++) { const e = Math.hypot(this.a.array[i * 4] - x, this.a.array[i * 4 + 1] - z); if (e < d && this.c.array[i * 4]) { d = e; b = i; } } if (b >= 0) this.c.array.set([0, 0, 0], b * 4); return b >= 0; }
   /** a pool of light: metres, radius, linear colour, height of the lamp */
   add(x, z, r, c, i = 1, h = 4) { if (this.n >= this.max) return; const k = this.n++ * 4; this.a.array.set([x, z, r, 0], k); this.c.array.set([c[0] * i, c[1] * i, c[2] * i, h], k); this.d.array.set([0, 0, 0, 0], k); }
   /** a pair of headlamps shining along (dx, dz) */

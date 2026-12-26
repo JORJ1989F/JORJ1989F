@@ -1,7 +1,7 @@
 /* Streetlife, part 2: things that weigh something. Cars with tyres that grip and slide, that hit each other, spin, crumple and lose bits;
    bins, hydrants, benches, signs and lamps that break off and tumble. Metres, kilograms and seconds. Produced by Jack Orville Rose Jr. */
 const clamp = (v, a = 0, b = 1) => v < a ? a : v > b ? b : v, lerp = (a, b, t) => a + (b - a) * t, G = 9.81, hyp = Math.hypot;
-const MASS = { hatch: 1050, saloon: 1350, estate: 1450, van: 2100, pickup: 1950, kei: 820 };
+const MASS = { hatch: 1050, saloon: 1350, estate: 1450, van: 2100, pickup: 1950, kei: 820, bus: 5600 };
 let nid = 1;
 export class Car {
   constructor({ x, z, a = 0, k = 'saloon', spec, m, c = '#888', ...o }) { const L = spec.L, W = spec.W; Object.assign(this, { id: nid++, x, z, a, k, c, L, W, hl: L / 2 - .04, hw: W / 2 - .02, lf: L / 2 - spec.wh[0], lr: spec.wh[1] - L / 2, R: spec.R, vx: 0, vz: 0, w: 0, m: m || MASS[k] || 1300, thr: 0, brk: 1, steer: 0, hb: false, grip: 1.05, y: 0, yv: 0, yo: 0, roll: 0, rv: 0, pitch: 0, pv: 0, dent: [0, 0, 0, 0], hp: 100, slip: 0, sleep: true, v: {}, ax: 0, az: 0, hitT: 9, smoke: 0 }, o); this.im = 1 / this.m; this.I = this.m * (L * L + W * W) / 12 * 1.15; this.ii = 1 / this.I; }
@@ -29,6 +29,7 @@ export class Crash {
   drop(c) { const i = this.cars.indexOf(c); if (i >= 0) this.cars.splice(i, 1); }
   /* street furniture. hold = speed (m/s) it stands up to; box = half sizes; cy = height of the middle */
   prop(p) { p.st = 0; const k = Math.floor(p.x / 8) + ',' + Math.floor(p.z / 8); this.grid.has(k) ? this.grid.get(k).push(p) : this.grid.set(k, [p]); return p; }
+  unprop(p) { const l = this.grid.get(Math.floor(p.x / 8) + ',' + Math.floor(p.z / 8)), i = l ? l.indexOf(p) : -1; if (i >= 0) l.splice(i, 1); const j = this.loose.indexOf(p); if (j >= 0) this.loose.splice(j, 1); }
   near(x, z, f, R = 4) { const a = Math.floor((x - R) / 8), b = Math.floor((x + R) / 8), c = Math.floor((z - R) / 8), d = Math.floor((z + R) / 8); for (let i = a; i <= b; i++) for (let j = c; j <= d; j++) { const l = this.grid.get(i + ',' + j); if (l) for (const p of l) if (p.st === 0) f(p); } }
   step(dt) { this.acc = Math.min(this.acc + dt, .1); const H = 1 / 100; while (this.acc >= H) { this.acc -= H; this.sub(H); } }
   sub(h) {

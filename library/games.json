@@ -9368,7 +9368,9 @@
     "1990s",
     "open world",
     "fall",
-    "autumn"
+    "autumn",
+    "crash",
+    "physics"
    ],
    "genres": [
     "Driving",
@@ -9396,7 +9398,7 @@
     ],
     [
      "../games/liberty-95-remastered/art/shot2.jpg",
-     "Pumpkins at Capitol Market"
+     "Pumpkins and passers-by at Capitol Market"
     ],
     [
      "../games/liberty-95-remastered/art/shot3.jpg",
@@ -9404,20 +9406,22 @@
     ],
     [
      "../games/liberty-95-remastered/art/shot4.jpg",
-     "South Hills"
+     "He would like to discuss the bumper"
     ],
     [
      "../games/liberty-95-remastered/art/shot5.jpg",
-     "Downtown after dark"
+     "Downtown after dark, not alone"
     ]
    ],
    "about": [
     "The city is yours. The parking is not. Take calls from Vinny Tuna and his friends, borrow a car, and carry questionable parcels around the Kanawha Valley in the fall of 1995.",
     "This is Liberty ’95 rebuilt as a real place: a gold-domed Capitol, two rivers with seven bridges, a downtown, porches and picket fences, coal barges, and hills covered in red and orange trees.",
+    "The street answers back. Cars have weight, bend where you hit them and knock over whatever is at the curb. People walk like people, jump clear, fall down, get up again and tell you what they think.",
     "The twenty-five jobs, their callers and their jokes are the ones you know. So are the taxi shift and the demo that plays itself. Look from behind the car, from the driver’s seat, or from above like the first game."
    ],
    "features": [
     "25 jobs, a taxi shift and a demo",
+    "Cars with weight that dent and spin, and people who react",
     "Eight districts, two rivers, seven bridges",
     "Police heat you can outrun",
     "Day, sunset, night and rain",
@@ -9435,17 +9439,17 @@
      "W and S"
     ],
     [
-     "Slide, or run",
+     "Handbrake, or run",
      "B or RB, held",
      "Shift, held"
     ],
     [
-     "Get in or out",
+     "Get in or out of any car",
      "Y, or A on foot",
      "E"
     ],
     [
-     "Talk",
+     "Talk to people",
      "X",
      "Space"
     ],
@@ -9470,7 +9474,7 @@
      "P"
     ]
    ],
-   "credits": "Produced by Jack Orville Rose Jr.",
+   "credits": "Produced by Jack Orville Rose Jr. People and walks from Microsoft Rocketbox, MIT License.",
    "readme": "Liberty ’95 in realistic 3D: twenty-five jobs in a West Virginia river town"
   },
   {
@@ -9506,7 +9510,9 @@
     "taxi",
     "delivery",
     "police",
-    "1990s"
+    "1990s",
+    "crash",
+    "physics"
    ],
    "genres": [
     "Driving",
@@ -9534,11 +9540,11 @@
     ],
     [
      "../games/liberty-95-4k/art/shot2.jpg",
-     "Past the Capitol in the evening"
+     "On foot downtown, with company"
     ],
     [
      "../games/liberty-95-4k/art/shot3.jpg",
-     "South Hills under the maples"
+     "He would like to discuss the bumper"
     ],
     [
      "../games/liberty-95-4k/art/shot4.jpg",
@@ -9546,20 +9552,22 @@
     ],
     [
      "../games/liberty-95-4k/art/shot5.jpg",
-     "Porches in Kanawha City"
+     "The law, up close, by the bridge"
     ],
     [
      "../games/liberty-95-4k/art/shot6.jpg",
-     "Capitol Market, late in the day"
+     "She can’t talk. She is late."
     ]
    ],
    "about": [
     "The hills have turned, the light is low and the phone is ringing. Drive all of Charleston, West Virginia, from the gold dome to South Hills, on jobs that sounded better over the phone.",
     "It is a second 3D version of Liberty ’95, with a softer and moodier look: long evening sun, wet leaves, river fog and rain.",
+    "The street answers back. Cars have weight, bend where you hit them and knock over whatever is at the curb. People walk like people, jump clear, fall down, get up again and tell you what they think.",
     "The story, the taxi shift and the demo that plays itself are all here, and it keeps its own save."
    ],
    "features": [
     "25 jobs, a taxi shift and a demo",
+    "Cars with weight that dent and spin, and people who react",
     "Four skies, from golden evening to rain on the river",
     "Three cameras",
     "Its own save, started from your first Liberty ’95",
@@ -9572,12 +9580,17 @@
      "WASD or arrows"
     ],
     [
-     "Get in or out",
+     "Handbrake, or run",
+     "RB, held",
+     "Shift, held"
+    ],
+    [
+     "Get in or out of any car",
      "X",
      "E"
     ],
     [
-     "Talk",
+     "Talk to people",
      "A",
      "Space"
     ],
@@ -9592,7 +9605,7 @@
      "F2"
     ]
    ],
-   "credits": "Produced by Jack Orville Rose Jr. Barlow font by Jeremy Tribby, SIL Open Font License.",
+   "credits": "Produced by Jack Orville Rose Jr. Barlow font by Jeremy Tribby, SIL Open Font License. People and walks from Microsoft Rocketbox, MIT License.",
    "readme": "Liberty ’95 in the fall: Charleston in 3D, with evening light, fog and rain"
   },
   {
@@ -10714,7 +10727,9 @@
     "open world",
     "rain",
     "night",
-    "pigeon"
+    "pigeon",
+    "crash",
+    "physics"
    ],
    "genres": [
     "Driving",
@@ -10741,11 +10756,11 @@
     ],
     [
      "../games/neon-borough-remastered/art/shot2.jpg",
-     "Rook, on foot for once"
+     "Rook, on foot, in a borrowed jacket"
     ],
     [
      "../games/neon-borough-remastered/art/shot3.jpg",
-     "Rain, and every sign twice"
+     "Rain, neon and the law"
     ],
     [
      "../games/neon-borough-remastered/art/shot4.jpg",
@@ -10754,15 +10769,21 @@
     [
      "../games/neon-borough-remastered/art/shot5.jpg",
      "Along the harbor at sunset"
+    ],
+    [
+     "../games/neon-borough-remastered/art/shot6.jpg",
+     "A lamp post that was in the way"
     ]
    ],
    "about": [
     "Baybell City, 1993. You are a pigeon in a red cap with a borrowed car, and Auntie Mags has a job for you. It was only going to be the one.",
     "This is Neon Borough rebuilt as a real city. All forty neighborhoods stand up in 3D, with lit windows, wet streets, traffic lights that work, snow in the north and palms in the south.",
+    "The street answers back. Cars have weight, bend where you hit them and knock over whatever is at the curb. People walk like people, jump clear, fall down, get up again and have opinions about a pigeon at the wheel.",
     "The twenty-five story jobs, the taxi, the fifty city jobs and the friends who ring you up are all here. Look from behind the car, from the driver’s seat, or from above like the first game."
    ],
    "features": [
     "25 story jobs and 50 taxi contracts",
+    "Cars with weight that dent and spin, and people who react",
     "50 small jobs on the city board",
     "40 neighborhoods in five regions",
     "Night, rain, sunset and day",
@@ -10780,12 +10801,12 @@
      "W and S"
     ],
     [
-     "Slide, or run",
+     "Handbrake, or run",
      "B or RB, held",
      "Shift, held"
     ],
     [
-     "Get in, get out, talk",
+     "Get in or out of any car, talk",
      "Y, or A on foot",
      "E or Space"
     ],
@@ -10810,7 +10831,7 @@
      "P"
     ]
    ],
-   "credits": "Produced by Jack Orville Rose Jr.",
+   "credits": "Produced by Jack Orville Rose Jr. People and walks from Microsoft Rocketbox, MIT License.",
    "readme": "Neon Borough in realistic 3D: story jobs, a taxi and forty neighborhoods after dark"
   },
   {
@@ -10844,7 +10865,9 @@
     "taxi",
     "city",
     "pigeon",
-    "1990s"
+    "1990s",
+    "crash",
+    "physics"
    ],
    "genres": [
     "Driving",
@@ -10872,7 +10895,7 @@
     ],
     [
      "../games/neon-borough-4k/art/shot2.jpg",
-     "Snow on Saltbox Rows"
+     "The law, up close"
     ],
     [
      "../games/neon-borough-4k/art/shot3.jpg",
@@ -10880,11 +10903,11 @@
     ],
     [
      "../games/neon-borough-4k/art/shot4.jpg",
-     "Red rock at Kettle Park"
+     "A small car, a wet road and a late brake"
     ],
     [
      "../games/neon-borough-4k/art/shot5.jpg",
-     "Low Tide Blocks"
+     "Rook on the sidewalk after dark"
     ],
     [
      "../games/neon-borough-4k/art/shot6.jpg",
@@ -10894,10 +10917,12 @@
    "about": [
     "The sun went down on Baybell City and nobody has seen it since. You are a pigeon in a good hat with a parcel you were told not to open.",
     "It is a second 3D version of Neon Borough, with a darker and wetter look: neon in every puddle, snow in the north, palms in the south and red dust in the west.",
+    "The street answers back. Cars have weight, bend where you hit them and knock over whatever is at the curb. People walk like people, jump clear, fall down, get up again and have opinions about a pigeon at the wheel.",
     "The twenty-five story jobs, the taxi, the city board and the friends who ring you up are all here, and it keeps its own save."
    ],
    "features": [
     "25 story jobs and a taxi mode",
+    "Cars with weight that dent and spin, and people who react",
     "50 small jobs on the city board",
     "40 neighborhoods, each side with its own weather",
     "Its own save, started from your first Neon Borough",
@@ -10910,7 +10935,12 @@
      "WASD or arrows"
     ],
     [
-     "Get in, get out, talk",
+     "Handbrake, or run",
+     "RB, held",
+     "Shift, held"
+    ],
+    [
+     "Get in or out of any car, talk",
      "A or X",
      "E or Space"
     ],
@@ -10940,7 +10970,7 @@
      "F2"
     ]
    ],
-   "credits": "Produced by Jack Orville Rose Jr. Barlow font by Jeremy Tribby, SIL Open Font License.",
+   "credits": "Produced by Jack Orville Rose Jr. Barlow font by Jeremy Tribby, SIL Open Font License. People and walks from Microsoft Rocketbox, MIT License.",
    "readme": "Neon Borough at night: Baybell City in 3D, in rain, snow and neon"
   },
   {

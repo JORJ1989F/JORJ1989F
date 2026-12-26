@@ -1,0 +1,20 @@
+// The living street of Neon Borough Remastered: weight, crashes, drivers, walkers and police, on Baybell's own map.
+// Produced by Jack Orville Rose Jr.
+import { liven, sound } from '../shared/streetlife/remaster.js';
+import { patch } from '../shared/city/js/core.js';
+import { carInfo } from '../shared/city/js/cars.js';
+import { state, hooks, mapRoadRoute, trafficSignal, street } from './rules.js';
+import { pigeonHead } from './rook.js';
+const S = .25, END = 512, xs = Array.from({ length: 11 }, (_, i) => 8 + i * 48), near = v => Math.max(0, Math.min(10, Math.round((v - 8) / 48)));
+const block = (x, z, p) => { if (x < .9 + p || z < .9 + p || x > END - .9 - p || z > END - .9 - p) return true; const u = Math.abs(((x - 8) % 48 + 48) % 48 - 24), v = Math.abs(((z - 8) % 48 + 48) % 48 - 24); return x > 16 && z > 16 && u < 8.6 + p && v < 8.6 + p; }, ground = (x, z) => { const u = ((x % 48) + 48) % 48, v = ((z % 48) + 48) % 48; return u < 16 || v < 16 ? 0 : .15; };
+/** corner to corner, the way the police think */
+const plan = (a, b) => { const q = { x: a.x * S, y: a.y * S }, e = { x: b.x * S, y: b.y * S }, ax = near(q.x), ay = near(q.y), bx = near(e.x), by = near(e.y), P = [[xs[ax], xs[ay]]]; if (Math.abs(q.y - xs[ay]) < Math.abs(q.x - xs[ax])) { if (bx !== ax) P.push([xs[bx], xs[ay]]); if (by !== ay) P.push([xs[bx], xs[by]]); } else { if (by !== ay) P.push([xs[ax], xs[by]]); if (bx !== ax) P.push([xs[bx], xs[by]]); } P.push([e.x, e.y]); return P.map(([x, y]) => ({ x: x / S, y: y / S })); };
+export async function streets({ E, spill, fx, traffic, city, dark, low, each, soundOn }) {
+  let bars = null, key = ''; const blockade = town => { /* a line of concrete across the road: it stops a slow car and gives way to a fast one */ const b = state.roadblock, on = b && !b.broken, k = on ? [b.x | 0, b.y | 0, b.blocks].join() : ''; if (k === key) return; key = k; for (const p of bars || []) town.world.unprop(p); bars = null; if (!on) return; bars = Array.from({ length: 6 }, (_, i) => { const o = -6.1 + i * 2.5, x = b.x * S + (b.blocks === 'x' ? 0 : o), z = b.y * S + (b.blocks === 'x' ? o : 0); return town.prop('block', { x, z, y: 0, rot: 0, r: 1.12, m: 900, hold: 17, box: [.4, .5, .4], cy: .5, snd: 'iron', wall: 1 }); }); };
+  const st = await liven({ E, S, state, hooks, rules: street, spill, fx, traffic, city, dark, patch, blockade, spec: carInfo, small: low, xs, zs: xs, light: (i, j) => trafficSignal(i, j), solid: (x, z) => block(x, z, 0), solidP: (x, z) => block(x, z, .25), ground, pass: (x, z) => !block(x, z, 0), route: plan, line: (p, t) => mapRoadRoute(p, t), me: 'm03', head: pigeonHead, post: 'g01', each, kinds: ['saloon', 'hatch', 'estate', 'saloon', 'van', 'pickup', 'kei', 'saloon', 'hatch', 'kei'], colors: ['#db6c72', '#e7ab58', '#4e9fbb', '#a87bc2', '#75a66c', '#d7d5c8', '#da8060', '#2a2f3c', '#1c1c22'],
+    lines: { bump: ['Hey! Watch it!', 'Did a pigeon just shove me?', 'I’m walking here!', 'Easy, bird.', 'My noodles!', 'Feathers everywhere. Great.'], hello: ['You lost, little guy?', 'Nice scarf.', 'I don’t talk to pigeons. Usually.', 'Long night?', 'Got no crumbs. Sorry.', 'Keep it cooing, pal.'], gawk: ['Is that pigeon DRIVING?!', 'Somebody film this!', 'I need to sleep more.', 'Only in Baybell.', 'Did you see that?!'], driver: ['A PIGEON?!', 'Who gave you a license?', 'That’s a lease, bird!', 'My bumper! My beautiful bumper!', 'Do you even reach the pedals?'], jack: ['A bird took my car!', 'HEY! Drop the keys!', 'My groceries are in there!', 'Nobody will believe this.'], up: ['Run over by a pigeon. Perfect.', 'Ow. Ow. Ow.', 'I’m fine. My pride isn’t.', 'That was my good coat!', 'I’m telling the harbor board.'] } });
+  sound.on = soundOn(); return st;
+}
+/** who is waiting for you at the kerb: a fare, or a friend with a favour */
+export const waiting = () => state.mode === 'taxi' && state.taxiRide && !state.taxiRide.onboard ? state.taxiRide.pickup : state.friendMission && /meet|return/.test(state.friendMission.stage) ? state.friendMission.meet : null;
+export { sound };

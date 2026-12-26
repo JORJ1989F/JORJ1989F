@@ -38,6 +38,11 @@ fig 4
 + star Heat: Stars bring police. Three of them close the road ahead.
 + map City board: Fifty small jobs, open whenever you want one.
 ! A roadblock moves aside for a fast car. A slow one just stops there.
+# The Street Answers Back
+Cars have weight here. Hit something and the panels bend, glass goes everywhere, and now and then the other driver gets out to talk about it.
+Bins, lamp posts and hydrants give way. Trees do not.
++ star People: They step round you, jump clear and fall over. They always get up again, and they have opinions about a pigeon at the wheel.
+! Three bad hits and the engine is done. Get out and find another car.
 # The Picture
 Press **F2** or the Picture button for the detail, the size and the sky: neon rain, clear midnight or a pink dawn. If the city stutters, turn the detail down. If it does not, turn it up and look at the road.
 ## Things written on the wall behind the fish shop

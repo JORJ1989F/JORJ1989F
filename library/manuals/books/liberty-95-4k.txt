@@ -27,10 +27,16 @@ screen 0
 # Using the Controller
 controls
 # Getting There
-+ car In and out: Stand close to a car and press the button. Slow right down before you get out.
++ car In and out: Any car will do, parked or waiting at the lights. Slow right down before you get out.
++ car Handbrake: Hold it in a corner and the back steps out. On foot, the same button makes you run.
 + map Arrows on the road: They bend with the route. Follow the points.
 + star Police: Bumping people and borrowing cars draws a crowd. Keep moving and stay out of sight, and it fades.
 ! Bridges have rails. The riverbank does not.
+# The Street Answers Back
+Cars have weight here. Hit something and the panels bend, glass goes everywhere, and now and then the other driver gets out to talk about it.
+Bins, benches and hydrants give way. Trees do not.
++ star People: They step round you, jump clear and fall over. They always get up again. Stand close and press the talk button for a word.
+! A car that smokes has nearly had enough. Leave it at the curb and borrow another.
 # Four Kinds of October
 | Sky | When to pick it |
 | Golden evening | Low sun, long shadows. This is how the game starts |

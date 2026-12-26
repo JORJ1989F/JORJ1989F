@@ -30,6 +30,11 @@ Every star is one more police car looking for you. If one gets close, it takes $
 + star Getting stars: Borrowing cars, bumping people and hitting walls at speed.
 + map Losing them: Stay well away for thirteen seconds and one star goes out. Four bridges cross the big river, so use them.
 Later jobs start with a star or two already lit.
+# The Street Answers Back
+Cars have weight here. Hit something and the panels bend, glass goes everywhere, and now and then the other driver gets out to talk about it.
+Bins, benches and hydrants give way. Trees do not.
++ star People: They step round you, jump clear and fall over. They always get up again. Stand close and press the talk button for a word.
+! A car that smokes has nearly had enough. Leave it at the curb and borrow another.
 # Around Town
 | District | What is there |
 | Downtown | Towers, the ballpark, and Capitol Market with its pumpkins |
