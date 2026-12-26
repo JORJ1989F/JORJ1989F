@@ -522,6 +522,15 @@
       "size": 1120932
     },
     {
+      "id": "four-islands-flying-club",
+      "name": "FLYING",
+      "title": "Four Islands Flying Club",
+      "path": "games/four-islands-flying-club/index.html",
+      "readme": "Join a scruffy flying club as a plush rabbit: seven aircraft with working cockpits, forty flights over five places, and a Rim to fly at sunrise.",
+      "added": "2026-12-25",
+      "size": 47922285
+    },
+    {
       "id": "icebreaker-drift",
       "name": "ICE",
       "title": "Icebreaker Drift",
@@ -912,9 +921,9 @@
       "name": "PLAYSOME",
       "title": "PlaySomething!",
       "path": "games/play-something/index.html",
-      "readme": "263 games in one cupboard: cards, dice, chess, sudoku, word games, roulette, puzzles, quizzes, reflexes and a full arcade, most of them on real-looking 3D tables.",
+      "readme": "263 games in one cupboard: cards, dice, chess, sudoku, word games, roulette, puzzles, quizzes, reflexes and a full arcade, on real-looking 3D tables, with menus in walnut and leather. Solitaire is played by dragging the cards.",
       "added": "2026-12-25",
-      "size": 17042787
+      "size": 19926877
     },
     {
       "id": "plush-valley",
@@ -1048,7 +1057,7 @@
       "path": "games/seamrippers/index.html",
       "readme": "Eight games starring teddy bears and other plush animals: four on skateboards, three on snow and a downhill street race, across giant, richly detailed places from the attic to the mountain tops.",
       "added": "2026-12-25",
-      "size": 3134334
+      "size": 3136296
     },
     {
       "id": "seven-lanterns",
@@ -1174,7 +1183,7 @@
       "path": "games/the-quiet-crown/index.html",
       "readme": "Carry a stolen crown home, one thing at a time, as a deaf plush hare who feels footsteps through the ground: 56 rooms, five tools, six bosses and a crane that steals what you put down.",
       "added": "2026-12-25",
-      "size": 101729567
+      "size": 68815420
     },
     {
       "id": "quiet-within",
@@ -1939,6 +1948,24 @@
       "readme": "Race a rival plush goose back and forth across ten lanes of traffic, shove her into the road, and turn it gold with a near miss: 35 stages in five places, a story, two players and a lane maker.",
       "added": "2026-12-25",
       "size": 51916849
+    },
+    {
+      "id": "amber-orchard",
+      "name": "ORCHARD",
+      "title": "Amber Orchard",
+      "path": "games/amber-orchard/index.html",
+      "readme": "Chew tunnels through living amber as a plush hawk moth, charge a seed and launch it at the machine heart inside: five places, ten bosses, endless, boss rush, score attack and two players.",
+      "added": "2026-12-25",
+      "size": 23822130
+    },
+    {
+      "id": "volcano-resort",
+      "name": "VOLCANOR",
+      "title": "Volcano Resort",
+      "path": "games/volcano-resort/index.html",
+      "readme": "Five plush zoo animals climb a volcano resort to free their keepers: 40 levels and 8 bonus levels in eight places, 200 Gold Tags, 8 bosses, time trials and up to 4K.",
+      "added": "2026-12-25",
+      "size": 152899016
     }
   ]
 }

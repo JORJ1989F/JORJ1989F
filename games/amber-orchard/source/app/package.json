@@ -1,0 +1,1 @@
+{"name":"amberorchard","productName":"Amber Orchard","version":"1.0.0","description":"Amber Orchard. Produced by Jack Orville Rose Jr","author":"Produced by Jack Orville Rose Jr","license":"UNLICENSED","private":true,"main":"main.js","devDependencies":{"@electron/packager":"^20.3.1","electron":"^45.8.2"}}
