@@ -1,0 +1,56 @@
+logo GOOSE / GATE
+code goose
+band #FFE14D
+frame #F0643C
+deep #1A1512
+icon bread
+save The game saves by itself after every road. There are three save cards, and each keeps a spare copy.
+= story No Bread
+Gerald and Maud live on the wrong side of the road. The bread is on the other side, with ten lanes of traffic in between.
+The bread van did not wait. Five small customers are hungry, and there is a long way to go.
+-- The Deal
+Two geese race to the market and back. The slower goose carries the shopping.
+= quest Be the Faster Goose
+Cross more often than the other goose before the clock stops. Every crossing counts, there and back. If it is level, the next goose across wins.
+# Before You Start
++ paw Hop: One press, one hop. Hold nothing down.
++ clock Clock: Most roads last a little over two minutes. Traffic speeds up in the last 30 seconds.
++ gears Settings: Picture, sound, buttons, hints and gentler traffic.
+## Difficulty
+| Setting | What it is like |
+| Easy | Slower roads, and the other goose dawdles |
+| Normal | The race as it was meant to be |
+| Hard | A knock sends you all the way back |
+| Brutal | Lanes turn round, sleepers wake early, and the other goose shoves |
+! New to it? Start on Easy.
+# How to Cross
+* flag Chain: Each crossing without a knock is worth more than the last. A knock breaks the chain.
+* bolt Nerve: A near miss fills one mark of the ring round your goose. Five marks turn the road gold.
+* star Gold road: The vehicle that would have hit you stops dead, and you can bump the traffic away.
+* wind Shove: Hop into the other goose and it goes first.
+fig 1
+## On the Road
+| Find | What it does |
+| Turnip | Points |
+| Loaf | Fills two marks of nerve |
+| Bell | Stops all traffic for a moment |
+| Duckling | Take it home to the market side |
+| Shopping | Drop it on either side |
+! Up to three can ride on your back.
+# The Five Places
+| Place | Watch for |
+| Farm Track | Slow lanes and gold mist |
+| Ring Road | Rain, flood water and things that float |
+| Toll Plaza | Lamps on wet road, and nobody lets you in |
+| Night Highway | Snow, fog and black ice |
+| Market Gate | Everything at once, and bread |
+There are 35 roads. After the last one the whole trip starts again, a little faster.
+# Other Ways to Play
++ people Two geese: Two players on one screen.
++ heart Endless: One life, and the road never stops.
++ sun Today's road: A new road every day.
++ hammer Lane maker: Build a road, check that it can be crossed, and save it.
++ ghost Ghost: Your best run crosses with you.
+# Using the Controller
+controls
+& Hop straight on: The quickest way to keep going the way you were going.

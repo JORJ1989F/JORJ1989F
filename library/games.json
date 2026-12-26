@@ -24822,6 +24822,7 @@
    "id": "goose-gate",
    "title": "Goose Gate",
    "path": "../games/goose-gate/index.html",
+   "manual": "manuals/books/goose-gate.txt",
    "kind": "game",
    "tagline": "Race a rival plush goose back and forth across ten lanes of traffic, shove her into the road, and turn it gold with a near miss.",
    "added": "2026-12-25",
@@ -24834,6 +24835,28 @@
     "3D",
     "Plush",
     "Multiplayer"
+   ],
+   "controls": [
+    [
+     "Hop",
+     "D-pad or left stick",
+     "Arrows or W A S D"
+    ],
+    [
+     "Hop straight on",
+     "A",
+     "Space"
+    ],
+    [
+     "Start again",
+     "Y",
+     "R"
+    ],
+    [
+     "Pause",
+     "Menu",
+     "Esc"
+    ]
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "cover": "../games/goose-gate/art/cover.jpg",
