@@ -85,7 +85,7 @@
 
     // ---------------- Reset all to default, on the menus
     const css = D.createElement('style');
-    css.textContent = '#atr-reset{position:fixed;left:12px;bottom:12px;z-index:65;background:#0d1b2ecc;color:#fff;border:1px solid #fff6;font:600 13px Archivo,system-ui,sans-serif;padding:7px 12px;cursor:pointer;border-radius:3px}#atr-reset:hover,#atr-reset:focus-visible{background:#0d1b2e}';
+    css.textContent = '#atr-reset{position:fixed;right:12px;top:10px;z-index:65;background:#0d1b2ecc;color:#fff;border:1px solid #fff6;font:600 13px Archivo,system-ui,sans-serif;padding:7px 12px;cursor:pointer;border-radius:3px}#atr-reset:hover,#atr-reset:focus-visible{background:#0d1b2e}';
     D.head.appendChild(css);
     const rb = D.createElement('button'); rb.id = 'atr-reset'; rb.textContent = 'Reset all to default'; rb.title = 'Put every setting back to how it was the first time the game opened';
     rb.onclick = () => {
@@ -99,9 +99,11 @@
     const LITE_KEY = 'atr.liteCars'; let liteOn = false; try { liteOn = localStorage.getItem(LITE_KEY) === '1' || (G.ATR_WEAK && localStorage.getItem(LITE_KEY) === null); } catch (e) { /* off */ }
     const lb = D.createElement('button'); lb.id = 'atr-lite'; lb.title = 'Draw every vehicle as a stripped-down version that loads and draws much faster';
     const lbText = () => { lb.textContent = 'Light vehicles: ' + (liteOn ? 'On' : 'Off'); };
-    lbText(); lb.style.cssText = 'position:fixed;left:170px;bottom:12px;z-index:65;background:#0d1b2ecc;color:#fff;border:1px solid #fff6;font:600 13px Archivo,system-ui,sans-serif;padding:7px 12px;cursor:pointer;border-radius:3px';
+    lbText(); lb.style.cssText = 'position:fixed;right:172px;top:10px;z-index:65;background:#0d1b2ecc;color:#fff;border:1px solid #fff6;font:600 13px Archivo,system-ui,sans-serif;padding:7px 12px;cursor:pointer;border-radius:3px';
     lb.onclick = () => { liteOn = !liteOn; try { localStorage.setItem(LITE_KEY, liteOn ? '1' : '0'); } catch (e) { /* not kept */ } lbText(); };
-    D.body.appendChild(lb); setInterval(() => { lb.style.display = live() || A.embedded ? 'none' : 'block'; }, 400);
+    D.body.appendChild(lb); rb.style.display = lb.style.display = 'none';
+    // both belong with the settings, so they show there and nowhere else
+    setInterval(() => { const on = !live() && !A.embedded && [...D.querySelectorAll('h1,h2')].some((h) => h.offsetWidth && /^(settings|options)$/i.test(h.textContent.trim())); rb.style.display = lb.style.display = on ? 'block' : 'none'; }, 300);
     const lite = { sc: null, root: null, snap: null, t: 0, done: false };
     const findCar = (sc, st) => { let best = null, bn = 0; const near = (o) => { const e = o.matrixWorld.elements; return Math.hypot(e[12] - st.x, e[14] - st.z) < 3; };
       sc.traverse((o) => { if (o === sc || o.isMesh || o.name === 'camera-drone' || o.name === 'rally-life' || !near(o)) return; let n = 0; o.traverse((m) => { if (m.isMesh) n++; }); if (n >= 6 && n < 3000 && n > bn) { bn = n; best = o; } });

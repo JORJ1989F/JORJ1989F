@@ -170,6 +170,18 @@ body.h-hudInfo #info,body.h-hudMission #mission,body.h-hudDash #dash,body.h-hudM
 
 </style>
 <script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+<style>
+/* a phone held sideways: the road stays clear; money and street on top, dash and map above the wheel */
+@media (max-height:480px) and (orientation:landscape){
+  #hud #help{display:none!important}
+  #hud #info{padding:5px 10px;max-height:46px;overflow:hidden;min-width:0;line-height:1.35}
+  #hud #dash{left:12px;top:66px;bottom:auto;width:176px;height:80px}
+  #hud #mini{left:12px;right:auto;top:152px;bottom:auto;width:96px;height:96px}
+  #hud #mission{top:74px;max-width:300px;padding:5px 10px;font-size:12px}
+  #hud #msg{top:24%;left:22%;width:56%;font-size:20px;letter-spacing:0}
+  #hubFoot{display:none!important}
+}
+</style>
 </head>
 <body>
 <canvas id="gl"></canvas>
@@ -3502,7 +3514,7 @@ function envHudUpdate(){if(!envHudEl){envHudEl=document.createElement('div');env
  const hr=(dayT*24)%24;const uv=(m>=4&&m<=8&&hr>10&&hr<16&&!raining)?' · UV '+(7+Math.round(Math.sin((hr-10)/6*Math.PI)*2)):'';
  const wx=ES.tornado>0?'TORNADO WARNING':ES.derecho>0?'Derecho winds':ES.ice>0?'Ice storm':ES.hail>0?'Hail':ES.storm>0?'Thunderstorm':ES.flood>0?'Flash flood warning':raining?(t<=33?'Snow':'Rain'):ES.fog>0?'Valley fog':ES.cloud>0.55?'Overcast':'Clear';
  const hum=(m>=5&&m<=8)?' · muggy':'';
- envHudEl.style.display='block';envHudEl.innerHTML=`${MN[m]} · ${t}°F (${tc}°C) · ${wx}${hum}${uv} · wind SW<br>☀ ${fmtT(sr-0.0175)} – ${fmtT(ss+0.0175)} · almanac ${envSeen.size}/500 (J)`;}
+ envHudEl.style.display=innerHeight<=480?'none':'block';envHudEl.innerHTML=`${MN[m]} · ${t}°F (${tc}°C) · ${wx}${hum}${uv} · wind SW<br>☀ ${fmtT(sr-0.0175)} – ${fmtT(ss+0.0175)} · almanac ${envSeen.size}/500 (J)`;}
 let envLast=0;
 function envLoop(dt){
  if(state!=='play'){envHudUpdate();return;}
@@ -5432,7 +5444,7 @@ requestAnimationFrame(loop);
 
 // ================= WORLD GENERATION =================
 const GEN=[['Water & roads',genRoads],['Road surfaces',bakeRoads],['Buildings',genBuildings],['Street furniture',genFurniture],['Road details',roadDetail],['Ground & water',genGround],['Hills',genHills],['Trees & plants',genFlora],['Props & gems',genProps],['Terrain props',genProps2],['Rail trail',genTrail],['Jump ramps',genRamps],['Race track',genTrack],['Baking chunks',finalizeWorld],['People & animals',()=>{initPeds();initBirds();initParts();initRain();initRide();buildSeaPoly();legend();fillVehicleSelect();}]];
-function runGen(i){if(i>=GEN.length){setTxt('loadTxt',`World ready · ${nodes.length} junctions · ${segs.length} road segments · ${buildings.length} buildings · ${(totalVerts/1e6).toFixed(2)}M vertices`);disp('splashGo','block');startNode=CLEN?nearestNode(TC.x,TC.z-150):nearestNode(-1200,-1250);return;}
+function runGen(i){if(i>=GEN.length){setTxt('loadTxt','Ready when you are.');disp('splashGo','block');startNode=CLEN?nearestNode(TC.x,TC.z-150):nearestNode(-1200,-1250);return;}
  setTxt('loadTxt','Generating world… '+GEN[i][0]+' ('+Math.round(i/GEN.length*100)+'%)');setTimeout(()=>{try{GEN[i][1]();}catch(e){console.warn('gen step failed: '+GEN[i][0],e);}runGen(i+1);},20);}
 setTimeout(()=>runGen(0),60);
 </script>

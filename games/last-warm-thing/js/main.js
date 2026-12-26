@@ -55,7 +55,7 @@ bind('res', 'res', () => { ceil = 8; resize(true); }); bind('vol', 'vol', () => 
 bind('shk', 'shake', () => world.noShake = !opt.shake); bind('lmp', 'lamp', () => { world.lamp.castShadow = opt.lamp; }); au.vol = opt.vol; au.mus = opt.mus;
 
 // ---------------------------------------------------------------- hints
-let hintNow = null; const GL = { key: { move: 'A D', act: 'E', jump: 'Space', throw: 'F', grab: 'Shift', up: 'W', down: 'Space, S' }, pad: { move: 'Stick', act: 'X', jump: 'A', throw: 'B', grab: 'LB', up: 'Up', down: 'A, down' }, touch: { move: 'Arrows', act: 'Lamp', jump: 'Jump', throw: 'Throw', grab: 'Grab', up: 'Up', down: 'Jump, Down' } };
+let hintNow = null; const GL = { key: { move: 'A D', act: 'E', jump: 'Space', throw: 'F', grab: 'Shift', up: 'W', down: 'Space, S' }, pad: { move: 'Stick', act: 'X', jump: 'A', throw: 'B', grab: 'LB', up: 'Up', down: 'A, down' }, touch: { move: 'Left, Right', act: 'Lamp', jump: 'Jump', throw: 'Throw', grab: 'Grab', up: 'Up', down: 'Jump, Down' } };
 function hints() { let h = null; for (const e of sim.ents) if (e.t === 'hint' && sim.p.x > e.x0 && sim.p.x < e.x1 && !sim.dead && !sim.placed) h = e.text; const k = h && h + device; if (k === hintNow) return; hintNow = k; const el = $('hint'); el.className = ''; if (h) { const [t, a] = HINTS[h]; const s = document.createElement('span'); s.textContent = t; el.replaceChildren(); if (a) { const d = document.createElement('kbd'); d.textContent = GL[device][a]; el.append(d); } el.append(s); el.className = 'on'; } }
 
 // ---------------------------------------------------------------- the loop

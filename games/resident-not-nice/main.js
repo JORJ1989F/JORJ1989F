@@ -1811,7 +1811,7 @@ function frame(t) {
   update(dt);
   drawScene();
   fpsAcc += dt; fpsN++;
-  if (fpsAcc > 0.5) { el.badge.textContent = `${backendName}\n${Math.round(fpsN / fpsAcc)} fps`; fpsAcc = 0; fpsN = 0; }
+  if (fpsAcc > 0.5) { fpsAcc = 0; fpsN = 0; }
 }
 
 async function boot() {
@@ -1841,7 +1841,7 @@ async function boot() {
       document.querySelectorAll('.controls li').forEach(li => { if (/open doors/.test(li.textContent) || /^USE/.test(li.textContent)) li.remove(); });
     }
     el.badge.style.whiteSpace = 'pre';
-    el.status.textContent = `Renderer: ${backendName}`;
+    el.status.textContent = '';
     el.go.disabled = false; el.go.textContent = 'Enter the house'; el.go.onclick = onGo;
     state = 'menu';
     // render once so the menu has a backdrop
