@@ -1,0 +1,137 @@
+/* Millrace. Produced by Jack Orville Rose Jr. Enamel signs and works notices. */
+@font-face{font-family:"Zilla Slab";font-weight:500;src:url(/fonts/zilla-slab-latin-500-normal.woff2) format("woff2");font-display:block}
+@font-face{font-family:"Zilla Slab";font-weight:700;src:url(/fonts/zilla-slab-latin-700-normal.woff2) format("woff2");font-display:block}
+@font-face{font-family:"Barlow SC";font-weight:500;src:url(/fonts/barlow-semi-condensed-latin-500-normal.woff2) format("woff2");font-display:block}
+@font-face{font-family:"Barlow SC";font-weight:600;src:url(/fonts/barlow-semi-condensed-latin-600-normal.woff2) format("woff2");font-display:block}
+:root{--green:#10322b;--deep:#0a211c;--cream:#f4e9d2;--ink:#1b1a16;--red:#cf4a2b;--brass:#dba84e;--mut:#b9c2b2;--u:clamp(13px,1.05vw + .55vh,30px);--r:.35em;color-scheme:dark}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden;background:#070d0b;color:var(--cream);font:500 var(--u)/1.35 "Barlow SC",sans-serif;user-select:none;-webkit-user-select:none;touch-action:none;overscroll-behavior:none}
+[hidden]{display:none!important}
+canvas#c{position:fixed;inset:0;width:100%;height:100%;display:block;outline:0}
+h1,h2,h3,.slab{font-family:"Zilla Slab",serif;font-weight:700;line-height:1.02;letter-spacing:-.005em}
+p{max-width:34em}
+button{font:inherit;color:inherit;background:none;border:0;text-align:inherit;cursor:pointer;border-radius:var(--r)}
+#ui{position:fixed;inset:0;pointer-events:none;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+#ui>*{pointer-events:auto}
+#fade{position:fixed;inset:0;background:#070d0b;opacity:0;pointer-events:none;transition:opacity .35s}
+#fade.on{opacity:1}
+#load{position:fixed;inset:0;display:grid;place-items:center;background:radial-gradient(120% 90% at 50% 40%,#17443a,#0a211c 60%,#061410)}
+#load[hidden]{display:none}
+#load .in{width:min(24em,80vw);text-align:center}
+.mark{font:700 4.6em/1 "Zilla Slab",serif;color:var(--cream);letter-spacing:-.02em;display:block}
+#load p{margin:.7em auto 1em;color:var(--mut)}
+.bar{height:.42em;background:#0006;border-radius:9em;overflow:hidden;box-shadow:inset 0 0 0 1px #ffffff1c}
+.bar i{display:block;height:100%;width:4%;background:var(--brass);border-radius:9em;transition:width .25s}
+/* enamel plate */
+.plate{background:linear-gradient(178deg,#164338f2,#0e2c26f2);border-radius:.6em;box-shadow:0 0 0 .12em #f4e9d2d9 inset,0 0 0 .26em #0c2620 inset,0 .8em 2.4em #000a;position:relative}
+.plate::before{content:"";position:absolute;inset:.62em;pointer-events:none;background:radial-gradient(circle,#c9b98e 0 .17em,#4f4a38 .18em .22em,transparent .24em) 0 0/ .5em .5em no-repeat,radial-gradient(circle,#c9b98e 0 .17em,#4f4a38 .18em .22em,transparent .24em) 100% 0/ .5em .5em no-repeat,radial-gradient(circle,#c9b98e 0 .17em,#4f4a38 .18em .22em,transparent .24em) 0 100%/ .5em .5em no-repeat,radial-gradient(circle,#c9b98e 0 .17em,#4f4a38 .18em .22em,transparent .24em) 100% 100%/ .5em .5em no-repeat}
+.btn{display:inline-flex;align-items:center;gap:.55em;padding:.5em 1em;min-height:2.6em;font-weight:600;background:#0007;box-shadow:inset 0 0 0 1px #f4e9d238;transition:background .12s,transform .12s}
+.btn.go{background:var(--red);box-shadow:none;color:#fff}
+.btn:hover{background:#ffffff1f}.btn.go:hover{background:#e25a38}
+.btn:active{transform:translateY(1px)}
+.btn[disabled]{opacity:.42;cursor:default}
+:focus{outline:0}:focus-visible,.f{outline:.16em solid var(--brass)!important;outline-offset:.12em}
+/* title */
+.title{position:absolute;inset:0;background:linear-gradient(90deg,#06120ee6 0,#06120e99 30%,#06120e00 62%),linear-gradient(0deg,#06120e99,#0000 34%);display:flex;flex-direction:column;justify-content:center;padding:4vh 6vw}
+.title h1{font-size:clamp(3.4em,9.2vw,9em);line-height:.86;color:var(--cream);text-shadow:0 .03em 0 #0a211c,0 .08em .5em #000a}
+.title .sub{font-size:1.18em;margin:.7em 0 1.5em;color:#e6dcc3;max-width:25em}
+.menu{display:flex;flex-direction:column;align-items:flex-start;gap:.12em}
+.menu button{font:700 1.62em/1.1 "Zilla Slab",serif;padding:.26em .5em;margin-left:-.5em;color:var(--cream)}
+.menu button small{display:block;font:500 .52em/1.3 "Barlow SC";color:var(--mut)}
+.menu button:hover{background:#ffffff14}
+.by{position:absolute;left:6vw;bottom:3.2vh;color:#cfc6ad;font-size:.9em}
+/* panels */
+.panel{font-size:max(11.5px,min(1em,2.15vh));position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(44em,94vw);max-height:95vh;overflow:auto;padding:1.5em 1.8em;scrollbar-width:thin;touch-action:pan-y}
+.panel h2{font-size:2em;margin-bottom:.5em}
+.panel p+p{margin-top:.6em}
+.row{display:flex;gap:.7em;flex-wrap:wrap;margin-top:1.2em;align-items:center}
+.opt{display:grid;grid-template-columns:1fr auto;align-items:center;gap:.4em 1.4em;padding:.36em 0;border-top:1px solid #f4e9d21f}
+.opt:first-of-type{border:0}
+.opt .seg{display:flex;gap:.2em}
+.seg button{padding:.28em .75em;background:#0005;min-height:2.1em}
+.seg button[aria-pressed=true]{background:var(--cream);color:var(--ink);font-weight:600}
+.opt input{width:11em;accent-color:var(--brass)}
+/* talk */
+.talk{position:absolute;left:50%;bottom:5vh;transform:translateX(-50%);width:min(46em,95vw);display:grid;grid-template-columns:auto 1fr;gap:1.2em;align-items:center;padding:1.3em 1.7em 1.3em 1.3em;text-align:left}
+.talk img,.face{width:7.2em;height:7.2em;border-radius:50%;object-fit:cover;box-shadow:0 0 0 .16em var(--brass);background:#0a211c}
+.talk b{font:700 1.15em "Zilla Slab";color:var(--brass)}
+.talk p{font-size:1.22em;line-height:1.3;margin-top:.1em}
+.talk .n{color:var(--mut);font-size:.86em;margin-top:.55em}
+/* hud */
+#hud{position:fixed;inset:0;pointer-events:none;padding:max(1.3em,env(safe-area-inset-top)) max(1.5em,env(safe-area-inset-right)) max(1.3em,env(safe-area-inset-bottom)) max(1.5em,env(safe-area-inset-left));text-shadow:0 0 .12em #000d,0 .06em .35em #000d}
+#hud>*{position:absolute}
+.tl{left:1.5em;top:1.3em}.tr{right:1.5em;top:1.3em;text-align:right}.bl{left:1.5em;bottom:1.3em}.br{right:1.5em;bottom:1.3em;text-align:right}.tc{left:50%;top:1.3em;transform:translateX(-50%);text-align:center}
+.slots{display:grid;grid-template-columns:auto repeat(3,1.05em);gap:.3em .34em;align-items:center;padding:.8em 1em;background:#081a16b8;border-radius:.5em}
+.slots span{font-size:.92em;padding-right:.6em}
+.slots i{width:1.02em;height:1.02em;border-radius:50%;box-shadow:inset 0 0 0 .13em #f4e9d266}
+.slots i.on{background:var(--brass);box-shadow:none}.slots i.fit{background:var(--brass);box-shadow:0 0 0 .13em #0a211c,0 0 0 .24em var(--cream)}
+.pk{padding:.65em 1em;background:#081a16b8;border-radius:.5em;width:14.5em}
+.pk .bar{margin-top:.35em}.pk .bar i{background:var(--red)}
+.pk small{font-size:.9em;color:#e0d6bf}
+.capn{margin-top:.5em;font-weight:600}
+.ask{left:50%;bottom:15vh;transform:translateX(-50%);padding:.6em 1.1em;background:#081a16d9;border-radius:.5em;font-size:1.12em;white-space:nowrap;display:flex;gap:.7em;align-items:center}
+kbd{font:600 .92em "Barlow SC";background:var(--cream);color:var(--ink);padding:.08em .5em;border-radius:.28em;text-shadow:none;min-width:1.7em;display:inline-block;text-align:center}
+.keys{color:#d8cfb8;font-size:.9em;display:flex;gap:1.1em;flex-wrap:wrap}
+.keys kbd{margin-right:.35em}
+.dot{left:50%;top:50%;width:.3em;height:.3em;margin:-.15em;border-radius:50%;background:#fff8}
+#toasts{position:fixed;left:50%;top:14vh;transform:translateX(-50%);display:flex;flex-direction:column;gap:.5em;align-items:center;pointer-events:none;width:min(94vw,38em)}
+.toast{background:#081a16e6;padding:.6em 1.2em;border-radius:.5em;font-size:1.1em;text-align:center;animation:pop .22s ease-out}
+.toast.out{opacity:0;transition:opacity .4s}
+.found{display:grid;gap:.15em;padding:1em 1.8em;text-align:center}
+.found b{font:700 1.5em/1.1 "Zilla Slab"}.found span{color:var(--brass);font-weight:600}
+@keyframes pop{from{transform:translateY(.7em);opacity:0}}
+/* puzzle */
+.pz{position:absolute;inset:0;pointer-events:none!important}
+.pz>*{position:absolute;pointer-events:auto}
+.pz .goal{left:50%;top:max(1.6vh,.5em);transform:translateX(-50%);text-align:center;width:94vw;pointer-events:none;text-shadow:0 .1em .4em #000}
+.pz .goal h2{font-size:1.75em}
+.pz .goal p{margin:.2em auto 0;color:#e4dac2;font-size:1.05em}
+.pz .foot{left:50%;bottom:max(1.8vh,.5em);transform:translateX(-50%);display:flex;gap:.6em;align-items:center;white-space:nowrap}
+.pz .foot .btn{background:#081a16e0}
+.done{left:50%;top:50%;transform:translate(-50%,-50%);padding:1.4em 2.2em;text-align:center;animation:pop .25s}
+.done h2{font-size:2.2em}.done p{margin:.4em auto 0}
+/* bay */
+.bay{position:absolute;right:max(2vw,1em);top:50%;transform:translateY(-50%);width:min(27em,94vw);max-height:97vh;overflow:auto;padding:1em 1.3em 1em;font-size:max(11.5px,min(1em,2.05vh));scrollbar-width:thin;touch-action:pan-y}
+.bay h2{font-size:1.8em}.bay .tip{color:#e4dac2;margin:.25em 0 .7em}
+.slot{padding:.3em 0;border-top:1px solid #f4e9d21f}
+.slot h3{font-size:1.02em;color:var(--brass);margin-bottom:.22em}
+.slot .c{display:grid;grid-template-columns:repeat(3,1fr);gap:.35em}
+.slot button{padding:.38em .5em;background:#0006;min-height:2.5em;font-size:.94em;line-height:1.12;text-align:center}
+.slot button:hover:not([disabled]){background:#ffffff1c}
+.slot button[aria-pressed=true]{background:var(--cream);color:var(--ink);font-weight:600}
+.slot button[disabled]{color:#8d9a8e;cursor:default}
+.why{min-height:2.8em;margin:.5em 0 .3em;font-size:.98em;color:#efe5cd}
+.bars{display:grid;grid-template-columns:auto 1fr;gap:.3em .8em;align-items:center;margin-bottom:.9em}
+.bars .b{height:.62em;border-radius:9em;background:#0007;position:relative;overflow:hidden}.bars .b i{position:absolute;inset:0 auto 0 0;background:var(--brass);border-radius:9em;transition:width .25s}.bars .b u{position:absolute;inset:0 auto 0 0;background:#f4e9d270;border-radius:9em}
+/* race */
+.pos{font:700 3.6em/.9 "Zilla Slab"}.pos sup{font-size:.42em;vertical-align:.95em}
+.tm{font:700 1.7em/1.1 "Zilla Slab";font-variant-numeric:tabular-nums}
+.spd{font:700 3.3em/.9 "Zilla Slab";font-variant-numeric:tabular-nums}.spd small{font:600 .3em "Barlow SC";margin-left:.3em}
+.bst{width:13em;margin-top:.45em}.bst span{display:block;font-size:.88em;font-weight:600}.bst .bar{height:.8em;background:#0009}.bst .bar i{background:linear-gradient(90deg,#cf4a2b,#ffb84a);transition:none}
+.big{left:50%;top:34%;transform:translate(-50%,-50%);font:700 8.5em/1 "Zilla Slab";text-shadow:0 .04em .2em #000b;animation:pop .2s}
+.wrong{left:50%;top:26%;transform:translateX(-50%);background:var(--red);padding:.4em 1em;border-radius:.4em;font-weight:600;font-size:1.3em;text-shadow:none}
+.map{width:9.5em;height:9.5em;opacity:.95}
+.half{position:absolute;inset:0}
+.res{position:absolute;left:max(4vw,1em);top:50%;transform:translateY(-50%);width:min(29em,92vw);padding:1.7em 1.9em}
+.res h2{font-size:2.5em}.res table{width:100%;margin:.9em 0;border-collapse:collapse;font-size:1.1em}.res td{padding:.34em 0;border-top:1px solid #f4e9d22b}.res td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(12.5em,1fr));gap:.55em}
+.card{padding:.75em .9em;background:#0006;min-height:4.4em}
+.card b{font:700 1.18em/1.1 "Zilla Slab";display:block}.card span{color:var(--mut);font-size:.92em}
+.card:hover{background:#ffffff18}.card[aria-pressed=true]{background:var(--cream);color:var(--ink)}.card[aria-pressed=true] span{color:#5a5546}
+.cred{font-size:.95em;columns:1;max-height:56vh;overflow:auto}
+.cred h3{margin:.9em 0 .2em;color:var(--brass)}
+/* thumbs */
+#stick{position:fixed;width:8.6em;height:8.6em;margin:-4.3em;border-radius:50%;background:#0a211c66;box-shadow:inset 0 0 0 .14em #f4e9d255;pointer-events:none}
+#stick i{position:absolute;left:50%;top:50%;width:3.6em;height:3.6em;margin:-1.8em;border-radius:50%;background:#f4e9d2a8}
+#pads{position:fixed;right:max(1.2em,env(safe-area-inset-right));bottom:max(1.4em,env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(2,auto);gap:.7em;justify-items:end;align-items:end}
+#pads button{width:4.5em;height:4.5em;border-radius:50%;background:#0a211ca6;box-shadow:inset 0 0 0 .13em #f4e9d277;text-align:center;font-weight:600;font-size:.98em;touch-action:none}
+#pads button.l{width:5.8em;height:5.8em;background:#cf4a2bbf}
+#pads button.on{background:#f4e9d2;color:var(--ink)}
+.touch .keys{display:none}
+@media(max-aspect-ratio:1/1){:root{--u:clamp(13px,2.1vw + .5vh,24px)}.title{justify-content:flex-end;padding-bottom:12vh;background:linear-gradient(0deg,#06120ef2 20%,#06120e00 75%)}.bay{right:50%;top:auto;bottom:1vh;transform:translateX(50%);max-height:58vh}.res{left:50%;top:auto;bottom:3vh;transform:translateX(-50%)}.pz .foot{flex-wrap:wrap;justify-content:center;white-space:normal;width:96vw}.pk{width:11em}.talk{grid-template-columns:1fr}.talk img{width:5em;height:5em}}
+@media(max-height:480px){:root{--u:clamp(11px,2.9vh,15px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+body.touch .ask{bottom:auto;top:58%}
+body.touch #hud>.br{right:auto;left:max(1.5em,env(safe-area-inset-left))}body.touch #hud>.br .bst{margin-left:0!important}body.touch #hud>.bl{bottom:9.5em}
+@media(max-height:480px){.bay{width:min(41em,62vw);display:grid;grid-template-columns:1fr 1fr;gap:0 1.2em;align-content:start}.bay>*{grid-column:1/-1}.bay>.slot{grid-column:auto}.bay .bars{grid-template-columns:auto 1fr auto 1fr}.bay .why{min-height:1.4em}.talk{bottom:2vh}}

@@ -1,0 +1,17 @@
+MILLRACE
+Produced by Jack Orville Rose Jr
+
+The game code, story, workshops, valley, machines, puzzles, plush characters, tunes, sound effects and icon were made for this game. It was inspired by the 1990s science puzzle games that ended in a race. It uses no names, characters, pictures, sounds or code from them.
+
+Shared work used in it, with thanks:
+
+SURFACES, SKIES AND SCANNED OBJECTS: Poly Haven (polyhaven.com) and ambientCG (ambientcg.com), CC0, reduced and recoloured
+INSTRUMENT NOTES: VSCO 2 Community Edition by Versilian Studios, CC0. The tunes are original
+CC0: https://creativecommons.org/publicdomain/zero/1.0/
+
+BIRCH, PINE AND SPRUCE SPRAYS: EZ-Tree, Copyright (c) 2024 Daniel Greenheck, MIT License
+DRAWING: three.js, Copyright 2010-2026 three.js authors, MIT License
+PICTURE UNPACKING: Basis Universal transcoder, Copyright Binomial LLC, Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0
+LETTERS: Zilla Slab, Copyright 2017 The Mozilla Foundation. Barlow Semi Condensed, Copyright 2017 The Barlow Project Authors. SIL Open Font License 1.1, https://openfontlicense.org
+
+MIT License: permission is granted, free of charge, to any person obtaining a copy of the software, to deal in it without restriction, including the rights to use, copy, modify, merge, publish, distribute, sublicense and sell copies, provided the copyright notice and this notice are included in all copies or substantial portions. The software is provided "as is", without warranty of any kind.

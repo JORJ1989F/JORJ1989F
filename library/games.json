@@ -20702,6 +20702,61 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr. The cast, planes, places, words, music and sounds were made for this game. Photographed surfaces are from Poly Haven and ambientCG (CC0), leaf pictures from EZ-Tree (MIT). 3D graphics by three.js.",
    "exit": "own"
+  },
+  {
+   "id": "millrace",
+   "title": "Millrace",
+   "path": "../games/millrace/index.html",
+   "tagline": "Explore five workshops, solve science puzzles, build a machine for each season and race a stoat through one valley.",
+   "kind": "game",
+   "categories": [
+    "Racing"
+   ],
+   "keywords": [
+    "4k",
+    "science",
+    "puzzles",
+    "workshop",
+    "build",
+    "karts",
+    "aeroplane",
+    "steam",
+    "plush animals",
+    "split screen"
+   ],
+   "genres": [
+    "Puzzle",
+    "Racing"
+   ],
+   "added": "2026-12-26",
+   "input": [
+    "Keyboard",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../games/millrace/art/cover.jpg",
+   "spine": {
+    "bg": "#10322b",
+    "ink": "#f4e9d2",
+    "font": "../games/millrace/fonts/zilla-slab-latin-700-normal.woff2",
+    "size": 0.9
+   },
+   "hero": "../games/millrace/art/hero.jpg",
+   "shots": [
+    [
+     "../games/millrace/art/shot1.jpg",
+     "The sail loft, one of five workshops"
+    ],
+    [
+     "../games/millrace/art/shot2.jpg",
+     "Dam Road in the electric racer"
+    ],
+    [
+     "../games/millrace/art/shot3.jpg",
+     "Hard Water on a steam sledge"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr."
   }
  ]
 }

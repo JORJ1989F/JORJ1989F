@@ -1984,6 +1984,15 @@
       "readme": "A comic flying war over a slice of strudel, fought entirely by plush toys. Fly side-on through twelve 3D countries and 96 missions, up to 4K, and blow up nearly everything.",
       "added": "2026-12-26",
       "size": 31717465
+    },
+    {
+      "id": "millrace",
+      "name": "MILL",
+      "title": "Millrace",
+      "path": "games/millrace/index.html",
+      "readme": "Explore five workshops as a plush beaver, solve science puzzles, build a machine for each season and race a stoat through one valley: nine kinds of puzzle, five races, two players, up to 4K.",
+      "added": "2026-12-26",
+      "size": 81693916
     }
   ]
 }
