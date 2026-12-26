@@ -84,7 +84,7 @@ function update(dt){const c=cur();G.time+=dt;
  const R=2+(G.notes>=9?1:0),sc=(keys[' ']||GP.scrub)&&G.charge>0;
  if(sc){G.charge=Math.max(0,G.charge-22*dt);const px=Math.round(G.px),py=Math.round(G.py);for(let y=py-R;y<=py+R;y++)for(let x=px-R;x<=px+R;x++)if(x>=0&&y>=0&&x<W&&y<H&&Math.hypot(x-px,y-py)<=R+.3)c.tox[I(x,y)]=Math.max(0,c.tox[I(x,y)]-.7*dt);if(Math.random()<.2)sfx(90+Math.random()*30,.08,'sawtooth',.25)}else G.charge=Math.min(100,G.charge+6*dt);
  G.heat=Math.max(0,G.heat-dt);
- for(const it of c.items)if(!it.got&&Math.hypot(it.x-G.px,it.y-G.py)<.8){it.got=true;G.notes++;G.seeds+=2;say('Found: '+it.txt);sfx(660,.4,'triangle');rumble(.2,.6,160);parts(it.x,it.y,'#e8c860',16);if(G.notes==3)say('Reed unlocked (Q). Reeds scrub toxin quickly but need water.');if(G.notes==6)say('Water-lily unlocked (Q). Delicate, but it cleans the most.');if(G.notes==9)say('Scrubber radius increased.')}
+ for(const it of c.items)if(!it.got&&Math.hypot(it.x-G.px,it.y-G.py)<.8){it.got=true;G.notes++;G.seeds+=2;say('Found: '+it.txt);sfx(660,.4,'triangle');rumble(.2,.6,160);parts(it.x,it.y,'#e8c860',16);if(G.notes==3)say('Reed unlocked ('+(matchMedia('(pointer: coarse)').matches?'Seed':'Q')+'). Reeds scrub toxin quickly but need water.');if(G.notes==6)say('Water-lily unlocked ('+(matchMedia('(pointer: coarse)').matches?'Seed':'Q')+'). Delicate, but it cleans the most.');if(G.notes==9)say('Scrubber radius increased.')}
  const ti=I(Math.round(G.px),Math.round(G.py));if(c.sp[ti]&&c.life[ti]>.9&&c.t[ti]==2){c.life[ti]-=.25;G.seeds++;say('Seed pod gathered.')}
  if(keys.e||GP.sab){const s=c.stacks.find(s=>s.on&&Math.hypot(s.x-G.px,s.y-G.py)<1.9);if(s){G.sab=(G.sab||0)+dt;if(G.sab>1.5){s.on=false;G.heat=30;G.sab=0;say('Stack sabotaged. The Watch will hunt you. Guards will relight it.');sfx(80,.5,'square')}}else G.sab=0}else G.sab=0;
  for(let y=-6;y<=6;y++)for(let x=-6;x<=6;x++){const a=Math.round(G.px)+x,b=Math.round(G.py)+y;if(a>=0&&b>=0&&a<W&&b<H&&Math.hypot(x,y)<=6)c.seen[I(a,b)]=1}
@@ -213,8 +213,8 @@ function hud(c,R){X.font="13px 'Palatino Linotype',Georgia,serif";panel(6,6,330,
  X.fillStyle='#e8d8b0';X.fillText(`${NAMES[G.ci]}`,62,24);X.fillStyle='#b8a880';X.fillText(`Restored ${R*100|0}% / 50%   Seeds ${G.seeds}   Notes ${G.notes}`,62,42);X.fillText(`Plant: ${SP[G.sel].n}`,62,54);
  panel(C.width-146,6,140,30);X.fillStyle='#14110d';X.fillRect(C.width-136,16,120,10);X.fillStyle=G.charge<20?'#c05030':'#6fb59a';X.fillRect(C.width-136,16,G.charge*1.2,10);
  if(G.heat>0){panel(C.width-146,40,140,24);X.fillStyle='#ff6a50';X.fillText('WANTED '+Math.ceil(G.heat)+'s',C.width-128,57)}
- const nearS=c.stacks.find(s=>Math.hypot(s.x-G.px,s.y-G.py)<1.9&&(s.on||!s.perm)),ti=c.t[I(Math.round(G.px),Math.round(G.py))],u=using;let h='';
- if(nearS)h=(u?'(B) hold Sabotage   (LB) Permit':'Hold E Sabotage   P Permit');else if(ti==6)h=u?'(RB) Rail':'T Rail';else if(ti==2)h=u?'(A) Plant   (X) Scrub':'F Plant   Space Scrub';
+ const nearS=c.stacks.find(s=>Math.hypot(s.x-G.px,s.y-G.py)<1.9&&(s.on||!s.perm)),ti=c.t[I(Math.round(G.px),Math.round(G.py))],u=using;let h='',tk=matchMedia('(pointer: coarse)').matches&&!u;
+ if(tk)h=nearS?'Hold Sabotage, or Permit with 3 notes':ti==6?'Rail':ti==2?'Plant, or hold Scrub':'';else if(nearS)h=(u?'(B) hold Sabotage   (LB) Permit':'Hold E Sabotage   P Permit');else if(ti==6)h=u?'(RB) Rail':'T Rail';else if(ti==2)h=u?'(A) Plant   (X) Scrub':'F Plant   Space Scrub';
  if(h){panel(C.width/2-130,C.height-66-msg.length*20,260,24);X.fillStyle='#e8d8b0';X.textAlign='center';X.fillText(h,C.width/2,C.height-49-msg.length*20);X.textAlign='left'}
  msg.forEach((m,k)=>{X.fillStyle='rgba(20,16,10,.85)';X.fillRect(0,C.height-20*(msg.length-k),C.width,20);X.fillStyle='#e8d8b0';X.fillText(m.s,10,C.height-20*(msg.length-k)+14)})}
 function drawGear(x,y,r,n,a){X.beginPath();for(let i=0;i<n*2;i++){const an=a+i*Math.PI/n,rr=i%2?r*.85:r;X.lineTo(x+Math.cos(an)*rr,y+Math.sin(an)*rr)}X.closePath();X.fillStyle='#2a2015';X.fill();X.strokeStyle='#5a4528';X.lineWidth=3;X.stroke();X.beginPath();X.arc(x,y,r*.25,0,7);X.stroke()}
@@ -273,4 +273,7 @@ addEventListener('gamepaddisconnected',()=>{using=false;if(mode=='play')pauseMen
 if(!X){document.body.textContent='This game needs a browser with Canvas 2D support.'}else{buildTex();title();requestAnimationFrame(loop)}
 
 </script>
+<script>TOUCHKEYS={stick:['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'],show:()=>mode=='play'?'play':'',
+play:[['Scrub','Space',72,8,14],['Plant','KeyF',60,8,96],['Seed','KeyQ',52,8,166],['Sabotage','KeyE',66,8,228],['Permit','KeyP',52,8,304],['Rail','KeyT',52,74,304],['Pause','Escape',52,74,228]]}</script>
+<script src="../shared/touchkeys.js"></script>
 </body></html>

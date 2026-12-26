@@ -89,7 +89,9 @@ function fit() {
   if (dust) dust.mat.uniforms.uScale.value = renderer.getPixelRatio() * ch / 720;
 }
 addEventListener('resize', fit);
+const TOUCHUI = matchMedia('(pointer: coarse)').matches; // on a phone the thumb buttons have names, so the words on screen use them
 function text(s, x, y, size, c, align = 'center', weight = '700') {
+  if (TOUCHUI && typeof s === 'string') s = s.replace('P or Esc: ', 'Resume: ').replace(/(R or )?Enter: /, 'Next: ').replace('T: ', 'Quit: ').replace('R: back', 'Reset: back').replace('Resume: resume', 'Resume: go on').replace('Quit: quit', 'Quit: back').replace('Type the digits, or click the keys', 'Tap the digits');
   ctx.fillStyle = c; ctx.font = `${weight} ${size}px ${FONT}`; ctx.textAlign = align;
   ctx.textBaseline = 'middle'; ctx.fillText(s, x, y);
 }
@@ -1989,12 +1991,14 @@ function drawHUD() {
   }
   drawNotes();
   // speed, gear, revs
+  ctx.save(); if (TOUCHUI) ctx.translate(168, -58); // clear of the steering thumb
   box(18, H - 118, 252, 100, PANEL);
   text(String(Math.round(Math.abs(c.vf) * 3.6)), 120, H - 82, 50, '#fff', 'right');
   text('KM/H', 128, H - 70, 15, '#9a9a9a', 'left');
   box(196, H - 108, 62, 52, '#000'); outline(196, H - 108, 62, 52, '#444', 2);
   text(c.gear === 0 ? 'R' : String(c.gear), 227, H - 82, 34, YEL);
   for (let i = 0; i < 14; i++) box(30 + i * 16, H - 44, 12, 14, i / 14 < c.rpm ? (i > 11 ? '#ff5a4f' : i > 8 ? YEL : '#e8e8e8') : '#2b2b2e');
+  ctx.restore();
   // the stage: start to finish, with the splits
   const bx = 400, bw = 480, by = H - 36, prog = clamp(c.s / T.finishS, 0, 1);
   box(bx - 74, by - 18, bw + 92, 34, PANEL);
@@ -2338,5 +2342,9 @@ else { requestAnimationFrame(frame); setInterval(timer, 50); }
 <script src="extras.js"></script>
 <script src="parts.js"></script>
 <script src="rally-add.js"></script>
+<script>TOUCHKEYS={stick:['ArrowLeft','ArrowRight'],show:()=>scene==='play'?'play':scene==='pause'?'pause':['stage','over','results'].includes(scene)?'done':'',
+play:[['Gas','ArrowUp',88,10,14],['Brake','ArrowDown',72,106,14],['Slide','Space',60,18,112],['Reset','KeyR',52,106,96],['View','KeyC',48,10,182],['Pause','KeyP',48,10,238]],
+pause:[['Resume','KeyP',84,10,14],['Quit','KeyT',64,104,14]],done:[['Next','Enter',84,10,14],['Quit','KeyT',64,104,14]]}</script>
+<script src="../shared/touchkeys.js"></script>
 </body>
 </html>
