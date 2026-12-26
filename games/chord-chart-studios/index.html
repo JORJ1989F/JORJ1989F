@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="author" content="Jack Orville Rose Jr">
+<!-- Produced by Jack Orville Rose Jr. One way in to several studios. Each studio keeps its own folder and everything saved in it. -->
+<title>Chord Chart Studios</title>
+<meta name="description" content="Six ways to see a song while it plays. They all open MIDI and Guitar Pro files, and save the result as a video.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box;min-width:0}body{margin:0;min-height:100vh}ul{list-style:none;margin:0;padding:0;display:grid}li{display:flex;flex-direction:column;gap:6px}
+a.card{display:block;flex:1;color:inherit;text-decoration:none;transition:transform .16s,background .16s}.card img{display:block;width:100%;height:auto;object-fit:cover}.card b{display:block;margin-top:12px}.card span{display:block;margin-top:4px}
+#back,.book{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-underline-offset:4px}.book{font-size:15px}[hidden]{display:none!important}:focus-visible{outline:4px solid #1b5fd0;outline-offset:4px}@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@font-face{font-family:Limelight;src:url(fonts/limelight.woff2) format('woff2');font-display:swap}@font-face{font-family:Oswald;src:url(fonts/oswald-600.woff2) format('woff2');font-weight:600;font-display:swap}
+:root{color-scheme:light;--ink:#1c1a16;--red:#c8231f}
+body{background:#e8dfc9;color:var(--ink);font:500 17px/1.45 Georgia,"Times New Roman",serif}
+header{padding:26px max(20px,5vw) 20px;border-bottom:6px double var(--ink)}h1{font:400 clamp(40px,8vw,96px)/.95 Limelight,Georgia,serif;margin:14px 0 14px}header p{max-width:62ch;margin:0;font-size:clamp(17px,2vw,21px)}
+main{padding:26px max(20px,5vw) 60px}h2{display:none}ul{counter-reset:bar;gap:22px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}
+li{counter-increment:bar}li a.card{display:grid;grid-template-columns:42% minmax(0,1fr);grid-template-rows:auto 1fr auto;column-gap:16px;border:5px solid var(--ink);background:#f4eedd;min-height:250px}li a.card::before{content:"BAR " counter(bar);font:600 15px Oswald,"Arial Narrow",sans-serif;letter-spacing:.04em;grid-column:2;padding-top:12px}.card img{grid-column:1;grid-row:1/4;height:100%;object-position:50% 0;border-right:5px solid var(--ink)}
+b{font:400 27px/1.06 Limelight,Georgia,serif;grid-column:2;align-self:end;margin:0 12px 6px 0}.card span{grid-column:2;margin:0 12px 14px 0}li a.card:hover,li a.card:focus-visible{background:var(--ink);color:#f4eedd}.book{color:var(--ink)}#back{color:var(--ink)}
+</style>
+</head>
+<body>
+<header><a id="back" href="../../library/index.html">Back to the library</a><h1>Chord Chart Studios</h1><p>Six ways to see a song while it plays. They all open MIDI and Guitar Pro files, and save the result as a video.</p></header>
+<main>
+<section><h2>Chord Chart Studios</h2><ul>
+<li><a class="card" data-app="chord-charts" data-repo="07" href="../chord-charts/index.html"><img src="art/chord-charts.webp" alt="" width="480" height="720"><b>Chord Chart Studio</b><span>Bar by bar, with the next shapes ready.</span></a><a class="book" data-book="chord-charts" href="#">Instruction book</a></li>
+<li><a class="card" data-app="chalktab" data-repo="07" href="../chalktab/index.html"><img src="art/chalktab.webp" alt="" width="480" height="720"><b>ChalkTab</b><span>Scrolling guitar and bass tab on a blackboard.</span></a><a class="book" data-book="chalktab" href="#">Instruction book</a></li>
+<li><a class="card" data-app="chalk-band" data-repo="07" href="../chalk-band/index.html"><img src="art/chalk-band.webp" alt="" width="480" height="720"><b>Chalk Band</b><span>Every instrument, drawn and played in chalk.</span></a><a class="book" data-book="chalk-band" href="#">Instruction book</a></li>
+<li><a class="card" data-app="play-along-2" data-repo="07" href="../play-along-2/index.html"><img src="art/play-along-2.webp" alt="" width="480" height="720"><b>Play-Along Studio 2</b><span>The chord now, the chord next, and a band behind you.</span></a><a class="book" data-book="play-along-2" href="#">Instruction book</a></li>
+<li><a class="card" data-app="play-along" data-repo="07" href="../play-along/index.html"><img src="art/play-along.webp" alt="" width="480" height="720"><b>Play-Along Studio</b><span>The tune on one big neck.</span></a><a class="book" data-book="play-along" href="#">Instruction book</a></li>
+<li><a class="card" data-app="backing-tracks" data-repo="07" href="../backing-tracks/index.html"><img src="art/backing-tracks.webp" alt="" width="480" height="720"><b>Backing Track Video Studio</b><span>Which notes to land on when you solo.</span></a><a class="book" data-book="backing-tracks" href="#">Instruction book</a></li>
+</ul></section>
+</main>
+<script>
+const q = new URLSearchParams(location.search), lib = q.get('library') ?? null, inside = lib !== null && parent !== window, split = /\/JORJ1989F0\d\//.test(location.pathname);
+let shelves = split ? '../../../JORJ1989F/library/' : '../../library/'; try { const m = inside && parent.location.href.match(/^.*\/library\//); if (m) shelves = m[0]; } catch (e) { }
+const at = a => split ? `../../../JORJ1989F${a.dataset.repo}/games/${a.dataset.app}/index.html` : `../${a.dataset.app}/index.html`, ask = lib === null ? '' : '?library' + (lib ? '=' + lib : '');
+for (const a of document.querySelectorAll('[data-app]')) { const full = 'full' in a.dataset; a.href = at(a) + (full ? '' : ask); if (full && inside) a.target = '_top'; }
+for (const a of document.querySelectorAll('[data-book]')) a.href = `${shelves}manuals/index.html?book=${a.dataset.book}` + (inside ? '&library' : '');
+const back = document.getElementById('back'); back.href = shelves + 'index.html'; if (inside) back.addEventListener('click', e => { e.preventDefault(); parent.postMessage({ type: 'library:exit' }, '*'); });
+if (inside && back.dataset.other) back.hidden = true;
+const cards = [...document.querySelectorAll('[data-app]')]; addEventListener('keydown', e => { if (e.key === 'Escape' && inside) return parent.postMessage({ type: 'library:exit' }, '*'); const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (d) { const i = cards.indexOf(document.activeElement); cards[Math.max(0, Math.min(cards.length - 1, i + d))].focus(); } });
+let was = [], first = true; setInterval(() => { const p = [...(navigator.getGamepads?.() || [])].find(g => g && g.connected); if (!p || document.hidden) return; const on = [0, 1, 12, 13, 14, 15].map(i => !!p.buttons[i]?.pressed), hit = on.map((v, i) => v && !was[i] && !first); was = on; first = false; const i = cards.indexOf(document.activeElement); if (hit[0]) (cards[i] || cards[0]).click(); if (hit[1]) back.click(); const d = (hit[3] || hit[5] ? 1 : 0) - (hit[2] || hit[4] ? 1 : 0); if (d) cards[Math.max(0, Math.min(cards.length - 1, i + d))].focus(); }, 60);
+</script>
+</body>
+</html>

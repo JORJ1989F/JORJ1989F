@@ -1484,64 +1484,63 @@
       "size": 9498100
     },
     {
-      "id": "play-along-2",
-      "name": "ALONG2",
-      "title": "Play-Along Studio 2",
-      "path": "games/play-along-2/index.html",
-      "readme": "The chord now, the chord next, and where both sit on the neck, with a band behind you.",
-      "kind": "app",
-      "added": "2026-12-25",
-      "size": 12280574
-    },
-    {
-      "id": "chalktab",
-      "name": "CHALKTAB",
-      "title": "ChalkTab",
-      "path": "games/chalktab/index.html",
-      "readme": "Scrolling guitar and bass tab on a blackboard, with the whole song laid out on a neck.",
-      "kind": "app",
-      "added": "2026-12-25",
-      "size": 46306681
-    },
-    {
-      "id": "chalk-band",
-      "name": "CHALK",
-      "title": "Chalk Band",
-      "path": "games/chalk-band/index.html",
-      "readme": "A whole band drawn in chalk, every instrument played note by note.",
-      "kind": "app",
-      "added": "2026-12-25",
-      "size": 2303722
-    },
-    {
-      "id": "backing-tracks",
-      "name": "BACKING",
-      "title": "Backing Track Video Studio",
-      "path": "games/backing-tracks/index.html",
-      "readme": "A theory board for soloing. It shows the notes to land on before the chord changes.",
-      "kind": "app",
-      "added": "2026-12-25",
-      "size": 14902396
-    },
-    {
-      "id": "chord-charts",
+      "id": "chord-chart-studios",
       "name": "CHARTS",
-      "title": "Chord Chart Studio",
-      "path": "games/chord-charts/index.html",
-      "readme": "A bar-by-bar chord chart on a 1920s newsreel, with the next shapes ready.",
+      "title": "Chord Chart Studios",
+      "path": "games/chord-chart-studios/index.html",
+      "readme": "Six ways to see a song while it plays, from chord charts to scrolling tab.",
       "kind": "app",
-      "added": "2026-12-25",
-      "size": 20724813
-    },
-    {
-      "id": "play-along",
-      "name": "ALONG",
-      "title": "Play-Along Studio",
-      "path": "games/play-along/index.html",
-      "readme": "The tune on one big fretboard, with rings on the notes about to come.",
-      "kind": "app",
-      "added": "2026-12-25",
-      "size": 14637174
+      "added": "2026-12-26",
+      "parts": [
+        {
+          "id": "chord-charts",
+          "name": "CHARTS",
+          "title": "Chord Chart Studio",
+          "path": "games/chord-charts/index.html",
+          "readme": "A bar-by-bar chord chart on a 1920s newsreel, with the next shapes ready.",
+          "size": 20724813
+        },
+        {
+          "id": "chalktab",
+          "name": "CHALKTAB",
+          "title": "ChalkTab",
+          "path": "games/chalktab/index.html",
+          "readme": "Scrolling guitar and bass tab on a blackboard, with the whole song laid out on a neck.",
+          "size": 46306681
+        },
+        {
+          "id": "chalk-band",
+          "name": "CHALK",
+          "title": "Chalk Band",
+          "path": "games/chalk-band/index.html",
+          "readme": "A whole band drawn in chalk, every instrument played note by note.",
+          "size": 2303722
+        },
+        {
+          "id": "play-along-2",
+          "name": "ALONG2",
+          "title": "Play-Along Studio 2",
+          "path": "games/play-along-2/index.html",
+          "readme": "The chord now, the chord next, and where both sit on the neck, with a band behind you.",
+          "size": 12280574
+        },
+        {
+          "id": "play-along",
+          "name": "ALONG",
+          "title": "Play-Along Studio",
+          "path": "games/play-along/index.html",
+          "readme": "The tune on one big fretboard, with rings on the notes about to come.",
+          "size": 14637174
+        },
+        {
+          "id": "backing-tracks",
+          "name": "BACKING",
+          "title": "Backing Track Video Studio",
+          "path": "games/backing-tracks/index.html",
+          "readme": "A theory board for soloing. It shows the notes to land on before the chord changes.",
+          "size": 14902396
+        }
+      ]
     },
     {
       "id": "pocket-ref",
@@ -1615,34 +1614,79 @@
       "size": 1345960
     },
     {
-      "id": "popstudio-3",
-      "name": "POPSTU03",
-      "title": "PopStudio03",
-      "path": "games/popstudio-3/index.html",
-      "readme": "A shelf of 245 pop-up books that open, fold and move on a wooden desk.",
+      "id": "paper-and-clay-studios",
+      "name": "CRAFT",
+      "title": "Paper and Clay Studios",
+      "path": "games/paper-and-clay-studios/index.html",
+      "readme": "Eight studios in one: clay movies, paper cartoons, origami and pop-up books.",
       "kind": "app",
-      "added": "2026-12-25",
-      "size": 8302090
-    },
-    {
-      "id": "popstudio-5",
-      "name": "POPSTU05",
-      "title": "PopStudio05",
-      "path": "games/popstudio-5/index.html",
-      "readme": "Two hundred bedtime pop-ups under a warm lamp.",
-      "kind": "app",
-      "added": "2026-12-25",
-      "size": 4312227
-    },
-    {
-      "id": "popfold-studio",
-      "name": "POPFOLD",
-      "title": "PopFold Studio",
-      "path": "games/popfold-studio/index.html",
-      "readme": "Two hundred pop-up books on a sunny playroom table.",
-      "kind": "app",
-      "added": "2026-12-25",
-      "size": 16034417
+      "added": "2026-12-26",
+      "parts": [
+        {
+          "id": "clay-studio",
+          "name": "CLAY",
+          "title": "Clay Studio",
+          "path": "games/clay-studio/index.html",
+          "readme": "Shape clay models and save a stop-motion movie.",
+          "size": 794691
+        },
+        {
+          "id": "claystudio",
+          "name": "CLAYSTUD",
+          "title": "ClayStudio",
+          "path": "games/claystudio/index.html",
+          "readme": "Claymation made simple enough for a phone.",
+          "size": 3923265
+        },
+        {
+          "id": "claystudio-max",
+          "name": "CLAYMAX",
+          "title": "ClayStudioMax",
+          "path": "games/claystudio-max/index.html",
+          "readme": "A 3D claymation studio with props, places and stop motion.",
+          "size": 3474838
+        },
+        {
+          "id": "paper-cutout",
+          "name": "CUTOUT",
+          "title": "Paper Cutout Cartoon Studio",
+          "path": "games/paper-cutout/index.html",
+          "readme": "Make a paper-cutout cartoon, with voices, and save it as video.",
+          "size": 1336943
+        },
+        {
+          "id": "origami-studio",
+          "name": "ORIGAMI",
+          "title": "OrigamiStudio",
+          "path": "games/origami-studio/index.html",
+          "readme": "Fold paper friends and make a stop-motion movie with them.",
+          "size": 4451435
+        },
+        {
+          "id": "popfold-studio",
+          "name": "POPFOLD",
+          "title": "PopFold Studio",
+          "path": "games/popfold-studio/index.html",
+          "readme": "Two hundred pop-up books on a sunny playroom table.",
+          "size": 16034417
+        },
+        {
+          "id": "popstudio-5",
+          "name": "POPSTU05",
+          "title": "PopStudio05",
+          "path": "games/popstudio-5/index.html",
+          "readme": "Two hundred bedtime pop-ups under a warm lamp.",
+          "size": 4312227
+        },
+        {
+          "id": "popstudio-3",
+          "name": "POPSTU03",
+          "title": "PopStudio03",
+          "path": "games/popstudio-3/index.html",
+          "readme": "A shelf of 245 pop-up books that open, fold and move on a wooden desk.",
+          "size": 8302090
+        }
+      ]
     },
     {
       "id": "budget",
@@ -1783,56 +1827,6 @@
       "kind": "app",
       "added": "2026-12-25",
       "size": 1489605
-    },
-    {
-      "id": "paper-cutout",
-      "name": "CUTOUT",
-      "title": "Paper Cutout Cartoon Studio",
-      "path": "games/paper-cutout/index.html",
-      "readme": "Make a paper-cutout cartoon, with voices, and save it as video.",
-      "kind": "app",
-      "added": "2026-12-25",
-      "size": 1336943
-    },
-    {
-      "id": "claystudio-max",
-      "name": "CLAYMAX",
-      "title": "ClayStudioMax",
-      "path": "games/claystudio-max/index.html",
-      "readme": "A 3D claymation studio with props, places and stop motion.",
-      "kind": "app",
-      "added": "2026-12-25",
-      "size": 3474838
-    },
-    {
-      "id": "claystudio",
-      "name": "CLAYSTUD",
-      "title": "ClayStudio",
-      "path": "games/claystudio/index.html",
-      "readme": "Claymation made simple enough for a phone.",
-      "kind": "app",
-      "added": "2026-12-25",
-      "size": 3923265
-    },
-    {
-      "id": "origami-studio",
-      "name": "ORIGAMI",
-      "title": "OrigamiStudio",
-      "path": "games/origami-studio/index.html",
-      "readme": "Fold paper friends and make a stop-motion movie with them.",
-      "kind": "app",
-      "added": "2026-12-25",
-      "size": 4451435
-    },
-    {
-      "id": "clay-studio",
-      "name": "CLAY",
-      "title": "Clay Studio",
-      "path": "games/clay-studio/index.html",
-      "readme": "Shape clay models and save a stop-motion movie.",
-      "kind": "app",
-      "added": "2026-12-25",
-      "size": 794691
     },
     {
       "id": "paint-3d",

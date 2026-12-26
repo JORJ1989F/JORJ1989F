@@ -323,7 +323,9 @@ function filmStart(g) {
 }
 // On a phone, say what its own controls do before listing the controller's.
 const phoneKeys = g => { const d = (window.PHONE_DECKS || {})[g.id] || {}, l = [...(d.aim ? [d.aim] : []), ...(d.keys || []), ...(d.more || [])].map(k => k[1].toLowerCase()); return l.length ? `<p>On this phone the game fills the screen, with a small controller in the corners: ${d.move === 'stick' || d.move === 'steer' ? 'a stick' : 'a D-pad'}, and buttons for ${esc(l.slice(0, -1).join(', '))}${l.length > 1 ? ' and ' : ''}${esc(l[l.length - 1])}.${d.look2 ? ' The right stick looks around.' : d.look ? ' Swipe across the picture to look around.' : ''}</p>` : ''; };
+const holder = id => (state.games.find(g => g.parts && g.parts.some(p => p.id === id)) || { id }).id;   // an app that now lives inside a combined entry
 function page(id) {
+  id = holder(id);
   const g = state.games.find(x => x.id === id); if (!g) return home(); state.cur = id; const r = rec(id);
   const row = state.games.filter(x => kindOf(x) === kindOf(g)).sort(byName), at = row.indexOf(g), from = Math.max(0, Math.min(at - 3, row.length - 7));
   main.innerHTML = `<div class="scene" style="${paint(g)}">${g.hero ? art(g, 'hero') : ''}<button class="btn" data-open="">Back to the shelf</button></div>

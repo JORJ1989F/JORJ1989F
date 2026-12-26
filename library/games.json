@@ -20315,599 +20315,46 @@
    "credits": "Produced by Jack Orville Rose Jr. The King James Version is in the public domain in most countries. Lettering is Crimson Pro and DM Sans, under the SIL Open Font License."
   },
   {
-   "id": "play-along-2",
-   "title": "Play-Along Studio 2",
-   "path": "../games/play-along-2/index.html",
-   "manual": "manuals/books/play-along-2.txt",
-   "exit": "own",
-   "action": "Open",
-   "tagline": "The chord now, the chord next, and where both sit on the neck, with a band behind you.",
+   "id": "chord-chart-studios",
+   "title": "Chord Chart Studios",
+   "path": "../games/chord-chart-studios/index.html",
+   "tagline": "Six ways to see a song while it plays, from chord charts to scrolling tab.",
    "kind": "app",
+   "action": "Open",
    "categories": [
     "Music"
    ],
    "tags": [
     "Guitar",
-    "Play-Along",
     "Chords",
-    "MIDI",
-    "Video Maker"
-   ],
-   "keywords": [
-    "guitar",
-    "play along",
-    "chords",
-    "songwriting",
-    "backing band",
-    "midi",
-    "guitar pro",
-    "drum loops",
-    "lessons",
-    "video maker"
-   ],
-   "genres": [
-    "Music",
-    "Guitar",
-    "Video"
-   ],
-   "version": "2.5",
-   "added": "2026-12-21",
-   "input": [
-    "Mouse",
-    "Keyboard",
-    "Touch",
-    "Controller",
-    "Microphone"
-   ],
-   "cover": "../games/play-along-2/art/cover.jpg",
-   "spine": {
-    "bg": "#1d3f9c",
-    "ink": "#ffffff",
-    "font": "../games/play-along/fonts/archivo-800-normal.woff2"
-   },
-   "hero": "../games/play-along-2/art/hero.jpg",
-   "shots": [
-    [
-     "../games/play-along-2/art/shot1.jpg",
-     "The chord now, the next one, and where to put your hand"
-    ],
-    [
-     "../games/play-along-2/art/shot2.jpg",
-     "Green bars fit the chord. Red ones need another go"
-    ],
-    [
-     "../games/play-along-2/art/shot3.jpg",
-     "Four bars on repeat, in the Blueprint look"
-    ],
-    [
-     "../games/play-along-2/art/shot4.jpg",
-     "The built-in library"
-    ],
-    [
-     "../games/play-along-2/art/shot5.jpg",
-     "Write your own song on a timeline"
-    ]
-   ],
-   "about": [
-    "Pick from 5,650 songs and lessons, write your own on a timeline, or open MIDI and Guitar Pro files. The picture shows the chord, its shape on the neck, the chart and every part in the song.",
-    "Every song has practice tools under the picture. Drag across the map to repeat a few bars, slow down without changing the pitch, or start at 60% and build up. Turn on Listen to me and it hears your guitar, tells you whether you fit the chord, and colors each bar by how well it went.",
-    "When it looks right, save it as an MP4 video. Your files stay on your computer."
-   ],
-   "features": [
-    "5,650 songs and lessons",
-    "Song writing with 79 bands",
-    "1,000 drum loops",
-    "103 looks",
-    "Hears you play",
-    "Opens MIDI and Guitar Pro",
-    "MP4 video export"
-   ],
-   "controls": [
-    [
-     "Play, pause",
-     "A or Start",
-     "Space"
-    ],
-    [
-     "Repeat this part",
-     "X",
-     "\\"
-    ],
-    [
-     "Slower, faster",
-     "D-pad down, up",
-     "-, ="
-    ],
-    [
-     "Section before, after",
-     "LB, RB",
-     ""
-    ],
-    [
-     "Bar before, after",
-     "D-pad left, right",
-     "Arrows on the map"
-    ],
-    [
-     "Set the ends of a loop",
-     "",
-     "[ and ]"
-    ],
-    [
-     "Listen to me",
-     "Y",
-     "L"
-    ],
-    [
-     "Song before, after",
-     "LT, RT",
-     ""
-    ],
-    [
-     "Change the look",
-     "Click a stick",
-     ""
-    ],
-    [
-     "Full screen",
-     "",
-     "F"
-    ]
-   ],
-   "credits": "Produced by Jack Orville Rose Jr. Guitar Pro reading and synthesizer by alphaTab, video by Mediabunny (both MPL-2.0). Piano: Salamander Grand Piano V3 by Alexander Holm (CC BY 3.0). Drums: MuldjordKit by Lars Muldjord (CC BY 4.0). Looks after Lemo-Opuscar by Lemomo. Full list in games/play-along-2/README.md."
-  },
-  {
-   "id": "chalktab",
-   "title": "ChalkTab",
-   "path": "../games/chalktab/index.html",
-   "manual": "manuals/books/chalktab.txt",
-   "exit": "own",
-   "action": "Open",
-   "tagline": "Scrolling guitar and bass tab on a blackboard, with the whole song laid out on a neck.",
-   "kind": "app",
-   "categories": [
-    "Music"
-   ],
-   "tags": [
-    "Guitar",
     "Guitar Tab",
     "Play-Along",
-    "MIDI",
-    "Video Maker"
-   ],
-   "keywords": [
-    "guitar",
-    "bass",
-    "tab",
-    "tablature",
-    "chalkboard",
-    "play along",
-    "midi",
-    "guitar pro",
-    "lessons",
-    "video maker"
-   ],
-   "genres": [
-    "Music",
-    "Guitar",
-    "Video"
-   ],
-   "version": "5.0",
-   "added": "2026-12-21",
-   "input": [
-    "Mouse",
-    "Keyboard",
-    "Touch",
-    "Controller",
-    "Microphone"
-   ],
-   "cover": "../games/chalktab/art/cover.jpg",
-   "spine": {
-    "bg": "#b7c9b8",
-    "ink": "#1d3128",
-    "font": "../games/chalktab/src/fonts/besley.woff2"
-   },
-   "hero": "../games/chalktab/art/hero.jpg",
-   "shots": [
-    [
-     "../games/chalktab/art/shot1.jpg",
-     "Tab, chord shapes and scales, with four bars on repeat"
-    ],
-    [
-     "../games/chalktab/art/shot2.jpg",
-     "Every instrument has its own diagram"
-    ],
-    [
-     "../games/chalktab/art/shot3.jpg",
-     "The same board as a blueprint"
-    ],
-    [
-     "../games/chalktab/art/shot4.jpg",
-     "The song builder"
-    ]
-   ],
-   "about": [
-    "Every note is written on the board as it plays: guitar and bass tab, fretboards, pianos and drums, for 6,500 built-in songs and lessons or your own MIDI and Guitar Pro files.",
-    "Every song has practice tools under the picture. Drag across the map to repeat a few bars, slow down without changing the pitch, or start at 60% and build up. Turn on Listen to me and it hears your guitar, tells you whether you fit the chord, and colors each bar by how well it went.",
-    "Move the diagrams where you want them, pick one of 102 looks, and save an MP4 video."
-   ],
-   "features": [
-    "Scrolling tab",
-    "6,500 songs and lessons",
-    "Song builder",
-    "102 looks",
-    "Hears you play",
-    "Opens MIDI and Guitar Pro",
-    "MP4 video export"
-   ],
-   "controls": [
-    [
-     "Play, pause",
-     "A or Start",
-     "Space"
-    ],
-    [
-     "Repeat this part",
-     "X",
-     "\\"
-    ],
-    [
-     "Slower, faster",
-     "D-pad down, up",
-     "-, ="
-    ],
-    [
-     "Section before, after",
-     "LB, RB",
-     ""
-    ],
-    [
-     "Bar before, after",
-     "D-pad left, right",
-     "Arrows on the map"
-    ],
-    [
-     "Set the ends of a loop",
-     "",
-     "[ and ]"
-    ],
-    [
-     "Listen to me",
-     "Y",
-     "L"
-    ],
-    [
-     "Song before, after",
-     "LT, RT",
-     ""
-    ],
-    [
-     "Change the look",
-     "Click a stick",
-     ""
-    ],
-    [
-     "Full screen",
-     "",
-     "F"
-    ]
-   ],
-   "credits": "Produced by Jack Orville Rose Jr. Chalk engine from Lemo-Opuscar by Lemomo (MIT). alphaTab and Mediabunny (MPL-2.0). Piano: Salamander Grand Piano V3 by Alexander Holm (CC BY 3.0). Drums: MuldjordKit by Lars Muldjord (CC BY 4.0). Other recordings: Versilian Studios, FreePats and Karoryfer (CC0)."
-  },
-  {
-   "id": "chalk-band",
-   "title": "Chalk Band",
-   "path": "../games/chalk-band/index.html",
-   "manual": "manuals/books/chalk-band.txt",
-   "exit": "own",
-   "action": "Open",
-   "tagline": "A whole band drawn in chalk, every instrument played note by note.",
-   "kind": "app",
-   "categories": [
-    "Music"
-   ],
-   "tags": [
-    "Band",
-    "Play-Along",
-    "Piano",
-    "MIDI",
-    "Video Maker"
-   ],
-   "keywords": [
-    "band",
-    "guitar",
-    "trumpet",
-    "saxophone",
-    "piano",
-    "chalkboard",
-    "lyrics",
-    "play along",
-    "midi",
-    "video maker"
-   ],
-   "genres": [
-    "Music",
-    "Guitar",
-    "Video"
-   ],
-   "version": "3.0",
-   "added": "2026-12-21",
-   "input": [
-    "Mouse",
-    "Keyboard",
-    "Touch",
-    "Controller",
-    "Microphone"
-   ],
-   "cover": "../games/chalk-band/art/cover.jpg",
-   "spine": {
-    "bg": "#26352e",
-    "ink": "#f1f3ea",
-    "font": "../games/chalk-band/fonts/architects-daughter-latin-400-normal.woff2"
-   },
-   "hero": "../games/chalk-band/art/hero.jpg",
-   "shots": [
-    [
-     "../games/chalk-band/art/shot1.jpg",
-     "The lead player gets the front of the board"
-    ],
-    [
-     "../games/chalk-band/art/shot2.jpg",
-     "Play along and watch the map fill in"
-    ],
-    [
-     "../games/chalk-band/art/shot3.jpg",
-     "Trumpet valves, piano keys and a bowed bass"
-    ],
-    [
-     "../games/chalk-band/art/shot4.jpg",
-     "One of 105 looks"
-    ]
-   ],
-   "about": [
-    "Guitars show the string and fret, trumpets their valves, saxophones their fingerings and pianos their keys, all moving with the music. Now with real recorded instruments, a bigger lead player and bolder chalk.",
-    "Every song has practice tools under the picture. Drag across the map to repeat a few bars, slow down without changing the pitch, or start at 60% and build up. Turn on Listen to me and it hears your guitar, tells you whether you fit the chord, and colors each bar by how well it went.",
-    "Choose from 4,596 built-in songs and lessons or open your own files, then save an MP4 video."
-   ],
-   "features": [
-    "Real instruments, drawn and heard",
-    "4,596 songs and lessons",
-    "105 looks",
-    "Hears you play",
-    "Lyrics",
-    "Opens MIDI and Guitar Pro",
-    "MP4 video export"
-   ],
-   "controls": [
-    [
-     "Play, pause",
-     "A or Start",
-     "Space"
-    ],
-    [
-     "Repeat this part",
-     "X",
-     "\\"
-    ],
-    [
-     "Slower, faster",
-     "D-pad down, up",
-     "-, ="
-    ],
-    [
-     "Section before, after",
-     "LB, RB",
-     ""
-    ],
-    [
-     "Bar before, after",
-     "D-pad left, right",
-     "Arrows on the map"
-    ],
-    [
-     "Set the ends of a loop",
-     "",
-     "[ and ]"
-    ],
-    [
-     "Listen to me",
-     "Y",
-     "L"
-    ],
-    [
-     "Song before, after",
-     "LT, RT",
-     ""
-    ],
-    [
-     "Change the look",
-     "Click a stick",
-     ""
-    ],
-    [
-     "Full screen",
-     "",
-     "F"
-    ]
-   ],
-   "credits": "Produced by Jack Orville Rose Jr. Looks after Lemo-Opuscar by Lemomo (MIT). mp4-muxer by Vanilagy (MIT). Piano: Salamander Grand Piano V3 by Alexander Holm (CC BY 3.0). Drums: MuldjordKit by Lars Muldjord (CC BY 4.0). Other recordings: Versilian Studios, FreePats and Karoryfer (CC0). Typefaces: SIL Open Font License."
-  },
-  {
-   "id": "backing-tracks",
-   "title": "Backing Track Video Studio",
-   "path": "../games/backing-tracks/index.html",
-   "manual": "manuals/books/backing-tracks.txt",
-   "exit": "own",
-   "action": "Open",
-   "tagline": "A theory board for soloing. It shows the notes to land on before the chord changes.",
-   "kind": "app",
-   "categories": [
-    "Music"
-   ],
-   "tags": [
-    "Guitar",
-    "Play-Along",
-    "Scales",
-    "Music Theory",
-    "Video Maker"
-   ],
-   "keywords": [
-    "guitar",
-    "solo",
-    "improvise",
-    "backing track",
-    "scales",
-    "target notes",
-    "music theory",
-    "jam",
-    "midi",
-    "video maker"
-   ],
-   "genres": [
-    "Music",
-    "Guitar",
-    "Video"
-   ],
-   "version": "2.0",
-   "added": "2026-12-21",
-   "input": [
-    "Mouse",
-    "Keyboard",
-    "Touch",
-    "Controller",
-    "Microphone"
-   ],
-   "cover": "../games/backing-tracks/art/cover.jpg",
-   "spine": {
-    "bg": "#f0953a",
-    "ink": "#1d1a14",
-    "font": "../games/backing-tracks/fonts/patrick-hand-latin-400-normal.woff2",
-    "size": 1.12
-   },
-   "hero": "../games/backing-tracks/art/hero.jpg",
-   "shots": [
-    [
-     "../games/backing-tracks/art/shot1.jpg",
-     "Yellow rings: aim here for the next chord"
-    ],
-    [
-     "../games/backing-tracks/art/shot2.jpg",
-     "It hears you, and marks each bar"
-    ],
-    [
-     "../games/backing-tracks/art/shot3.jpg",
-     "On a whiteboard"
-    ],
-    [
-     "../games/backing-tracks/art/shot4.jpg",
-     "In neon"
-    ]
-   ],
-   "about": [
-    "Solo over a band while the board shows the chord, its shape and the scale that fits. Just before the chord changes, yellow rings mark the notes to land on.",
-    "Every song has practice tools under the picture. Drag across the map to repeat a few bars, slow down without changing the pitch, or start at 60% and build up. Turn on Listen to me and it hears your guitar, tells you whether you fit the chord, and colors each bar by how well it went.",
-    "There are 3,500 songs, progressions and lessons built in, and it opens MIDI and Guitar Pro files. Save any of them as an MP4 video."
-   ],
-   "features": [
-    "Notes to aim for",
-    "3,500 songs and lessons",
-    "99 looks",
-    "Hears you play",
-    "Recorded instruments",
-    "Opens MIDI and Guitar Pro",
-    "MP4 video export"
-   ],
-   "controls": [
-    [
-     "Play, pause",
-     "A or Start",
-     "Space"
-    ],
-    [
-     "Repeat this part",
-     "X",
-     "\\"
-    ],
-    [
-     "Slower, faster",
-     "D-pad down, up",
-     "-, ="
-    ],
-    [
-     "Section before, after",
-     "LB, RB",
-     ""
-    ],
-    [
-     "Bar before, after",
-     "D-pad left, right",
-     "Arrows on the map"
-    ],
-    [
-     "Set the ends of a loop",
-     "",
-     "[ and ]"
-    ],
-    [
-     "Listen to me",
-     "Y",
-     "L"
-    ],
-    [
-     "Song before, after",
-     "LT, RT",
-     ""
-    ],
-    [
-     "Change the look",
-     "Click a stick",
-     ""
-    ],
-    [
-     "Full screen",
-     "",
-     "F"
-    ]
-   ],
-   "credits": "Produced by Jack Orville Rose Jr. Looks after Lemo-Opuscar by Lemomo. Piano: Salamander Grand Piano V3 by Alexander Holm (CC BY 3.0). Drums: MuldjordKit by Lars Muldjord (CC BY 4.0). More instruments from tonejs-instruments by Nicholaus P. Brosowsky (CC BY 3.0), FreePats, VSCO 2 CE and Karoryfer (CC0). Full list in games/backing-tracks/CREDITS.md."
-  },
-  {
-   "id": "chord-charts",
-   "title": "Chord Chart Studio",
-   "path": "../games/chord-charts/index.html",
-   "manual": "manuals/books/chord-charts.txt",
-   "exit": "own",
-   "action": "Open",
-   "tagline": "A bar-by-bar chord chart on a 1920s newsreel, with the next shapes ready.",
-   "kind": "app",
-   "categories": [
-    "Music"
-   ],
-   "tags": [
-    "Guitar",
-    "Chords",
-    "Play-Along",
-    "MIDI",
     "Video Maker"
    ],
    "keywords": [
     "guitar",
     "chords",
-    "chord chart",
-    "progressions",
-    "rhythm guitar",
-    "newsreel",
+    "tab",
     "play along",
+    "backing tracks",
+    "chalkboard",
     "midi",
-    "video maker"
+    "guitar pro",
+    "video maker",
+    "Chord Chart Studio",
+    "ChalkTab",
+    "Chalk Band",
+    "Play-Along Studio 2",
+    "Play-Along Studio",
+    "Backing Track Video Studio"
    ],
    "genres": [
     "Music",
     "Guitar",
     "Video"
    ],
-   "version": "2.0",
-   "added": "2026-12-21",
+   "version": "1.0",
+   "added": "2026-12-26",
    "input": [
     "Mouse",
     "Keyboard",
@@ -20915,236 +20362,891 @@
     "Controller",
     "Microphone"
    ],
-   "cover": "../games/chord-charts/art/cover.jpg",
+   "cover": "../games/chord-chart-studios/art/cover.jpg",
    "spine": {
-    "bg": "#efe8d4",
-    "ink": "#1b1814",
-    "font": "../games/chalk-band/fonts/josefin-sans-latin-600-normal.woff2",
-    "size": 1.05
+    "bg": "#e8dfc9",
+    "ink": "#1c1a16",
+    "font": "../games/chord-chart-studios/fonts/limelight.woff2"
    },
-   "hero": "../games/chord-charts/art/hero.jpg",
+   "hero": "../games/chord-chart-studios/art/hero.jpg",
    "shots": [
+    [
+     "../games/chord-chart-studios/art/shot1.jpg",
+     "Pick a view"
+    ],
     [
      "../games/chord-charts/art/shot1.jpg",
-     "The chart, this chord, the next one, and the shapes after that"
+     "Chord Chart Studio"
     ],
     [
-     "../games/chord-charts/art/shot2.jpg",
-     "The clean look"
+     "../games/chalktab/art/shot1.jpg",
+     "ChalkTab"
     ],
     [
-     "../games/chord-charts/art/shot3.jpg",
-     "A scale lesson"
+     "../games/chalk-band/art/shot1.jpg",
+     "Chalk Band"
     ],
     [
-     "../games/chord-charts/art/shot4.jpg",
-     "Build your own progression"
-    ]
-   ],
-   "about": [
-    "Read the song bar by bar, with the shape you are playing, the change coming up and the next shapes after it. The whole band plays along the bottom.",
-    "Every song has practice tools under the picture. Drag across the map to repeat a few bars, slow down without changing the pitch, or start at 60% and build up. Turn on Listen to me and it hears your guitar, tells you whether you fit the chord, and colors each bar by how well it went.",
-    "It has 4,740 songs and lessons and a progression builder, opens MIDI and Guitar Pro files, and saves MP4 videos."
-   ],
-   "features": [
-    "Shapes coming up",
-    "4,740 songs and lessons",
-    "Progression builder",
-    "101 looks",
-    "Hears you play",
-    "Opens MIDI and Guitar Pro",
-    "MP4 video export"
-   ],
-   "controls": [
-    [
-     "Play, pause",
-     "A or Start",
-     "Space"
+     "../games/play-along-2/art/shot1.jpg",
+     "Play-Along Studio 2"
     ],
-    [
-     "Repeat this part",
-     "X",
-     "\\"
-    ],
-    [
-     "Slower, faster",
-     "D-pad down, up",
-     "-, ="
-    ],
-    [
-     "Section before, after",
-     "LB, RB",
-     ""
-    ],
-    [
-     "Bar before, after",
-     "D-pad left, right",
-     "Arrows on the map"
-    ],
-    [
-     "Set the ends of a loop",
-     "",
-     "[ and ]"
-    ],
-    [
-     "Listen to me",
-     "Y",
-     "L"
-    ],
-    [
-     "Song before, after",
-     "LT, RT",
-     ""
-    ],
-    [
-     "Change the look",
-     "Click a stick",
-     ""
-    ],
-    [
-     "Full screen",
-     "",
-     "F"
-    ]
-   ],
-   "credits": "Produced by Jack Orville Rose Jr. alphaTab (MPL-2.0), @tonejs/midi and mp4-muxer (MIT). Sounds: GeneralUser GS by S. Christian Collins. Looks after Lemo-Opuscar by Lemomo. Typefaces: SIL Open Font License."
-  },
-  {
-   "id": "play-along",
-   "title": "Play-Along Studio",
-   "path": "../games/play-along/index.html",
-   "manual": "manuals/books/play-along.txt",
-   "exit": "own",
-   "action": "Open",
-   "tagline": "The tune on one big fretboard, with rings on the notes about to come.",
-   "kind": "app",
-   "categories": [
-    "Music"
-   ],
-   "tags": [
-    "Guitar",
-    "Play-Along",
-    "Practice",
-    "MIDI",
-    "Video Maker"
-   ],
-   "keywords": [
-    "guitar",
-    "melody",
-    "fretboard",
-    "play along",
-    "progressions",
-    "slow practice",
-    "lessons",
-    "video maker"
-   ],
-   "genres": [
-    "Music",
-    "Guitar",
-    "Video"
-   ],
-   "version": "2.0",
-   "added": "2026-12-21",
-   "input": [
-    "Mouse",
-    "Keyboard",
-    "Touch",
-    "Controller",
-    "Microphone"
-   ],
-   "cover": "../games/play-along/art/cover.jpg",
-   "spine": {
-    "bg": "#1d2550",
-    "ink": "#f3cc5c",
-    "font": "../games/chalk-band/fonts/abril-fatface-latin-400-normal.woff2",
-    "size": 1.05
-   },
-   "hero": "../games/play-along/art/hero.jpg",
-   "shots": [
     [
      "../games/play-along/art/shot1.jpg",
-     "Play along, and it marks every bar"
+     "Play-Along Studio"
     ],
     [
-     "../games/play-along/art/shot2.jpg",
-     "Four bars on repeat"
-    ],
-    [
-     "../games/play-along/art/shot3.jpg",
-     "Every instrument at once"
-    ],
-    [
-     "../games/play-along/art/shot4.jpg",
-     "The progression builder"
+     "../games/backing-tracks/art/shot1.jpg",
+     "Backing Track Video Studio"
     ]
    ],
    "about": [
-    "Follow the melody on one large neck, with the next notes ringed before they arrive. The band is now made of real recorded instruments and starts in a second or two.",
-    "Every song has practice tools under the picture. Drag across the map to repeat a few bars, slow down without changing the pitch, or start at 60% and build up. Turn on Listen to me and it hears your guitar, tells you whether you fit the chord, and colors each bar by how well it went.",
-    "Choose Play the melody and Wait for me, and the band stops at each note until you find it. There are 4,500 songs and lessons, and it opens MIDI, Guitar Pro and your own recordings."
+    "Open a MIDI or Guitar Pro file and play along while it scrolls past. Then save what you see as a video.",
+    "Pick the picture you like: a bar-by-bar chord chart, tab on a blackboard, a whole band in chalk, the next chord on the neck, the tune on one big fretboard, or the notes to land on when you solo. Each one has its own songs, looks and instruction book."
    ],
    "features": [
-    "Melody on a big fretboard",
-    "Waits for you",
-    "4,500 songs and lessons",
-    "Progression builder",
-    "100 looks",
-    "Follows your recordings",
-    "MP4 video export"
+    "Six studios",
+    "MIDI and Guitar Pro files",
+    "Built-in songs and lessons",
+    "Slows down without changing pitch",
+    "Saves a video"
    ],
-   "controls": [
-    [
-     "Play, pause",
-     "A or Start",
-     "Space"
-    ],
-    [
-     "Repeat this part",
-     "X",
-     "\\"
-    ],
-    [
-     "Slower, faster",
-     "D-pad down, up",
-     "-, ="
-    ],
-    [
-     "Section before, after",
-     "LB, RB",
-     ""
-    ],
-    [
-     "Bar before, after",
-     "D-pad left, right",
-     "Arrows on the map"
-    ],
-    [
-     "Set the ends of a loop",
-     "",
-     "[ and ]"
-    ],
-    [
-     "Listen to me",
-     "Y",
-     "L"
-    ],
-    [
-     "Song before, after",
-     "LT, RT",
-     ""
-    ],
-    [
-     "Change the look",
-     "Click a stick",
-     ""
-    ],
-    [
-     "Full screen",
-     "",
-     "F"
-    ]
-   ],
-   "credits": "Produced by Jack Orville Rose Jr. alphaTab (MPL-2.0), @tonejs/midi, mp4-muxer and JSZip (MIT). Piano: Salamander Grand Piano V3 by Alexander Holm (CC BY 3.0). Drums: MuldjordKit by Lars Muldjord (CC BY 4.0). Other recordings: Versilian Studios, FreePats and Karoryfer (CC0). Looks after Lemo-Opuscar by Lemomo."
+   "credits": "Produced by Jack Orville Rose Jr. Each studio lists its own thanks. Between them: alphaTab and Mediabunny (MPL-2.0), @tonejs/midi, mp4-muxer and JSZip (MIT). Piano: Salamander Grand Piano V3 by Alexander Holm (CC BY 3.0). Drums: MuldjordKit by Lars Muldjord (CC BY 4.0). Looks after Lemo-Opuscar by Lemomo. Typefaces: SIL Open Font License.",
+   "readme": "Six ways to see a song while it plays, from chord charts to scrolling tab",
+   "exit": "own",
+   "parts": [
+    {
+     "id": "chord-charts",
+     "title": "Chord Chart Studio",
+     "path": "../games/chord-charts/index.html",
+     "manual": "manuals/books/chord-charts.txt",
+     "exit": "own",
+     "action": "Open",
+     "tagline": "A bar-by-bar chord chart on a 1920s newsreel, with the next shapes ready.",
+     "kind": "app",
+     "categories": [
+      "Music"
+     ],
+     "tags": [
+      "Guitar",
+      "Chords",
+      "Play-Along",
+      "MIDI",
+      "Video Maker"
+     ],
+     "keywords": [
+      "guitar",
+      "chords",
+      "chord chart",
+      "progressions",
+      "rhythm guitar",
+      "newsreel",
+      "play along",
+      "midi",
+      "video maker"
+     ],
+     "genres": [
+      "Music",
+      "Guitar",
+      "Video"
+     ],
+     "version": "2.0",
+     "added": "2026-12-21",
+     "input": [
+      "Mouse",
+      "Keyboard",
+      "Touch",
+      "Controller",
+      "Microphone"
+     ],
+     "cover": "../games/chord-charts/art/cover.jpg",
+     "spine": {
+      "bg": "#efe8d4",
+      "ink": "#1b1814",
+      "font": "../games/chalk-band/fonts/josefin-sans-latin-600-normal.woff2",
+      "size": 1.05
+     },
+     "hero": "../games/chord-charts/art/hero.jpg",
+     "shots": [
+      [
+       "../games/chord-charts/art/shot1.jpg",
+       "The chart, this chord, the next one, and the shapes after that"
+      ],
+      [
+       "../games/chord-charts/art/shot2.jpg",
+       "The clean look"
+      ],
+      [
+       "../games/chord-charts/art/shot3.jpg",
+       "A scale lesson"
+      ],
+      [
+       "../games/chord-charts/art/shot4.jpg",
+       "Build your own progression"
+      ]
+     ],
+     "about": [
+      "Read the song bar by bar, with the shape you are playing, the change coming up and the next shapes after it. The whole band plays along the bottom.",
+      "Every song has practice tools under the picture. Drag across the map to repeat a few bars, slow down without changing the pitch, or start at 60% and build up. Turn on Listen to me and it hears your guitar, tells you whether you fit the chord, and colors each bar by how well it went.",
+      "It has 4,740 songs and lessons and a progression builder, opens MIDI and Guitar Pro files, and saves MP4 videos."
+     ],
+     "features": [
+      "Shapes coming up",
+      "4,740 songs and lessons",
+      "Progression builder",
+      "101 looks",
+      "Hears you play",
+      "Opens MIDI and Guitar Pro",
+      "MP4 video export"
+     ],
+     "controls": [
+      [
+       "Play, pause",
+       "A or Start",
+       "Space"
+      ],
+      [
+       "Repeat this part",
+       "X",
+       "\\"
+      ],
+      [
+       "Slower, faster",
+       "D-pad down, up",
+       "-, ="
+      ],
+      [
+       "Section before, after",
+       "LB, RB",
+       ""
+      ],
+      [
+       "Bar before, after",
+       "D-pad left, right",
+       "Arrows on the map"
+      ],
+      [
+       "Set the ends of a loop",
+       "",
+       "[ and ]"
+      ],
+      [
+       "Listen to me",
+       "Y",
+       "L"
+      ],
+      [
+       "Song before, after",
+       "LT, RT",
+       ""
+      ],
+      [
+       "Change the look",
+       "Click a stick",
+       ""
+      ],
+      [
+       "Full screen",
+       "",
+       "F"
+      ]
+     ],
+     "credits": "Produced by Jack Orville Rose Jr. alphaTab (MPL-2.0), @tonejs/midi and mp4-muxer (MIT). Sounds: GeneralUser GS by S. Christian Collins. Looks after Lemo-Opuscar by Lemomo. Typefaces: SIL Open Font License."
+    },
+    {
+     "id": "chalktab",
+     "title": "ChalkTab",
+     "path": "../games/chalktab/index.html",
+     "manual": "manuals/books/chalktab.txt",
+     "exit": "own",
+     "action": "Open",
+     "tagline": "Scrolling guitar and bass tab on a blackboard, with the whole song laid out on a neck.",
+     "kind": "app",
+     "categories": [
+      "Music"
+     ],
+     "tags": [
+      "Guitar",
+      "Guitar Tab",
+      "Play-Along",
+      "MIDI",
+      "Video Maker"
+     ],
+     "keywords": [
+      "guitar",
+      "bass",
+      "tab",
+      "tablature",
+      "chalkboard",
+      "play along",
+      "midi",
+      "guitar pro",
+      "lessons",
+      "video maker"
+     ],
+     "genres": [
+      "Music",
+      "Guitar",
+      "Video"
+     ],
+     "version": "5.0",
+     "added": "2026-12-21",
+     "input": [
+      "Mouse",
+      "Keyboard",
+      "Touch",
+      "Controller",
+      "Microphone"
+     ],
+     "cover": "../games/chalktab/art/cover.jpg",
+     "spine": {
+      "bg": "#b7c9b8",
+      "ink": "#1d3128",
+      "font": "../games/chalktab/src/fonts/besley.woff2"
+     },
+     "hero": "../games/chalktab/art/hero.jpg",
+     "shots": [
+      [
+       "../games/chalktab/art/shot1.jpg",
+       "Tab, chord shapes and scales, with four bars on repeat"
+      ],
+      [
+       "../games/chalktab/art/shot2.jpg",
+       "Every instrument has its own diagram"
+      ],
+      [
+       "../games/chalktab/art/shot3.jpg",
+       "The same board as a blueprint"
+      ],
+      [
+       "../games/chalktab/art/shot4.jpg",
+       "The song builder"
+      ]
+     ],
+     "about": [
+      "Every note is written on the board as it plays: guitar and bass tab, fretboards, pianos and drums, for 6,500 built-in songs and lessons or your own MIDI and Guitar Pro files.",
+      "Every song has practice tools under the picture. Drag across the map to repeat a few bars, slow down without changing the pitch, or start at 60% and build up. Turn on Listen to me and it hears your guitar, tells you whether you fit the chord, and colors each bar by how well it went.",
+      "Move the diagrams where you want them, pick one of 102 looks, and save an MP4 video."
+     ],
+     "features": [
+      "Scrolling tab",
+      "6,500 songs and lessons",
+      "Song builder",
+      "102 looks",
+      "Hears you play",
+      "Opens MIDI and Guitar Pro",
+      "MP4 video export"
+     ],
+     "controls": [
+      [
+       "Play, pause",
+       "A or Start",
+       "Space"
+      ],
+      [
+       "Repeat this part",
+       "X",
+       "\\"
+      ],
+      [
+       "Slower, faster",
+       "D-pad down, up",
+       "-, ="
+      ],
+      [
+       "Section before, after",
+       "LB, RB",
+       ""
+      ],
+      [
+       "Bar before, after",
+       "D-pad left, right",
+       "Arrows on the map"
+      ],
+      [
+       "Set the ends of a loop",
+       "",
+       "[ and ]"
+      ],
+      [
+       "Listen to me",
+       "Y",
+       "L"
+      ],
+      [
+       "Song before, after",
+       "LT, RT",
+       ""
+      ],
+      [
+       "Change the look",
+       "Click a stick",
+       ""
+      ],
+      [
+       "Full screen",
+       "",
+       "F"
+      ]
+     ],
+     "credits": "Produced by Jack Orville Rose Jr. Chalk engine from Lemo-Opuscar by Lemomo (MIT). alphaTab and Mediabunny (MPL-2.0). Piano: Salamander Grand Piano V3 by Alexander Holm (CC BY 3.0). Drums: MuldjordKit by Lars Muldjord (CC BY 4.0). Other recordings: Versilian Studios, FreePats and Karoryfer (CC0)."
+    },
+    {
+     "id": "chalk-band",
+     "title": "Chalk Band",
+     "path": "../games/chalk-band/index.html",
+     "manual": "manuals/books/chalk-band.txt",
+     "exit": "own",
+     "action": "Open",
+     "tagline": "A whole band drawn in chalk, every instrument played note by note.",
+     "kind": "app",
+     "categories": [
+      "Music"
+     ],
+     "tags": [
+      "Band",
+      "Play-Along",
+      "Piano",
+      "MIDI",
+      "Video Maker"
+     ],
+     "keywords": [
+      "band",
+      "guitar",
+      "trumpet",
+      "saxophone",
+      "piano",
+      "chalkboard",
+      "lyrics",
+      "play along",
+      "midi",
+      "video maker"
+     ],
+     "genres": [
+      "Music",
+      "Guitar",
+      "Video"
+     ],
+     "version": "3.0",
+     "added": "2026-12-21",
+     "input": [
+      "Mouse",
+      "Keyboard",
+      "Touch",
+      "Controller",
+      "Microphone"
+     ],
+     "cover": "../games/chalk-band/art/cover.jpg",
+     "spine": {
+      "bg": "#26352e",
+      "ink": "#f1f3ea",
+      "font": "../games/chalk-band/fonts/architects-daughter-latin-400-normal.woff2"
+     },
+     "hero": "../games/chalk-band/art/hero.jpg",
+     "shots": [
+      [
+       "../games/chalk-band/art/shot1.jpg",
+       "The lead player gets the front of the board"
+      ],
+      [
+       "../games/chalk-band/art/shot2.jpg",
+       "Play along and watch the map fill in"
+      ],
+      [
+       "../games/chalk-band/art/shot3.jpg",
+       "Trumpet valves, piano keys and a bowed bass"
+      ],
+      [
+       "../games/chalk-band/art/shot4.jpg",
+       "One of 105 looks"
+      ]
+     ],
+     "about": [
+      "Guitars show the string and fret, trumpets their valves, saxophones their fingerings and pianos their keys, all moving with the music. Now with real recorded instruments, a bigger lead player and bolder chalk.",
+      "Every song has practice tools under the picture. Drag across the map to repeat a few bars, slow down without changing the pitch, or start at 60% and build up. Turn on Listen to me and it hears your guitar, tells you whether you fit the chord, and colors each bar by how well it went.",
+      "Choose from 4,596 built-in songs and lessons or open your own files, then save an MP4 video."
+     ],
+     "features": [
+      "Real instruments, drawn and heard",
+      "4,596 songs and lessons",
+      "105 looks",
+      "Hears you play",
+      "Lyrics",
+      "Opens MIDI and Guitar Pro",
+      "MP4 video export"
+     ],
+     "controls": [
+      [
+       "Play, pause",
+       "A or Start",
+       "Space"
+      ],
+      [
+       "Repeat this part",
+       "X",
+       "\\"
+      ],
+      [
+       "Slower, faster",
+       "D-pad down, up",
+       "-, ="
+      ],
+      [
+       "Section before, after",
+       "LB, RB",
+       ""
+      ],
+      [
+       "Bar before, after",
+       "D-pad left, right",
+       "Arrows on the map"
+      ],
+      [
+       "Set the ends of a loop",
+       "",
+       "[ and ]"
+      ],
+      [
+       "Listen to me",
+       "Y",
+       "L"
+      ],
+      [
+       "Song before, after",
+       "LT, RT",
+       ""
+      ],
+      [
+       "Change the look",
+       "Click a stick",
+       ""
+      ],
+      [
+       "Full screen",
+       "",
+       "F"
+      ]
+     ],
+     "credits": "Produced by Jack Orville Rose Jr. Looks after Lemo-Opuscar by Lemomo (MIT). mp4-muxer by Vanilagy (MIT). Piano: Salamander Grand Piano V3 by Alexander Holm (CC BY 3.0). Drums: MuldjordKit by Lars Muldjord (CC BY 4.0). Other recordings: Versilian Studios, FreePats and Karoryfer (CC0). Typefaces: SIL Open Font License."
+    },
+    {
+     "id": "play-along-2",
+     "title": "Play-Along Studio 2",
+     "path": "../games/play-along-2/index.html",
+     "manual": "manuals/books/play-along-2.txt",
+     "exit": "own",
+     "action": "Open",
+     "tagline": "The chord now, the chord next, and where both sit on the neck, with a band behind you.",
+     "kind": "app",
+     "categories": [
+      "Music"
+     ],
+     "tags": [
+      "Guitar",
+      "Play-Along",
+      "Chords",
+      "MIDI",
+      "Video Maker"
+     ],
+     "keywords": [
+      "guitar",
+      "play along",
+      "chords",
+      "songwriting",
+      "backing band",
+      "midi",
+      "guitar pro",
+      "drum loops",
+      "lessons",
+      "video maker"
+     ],
+     "genres": [
+      "Music",
+      "Guitar",
+      "Video"
+     ],
+     "version": "2.5",
+     "added": "2026-12-21",
+     "input": [
+      "Mouse",
+      "Keyboard",
+      "Touch",
+      "Controller",
+      "Microphone"
+     ],
+     "cover": "../games/play-along-2/art/cover.jpg",
+     "spine": {
+      "bg": "#1d3f9c",
+      "ink": "#ffffff",
+      "font": "../games/play-along/fonts/archivo-800-normal.woff2"
+     },
+     "hero": "../games/play-along-2/art/hero.jpg",
+     "shots": [
+      [
+       "../games/play-along-2/art/shot1.jpg",
+       "The chord now, the next one, and where to put your hand"
+      ],
+      [
+       "../games/play-along-2/art/shot2.jpg",
+       "Green bars fit the chord. Red ones need another go"
+      ],
+      [
+       "../games/play-along-2/art/shot3.jpg",
+       "Four bars on repeat, in the Blueprint look"
+      ],
+      [
+       "../games/play-along-2/art/shot4.jpg",
+       "The built-in library"
+      ],
+      [
+       "../games/play-along-2/art/shot5.jpg",
+       "Write your own song on a timeline"
+      ]
+     ],
+     "about": [
+      "Pick from 5,650 songs and lessons, write your own on a timeline, or open MIDI and Guitar Pro files. The picture shows the chord, its shape on the neck, the chart and every part in the song.",
+      "Every song has practice tools under the picture. Drag across the map to repeat a few bars, slow down without changing the pitch, or start at 60% and build up. Turn on Listen to me and it hears your guitar, tells you whether you fit the chord, and colors each bar by how well it went.",
+      "When it looks right, save it as an MP4 video. Your files stay on your computer."
+     ],
+     "features": [
+      "5,650 songs and lessons",
+      "Song writing with 79 bands",
+      "1,000 drum loops",
+      "103 looks",
+      "Hears you play",
+      "Opens MIDI and Guitar Pro",
+      "MP4 video export"
+     ],
+     "controls": [
+      [
+       "Play, pause",
+       "A or Start",
+       "Space"
+      ],
+      [
+       "Repeat this part",
+       "X",
+       "\\"
+      ],
+      [
+       "Slower, faster",
+       "D-pad down, up",
+       "-, ="
+      ],
+      [
+       "Section before, after",
+       "LB, RB",
+       ""
+      ],
+      [
+       "Bar before, after",
+       "D-pad left, right",
+       "Arrows on the map"
+      ],
+      [
+       "Set the ends of a loop",
+       "",
+       "[ and ]"
+      ],
+      [
+       "Listen to me",
+       "Y",
+       "L"
+      ],
+      [
+       "Song before, after",
+       "LT, RT",
+       ""
+      ],
+      [
+       "Change the look",
+       "Click a stick",
+       ""
+      ],
+      [
+       "Full screen",
+       "",
+       "F"
+      ]
+     ],
+     "credits": "Produced by Jack Orville Rose Jr. Guitar Pro reading and synthesizer by alphaTab, video by Mediabunny (both MPL-2.0). Piano: Salamander Grand Piano V3 by Alexander Holm (CC BY 3.0). Drums: MuldjordKit by Lars Muldjord (CC BY 4.0). Looks after Lemo-Opuscar by Lemomo. Full list in games/play-along-2/README.md."
+    },
+    {
+     "id": "play-along",
+     "title": "Play-Along Studio",
+     "path": "../games/play-along/index.html",
+     "manual": "manuals/books/play-along.txt",
+     "exit": "own",
+     "action": "Open",
+     "tagline": "The tune on one big fretboard, with rings on the notes about to come.",
+     "kind": "app",
+     "categories": [
+      "Music"
+     ],
+     "tags": [
+      "Guitar",
+      "Play-Along",
+      "Practice",
+      "MIDI",
+      "Video Maker"
+     ],
+     "keywords": [
+      "guitar",
+      "melody",
+      "fretboard",
+      "play along",
+      "progressions",
+      "slow practice",
+      "lessons",
+      "video maker"
+     ],
+     "genres": [
+      "Music",
+      "Guitar",
+      "Video"
+     ],
+     "version": "2.0",
+     "added": "2026-12-21",
+     "input": [
+      "Mouse",
+      "Keyboard",
+      "Touch",
+      "Controller",
+      "Microphone"
+     ],
+     "cover": "../games/play-along/art/cover.jpg",
+     "spine": {
+      "bg": "#1d2550",
+      "ink": "#f3cc5c",
+      "font": "../games/chalk-band/fonts/abril-fatface-latin-400-normal.woff2",
+      "size": 1.05
+     },
+     "hero": "../games/play-along/art/hero.jpg",
+     "shots": [
+      [
+       "../games/play-along/art/shot1.jpg",
+       "Play along, and it marks every bar"
+      ],
+      [
+       "../games/play-along/art/shot2.jpg",
+       "Four bars on repeat"
+      ],
+      [
+       "../games/play-along/art/shot3.jpg",
+       "Every instrument at once"
+      ],
+      [
+       "../games/play-along/art/shot4.jpg",
+       "The progression builder"
+      ]
+     ],
+     "about": [
+      "Follow the melody on one large neck, with the next notes ringed before they arrive. The band is now made of real recorded instruments and starts in a second or two.",
+      "Every song has practice tools under the picture. Drag across the map to repeat a few bars, slow down without changing the pitch, or start at 60% and build up. Turn on Listen to me and it hears your guitar, tells you whether you fit the chord, and colors each bar by how well it went.",
+      "Choose Play the melody and Wait for me, and the band stops at each note until you find it. There are 4,500 songs and lessons, and it opens MIDI, Guitar Pro and your own recordings."
+     ],
+     "features": [
+      "Melody on a big fretboard",
+      "Waits for you",
+      "4,500 songs and lessons",
+      "Progression builder",
+      "100 looks",
+      "Follows your recordings",
+      "MP4 video export"
+     ],
+     "controls": [
+      [
+       "Play, pause",
+       "A or Start",
+       "Space"
+      ],
+      [
+       "Repeat this part",
+       "X",
+       "\\"
+      ],
+      [
+       "Slower, faster",
+       "D-pad down, up",
+       "-, ="
+      ],
+      [
+       "Section before, after",
+       "LB, RB",
+       ""
+      ],
+      [
+       "Bar before, after",
+       "D-pad left, right",
+       "Arrows on the map"
+      ],
+      [
+       "Set the ends of a loop",
+       "",
+       "[ and ]"
+      ],
+      [
+       "Listen to me",
+       "Y",
+       "L"
+      ],
+      [
+       "Song before, after",
+       "LT, RT",
+       ""
+      ],
+      [
+       "Change the look",
+       "Click a stick",
+       ""
+      ],
+      [
+       "Full screen",
+       "",
+       "F"
+      ]
+     ],
+     "credits": "Produced by Jack Orville Rose Jr. alphaTab (MPL-2.0), @tonejs/midi, mp4-muxer and JSZip (MIT). Piano: Salamander Grand Piano V3 by Alexander Holm (CC BY 3.0). Drums: MuldjordKit by Lars Muldjord (CC BY 4.0). Other recordings: Versilian Studios, FreePats and Karoryfer (CC0). Looks after Lemo-Opuscar by Lemomo."
+    },
+    {
+     "id": "backing-tracks",
+     "title": "Backing Track Video Studio",
+     "path": "../games/backing-tracks/index.html",
+     "manual": "manuals/books/backing-tracks.txt",
+     "exit": "own",
+     "action": "Open",
+     "tagline": "A theory board for soloing. It shows the notes to land on before the chord changes.",
+     "kind": "app",
+     "categories": [
+      "Music"
+     ],
+     "tags": [
+      "Guitar",
+      "Play-Along",
+      "Scales",
+      "Music Theory",
+      "Video Maker"
+     ],
+     "keywords": [
+      "guitar",
+      "solo",
+      "improvise",
+      "backing track",
+      "scales",
+      "target notes",
+      "music theory",
+      "jam",
+      "midi",
+      "video maker"
+     ],
+     "genres": [
+      "Music",
+      "Guitar",
+      "Video"
+     ],
+     "version": "2.0",
+     "added": "2026-12-21",
+     "input": [
+      "Mouse",
+      "Keyboard",
+      "Touch",
+      "Controller",
+      "Microphone"
+     ],
+     "cover": "../games/backing-tracks/art/cover.jpg",
+     "spine": {
+      "bg": "#f0953a",
+      "ink": "#1d1a14",
+      "font": "../games/backing-tracks/fonts/patrick-hand-latin-400-normal.woff2",
+      "size": 1.12
+     },
+     "hero": "../games/backing-tracks/art/hero.jpg",
+     "shots": [
+      [
+       "../games/backing-tracks/art/shot1.jpg",
+       "Yellow rings: aim here for the next chord"
+      ],
+      [
+       "../games/backing-tracks/art/shot2.jpg",
+       "It hears you, and marks each bar"
+      ],
+      [
+       "../games/backing-tracks/art/shot3.jpg",
+       "On a whiteboard"
+      ],
+      [
+       "../games/backing-tracks/art/shot4.jpg",
+       "In neon"
+      ]
+     ],
+     "about": [
+      "Solo over a band while the board shows the chord, its shape and the scale that fits. Just before the chord changes, yellow rings mark the notes to land on.",
+      "Every song has practice tools under the picture. Drag across the map to repeat a few bars, slow down without changing the pitch, or start at 60% and build up. Turn on Listen to me and it hears your guitar, tells you whether you fit the chord, and colors each bar by how well it went.",
+      "There are 3,500 songs, progressions and lessons built in, and it opens MIDI and Guitar Pro files. Save any of them as an MP4 video."
+     ],
+     "features": [
+      "Notes to aim for",
+      "3,500 songs and lessons",
+      "99 looks",
+      "Hears you play",
+      "Recorded instruments",
+      "Opens MIDI and Guitar Pro",
+      "MP4 video export"
+     ],
+     "controls": [
+      [
+       "Play, pause",
+       "A or Start",
+       "Space"
+      ],
+      [
+       "Repeat this part",
+       "X",
+       "\\"
+      ],
+      [
+       "Slower, faster",
+       "D-pad down, up",
+       "-, ="
+      ],
+      [
+       "Section before, after",
+       "LB, RB",
+       ""
+      ],
+      [
+       "Bar before, after",
+       "D-pad left, right",
+       "Arrows on the map"
+      ],
+      [
+       "Set the ends of a loop",
+       "",
+       "[ and ]"
+      ],
+      [
+       "Listen to me",
+       "Y",
+       "L"
+      ],
+      [
+       "Song before, after",
+       "LT, RT",
+       ""
+      ],
+      [
+       "Change the look",
+       "Click a stick",
+       ""
+      ],
+      [
+       "Full screen",
+       "",
+       "F"
+      ]
+     ],
+     "credits": "Produced by Jack Orville Rose Jr. Looks after Lemo-Opuscar by Lemomo. Piano: Salamander Grand Piano V3 by Alexander Holm (CC BY 3.0). Drums: MuldjordKit by Lars Muldjord (CC BY 4.0). More instruments from tonejs-instruments by Nicholaus P. Brosowsky (CC BY 3.0), FreePats, VSCO 2 CE and Karoryfer (CC0). Full list in games/backing-tracks/CREDITS.md."
+    }
+   ]
   },
   {
    "id": "pocket-ref",
@@ -21955,293 +22057,711 @@
    "credits": "Produced by Jack Orville Rose Jr."
   },
   {
-   "id": "popstudio-3",
-   "title": "PopStudio03",
-   "path": "../games/popstudio-3/index.html",
-   "manual": "manuals/books/popstudio-3.txt",
-   "tagline": "A shelf of 245 pop-up books that open, fold and move on a wooden desk.",
+   "id": "paper-and-clay-studios",
+   "title": "Paper and Clay Studios",
+   "path": "../games/paper-and-clay-studios/index.html",
+   "tagline": "Eight studios in one: clay movies, paper cartoons, origami and pop-up books.",
    "kind": "app",
-   "categories": [
-    "Books and stories"
-   ],
-   "tags": [
-    "Books",
-    "Kids",
-    "Pop-Up Books",
-    "Read-Aloud",
-    "Christmas"
-   ],
-   "keywords": [
-    "pop-up books",
-    "kids",
-    "fairy tales",
-    "nursery rhymes",
-    "christmas",
-    "pull tabs",
-    "read aloud",
-    "bedtime"
-   ],
-   "genres": [
-    "Reading",
-    "Kids"
-   ],
-   "version": "2.0",
-   "added": "2026-12-22",
-   "input": [
-    "Keyboard and mouse",
-    "Controller",
-    "Touch"
-   ],
-   "cover": "../games/popstudio-3/art/cover.jpg",
-   "spine": {
-    "bg": "#274d38",
-    "ink": "#ffe6a3",
-    "font": "../games/popstudio-3/fonts/abril-fatface-latin-400-normal.woff2"
-   },
-   "hero": "../games/popstudio-3/art/hero.jpg",
-   "shots": [
-    [
-     "../games/popstudio-3/art/shot1.jpg",
-     "A shelf of 245"
-    ],
-    [
-     "../games/popstudio-3/art/shot2.jpg",
-     "The cow jumps over the moon"
-    ],
-    [
-     "../games/popstudio-3/art/shot3.jpg",
-     "Pull the tab"
-    ],
-    [
-     "../games/popstudio-3/art/shot4.jpg",
-     "Opening the book"
-    ]
-   ],
-   "about": [
-    "Rhymes, fairy tales, Christmas, funny ones, spooky ones, and a few about how things work. Open one and the pictures stand up. Pull tabs, turn wheels, lift flaps.",
-    "The animals and people were redrawn for this version, the light is warmer, and tapping anywhere does the next thing, so small hands can manage it. You can film a book and keep it."
-   ],
-   "features": [
-    "245 books",
-    "Real paper mechanisms",
-    "Reads aloud",
-    "Music for every book",
-    "Film a book"
-   ],
-   "controls": [
-    [
-     "Do the next thing",
-     "A",
-     "Click the page"
-    ],
-    [
-     "Turn the page",
-     "LB, RB or D-pad",
-     "Arrows"
-    ],
-    [
-     "Back to the shelf",
-     "B",
-     "Esc"
-    ]
-   ],
-   "credits": "Produced by Jack Orville Rose Jr. 3D graphics by three.js (MIT). Lettering under the SIL Open Font License.",
-   "exit": "own",
-   "page": "full",
    "action": "Open",
-   "readme": "245 pop-up books with tabs to pull and wheels to turn, on a 3D desk"
-  },
-  {
-   "id": "popstudio-5",
-   "title": "PopStudio05",
-   "path": "../games/popstudio-5/index.html",
-   "manual": "manuals/books/popstudio-5.txt",
-   "tagline": "Two hundred bedtime pop-ups under a warm lamp.",
-   "kind": "app",
    "categories": [
+    "Art and animation",
     "Books and stories"
    ],
    "tags": [
-    "Books",
-    "Kids",
-    "Pop-Up Books",
-    "Read-Aloud",
-    "3D"
+    "Animation",
+    "Stop-Motion",
+    "Claymation",
+    "Papercraft",
+    "Pop-Up Books"
    ],
    "keywords": [
+    "clay",
+    "stop motion",
+    "cartoon",
+    "origami",
+    "paper",
     "pop-up books",
-    "kids",
-    "bedtime stories",
-    "3d",
-    "read aloud",
-    "music",
-    "picture books"
+    "movie maker",
+    "Clay Studio",
+    "ClayStudio",
+    "ClayStudioMax",
+    "Paper Cutout Cartoon Studio",
+    "OrigamiStudio",
+    "PopFold Studio",
+    "PopStudio05",
+    "PopStudio03"
    ],
    "genres": [
-    "Reading",
-    "Kids"
+    "Animation",
+    "Papercraft",
+    "Reading"
    ],
-   "version": "2.0",
-   "added": "2026-12-22",
+   "version": "1.0",
+   "added": "2026-12-26",
    "input": [
-    "Keyboard and mouse",
-    "Controller",
-    "Touch"
+    "Mouse",
+    "Keyboard",
+    "Touch",
+    "Controller"
    ],
-   "cover": "../games/popstudio-5/art/cover.jpg",
+   "cover": "../games/paper-and-clay-studios/art/cover.jpg",
    "spine": {
-    "bg": "#35397a",
-    "ink": "#ffd867",
-    "font": "../games/popstudio-5/fonts/fredoka-latin-600-normal.woff2"
+    "bg": "#d9583b",
+    "ink": "#fff6e6",
+    "font": "../games/paper-and-clay-studios/fonts/coiny.woff2"
    },
-   "hero": "../games/popstudio-5/art/hero.jpg",
+   "hero": "../games/paper-and-clay-studios/art/hero.jpg",
    "shots": [
     [
-     "../games/popstudio-5/art/shot1.jpg",
-     "The spider and the spout"
+     "../games/paper-and-clay-studios/art/shot1.jpg",
+     "Pick a studio"
     ],
     [
-     "../games/popstudio-5/art/shot2.jpg",
-     "The third little pig's house"
+     "../games/claystudio-max/art/shot2.jpg",
+     "A pirate movie in ClayStudioMax"
     ],
     [
-     "../games/popstudio-5/art/shot3.jpg",
-     "The shelf"
+     "../games/paper-cutout/art/shot1.jpg",
+     "Paper Cutout Cartoon Studio"
     ],
     [
-     "../games/popstudio-5/art/shot4.jpg",
-     "Lift it and see"
-    ]
-   ],
-   "about": [
-    "Two hundred short books that rise off the page in layers: spouts, beanstalks, moons, brick houses. Each spread has something to pull, spin or unfold.",
-    "This version is drawn in full 3D on a night-time desk, with a lamp that lights the paper from the side."
-   ],
-   "features": [
-    "200 books",
-    "Pop-ups in full 3D",
-    "Reads aloud",
-    "A tune for each book",
-    "Tap anywhere to go on"
-   ],
-   "controls": [
-    [
-     "Do the next thing",
-     "A",
-     "Click the page"
-    ],
-    [
-     "Turn the page",
-     "LB, RB or D-pad",
-     "Arrows"
-    ],
-    [
-     "Back to the shelf",
-     "B",
-     "Esc"
-    ]
-   ],
-   "credits": "Produced by Jack Orville Rose Jr. 3D graphics by three.js (MIT). Lettering under the SIL Open Font License.",
-   "exit": "own",
-   "page": "full",
-   "action": "Open",
-   "readme": "200 bedtime pop-up books under a warm lamp"
-  },
-  {
-   "id": "popfold-studio",
-   "title": "PopFold Studio",
-   "path": "../games/popfold-studio/index.html",
-   "manual": "manuals/books/popfold-studio.txt",
-   "tagline": "Two hundred pop-up books on a sunny playroom table.",
-   "kind": "app",
-   "categories": [
-    "Books and stories"
-   ],
-   "tags": [
-    "Books",
-    "Kids",
-    "Pop-Up Books",
-    "Read-Aloud",
-    "Papercraft"
-   ],
-   "keywords": [
-    "pop-up books",
-    "kids",
-    "classic stories",
-    "folding paper",
-    "read aloud",
-    "playroom",
-    "picture books"
-   ],
-   "genres": [
-    "Reading",
-    "Kids"
-   ],
-   "version": "2.0",
-   "added": "2026-12-22",
-   "input": [
-    "Keyboard and mouse",
-    "Controller",
-    "Touch"
-   ],
-   "cover": "../games/popfold-studio/art/cover.jpg",
-   "spine": {
-    "bg": "#eb5d2f",
-    "ink": "#1f0a03",
-    "font": "../games/popfold-studio/fonts/grandstander-latin-800-normal.woff2"
-   },
-   "hero": "../games/popfold-studio/art/hero.jpg",
-   "shots": [
-    [
-     "../games/popfold-studio/art/shot1.jpg",
-     "The shelf"
+     "../games/origami-studio/art/shot2.jpg",
+     "A paper dog, dancing"
     ],
     [
      "../games/popfold-studio/art/shot2.jpg",
-     "Hey Diddle Diddle"
+     "Hey Diddle Diddle, in PopFold Studio"
     ],
     [
-     "../games/popfold-studio/art/shot3.jpg",
-     "Turning the page"
-    ],
-    [
-     "../games/popfold-studio/art/shot4.jpg",
-     "Everything up"
+     "../games/popstudio-5/art/shot2.jpg",
+     "The third little pig, in PopStudio05"
     ]
    ],
    "about": [
-    "Classics, silly ones, spooky ones and ones to learn from. The pop-ups fold flat as the page turns and stand up again on the next.",
-    "Tap a page to make its pieces move. The books now sit on a real table with toys around them."
+    "Make stop-motion movies with clay models, cut-out characters or folded paper animals. Then open a pop-up book and make its pieces move.",
+    "Clay Studio, ClayStudio and ClayStudioMax work in clay. Paper Cutout Cartoon Studio and OrigamiStudio work in paper. PopFold Studio, PopStudio05 and PopStudio03 are shelves of pop-up books. Each keeps its own saved work."
    ],
    "features": [
-    "200 books",
-    "Folds that open as you turn",
-    "Pieces to play with",
-    "Reads aloud",
-    "Playroom table"
-   ],
-   "controls": [
-    [
-     "Do the next thing",
-     "A",
-     "Click the page"
-    ],
-    [
-     "Turn the page",
-     "LB, RB or D-pad",
-     "Arrows"
-    ],
-    [
-     "Back to the shelf",
-     "B",
-     "Esc"
-    ]
+    "Eight studios",
+    "Ready-made demo movies",
+    "Saves your movies",
+    "645 pop-up books",
+    "Reads the books aloud"
    ],
    "credits": "Produced by Jack Orville Rose Jr. 3D graphics by three.js (MIT). Lettering under the SIL Open Font License.",
-   "exit": "own",
-   "page": "full",
-   "action": "Open",
-   "readme": "200 playroom pop-up books with folds that open as the page turns"
+   "readme": "Eight studios in one: clay movies, paper cartoons, origami and pop-up books",
+   "parts": [
+    {
+     "id": "clay-studio",
+     "title": "Clay Studio",
+     "path": "../games/clay-studio/index.html",
+     "tagline": "Shape clay models and save a stop-motion movie.",
+     "kind": "app",
+     "action": "Open",
+     "categories": [
+      "Art and animation"
+     ],
+     "tags": [
+      "Animation",
+      "Stop-Motion",
+      "Claymation",
+      "Creative",
+      "Video Maker"
+     ],
+     "keywords": [
+      "claymation",
+      "stop motion",
+      "clay",
+      "blender",
+      "movie maker"
+     ],
+     "genres": [
+      "Animation",
+      "Stop motion"
+     ],
+     "added": "2026-12-24",
+     "input": [
+      "Mouse",
+      "Keyboard",
+      "Touch",
+      "Controller"
+     ],
+     "cover": "../games/clay-studio/art/cover.jpg",
+     "spine": {
+      "bg": "#6a4fd0",
+      "ink": "#ffffff",
+      "font": "../games/play-along/fonts/bagel-fat-one-400-normal.woff2"
+     },
+     "hero": "../games/clay-studio/art/hero.jpg",
+     "shots": [
+      [
+       "../games/clay-studio/art/shot1.jpg",
+       "The start page"
+      ]
+     ],
+     "about": [
+      "Pick a clay model or shape one, choose a place and film it frame by frame. Models can go to Blender and come back."
+     ],
+     "features": [
+      "Models to use or shape",
+      "2D Studio with 1,000 items",
+      "Models to and from Blender",
+      "A five-step lesson"
+     ],
+     "credits": "Produced by Jack Orville Rose Jr.",
+     "readme": "Shape clay models and save a stop-motion movie"
+    },
+    {
+     "id": "claystudio",
+     "title": "ClayStudio",
+     "path": "../games/claystudio/index.html",
+     "tagline": "Claymation made simple enough for a phone.",
+     "kind": "app",
+     "action": "Open",
+     "categories": [
+      "Art and animation"
+     ],
+     "tags": [
+      "Animation",
+      "Stop-Motion",
+      "Claymation",
+      "Kids",
+      "Video Maker"
+     ],
+     "keywords": [
+      "claymation",
+      "stop motion",
+      "clay",
+      "kids",
+      "movie maker",
+      "phone"
+     ],
+     "genres": [
+      "Animation",
+      "Stop motion"
+     ],
+     "added": "2026-12-24",
+     "input": [
+      "Mouse",
+      "Keyboard",
+      "Touch",
+      "Controller"
+     ],
+     "cover": "../games/claystudio/art/cover.jpg",
+     "spine": {
+      "bg": "#d86aa8",
+      "ink": "#ffffff",
+      "font": "../games/play-along/fonts/bagel-fat-one-400-normal.woff2"
+     },
+     "hero": "../games/claystudio/art/hero.jpg",
+     "shots": [
+      [
+       "../games/claystudio/art/shot1.jpg",
+       "Make a movie"
+      ],
+      [
+       "../games/claystudio/art/shot2.jpg",
+       "Pose, then tap Snap"
+      ]
+     ],
+     "about": [
+      "Build clay friends, pick a world, pose them and tap Snap. Add sounds and save the video."
+     ],
+     "features": [
+      "Big buttons",
+      "Clay animals and people",
+      "100 demos",
+      "Sounds and music",
+      "Saves a video"
+     ],
+     "credits": "Produced by Jack Orville Rose Jr.",
+     "readme": "Claymation made simple enough for a phone"
+    },
+    {
+     "id": "claystudio-max",
+     "title": "ClayStudioMax",
+     "path": "../games/claystudio-max/index.html",
+     "tagline": "A 3D claymation studio with props, places and stop motion.",
+     "kind": "app",
+     "action": "Open",
+     "categories": [
+      "Art and animation"
+     ],
+     "tags": [
+      "Animation",
+      "Stop-Motion",
+      "Claymation",
+      "3D",
+      "Video Maker"
+     ],
+     "keywords": [
+      "claymation",
+      "stop motion",
+      "clay",
+      "3d",
+      "movie maker",
+      "puppets"
+     ],
+     "genres": [
+      "Animation",
+      "Stop motion"
+     ],
+     "version": "5",
+     "added": "2026-12-24",
+     "input": [
+      "Mouse",
+      "Keyboard",
+      "Touch",
+      "Controller"
+     ],
+     "cover": "../games/claystudio-max/art/cover.jpg",
+     "spine": {
+      "bg": "#2f6fd6",
+      "ink": "#ffffff",
+      "font": "../games/play-along/fonts/bagel-fat-one-400-normal.woff2"
+     },
+     "hero": "../games/claystudio-max/art/hero.jpg",
+     "shots": [
+      [
+       "../games/claystudio-max/art/shot1.jpg",
+       "Start a movie"
+      ],
+      [
+       "../games/claystudio-max/art/shot2.jpg",
+       "A pirate looks for his treasure"
+      ]
+     ],
+     "about": [
+      "Pick clay models or sculpt your own, choose a place, move things a little, and snap. Do it again a few hundred times and you have a movie.",
+      "There are 100 demo movies to start from."
+     ],
+     "features": [
+      "Clay, gothic and felt models",
+      "50 places you can edit",
+      "Build mode with 500 props",
+      "2D Studio for stick figures",
+      "Saves movies"
+     ],
+     "credits": "Produced by Jack Orville Rose Jr.",
+     "readme": "A 3D claymation studio with props, places and stop motion"
+    },
+    {
+     "id": "paper-cutout",
+     "title": "Paper Cutout Cartoon Studio",
+     "path": "../games/paper-cutout/index.html",
+     "tagline": "Make a paper-cutout cartoon, with voices, and save it as video.",
+     "kind": "app",
+     "action": "Open",
+     "categories": [
+      "Art and animation"
+     ],
+     "tags": [
+      "Animation",
+      "Papercraft",
+      "Video Maker",
+      "Creative",
+      "2D"
+     ],
+     "keywords": [
+      "cartoon",
+      "animation",
+      "paper",
+      "voices",
+      "video maker",
+      "characters"
+     ],
+     "genres": [
+      "Animation",
+      "Video"
+     ],
+     "added": "2026-12-24",
+     "input": [
+      "Mouse",
+      "Keyboard",
+      "Touch",
+      "Controller"
+     ],
+     "cover": "../games/paper-cutout/art/cover.jpg",
+     "spine": {
+      "bg": "#5a3517",
+      "ink": "#ffcf6b",
+      "font": "../games/play-along/fonts/bagel-fat-one-400-normal.woff2"
+     },
+     "hero": "../games/paper-cutout/art/hero.jpg",
+     "shots": [
+      [
+       "../games/paper-cutout/art/shot1.jpg",
+       "Two characters ready to act"
+      ]
+     ],
+     "about": [
+      "Build characters, choose a backdrop, act out the scene and record it. Then edit your takes together and save the video.",
+      "It comes with 27 finished pilots to watch or borrow from."
+     ],
+     "features": [
+      "Build characters part by part",
+      "27 pilots to watch",
+      "Voices, music and effects",
+      "Saves video files"
+     ],
+     "credits": "Produced by Jack Orville Rose Jr.",
+     "readme": "Make a paper-cutout cartoon, with voices, and save it as video"
+    },
+    {
+     "id": "origami-studio",
+     "title": "OrigamiStudio",
+     "path": "../games/origami-studio/index.html",
+     "tagline": "Fold paper friends and make a stop-motion movie with them.",
+     "kind": "app",
+     "action": "Open",
+     "categories": [
+      "Art and animation"
+     ],
+     "tags": [
+      "Animation",
+      "Stop-Motion",
+      "Papercraft",
+      "Kids",
+      "Video Maker"
+     ],
+     "keywords": [
+      "origami",
+      "paper",
+      "stop motion",
+      "folding",
+      "kids",
+      "movie maker"
+     ],
+     "genres": [
+      "Animation",
+      "Stop motion"
+     ],
+     "added": "2026-12-24",
+     "input": [
+      "Mouse",
+      "Keyboard",
+      "Touch",
+      "Controller"
+     ],
+     "cover": "../games/origami-studio/art/cover.jpg",
+     "spine": {
+      "bg": "#2f8f6a",
+      "ink": "#fff1c9",
+      "font": "../games/play-along/fonts/bagel-fat-one-400-normal.woff2"
+     },
+     "hero": "../games/origami-studio/art/hero.jpg",
+     "shots": [
+      [
+       "../games/origami-studio/art/shot1.jpg",
+       "The paper garden"
+      ],
+      [
+       "../games/origami-studio/art/shot2.jpg",
+       "A paper dog, dancing"
+      ]
+     ],
+     "about": [
+      "Fold it, pose it, snap it. Fold paper into animals and people, choose a world, and share the movie."
+     ],
+     "features": [
+      "Paper people and animals",
+      "100 3D demo movies",
+      "2D studio",
+      "Saves a movie"
+     ],
+     "credits": "Produced by Jack Orville Rose Jr.",
+     "readme": "Fold paper friends and make a stop-motion movie with them"
+    },
+    {
+     "id": "popfold-studio",
+     "title": "PopFold Studio",
+     "path": "../games/popfold-studio/index.html",
+     "manual": "manuals/books/popfold-studio.txt",
+     "tagline": "Two hundred pop-up books on a sunny playroom table.",
+     "kind": "app",
+     "categories": [
+      "Books and stories"
+     ],
+     "tags": [
+      "Books",
+      "Kids",
+      "Pop-Up Books",
+      "Read-Aloud",
+      "Papercraft"
+     ],
+     "keywords": [
+      "pop-up books",
+      "kids",
+      "classic stories",
+      "folding paper",
+      "read aloud",
+      "playroom",
+      "picture books"
+     ],
+     "genres": [
+      "Reading",
+      "Kids"
+     ],
+     "version": "2.0",
+     "added": "2026-12-22",
+     "input": [
+      "Keyboard and mouse",
+      "Controller",
+      "Touch"
+     ],
+     "cover": "../games/popfold-studio/art/cover.jpg",
+     "spine": {
+      "bg": "#eb5d2f",
+      "ink": "#1f0a03",
+      "font": "../games/popfold-studio/fonts/grandstander-latin-800-normal.woff2"
+     },
+     "hero": "../games/popfold-studio/art/hero.jpg",
+     "shots": [
+      [
+       "../games/popfold-studio/art/shot1.jpg",
+       "The shelf"
+      ],
+      [
+       "../games/popfold-studio/art/shot2.jpg",
+       "Hey Diddle Diddle"
+      ],
+      [
+       "../games/popfold-studio/art/shot3.jpg",
+       "Turning the page"
+      ],
+      [
+       "../games/popfold-studio/art/shot4.jpg",
+       "Everything up"
+      ]
+     ],
+     "about": [
+      "Classics, silly ones, spooky ones and ones to learn from. The pop-ups fold flat as the page turns and stand up again on the next.",
+      "Tap a page to make its pieces move. The books now sit on a real table with toys around them."
+     ],
+     "features": [
+      "200 books",
+      "Folds that open as you turn",
+      "Pieces to play with",
+      "Reads aloud",
+      "Playroom table"
+     ],
+     "controls": [
+      [
+       "Do the next thing",
+       "A",
+       "Click the page"
+      ],
+      [
+       "Turn the page",
+       "LB, RB or D-pad",
+       "Arrows"
+      ],
+      [
+       "Back to the shelf",
+       "B",
+       "Esc"
+      ]
+     ],
+     "credits": "Produced by Jack Orville Rose Jr. 3D graphics by three.js (MIT). Lettering under the SIL Open Font License.",
+     "exit": "own",
+     "page": "full",
+     "action": "Open",
+     "readme": "200 playroom pop-up books with folds that open as the page turns"
+    },
+    {
+     "id": "popstudio-5",
+     "title": "PopStudio05",
+     "path": "../games/popstudio-5/index.html",
+     "manual": "manuals/books/popstudio-5.txt",
+     "tagline": "Two hundred bedtime pop-ups under a warm lamp.",
+     "kind": "app",
+     "categories": [
+      "Books and stories"
+     ],
+     "tags": [
+      "Books",
+      "Kids",
+      "Pop-Up Books",
+      "Read-Aloud",
+      "3D"
+     ],
+     "keywords": [
+      "pop-up books",
+      "kids",
+      "bedtime stories",
+      "3d",
+      "read aloud",
+      "music",
+      "picture books"
+     ],
+     "genres": [
+      "Reading",
+      "Kids"
+     ],
+     "version": "2.0",
+     "added": "2026-12-22",
+     "input": [
+      "Keyboard and mouse",
+      "Controller",
+      "Touch"
+     ],
+     "cover": "../games/popstudio-5/art/cover.jpg",
+     "spine": {
+      "bg": "#35397a",
+      "ink": "#ffd867",
+      "font": "../games/popstudio-5/fonts/fredoka-latin-600-normal.woff2"
+     },
+     "hero": "../games/popstudio-5/art/hero.jpg",
+     "shots": [
+      [
+       "../games/popstudio-5/art/shot1.jpg",
+       "The spider and the spout"
+      ],
+      [
+       "../games/popstudio-5/art/shot2.jpg",
+       "The third little pig's house"
+      ],
+      [
+       "../games/popstudio-5/art/shot3.jpg",
+       "The shelf"
+      ],
+      [
+       "../games/popstudio-5/art/shot4.jpg",
+       "Lift it and see"
+      ]
+     ],
+     "about": [
+      "Two hundred short books that rise off the page in layers: spouts, beanstalks, moons, brick houses. Each spread has something to pull, spin or unfold.",
+      "This version is drawn in full 3D on a night-time desk, with a lamp that lights the paper from the side."
+     ],
+     "features": [
+      "200 books",
+      "Pop-ups in full 3D",
+      "Reads aloud",
+      "A tune for each book",
+      "Tap anywhere to go on"
+     ],
+     "controls": [
+      [
+       "Do the next thing",
+       "A",
+       "Click the page"
+      ],
+      [
+       "Turn the page",
+       "LB, RB or D-pad",
+       "Arrows"
+      ],
+      [
+       "Back to the shelf",
+       "B",
+       "Esc"
+      ]
+     ],
+     "credits": "Produced by Jack Orville Rose Jr. 3D graphics by three.js (MIT). Lettering under the SIL Open Font License.",
+     "exit": "own",
+     "page": "full",
+     "action": "Open",
+     "readme": "200 bedtime pop-up books under a warm lamp"
+    },
+    {
+     "id": "popstudio-3",
+     "title": "PopStudio03",
+     "path": "../games/popstudio-3/index.html",
+     "manual": "manuals/books/popstudio-3.txt",
+     "tagline": "A shelf of 245 pop-up books that open, fold and move on a wooden desk.",
+     "kind": "app",
+     "categories": [
+      "Books and stories"
+     ],
+     "tags": [
+      "Books",
+      "Kids",
+      "Pop-Up Books",
+      "Read-Aloud",
+      "Christmas"
+     ],
+     "keywords": [
+      "pop-up books",
+      "kids",
+      "fairy tales",
+      "nursery rhymes",
+      "christmas",
+      "pull tabs",
+      "read aloud",
+      "bedtime"
+     ],
+     "genres": [
+      "Reading",
+      "Kids"
+     ],
+     "version": "2.0",
+     "added": "2026-12-22",
+     "input": [
+      "Keyboard and mouse",
+      "Controller",
+      "Touch"
+     ],
+     "cover": "../games/popstudio-3/art/cover.jpg",
+     "spine": {
+      "bg": "#274d38",
+      "ink": "#ffe6a3",
+      "font": "../games/popstudio-3/fonts/abril-fatface-latin-400-normal.woff2"
+     },
+     "hero": "../games/popstudio-3/art/hero.jpg",
+     "shots": [
+      [
+       "../games/popstudio-3/art/shot1.jpg",
+       "A shelf of 245"
+      ],
+      [
+       "../games/popstudio-3/art/shot2.jpg",
+       "The cow jumps over the moon"
+      ],
+      [
+       "../games/popstudio-3/art/shot3.jpg",
+       "Pull the tab"
+      ],
+      [
+       "../games/popstudio-3/art/shot4.jpg",
+       "Opening the book"
+      ]
+     ],
+     "about": [
+      "Rhymes, fairy tales, Christmas, funny ones, spooky ones, and a few about how things work. Open one and the pictures stand up. Pull tabs, turn wheels, lift flaps.",
+      "The animals and people were redrawn for this version, the light is warmer, and tapping anywhere does the next thing, so small hands can manage it. You can film a book and keep it."
+     ],
+     "features": [
+      "245 books",
+      "Real paper mechanisms",
+      "Reads aloud",
+      "Music for every book",
+      "Film a book"
+     ],
+     "controls": [
+      [
+       "Do the next thing",
+       "A",
+       "Click the page"
+      ],
+      [
+       "Turn the page",
+       "LB, RB or D-pad",
+       "Arrows"
+      ],
+      [
+       "Back to the shelf",
+       "B",
+       "Esc"
+      ]
+     ],
+     "credits": "Produced by Jack Orville Rose Jr. 3D graphics by three.js (MIT). Lettering under the SIL Open Font License.",
+     "exit": "own",
+     "page": "full",
+     "action": "Open",
+     "readme": "245 pop-up books with tabs to pull and wheels to turn, on a 3D desk"
+    }
+   ]
   },
   {
    "id": "budget",
@@ -23327,327 +23847,6 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "readme": "Piano pieces as falling notes over a full 88-key keyboard"
-  },
-  {
-   "id": "paper-cutout",
-   "title": "Paper Cutout Cartoon Studio",
-   "path": "../games/paper-cutout/index.html",
-   "tagline": "Make a paper-cutout cartoon, with voices, and save it as video.",
-   "kind": "app",
-   "action": "Open",
-   "categories": [
-    "Art and animation"
-   ],
-   "tags": [
-    "Animation",
-    "Papercraft",
-    "Video Maker",
-    "Creative",
-    "2D"
-   ],
-   "keywords": [
-    "cartoon",
-    "animation",
-    "paper",
-    "voices",
-    "video maker",
-    "characters"
-   ],
-   "genres": [
-    "Animation",
-    "Video"
-   ],
-   "added": "2026-12-24",
-   "input": [
-    "Mouse",
-    "Keyboard",
-    "Touch",
-    "Controller"
-   ],
-   "cover": "../games/paper-cutout/art/cover.jpg",
-   "spine": {
-    "bg": "#5a3517",
-    "ink": "#ffcf6b",
-    "font": "../games/play-along/fonts/bagel-fat-one-400-normal.woff2"
-   },
-   "hero": "../games/paper-cutout/art/hero.jpg",
-   "shots": [
-    [
-     "../games/paper-cutout/art/shot1.jpg",
-     "Two characters ready to act"
-    ]
-   ],
-   "about": [
-    "Build characters, choose a backdrop, act out the scene and record it. Then edit your takes together and save the video.",
-    "It comes with 27 finished pilots to watch or borrow from."
-   ],
-   "features": [
-    "Build characters part by part",
-    "27 pilots to watch",
-    "Voices, music and effects",
-    "Saves video files"
-   ],
-   "credits": "Produced by Jack Orville Rose Jr.",
-   "readme": "Make a paper-cutout cartoon, with voices, and save it as video"
-  },
-  {
-   "id": "claystudio-max",
-   "title": "ClayStudioMax",
-   "path": "../games/claystudio-max/index.html",
-   "tagline": "A 3D claymation studio with props, places and stop motion.",
-   "kind": "app",
-   "action": "Open",
-   "categories": [
-    "Art and animation"
-   ],
-   "tags": [
-    "Animation",
-    "Stop-Motion",
-    "Claymation",
-    "3D",
-    "Video Maker"
-   ],
-   "keywords": [
-    "claymation",
-    "stop motion",
-    "clay",
-    "3d",
-    "movie maker",
-    "puppets"
-   ],
-   "genres": [
-    "Animation",
-    "Stop motion"
-   ],
-   "version": "5",
-   "added": "2026-12-24",
-   "input": [
-    "Mouse",
-    "Keyboard",
-    "Touch",
-    "Controller"
-   ],
-   "cover": "../games/claystudio-max/art/cover.jpg",
-   "spine": {
-    "bg": "#2f6fd6",
-    "ink": "#ffffff",
-    "font": "../games/play-along/fonts/bagel-fat-one-400-normal.woff2"
-   },
-   "hero": "../games/claystudio-max/art/hero.jpg",
-   "shots": [
-    [
-     "../games/claystudio-max/art/shot1.jpg",
-     "Start a movie"
-    ],
-    [
-     "../games/claystudio-max/art/shot2.jpg",
-     "A pirate looks for his treasure"
-    ]
-   ],
-   "about": [
-    "Pick clay models or sculpt your own, choose a place, move things a little, and snap. Do it again a few hundred times and you have a movie.",
-    "There are 100 demo movies to start from."
-   ],
-   "features": [
-    "Clay, gothic and felt models",
-    "50 places you can edit",
-    "Build mode with 500 props",
-    "2D Studio for stick figures",
-    "Saves movies"
-   ],
-   "credits": "Produced by Jack Orville Rose Jr.",
-   "readme": "A 3D claymation studio with props, places and stop motion"
-  },
-  {
-   "id": "claystudio",
-   "title": "ClayStudio",
-   "path": "../games/claystudio/index.html",
-   "tagline": "Claymation made simple enough for a phone.",
-   "kind": "app",
-   "action": "Open",
-   "categories": [
-    "Art and animation"
-   ],
-   "tags": [
-    "Animation",
-    "Stop-Motion",
-    "Claymation",
-    "Kids",
-    "Video Maker"
-   ],
-   "keywords": [
-    "claymation",
-    "stop motion",
-    "clay",
-    "kids",
-    "movie maker",
-    "phone"
-   ],
-   "genres": [
-    "Animation",
-    "Stop motion"
-   ],
-   "added": "2026-12-24",
-   "input": [
-    "Mouse",
-    "Keyboard",
-    "Touch",
-    "Controller"
-   ],
-   "cover": "../games/claystudio/art/cover.jpg",
-   "spine": {
-    "bg": "#d86aa8",
-    "ink": "#ffffff",
-    "font": "../games/play-along/fonts/bagel-fat-one-400-normal.woff2"
-   },
-   "hero": "../games/claystudio/art/hero.jpg",
-   "shots": [
-    [
-     "../games/claystudio/art/shot1.jpg",
-     "Make a movie"
-    ],
-    [
-     "../games/claystudio/art/shot2.jpg",
-     "Pose, then tap Snap"
-    ]
-   ],
-   "about": [
-    "Build clay friends, pick a world, pose them and tap Snap. Add sounds and save the video."
-   ],
-   "features": [
-    "Big buttons",
-    "Clay animals and people",
-    "100 demos",
-    "Sounds and music",
-    "Saves a video"
-   ],
-   "credits": "Produced by Jack Orville Rose Jr.",
-   "readme": "Claymation made simple enough for a phone"
-  },
-  {
-   "id": "origami-studio",
-   "title": "OrigamiStudio",
-   "path": "../games/origami-studio/index.html",
-   "tagline": "Fold paper friends and make a stop-motion movie with them.",
-   "kind": "app",
-   "action": "Open",
-   "categories": [
-    "Art and animation"
-   ],
-   "tags": [
-    "Animation",
-    "Stop-Motion",
-    "Papercraft",
-    "Kids",
-    "Video Maker"
-   ],
-   "keywords": [
-    "origami",
-    "paper",
-    "stop motion",
-    "folding",
-    "kids",
-    "movie maker"
-   ],
-   "genres": [
-    "Animation",
-    "Stop motion"
-   ],
-   "added": "2026-12-24",
-   "input": [
-    "Mouse",
-    "Keyboard",
-    "Touch",
-    "Controller"
-   ],
-   "cover": "../games/origami-studio/art/cover.jpg",
-   "spine": {
-    "bg": "#2f8f6a",
-    "ink": "#fff1c9",
-    "font": "../games/play-along/fonts/bagel-fat-one-400-normal.woff2"
-   },
-   "hero": "../games/origami-studio/art/hero.jpg",
-   "shots": [
-    [
-     "../games/origami-studio/art/shot1.jpg",
-     "The paper garden"
-    ],
-    [
-     "../games/origami-studio/art/shot2.jpg",
-     "A paper dog, dancing"
-    ]
-   ],
-   "about": [
-    "Fold it, pose it, snap it. Fold paper into animals and people, choose a world, and share the movie."
-   ],
-   "features": [
-    "Paper people and animals",
-    "100 3D demo movies",
-    "2D studio",
-    "Saves a movie"
-   ],
-   "credits": "Produced by Jack Orville Rose Jr.",
-   "readme": "Fold paper friends and make a stop-motion movie with them"
-  },
-  {
-   "id": "clay-studio",
-   "title": "Clay Studio",
-   "path": "../games/clay-studio/index.html",
-   "tagline": "Shape clay models and save a stop-motion movie.",
-   "kind": "app",
-   "action": "Open",
-   "categories": [
-    "Art and animation"
-   ],
-   "tags": [
-    "Animation",
-    "Stop-Motion",
-    "Claymation",
-    "Creative",
-    "Video Maker"
-   ],
-   "keywords": [
-    "claymation",
-    "stop motion",
-    "clay",
-    "blender",
-    "movie maker"
-   ],
-   "genres": [
-    "Animation",
-    "Stop motion"
-   ],
-   "added": "2026-12-24",
-   "input": [
-    "Mouse",
-    "Keyboard",
-    "Touch",
-    "Controller"
-   ],
-   "cover": "../games/clay-studio/art/cover.jpg",
-   "spine": {
-    "bg": "#6a4fd0",
-    "ink": "#ffffff",
-    "font": "../games/play-along/fonts/bagel-fat-one-400-normal.woff2"
-   },
-   "hero": "../games/clay-studio/art/hero.jpg",
-   "shots": [
-    [
-     "../games/clay-studio/art/shot1.jpg",
-     "The start page"
-    ]
-   ],
-   "about": [
-    "Pick a clay model or shape one, choose a place and film it frame by frame. Models can go to Blender and come back."
-   ],
-   "features": [
-    "Models to use or shape",
-    "2D Studio with 1,000 items",
-    "Models to and from Blender",
-    "A five-step lesson"
-   ],
-   "credits": "Produced by Jack Orville Rose Jr.",
-   "readme": "Shape clay models and save a stop-motion movie"
   },
   {
    "id": "paint-3d",

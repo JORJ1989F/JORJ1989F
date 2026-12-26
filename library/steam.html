@@ -224,7 +224,9 @@ function filmStart(g) {
   main.querySelector('.film').chap = i => load(p.chapters[i][0], p.chapters[i][1], true);
   if (b) b.addEventListener('click', () => { if (v.paused) { $('film').scrollIntoView({ block: 'nearest' }); load(n, v.currentTime || 0, true); } else v.pause(); });
 }
+const holder = id => (state.games.find(g => g.parts && g.parts.some(p => p.id === id)) || { id }).id;   // an app that now lives inside a combined entry
 function page(id) {
+  id = holder(id);
   const g = state.games.find(x => x.id === id); if (!g) return home(); state.cur = id; const r = rec(id);
   main.innerHTML = `<div class="hero">${art(g, 'hero')}<div class="wrap"><h1>${esc(g.title)}</h1><p>${esc(g.tagline)}</p>${five(g)}</div></div>
     <div class="wrap bar">${playBtn(g)}${bookBtn(g)}${stats(g)}${g.playthrough && !HOSTED ? '<button class="fav" data-watch>Watch the playthrough</button>' : ''}<button class="fav" data-fav="${esc(id)}" aria-pressed="${!!r.fav}">${r.fav ? '★ Favorite' : '☆ Add to favorites'}</button></div>
