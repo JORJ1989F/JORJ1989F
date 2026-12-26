@@ -1,0 +1,39 @@
+logo SOUFFLÉ / TOWER
+code souffle
+band #f0643c
+frame #4a2f20
+deep #2c1a10
+icon fire
+save The game saves by itself in this browser, in three slots, and keeps a backup of each.
+warn Contains flashing lights and one very bad temper. Settings can calm the flashes and the shaking.
+= story The New Apprentice
+Remy Tack wanted a hat. A tall one, with pleats.
+Chef Valdo had one. He also had a tower, an oven on every floor, and a temper that could be heard in the next valley.
+Then somebody in the courtyard said the soufflés looked a little flat.
+Valdo picked up the first soufflé, still on fire, and threw it out of the window. Remy was standing underneath with a stack of dishes.
+He caught it.
+= quest Climb the Tower, Win the Hat
+fig 0 right
+Slide left and right and catch everything that falls. Your dishes are your lives: miss one and a dish breaks.
+There are **five places** and **twenty-five orders** on the way up. The brass bell rings when an order is done.
+# Before You Start
++ hat The Climb: The story, from the Courtyard to the Banquet Hall.
++ moon The Long Shift: Round and round the tower, faster each time, by night and then in a storm.
++ trophy Kitchen Cup: Twenty-four quick events for one to four players. Computer cooks fill the empty places.
++ clock Practice: Any place, at any of the eight speeds.
+## Difficulty
+| Setting | What it is like |
+| Easy | Slower throws, wider catches |
+| Normal | The tower as it is |
+| Hard | Quicker, with less warning |
+| Brutal | He watches where you stand |
+# Catching Things
++ fire Soufflé: Catch it. They all count.
++ skull Burnt ones: Black, with red cracks. Let these go by.
++ star Golden ones: Worth much more. Worth running for.
++ bell The bell: Every 1,000 points brings back a dish, up to four.
+$ Every ten catches without a miss makes each one worth more, up to four times.
+! If you miss your last one it bounces. You have a moment to save it.
+# Using the Controller
+controls
+& Creep: Go slowly, for the narrow ones.

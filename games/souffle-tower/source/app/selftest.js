@@ -1,0 +1,11 @@
+// Runs only with --selftest: starts the game, plays it with a robot, saves, and writes a report. Produced by Jack Orville Rose Jr
+const fs = require('fs'), path = require('path');
+module.exports = async (win, app, DATA) => {
+  const R = { requests: [], blocked: [], errors: [] }, S = win.webContents.session; S.webRequest.onBeforeRequest((d, done) => { const ok = /^(app|file|data|blob|devtools):/.test(d.url); (ok ? R.requests : R.blocked).push(d.url.slice(0, 120)); done({ cancel: !ok }); });
+  win.webContents.on('console-message', e => { if (e.level === 'error' || e.level === 3) R.errors.push(String(e.message).slice(0, 300)); }); const js = c => win.webContents.executeJavaScript(c), wait = ms => new Promise(r => setTimeout(r, ms)), t0 = Date.now();
+  try {
+    for (let i = 0; i < 240; i++) { if (await js('!!(window.__st && __st.state==="menu")')) break; await wait(500); } R.menuAfter = Date.now() - t0; R.bridge = await js('!!window.souffletower'); R.resumed = await js('JSON.stringify({check:__st.save.slot.check&&__st.save.slot.check.place,caught:__st.save.slot.stats.caught,mods:__st.modN,first:document.querySelector(".b").innerText,dishes:__st.save.slot.stats.runs})');
+    await js('(async()=>{const g=__st;g.manual=true;g.bot=1.2;await g.start(g.save.slot.check?{...g.save.slot.check,resume:g.save.slot.check}:{mode:"climb",diff:"normal",place:"yard",seed:5});g.noDraw=true;const p0=g.w.placeI;let t=0;while(t<400&&g.w.placeI<p0+2&&!g.w.over){g.tick(1/30);t+=1/30;if((t*30|0)%90===0)await new Promise(r=>setTimeout(r,0));}for(let i=0;i<300;i++)g.tick(1/30);g.noDraw=false;g.tick(1/30);return 1})()');
+    R.place = await js('__st.w.place'); R.score = await js('__st.w.score'); await wait(1500); R.check = await js('JSON.stringify(__st.save.slot.check)'); R.sound = await js('__st.sound.ctx&&__st.sound.ctx.state'); R.files = fs.readdirSync(DATA); R.outside = await js('fetch("https://example.com").then(()=>"REACHED",()=>"refused")'); if (process.argv.includes('--cap')) fs.writeFileSync(path.join(DATA, 'selftest.png'), (await win.webContents.capturePage()).toPNG());
+  } catch (e) { R.fail = String(e.stack || e); } R.blockedN = R.blocked.length; R.requests = R.requests.length; fs.writeFileSync(path.join(DATA, 'selftest.json'), JSON.stringify(R, null, 1)); app.quit();
+};

@@ -1,0 +1,9 @@
+// Robots that play by the same rules as people: they see a drop only once it is in the air. Produced by Jack Orville Rose Jr
+import { RULES as R } from '../data/tables.js'; import { along } from './sim.js';
+const o = { x: 0, y: 0 };
+export function robot(w, p, k = 1, mem = (p.mem ||= {})) { // k: 0 clumsy, 1 good, 1.3 perfect
+  const F = w.F || {}, see = Math.max(.02, .30 - k * .2), noise = Math.max(0, .75 - k * .62); let best = null, bs = 1e9; for (const m of w.items) { if (!m.on || m.age < see || m.kind === 'hat' && 0) continue; if (m.bad || (F.only && m.kind !== F.only) || (F.own && m.own !== p.i) || (F.lanes && m.own !== p.i)) continue; if (m.y < R.base - .4) continue; const eta = Math.max(0, m.tc - w.ot); along(m.path, m.tc, o); const lx = o.x, d = Math.max(0, Math.abs(lx - p.x) - .4); if (w.o.mode === 'party' && d / R.keySpeed > eta + .12) continue; let c = eta + (w.o.mode === 'party' ? d * .05 : 0); if (m.free && w.o.mode !== 'party') c += 1.2; if (w.o.mode === 'party' && !F.lanes && !F.own) for (const q of w.players) if (q !== p && !q.out && Math.abs(q.x - lx) < Math.abs(p.x - lx) - .3) c += .45; if (c < bs) { bs = c; best = m; } }
+  let tx = p.x; if (best) { along(best.path, best.tc, o); if (mem.id !== best.id) { mem.id = best.id; mem.n = (w.r2 ? w.r2() : Math.random() * 2 - 1) * noise * (Math.random() < .25 ? 1.8 : .8); } tx = o.x + mem.n; } else if (w.throwers[0].on && w.o.mode !== 'party' && k > .8) tx = p.x + (w.throwers[0].x - p.x) * .3;
+  for (const m of w.items) if (m.on && m.bad && Math.abs(m.x - p.x) < 1.35 && m.y < 5.2 && m.y > R.base - .4) { const d = p.x > m.x ? 1 : -1; if (Math.abs(tx - m.x) < 1.35) tx = m.x + d * 1.45; }
+  const d = tx - p.x, mv = Math.abs(d) < .05 ? 0 : Math.max(-1, Math.min(1, d * 9)); return { x: (F.mirror ? -1 : 1) * mv * (k < .5 ? .75 : 1) };
+}

@@ -2020,6 +2020,15 @@
       "readme": "Guard seven glass domes on a glowing reef with three snail-shell guns as trawlers pass lower each time; a lost dome goes dark until you light it again: five 4K places, ten bosses, endless, boss rush, score attack and two players.",
       "added": "2026-12-26",
       "size": 79105695
+    },
+    {
+      "id": "souffle-tower",
+      "name": "SOUFFLE",
+      "title": "Soufflé Tower",
+      "path": "games/souffle-tower/index.html",
+      "readme": "A plush red panda catches flaming soufflés thrown off a clock tower by a furious plush chef: five places, eight speeds, 24 quick events, one to four players, up to 4K.",
+      "added": "2026-12-26",
+      "size": 37238429
     }
   ]
 }

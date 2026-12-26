@@ -1,0 +1,1 @@
+cd /home/claude/st/app && rm -rf pack-final && node build.mjs win32 final > /tmp/pack.log 2>&1; D=/home/claude/st/out/zip; rm -rf $D; mkdir -p $D; mv pack-final/SouffleTower-win32-x64 $D/files; cp kit/* $D/; cp ../game/LICENSES.txt $D/; cd $D; rm -f ../SouffleTower-Windows-Final.zip; zip -q -r -5 ../SouffleTower-Windows-Final.zip . ; ls -la ../*.zip; tail -3 /tmp/pack.log

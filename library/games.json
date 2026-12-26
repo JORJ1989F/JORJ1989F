@@ -25101,6 +25101,74 @@
      "Dot has news"
     ]
    ]
+  },
+  {
+   "id": "souffle-tower",
+   "title": "Soufflé Tower",
+   "path": "../games/souffle-tower/index.html",
+   "manual": "manuals/books/souffle-tower.txt",
+   "tagline": "Slide a wobbling stack of dishes under flaming soufflés while a furious plush chef throws them off a clock tower.",
+   "kind": "game",
+   "categories": [
+    "Arcade and collections"
+   ],
+   "tags": [
+    "Arcade",
+    "Reflexes",
+    "Multiplayer",
+    "3D",
+    "Plush"
+   ],
+   "keywords": [
+    "4k",
+    "catch",
+    "reflex",
+    "party",
+    "tower",
+    "chef",
+    "bakery",
+    "plush animals",
+    "controller",
+    "offline"
+   ],
+   "genres": [
+    "Arcade",
+    "Party"
+   ],
+   "added": "2026-12-26",
+   "input": [
+    "Mouse",
+    "Keyboard",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../games/souffle-tower/art/cover.jpg",
+   "spine": {
+    "bg": "#4a2f20",
+    "ink": "#fff4dc",
+    "font": "../games/souffle-tower/art/title.woff2",
+    "size": 0.95
+   },
+   "hero": "../games/souffle-tower/art/hero.jpg",
+   "shots": [
+    [
+     "../games/souffle-tower/art/shot1.jpg",
+     "The Courtyard, before he gets angry"
+    ],
+    [
+     "../games/souffle-tower/art/shot2.jpg",
+     "The Clock Face, in the rain"
+    ],
+    [
+     "../games/souffle-tower/art/shot3.jpg",
+     "The Banquet Hall"
+    ],
+    [
+     "../games/souffle-tower/art/shot4.jpg",
+     "Kitchen Cup, with two throwers at once"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr."
   }
  ]
 }

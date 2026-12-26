@@ -1,0 +1,8 @@
+{"scenes":{
+"intro":{"pic":"s0","lines":[["valdo","Apprentice! You want a hat like mine?"],["remy","Yes, Chef. Very much, Chef."],["valdo","Then catch my soufflés. All of them!"]]},
+"yard":{"pic":"s1","lines":[["odile","HONK! He caught them! Let me throw!"],["remy","There are two of you?"],["valdo","Odile! Up the stairs! We throw together!"]]},
+"landing":{"pic":"s2","lines":[["remy","That was my grandmother's dish."],["odile","Oh. Sorry. Honk."],["remy","She would have kept going."]]},
+"bells":{"pic":"s3","lines":[["remy","A letter. The palace sent them back?"],["odile","Every one. Flat. He never got over it."],["remy","So nobody has ever caught one for him."]]},
+"clock":{"pic":"s4","lines":[["remy","I am wet, and I have one dish left."],["odile","Take mine. Do not tell him."],["remy","Thank you. One more floor, then."]]},
+"end":{"pic":"s5","lines":[["valdo","You caught it. It did not fall. HA!"],["valdo","Take the hat, Chef Remy. It is yours."],["remy","It is much too big."],["valdo","So was the job!"]]}},
+"barks":{"valdo":{"order":["Again!","Faster!","More butter! More fire!","Catch THIS!","Hot plate!","You are too calm!","From the top!","Behind you! No? Fine!"],"miss":["Ha! On the floor!","That was my best one!","Look at it. Look!","And you want a hat?"],"rest":["I am resting. Eat sugar.","Five seconds. Then war."],"bounce":["No! It bounced!"],"saved":["What? WHAT?","That does not count!"],"fake":["Ha! Nothing!"],"grand":["The big one. For the king!"]},"odile":{"order":["HONK!","My turn!","Mind your head!","Left! No, my left!"],"miss":["Splat!","Honk honk honk!"],"saved":["He got it!"]}}}
