@@ -1858,6 +1858,15 @@
       "kind": "app",
       "added": "2026-12-25",
       "size": 535471
+    },
+    {
+      "id": "mothglass",
+      "name": "MOTH",
+      "title": "Mothglass",
+      "path": "games/mothglass/index.html",
+      "readme": "Roll a plush fox's lamp cart along the rail and shoot stained-glass moths that split in two and dive to the beat: five frozen 4K places, ten bosses, endless, boss rush, score attack and two players.",
+      "added": "2026-12-25",
+      "size": 63390563
     }
   ]
 }

@@ -1,0 +1,1 @@
+{"name":"mothglass","productName":"Mothglass","version":"1.0.0","description":"Mothglass. Produced by Jack Orville Rose Jr","author":"Produced by Jack Orville Rose Jr","license":"UNLICENSED","private":true,"main":"main.js","devDependencies":{"@electron/packager":"^20.3.1","electron":"^45.8.2"}}
