@@ -1,0 +1,55 @@
+OPENING MONDAY
+Produced by Jack Orville Rose Jr
+
+This game is an original work. It has no connection with any other hunting game, or with any
+state agency. Parts made by other people, and the terms they come under:
+
+MAP DATA
+  Woods, fields, streams, lakes, roads, power lines and place names come from OpenStreetMap.
+  (c) OpenStreetMap contributors, available under the Open Database License (ODbL) 1.0.
+  https://www.openstreetmap.org/copyright   https://opendatacommons.org/licenses/odbl/1-0/
+  The files in maps/ are made from that data and are shared under the same license.
+  The shape of the hills is an estimate. It was worked out from the streams, the peaks and the
+  surveyed heights in the map data, not measured from the air. Do not use it to find your way.
+
+THREE.JS
+  vendor/three.js, MIT License. Copyright 2010-2026 three.js authors.
+  The full text is in vendor/LICENSE-three.txt.
+
+EZ-TREE
+  Some leaf and bark pictures in tex/ are made from EZ-Tree by Daniel Greenheck.
+
+  MIT License
+  
+  Copyright (c) 2024 Daniel Greenheck
+  
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+  
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+  
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE.
+
+GROUND, BARK AND BUILDING SURFACES
+  Made from photo surfaces by Poly Haven (polyhaven.com) and ambientCG (ambientcg.com),
+  both released to the public domain (CC0 1.0).
+
+HANDS
+  The gloved hands started from the MakeHuman base mesh, released to the public domain (CC0 1.0).
+
+FONT
+  National Park, SIL Open Font License 1.1. The full text is in fonts/OFL-NationalPark.txt.
+
+Season dates follow the 2026-27 West Virginia deer seasons as published by the West Virginia
+Division of Natural Resources. Check the current regulations before you hunt for real.

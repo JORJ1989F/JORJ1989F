@@ -20757,6 +20757,166 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr."
+  },
+  {
+   "id": "opening-monday",
+   "title": "Opening Monday",
+   "path": "../games/opening-monday/index.html",
+   "exit": "own",
+   "tagline": "Twenty days, twelve real West Virginia hunting grounds, and one buck that knows your boots.",
+   "kind": "game",
+   "categories": [
+    "Walking and exploring",
+    "Pets and animals"
+   ],
+   "keywords": [
+    "deer",
+    "hunting",
+    "whitetail",
+    "buck",
+    "west virginia",
+    "appalachia",
+    "forest",
+    "woods",
+    "bow",
+    "crossbow",
+    "rifle",
+    "muzzleloader",
+    "tree stand",
+    "trail camera",
+    "tracking",
+    "wind",
+    "autumn",
+    "snow",
+    "real map",
+    "first person",
+    "realistic",
+    "3d",
+    "4k",
+    "stealth"
+   ],
+   "genres": [
+    "Hunting",
+    "Simulation",
+    "Exploration"
+   ],
+   "version": "1.0",
+   "added": "2026-12-26",
+   "input": [
+    "Keyboard and mouse",
+    "Controller",
+    "Touch"
+   ],
+   "readme": "A realistic 3D deer season on twelve real West Virginia hunting grounds: bow, crossbow, muzzleloader and rifle, wind, trail cameras, tree stands and blood trails, up to 4K.",
+   "cover": "../games/opening-monday/art/cover.jpg",
+   "spine": {
+    "bg": "#3b2413",
+    "ink": "#efc45c",
+    "font": "../games/opening-monday/fonts/national-park-latin-700-normal.woff2"
+   },
+   "hero": "../games/opening-monday/art/hero.jpg",
+   "shots": [
+    [
+     "../games/opening-monday/art/shot1.jpg",
+     "Kicker, eleven points, tagged in the tall grass"
+    ],
+    [
+     "../games/opening-monday/art/shot2.jpg",
+     "Full draw at nineteen yards"
+    ],
+    [
+     "../games/opening-monday/art/shot3.jpg",
+     "Six yards up, with your scent riding over their heads"
+    ],
+    [
+     "../games/opening-monday/art/shot4.jpg",
+     "The New River Gorge from the water"
+    ],
+    [
+     "../games/opening-monday/art/shot5.jpg",
+     "Cranberry in December"
+    ],
+    [
+     "../games/opening-monday/art/shot6.jpg",
+     "Dolly Sods in the fall"
+    ],
+    [
+     "../games/opening-monday/art/shot7.jpg",
+     "The rifle scope on opening morning"
+    ],
+    [
+     "../games/opening-monday/art/shot8.jpg",
+     "Every ground has a real map to fold out"
+    ]
+   ],
+   "about": [
+    "In West Virginia the Monday before Thanksgiving is a holiday, whatever the calendar says. This is a whole deer season around it: scouting in September, bow days while the maples turn, opening Monday with a rifle, and the last cold hunt in January.",
+    "The twelve grounds are real places. The woods, fields, streams, roads and power lines come from OpenStreetMap, and the hills are worked out from the streams and surveyed heights. Every buck has his own rack, his own trails and a name, and the ones you let walk come back a year older.",
+    "Deer live by nose, ear and eye. Let milkweed go to see where your scent is drifting, sit still, wait for a broadside shot, then follow the blood. If you would rather leave the gun at home, Just walk lets you do that too."
+   ],
+   "features": [
+    "Twelve real hunting grounds, each about a mile and a half across",
+    "Twenty days from September to January, with leaves that turn and drop, fog, rain and snow",
+    "Bow, crossbow, muzzleloader and bolt rifle, each legal in its own season",
+    "Deer that feed, bed, chase and slip away downwind",
+    "Trail cameras that bring back pictures of the bucks that live there",
+    "A wall for the ones you tag",
+    "Four picture levels, up to 4K Ultra",
+    "Works with keyboard and mouse, a controller or a phone"
+   ],
+   "controls": [
+    [
+     "Walk, look",
+     "Sticks",
+     "WASD, mouse"
+    ],
+    [
+     "Aim or draw",
+     "LT",
+     "Right mouse"
+    ],
+    [
+     "Shoot",
+     "RT",
+     "Left mouse"
+    ],
+    [
+     "Hold breath",
+     "Left stick click",
+     "Shift"
+    ],
+    [
+     "Binoculars",
+     "Y",
+     "B"
+    ],
+    [
+     "Use, tag, climb",
+     "A",
+     "E"
+    ],
+    [
+     "Milkweed",
+     "LB",
+     "Q"
+    ],
+    [
+     "Call",
+     "RB",
+     "G"
+    ],
+    [
+     "Let time pass",
+     "D-pad down",
+     "Hold T"
+    ],
+    [
+     "Map",
+     "D-pad up",
+     "M"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr."
   }
  ]
 }
