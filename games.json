@@ -1921,6 +1921,15 @@
       "readme": "Glide, tumble and chime through nine big 3D maps that wake up as you play: night turns to morning, the sea drains away, winter melts. Three games, three bosses, up to 4K.",
       "added": "2026-12-25",
       "size": 1320180
+    },
+    {
+      "id": "shardfolk",
+      "name": "SHARD",
+      "title": "Shardfolk",
+      "path": "games/shardfolk/index.html",
+      "readme": "Three original 3D games in one, up to 4K: a platform fighter where stone creatures chip and shatter, a kart racer, and a magnetic racer you can flip upside down. 18 maps and 100 robots to battle or race.",
+      "added": "2026-12-25",
+      "size": 24447571
     }
   ]
 }

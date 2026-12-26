@@ -20455,6 +20455,59 @@
     "More games"
    ],
    "credits": "Produced by Jack Orville Rose Jr."
+  },
+  {
+   "id": "shardfolk",
+   "title": "Shardfolk",
+   "path": "../games/shardfolk/index.html",
+   "tagline": "A platform fighter, a kart racer and a magnetic racer, with 18 maps and 100 robots to battle or race.",
+   "kind": "game",
+   "categories": [
+    "Racing"
+   ],
+   "keywords": [
+    "trilogy",
+    "4k",
+    "fighter",
+    "karts",
+    "robots",
+    "crystals",
+    "split screen",
+    "magnetic"
+   ],
+   "genres": [
+    "Platform fighter",
+    "Racing"
+   ],
+   "added": "2026-12-25",
+   "input": [
+    "Keyboard",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../games/shardfolk/art/cover.jpg",
+   "spine": {
+    "bg": "#ffc83d",
+    "ink": "#231a04",
+    "font": "../games/shardfolk/fonts/dela-gothic-one-latin-400-normal.woff2",
+    "size": 0.9
+   },
+   "hero": "../games/shardfolk/art/hero.jpg",
+   "shots": [
+    [
+     "../games/shardfolk/art/shot1.jpg",
+     "Splitrock, the platform fighter"
+    ],
+    [
+     "../games/shardfolk/art/shot2.jpg",
+     "Lodeway, the magnetic racer"
+    ],
+    [
+     "../games/shardfolk/art/shot3.jpg",
+     "Some of the Hundred"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr."
   }
  ]
 }
