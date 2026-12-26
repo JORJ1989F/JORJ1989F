@@ -16,7 +16,7 @@ def C(a,b,ra,rb=None):
     a,b=V(*a),V(*b); rb=ra if rb is None else rb; ab=b-a; L2=ab@ab
     def f(p): t=np.clip((p-a)@ab/L2,0,1); return np.linalg.norm(p-(a+t[:,None]*ab),axis=1)-(ra+(rb-ra)*t)
     m=max(ra,rb); f.box=(np.minimum(a,b)-m,np.maximum(a,b)+m); return f
-def P(pts,rs): return U(.03,*[C(pts[i],pts[i+1],rs[i],rs[i+1]) for i in range(len(pts)-1)])
+def P(pts,rs,k=.03): return U(k,*[C(pts[i],pts[i+1],rs[i],rs[i+1]) for i in range(len(pts)-1)])
 def B(c,s,r=.03,R=None):
     c=V(*c); s=V(*s)
     def f(p): q=p-c; q=q@R if R is not None else q; d=np.abs(q)-s+r; return np.linalg.norm(np.maximum(d,0),axis=1)+np.minimum(d.max(1),0)-r
@@ -91,7 +91,7 @@ class Toy:
         c=V(*c)
         if white: s.add(bone,E(c-V(.012,0,0),(r*1.0,r*1.5,r*1.45)),white,fur=.35,res=r*.28,mirror=mirror)
         s.add(bone,E(c,(r*.75,r,r)),col,fur=0,mat='gloss',res=r*.22,mirror=mirror)
-    def thread(s,bone,pts,r=.008,col='#17110d',mirror=False): s.add(bone,P([tuple(p) for p in pts],[r]*len(pts)),col,fur=0,mat='cloth',res=r*.8,mirror=mirror)
+    def thread(s,bone,pts,r=.008,col='#17110d',mirror=False,k=.03): s.add(bone,P([tuple(p) for p in pts],[r]*len(pts),k),col,fur=0,mat='cloth',res=r*.8,mirror=mirror)
     def save(s,out):
         off=0; A=[[] for _ in range(8)]; T=[]
         for p in s.parts:

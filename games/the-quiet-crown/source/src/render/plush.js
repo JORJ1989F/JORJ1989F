@@ -32,7 +32,7 @@ function plushMat(shell, o) {
       varying vec3 vBind; varying vec3 vBN; varying vec4 vPaint; varying vec2 vKind; varying float vLayer; uniform sampler2D fc; uniform sampler2D fn; uniform sampler2D cn; uniform sampler2D hair; uniform vec3 tint; uniform float flash, fabric, dens, wet, glow; float gK; vec3 gB;
       vec4 tri(sampler2D t, vec3 p, vec3 b){ return texture2D(t, p.zy)*b.x + texture2D(t, p.xz)*b.y + texture2D(t, p.xy)*b.z; }`)
       .replace('#include <map_fragment>', `
-      gK = floor(vKind.x * 255. / 36. + .5); gB = pow(abs(normalize(vBN)), vec3(5.)); gB /= gB.x + gB.y + gB.z; vec3 col = pow(vPaint.rgb, vec3(2.2));
+      gK = floor(vKind.x * 255. / 36. + .5); gB = pow(abs(normalize(vBN)), vec3(5.)); gB /= gB.x + gB.y + gB.z; vec3 col = pow(max(vPaint.rgb, vec3(0.)), vec3(2.2));
       #ifdef SHELL
         if (vPaint.a < .12) discard; vec4 h = tri(hair, vBind * dens * .8, gB); if (h.r < vLayer * .8 - .02) discard; col *= mix(.62, 1.22, vLayer) * (.8 + .35 * h.g);
       #else
