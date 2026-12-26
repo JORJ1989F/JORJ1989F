@@ -16,8 +16,9 @@ From Poly Haven, https://polyhaven.com, and ambientCG, https://ambientcg.com, re
 https://creativecommons.org/publicdomain/zero/1.0/
 They were retoned, combined and repacked. Some, such as sand, ice, snow and small plants, were painted in code.
 
-PEOPLE (mdl/p_*.glb, where used)
-Shaped from the MakeHuman base mesh, CC0 1.0 (public domain). https://www.makehumancommunity.org
+PEOPLE AND HOW THEY MOVE (../shared/streetlife/people)
+Microsoft Rocketbox avatars and motion-capture clips. Copyright 2020 Microsoft. MIT License, in ../shared/streetlife/LICENSE-people.txt.
+https://github.com/microsoft/Microsoft-Rocketbox
 
 LETTERING (fonts/, where used)
 SIL Open Font License 1.1. The license text is in the fonts folder.
