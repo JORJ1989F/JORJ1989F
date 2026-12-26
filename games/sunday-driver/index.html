@@ -2757,7 +2757,7 @@ function toggleWalk(){
  if(Math.abs(S.vF)>3){flash('Stop the car first, then press E to get out',2);return;}
  const v=curV;parked={v,g:PR.g,x:S.x,z:S.z,h:S.h,health:S.health,fuel:S.fuel,dead:S.dead};
  const off=v.dim[0]/2+1.3,x=S.x+Math.cos(S.h)*off,z=S.z-Math.sin(S.h)*off;
- PR=null;keepParked=true;spawnPlayer(vByName('Runner'),x,z,S.h);keepParked=false;flash('Walking — press E near your '+v.name+' to get back in',2.5);}
+ PR=null;keepParked=true;spawnPlayer(vByName('Runner'),x,z,S.h);keepParked=false;flash('Walking. '+(matchMedia('(pointer: coarse)').matches?'Tap PICK':'Press E')+' near your '+v.name+' to get back in',2.5);}
 function setMission(h){const e=$('mission');if(!e)return;e.innerHTML=h;e.style.display=h?'block':'none';}
 
 // ================= ROLE MISSIONS =================
@@ -3843,7 +3843,7 @@ function setSplashCar(v){splashScene.remove(splashCar.g);splashCar=buildVehicle(
 function setState(s){state=s;['splash','results'].forEach(id=>show(id,false));disp('hud',s==='play'?'block':'none');window.HUB&&window.HUB.sync(s);
 }
 function showResults(t,h){setTxt('resTitle',t);setHTML('resBody',h);setState('results');show('results',true);}
-const PAGES={About:`<h3>Sunday Driver</h3><p>A free-roam rideshare and racing sandbox in a 4.5 km procedural city with four districts: Downtown, Countryside, Coast and Desert. Every model and texture is built in code from primitives and canvas drawings.</p>
+const PAGES={About:`<h3>Sunday Driver</h3><p>A free-roam rideshare and racing sandbox in a 4.5 km city with four districts: Downtown, Countryside, Coast and Desert.</p>
 <h3>HOW TO PLAY</h3><p>Glowing cyan beacons are riders. Stop beside one and press <b>E</b>, follow the yellow route to the orange gate and press <b>E</b> again. Fast drop-offs earn tips. Duty vehicles (bus, school bus, taxi, police, ambulance, fire) start missions with <b>F</b>. Collect 24 gems and spot 50 birds and 50 plants.</p>
 <h3>RULES OF THE ROAD</h3><p>AI traffic obeys lights, stop signs and limits. Red lights, stop-sign violations, crashes and hitting people cost money and raise your wanted level. At 2 stars police chase you; break line of sight for 20 s to escape. Refuel at gas stations and repair at garages, or press R to reset ($50).</p>
 <h3>CONTROLS</h3><p>WASD/Arrows drive · Space handbrake · E pick up/drop/spray · F duty · Q siren (wail/yelp/off) · C camera · U mph/kph · R reset · Tab map · M mute · Esc pause · Shift/Ctrl pitch for planes · On foot: WASD, mouse look, Shift sprint, Space jump, X crouch, Z emote, Y yell, L light, N auto-walk · J almanac</p>`

@@ -14,5 +14,5 @@ thumbInit($('#thc'));renderHotbar();renderInHand();uiMode();$('#bSnd').textConte
 if(!MOBILE){$('#drawer').classList.add('open');}renderDrawer();
 renderer.setAnimationLoop(frame);
 $('#load').remove();
-setTimeout(()=>toast(loadedSave?'Welcome back — the shop is as you left it.':'You’re in the shop. Walk to the bench (WASD + mouse) or press B. Scraps are in the yellow-signed bin; salvage is in the back corner.',6500),500);
+setTimeout(()=>toast(loadedSave?'Welcome back — the shop is as you left it.':'You’re in the shop. '+(matchMedia('(pointer:coarse)').matches?'Tap Work at bench to start.':'Walk to the bench (WASD + mouse) or press B.')+' Scraps are in the yellow-signed bin; salvage is in the back corner.',6500),500);
 $('#tabOpen').addEventListener('click',()=>openDrawer());

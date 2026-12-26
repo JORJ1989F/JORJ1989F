@@ -5765,7 +5765,7 @@ document.addEventListener('click',e=>{
 const _showTitleV24=showTitle;
 showTitle=function(){
  _showTitleV24.apply(null,arguments);
- const t=document.getElementById('title');if(!t||t.querySelector('#verChip'))return;
+ const t=document.getElementById('title');if(!t||t.querySelector('#verChip')||matchMedia('(pointer: coarse)').matches)return;
  const c=document.createElement('div');c.id='verChip';c.style.cssText='margin-top:14px;font-size:12px;color:var(--dim);text-align:center';
  c.innerHTML=`Press <kbd>F1</kbd> in game for controls · interface options live in the Esc menu`;t.appendChild(c)};
 if(typeof screen!=='undefined'&&screen==='title')showTitle();

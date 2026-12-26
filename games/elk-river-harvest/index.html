@@ -177,7 +177,7 @@ html,body{background:#1B170F}
 
 /* ---- loading + start: the map sheet ---- */
 #loading,#start{background:var(--paper);color:var(--ink);align-items:flex-start;justify-content:center;text-align:left;padding:0 max(24px,8vw)}
-#start{background:rgba(241,234,218,.97)}
+#start{background:rgba(241,234,218,.97);justify-content:safe center;overflow:auto}
 .title{font:700 clamp(44px,8vw,92px)/.92 var(--f-title);letter-spacing:.08em;color:var(--ink);padding-bottom:10px;border-bottom:4px double var(--ink);max-width:14ch}
 .title em{color:var(--ink);font-weight:400}
 .sub{color:var(--ink-2);font:italic 400 17px/1.5 var(--f-body);margin:14px 0 26px;max-width:560px}
@@ -192,6 +192,7 @@ html,body{background:#1B170F}
 #pause{background:rgba(23,19,12,.62);backdrop-filter:none}
 #panel{background:var(--paper);color:var(--ink);border:1px solid var(--ink);border-radius:2px;box-shadow:0 24px 60px rgba(0,0,0,.55)}
 #side{background:var(--paper-2);border-right:1px solid var(--ink);padding:18px 0}
+@media(max-height:480px) and (orientation:landscape){#start .title{font-size:34px;line-height:1.05;margin-top:12px}#start .cta{padding:9px 26px}}
 #side h1{font:700 24px/1 var(--f-title);letter-spacing:.12em;color:var(--ink);margin:0 16px 16px;padding-bottom:8px;border-bottom:3px double var(--ink)}
 #side h1 em{color:var(--ink-2);font:italic 400 13px var(--f-body);letter-spacing:.02em;text-transform:none;margin-top:4px}
 .tab{border-radius:0;color:var(--ink-2);padding:11px 16px;border-left:4px solid transparent;font-weight:500}
@@ -357,6 +358,7 @@ table.k td:first-child{color:var(--contour);font:700 14px var(--f-title);letter-
 
 <script src="./vendor/three.min.js"></script>
 <script src="game.js"></script>
+<script src="touch.js"></script>
 <noscript>Map data © OpenStreetMap contributors (ODbL)</noscript>
 </body>
 </html>

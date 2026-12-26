@@ -181,7 +181,7 @@ setTimeout(function(){if(!window.__ok)window.__fail('The 3D engine has not loade
     <button data-open="m-manual">Service manual</button>
   </div>
   <p class="disc sm">This simulator is educational. Real work involving electricity, gas, structure, refrigerants, and excavation can injure or kill. Follow local codes, pull permits, and hire licensed professionals where required.</p>
-  <p class="sm dim">Click the view to capture the mouse, or drag to look. WASD to walk, E to use, Q for tools, X to explain what you are looking at. A gamepad and touch screens work too.</p>
+  <p class="sm dim" id="howto">Click the view to capture the mouse, or drag to look. WASD to walk, E to use, Q for tools, X to explain what you are looking at. A gamepad and touch screens work too.</p>
   <div class="row"><button id="b-lib2">Back to the library</button><span style="font-size:14px;margin-left:auto;align-self:center">Produced by Jack Orville Rose Jr</span></div>
 </div></div>
 <div class="modal" id="m-call"><div class="box" style="width:min(560px,96vw)"><div class="haz"></div><div id="callbody"></div></div></div>
@@ -239,7 +239,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const clamp=(v,a,b)=>v<a?a:v>b?b:v, NM=1.3558, D2R=Math.PI/180;
 const rng=seed=>()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
 const isTouch=matchMedia('(pointer:coarse)').matches;
-if(isTouch)document.body.classList.add('touch');
+if(isTouch){document.body.classList.add('touch');addEventListener('DOMContentLoaded',()=>{const w=document.getElementById('howto');if(w)w.textContent='Slide the square on the left to walk. Drag the view to look. Tap Use on what is in front of you, and Explain to learn about it.'})}
 
 /* ================= CONTENT DATA ================= */
 const HEX={};
