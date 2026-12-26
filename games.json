@@ -714,9 +714,9 @@
       "name": "LODGE",
       "title": "Lodgepole",
       "path": "games/lodgepole/index.html",
-      "readme": "Live off grid in a ten-by-ten cabin with a dog named Tick. Hunt, fish, gig frogs, trap and cook through four seasons. Treat your own wounds, wear warm clothes, learn 18 wild plants, and explore a valley with 18 places to find.",
+      "readme": "Live off grid in a ten-by-ten cabin with a dog named Tick. Hunt, fish, trap, cook, forge and build through four seasons, sleep under snow blocks or behind a palisade, and explore a valley with 26 places to find. Something lives on the hill, the radio knows about it, and there are four ways it can end. The hill people can be switched off.",
       "added": "2026-12-25",
-      "size": 23075918
+      "size": 28232030
     },
     {
       "id": "manufacturing-point",
@@ -924,6 +924,15 @@
       "readme": "263 games in one cupboard: cards, dice, chess, sudoku, word games, roulette, puzzles, quizzes, reflexes and a full arcade, on real-looking 3D tables, with menus in walnut and leather. Solitaire is played by dragging the cards.",
       "added": "2026-12-25",
       "size": 19926877
+    },
+    {
+      "id": "plush-bedlam-99",
+      "name": "PLUSH",
+      "title": "Plush Bedlam '99",
+      "path": "games/plush-bedlam-99/index.html",
+      "readme": "Late-1990s arcade wrestling where all 192 brawlers are stuffed animals, led by the Seamrippers toys",
+      "added": "2026-12-26",
+      "size": 9711351
     },
     {
       "id": "plush-valley",
