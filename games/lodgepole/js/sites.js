@@ -17,5 +17,6 @@ export const SITES = [
   { id: 'cairn', n: 'Survey cairn', x: 150, z: 262, rot: 0, clr: 8, gr: 1.6, r: 12 },
   { id: 'truck', n: 'The truck', x: 462, z: 26, rot: 1.9, clr: 8, gr: 3.4, flat: 5, r: 18 },
   { id: 'donkey', n: 'Steam donkey', x: -176, z: 300, rot: .4, clr: 9, gr: 4, flat: 5, r: 17 },
-  { id: 'glass', n: 'Black glass hill', x: -430, z: 72, rot: 0, clr: 9, gr: 3, r: 14 }];
+  { id: 'glass', n: 'Black glass hill', x: -430, z: 72, rot: 0, clr: 9, gr: 3, r: 14 },
+  { id: 'blind', n: 'Duck blind', shore: 2.72, clr: 7, gr: 2.4, r: 12 }];
 export const site = id => SITES.find(s => s.id === id);

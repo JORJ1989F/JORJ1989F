@@ -28,3 +28,6 @@ They were retoned, combined and repacked for this game.
 TYPEFACES (fonts/)
 Barlow and Barlow Condensed, SIL Open Font License 1.1, in fonts/LICENSE-Barlow.txt.
 Kalam, SIL Open Font License 1.1, in fonts/LICENSE-Kalam.txt.
+
+Hands, arms and legs
+Shaped and posed from the MakeHuman base mesh and shape targets (makehumancommunity.org), released under CC0 1.0 (public domain).

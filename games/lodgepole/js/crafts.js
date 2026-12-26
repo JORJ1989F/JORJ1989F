@@ -16,7 +16,8 @@ export const COOK = [
   ['water', 1, { rawwater: 1 }, .16, 'pot', 'clear', 'Boil creek water'], ['tea', 1, { water: 1 }, .16, 'pot', 'tea'], ['coffee', 1, { beans0: 1, water: 1 }, .20, 'pot', 'coffee'],
   ['venisonC', 1, { venison: 1 }, .50, 'pan', 'steak'], ['hareC', 1, { hare: 1 }, .45, 'pan', 'steak'], ['troutC', 1, { trout: 1 }, .34, 'pan', 'fillet'], ['duckC', 1, { duck: 1 }, .55, 'pan', 'steak'], ['bearC', 1, { bearmeat: 1 }, .75, 'pan', 'steak'], ['mushC', 1, { mush: 2 }, .28, 'pan', 'shrooms'], ['greensC', 1, { greens: 2, fat: 1 }, .20, 'pan', 'shrooms'],
   ['stew', 2, { '#meat': 1, '#veg': 2, water: 1 }, .80, 'pot', 'stew'], ['chowder', 2, { trout: 1, root: 1, water: 1 }, .70, 'pot', 'chowder'], ['bread', 1, { flour: 1, water: 1 }, .35, 'pan', 'cake'], ['cake', 1, { flour: 1, berries: 3, fat: 1 }, .38, 'pan', 'cake'],
-  ['gameC', 1, { game: 1 }, .45, 'pan', 'steak']];
+  ['gameC', 1, { game: 1 }, .45, 'pan', 'steak'], ['frogC', 1, { frog: 2 }, .30, 'pan', 'fillet'], ['gooseC', 1, { goose: 1 }, .85, 'pan', 'steak'], ['camasC', 1, { camas: 3 }, 1.1, 'pan', 'cake'], ['balsamC', 1, { balsamroot: 1 }, .9, 'pan', 'cake'], ['morelC', 1, { morel: 3 }, .28, 'pan', 'fillet'], ['chantC', 1, { chant: 3 }, .28, 'pan', 'fillet'], ['nettleC', 1, { nettle: 2, water: 1 }, .25, 'pot', 'tea'],
+  ['wtea', 1, { willow: 1, water: 1 }, .25, 'pot', 'coffee'], ['ogtea', 1, { ogroot: 1, water: 1 }, .25, 'pot', 'coffee'], ['rtea', 1, { rosehip: 3, water: 1 }, .22, 'pot', 'tea'], ['coal', 2, { firewood: 1 }, .7, 'pan', 'steak', 'Burn wood down to charcoal']];
 export const VEG = ['root', 'mush', 'greens'];
 const LIQ = { clear: 0x7f98a0, tea: 0x6d7a2a, coffee: 0x1a0c06, stew: 0x5a2c14, chowder: 0xa08b66 };
 

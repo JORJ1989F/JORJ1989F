@@ -17,6 +17,8 @@ export const NOTES = {
   '@truck': 'Right where you left it. It has not missed you.',
   '@donkey': 'Eight tons of iron, dragged up here with its own cable. Then they just walked away from it.',
   '@glass': 'Black glass, all over the hill, sharper than any knife you own.',
+  '@blind': 'Four posts and a lot of reeds. Somebody sat here, very quiet, and was happy.',
+  blind: { title: 'Carved into the bench', body: '“Rules of the blind.\n\n1. Do not stand up.\n2. Do not talk. They cannot hear you but I can.\n3. Shoot in front of him. No. More in front.\n4. The dog gets the first one.”\n\nThere is an old side-by-side in the corner under an oilcloth. Somebody meant to come back for the next season.' },
   canoe: { title: 'A tin, soldered shut', body: 'Matches, some line, and a few hooks somebody tied by hand.\n\nOn the lid, scratched with a nail:\n\n“Borrow it if you need it. Put it back.”\n\nThere is a hole in the bottom you could put your boot through. You put the lid back on anyway.' },
   hut: { title: 'Pencil on the wall, above the pegs', body: '“To who finds this.\n\nThe rifle shoots two fingers high and it will knock you down if you let it. I have left it oiled. There are six shells and I was saving them for no reason I can now remember.\n\nIt makes a lot of noise. I got so I did not like to use it. You fire that thing and the whole valley leaves for the day, and then it is just you.\n\nThe snares are better company.”' },
   camp: { title: 'A page torn from a spiral notebook', body: '“Day 6. No elk. Dale says he saw one. Dale says a lot of things.\n\nDay 7. Snow. Dale has gone down for the truck.\n\nDay 8. Still snowing. Going down to see about Dale.”\n\nThere is no day 9. The coffee is still good.' },
