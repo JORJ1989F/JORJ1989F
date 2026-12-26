@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head><script src="../shared/hubpad.js" data-app="weird-games/games/neon-borough"></script><script src="../shared/remote.js" data-store="add" data-dir="neon-borough" data-paths="audio/"></script>
+<meta charset="utf-8">
+<meta name="author" content="Jack Orville Rose Jr">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d0c14">
+<title>Neon Borough Remastered</title>
+<!-- Produced by Jack Orville Rose Jr -->
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"../shared/city/lib/three.module.min.js","three/addons/":"../shared/city/lib/jsm/"}}</script>
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<canvas id="view" aria-label="The streets of Baybell"></canvas>
+<main class="game-frame">
+  <section class="job" aria-live="polite">
+    <div class="job-top"><span id="mission-count">JOB 00 / 25</span><span id="contact">WAITING ON A CALL</span></div>
+    <h2 id="mission-title">The city is yours, probably.</h2>
+    <p id="mission-line">Find a set of wheels.</p>
+    <span id="chapter" class="chapter">PROLOGUE</span>
+  </section>
+  <div class="purse"><b id="cash">$0000</b><div id="stars" class="stars" aria-label="Heat">☆☆☆☆☆</div></div>
+  <aside id="map-hud" class="map" aria-label="City map"><canvas id="map-canvas" width="320" height="320"></canvas><div class="map-foot"><b id="map-location">MAGS WHARF</b><span id="map-index">01 / 40</span><span id="map-region">WORLD MAP</span><span id="map-goal">FIND YOUR WAY</span></div></aside>
+  <div id="speed" class="speed" hidden><b>0</b><span>mph</span><i id="health"></i></div>
+  <div id="taxi-meter" class="taxi-meter"><span>Fare</span><b id="meter-fare">$10</b><div class="meter-track"><i id="meter-fill"></i></div><span id="meter-distance">READY FOR FARE</span></div>
+  <div id="taxi-speech" class="speech" aria-live="polite"><span class="speech-name">PASSENGER</span><span id="taxi-speech-line"></span></div>
+  <div id="friend-call" class="call" aria-live="assertive"><span class="call-top">Payphone ringing</span><b id="friend-caller">BAYBELL LOCAL</b><p id="friend-message">A friend wants a word.</p><div><button id="answer-call">Answer <kbd>E</kbd></button><button id="ignore-call">Ignore</button></div></div>
+  <div id="guidance-hud" class="guide"><button id="tip-cycle" aria-label="Show another tip">H</button><span id="guidance-text">Find your way around Baybell.</span></div>
+  <div id="toast" class="toast" aria-live="polite"></div>
+  <nav class="tools"><button id="city-board-button" aria-label="Open the city board" disabled>Jobs <kbd>J</kbd></button><button id="cam" aria-label="Change the camera">Camera <kbd>V</kbd></button><button id="pause-button" aria-label="Pause">Pause <kbd>P</kbd></button></nav>
+  <div class="touch" aria-label="Touch controls"><div class="pad"><button data-key="ArrowLeft" aria-label="Left">◀</button><button data-key="ArrowRight" aria-label="Right">▶</button></div><div class="pad"><button id="interact-touch" aria-label="Get in, get out, talk">E</button><button data-key="shift" aria-label="Brake or sprint">⇧</button><button data-key="ArrowDown" aria-label="Back">▼</button><button data-key="ArrowUp" aria-label="Go">▲</button></div></div>
+
+  <section id="activity-board" class="sheet board" hidden aria-labelledby="activity-title">
+    <header><span>The Baybell Ledger</span><button id="close-activity-board" aria-label="Close the board">Close</button></header>
+    <div id="activity-count" class="small">01 / 50 · 0 DONE</div><h2 id="activity-title">Frostline Dispatch</h2><div id="activity-contact" class="small">AUNTIE MAGS · NORTH</div>
+    <p id="activity-brief">Pick up the parcel and take it to the marked drop.</p><div id="activity-status" class="pay">$125 · AVAILABLE</div>
+    <div class="row"><button id="activity-prev" aria-label="Previous job">◀</button><button id="activity-accept" class="go">TAKE JOB</button><button id="activity-next" aria-label="Next job">▶</button></div>
+    <p class="plot">Rook’s first parcel carried a page from Madam Marlowe’s Quiet Tide ledger, a plan to force Baybell’s harbor neighborhoods out. Follow the clues through the four regions, keep the crew close, and get the proof to the people before the final run.</p>
+  </section>
+
+  <section id="pause-overlay" class="sheet pause" aria-hidden="true"><h2>Paused</h2><button id="resume-button" class="go">Resume</button>
+    <fieldset data-set="time"><legend>Sky</legend><button value="night">Night</button><button value="rain">Rain</button><button value="evening">Sunset</button><button value="day">Day</button></fieldset>
+    <fieldset data-set="cam"><legend>Camera</legend><button value="behind">Behind</button><button value="hood">Driver</button><button value="above">From above</button></fieldset>
+    <fieldset data-set="quality"><legend>Picture</legend><button value="auto">Auto</button><button value="low">Low</button><button value="medium">Medium</button><button value="high">High</button><button value="ultra">3840 wide</button></fieldset>
+    <button id="sound" class="line">Sound <span>ON</span></button>
+    <dl><dt>Drive or walk</dt><dd>W A S D or arrows</dd><dt>Brake, slide, sprint</dt><dd>Shift</dd><dt>Get in, get out, talk</dt><dd>E or Space</dd><dt>Look round</dt><dd>Drag the picture</dd><dt>City board, tip, camera</dt><dd>J, H, V</dd></dl>
+  </section>
+
+  <section id="title-screen" class="title"><p class="place">Baybell City, 1993</p><h1><span>Neon</span><span>Borough</span></h1><p class="tag">One pigeon. Twenty-five bad ideas.</p>
+    <div class="load"><span id="load-line">Laying the streets</span><i><b id="load-bar"></b></i></div>
+    <div class="modes"><button id="start" class="go">GAME MODE <span>▶</span></button><button id="taxi-start">TAXI MODE <span>▶</span></button><button id="new-run" class="quiet" hidden>New run</button></div>
+    <div id="reset-confirm" class="modes" hidden><span>Erase this save?</span><button id="confirm-reset">Erase</button><button id="cancel-reset">Keep it</button></div>
+    <p class="credit">Remastered. Produced by Jack Orville Rose Jr</p></section>
+
+  <section id="intro-screen" class="intro" aria-live="polite"><button id="skip-intro">Skip</button><div><p id="intro-chapter">A CITY AFTER DARK</p><h2 id="intro-title">Baybell never sleeps.</h2><p id="intro-caption"></p><div class="intro-track"><i id="intro-progress"></i></div><p id="intro-status"></p></div></section>
+</main>
+</body>
+</html>

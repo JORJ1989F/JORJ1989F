@@ -674,6 +674,15 @@
       "size": 2771163
     },
     {
+      "id": "liberty-95-remastered",
+      "name": "LIBERT3D",
+      "title": "Liberty ’95 Remastered",
+      "path": "games/liberty-95-remastered/index.html",
+      "readme": "Liberty ’95 in realistic 3D: twenty-five jobs in a West Virginia river town",
+      "added": "2026-12-26",
+      "size": 40322059
+    },
+    {
       "id": "living-rough",
       "name": "LIVING",
       "title": "Living Rough",
@@ -753,6 +762,15 @@
       "readme": "Taxi jobs and trouble in a neon harbor city, 1993",
       "added": "2026-12-25",
       "size": 450003
+    },
+    {
+      "id": "neon-borough-remastered",
+      "name": "NEON3D",
+      "title": "Neon Borough Remastered",
+      "path": "games/neon-borough-remastered/index.html",
+      "readme": "Neon Borough in realistic 3D: story jobs, a taxi and forty neighborhoods after dark",
+      "added": "2026-12-26",
+      "size": 40114424
     },
     {
       "id": "night-and-day",

@@ -1,0 +1,44 @@
+logo LIBERTY / ’95 // Remastered
+code lib95
+band #e8a417
+frame #7a2a1c
+deep #1f4d77
+icon car
+save Your job and your cash are saved as you go. A first run brings over your save from the first Liberty ’95.
+warn Contains flashing police lights and a shaking camera.
+= story Somebody Else’s Briefcase
+You came to Liberty in the fall of 1995 with a red jacket and more nerve than money. The hills were on fire with leaves. The parking was a disgrace.
+A payphone rang. You were the only one near it.
+" "Vinny Tuna," said the phone. "I have lost a briefcase, and my aunt cannot find out."
+" There were twenty-four more calls after that.
+= quest Twenty-Five Small Favors
+fig 0 right
+**Start story** runs through twenty-five jobs for five callers with bad ideas.
+**Taxi shift** puts you in Cab 12, one fare after another, for as long as you like.
+**Watch a demo** lets the computer drive. You can slow it down or speed it up.
+$ The jobs, the callers and the jokes are from the first game. The town is new.
+# How a Job Works
+The ticket at the top says what to do. Drive to the gold **P** and pick the thing up. Then take it to the green **D**.
+Yellow arrows on the road show the way. The map in the corner draws the same route.
+$ Each job pays a little more than the last. Loose bills lying in the street are worth $10 each.
+# Finding a Car
+You start on foot. Walk up to any car and press the button to get in. Press it again to get out, once you have slowed down.
+! The first time you borrow a particular car, the police get a call about it.
+# Police
+fig 2
+Every star is one more police car looking for you. If one gets close, it takes $15.
++ star Getting stars: Borrowing cars, bumping people and hitting walls at speed.
++ map Losing them: Stay well away for thirteen seconds and one star goes out. Four bridges cross the big river, so use them.
+Later jobs start with a star or two already lit.
+# Around Town
+| District | What is there |
+| Downtown | Towers, the ballpark, and Capitol Market with its pumpkins |
+| Elk City and the West Side | Brick shops, theaters and old houses |
+| East End and the Capitol | The gold dome. You can see it from most places |
+| South Hills and Kanawha City | Porches, picket fences and motels |
+| North Charleston | Warehouses and coal cars |
+Coal barges come down the river all day, and the Miss Elk is tied up below the steps.
+# Pictures and Cameras
+The pause menu has day, sunset, night and rain. Look from behind the car, from the driver’s seat, or from above, as in the first game.
+**Picture** goes from Low up to 3840 wide. Leave it on Auto and it eases off by itself if things slow down.
+controls

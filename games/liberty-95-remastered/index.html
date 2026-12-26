@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head><script src="../shared/hubpad.js" data-app="weird-games/games/liberty-95"></script>
+<meta charset="utf-8">
+<meta name="author" content="Jack Orville Rose Jr">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1c1a16">
+<title>Liberty ’95 Remastered</title>
+<!-- Produced by Jack Orville Rose Jr -->
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"../shared/city/lib/three.module.min.js","three/addons/":"../shared/city/lib/jsm/"}}</script>
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<canvas id="view" aria-label="The streets of Liberty"></canvas>
+<main class="game-frame">
+  <section class="ticket" aria-live="polite"><p id="h-job">Job 01 of 25</p><h2 id="h-name">A Tuna in Trouble</h2><p id="h-goal"></p></section>
+  <div class="purse"><b id="h-cash">$125</b><div id="h-heat" role="img" aria-label="Police heat 0 of 5"></div></div>
+  <aside class="atlas"><canvas id="map" width="340" height="300" aria-label="Road map"></canvas><p id="h-area">Downtown</p></aside>
+  <div id="speed" class="speed" hidden><b>0</b> mph</div>
+  <div id="toast" class="toast" role="status"></div>
+  <nav class="tools"><button id="t-cam">Camera <kbd>V</kbd></button><button id="t-pause">Pause <kbd>P</kbd></button></nav>
+  <div class="touch"><div id="stick" class="stick" aria-hidden="true"><i></i></div><div class="pads"><button id="t-brake">Brake</button><button id="t-get">Get in<br>or out</button></div></div>
+  <div id="demo-bar" class="demo-bar"><span>The computer is driving</span><button id="d-slow" aria-label="Slower">−</button><b id="d-speed">1×</b><button id="d-fast" aria-label="Faster">+</button><button id="d-end">Stop</button></div>
+
+  <section id="title" class="title on"><h1>Liberty<em>’95</em></h1><p class="tag">The city is yours. The parking is not.</p>
+    <div class="load"><span id="load-line">Laying the streets</span><i><b id="load-bar"></b></i></div>
+    <div class="menu"><button id="start" class="go">Start story</button><button id="taxi">Taxi shift</button><button id="demo">Watch a demo</button></div>
+    <p id="t-save" class="small"></p><p class="credit">Remastered. Produced by Jack Orville Rose Jr</p></section>
+
+  <section id="brief" class="card"><div class="no">No. <span id="b-num">01</span></div><p class="small">A call from <b id="b-who">Vinny Tuna</b></p><h2 id="b-title">A Tuna in Trouble</h2><p id="b-copy"></p><p id="b-goal" class="goal"></p><div class="row"><button id="b-go" class="go">Accept job</button><button id="b-back">Not now</button></div></section>
+
+  <section id="clear" class="card paid"><div class="no">Paid</div><p class="small">Job complete</p><h2 id="c-pay">+$100</h2><p id="c-copy"></p><div class="row"><button id="c-next" class="go">Next job</button></div></section>
+
+  <section id="paused" class="card pausecard"><h2>Paused</h2><div class="row"><button id="resume" class="go">Resume</button><button id="quit">Leave for the title</button></div>
+    <fieldset data-set="time"><legend>Sky</legend><button value="day">Day</button><button value="evening">Sunset</button><button value="night">Night</button><button value="rain">Rain</button></fieldset>
+    <fieldset data-set="cam"><legend>Camera</legend><button value="behind">Behind</button><button value="hood">Driver</button><button value="above">From above</button></fieldset>
+    <fieldset data-set="quality"><legend>Picture</legend><button value="auto">Auto</button><button value="low">Low</button><button value="medium">Medium</button><button value="high">High</button><button value="ultra">3840 wide</button></fieldset>
+    <fieldset data-set="sound"><legend>Sound</legend><button value="true">On</button><button value="false">Off</button></fieldset>
+    <dl><dt>Drive or walk</dt><dd>W A S D or arrows</dd><dt>Brake, slide, run</dt><dd>Shift</dd><dt>Get in or out</dt><dd>E</dd><dt>Talk, horn</dt><dd>Space, H</dd><dt>Look round</dt><dd>Drag the picture</dd></dl></section>
+</main>
+</body>
+</html>

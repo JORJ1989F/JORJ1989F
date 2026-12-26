@@ -1,0 +1,6 @@
+Neon Borough Remastered
+Produced by Jack Orville Rose Jr. The city, cars, trees, surfaces, skies, signs, music and sounds are original and made in code. It shares its city kit, ../shared/city, with the other city remasters.
+
+three.js, MIT License. The license is in ../shared/city/lib/LICENSE-three.txt.
+The people are shaped from the MakeHuman base mesh, CC0 1.0 (http://www.makehumancommunity.org).
+Anton, Barlow Condensed, Bungee, League Gothic, Limelight, Monoton and Oleo Script, SIL Open Font License 1.1. The licenses are in ../shared/city/fonts.

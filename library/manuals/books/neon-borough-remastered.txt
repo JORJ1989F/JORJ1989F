@@ -1,0 +1,42 @@
+logo NEON / BOROUGH // Remastered
+code neon
+band #ff5fa8
+frame #1c1440
+deep #0d2a3a
+icon car
+save The story, your money and your taxi record are saved as you go. A first run brings over your save from the first game.
+warn Contains flashing police lights and a shaking camera.
+= story One Pigeon
+Baybell City, 1993. The bus put you down on the wrong side of the harbor with a red cap, a blue scarf and no money.
+Auntie Mags gave you eggs, a booth to sleep in and a set of directions. She did not say whose car it was.
+" "It's only the one job."
+" It was twenty-five."
+= quest Two Ways to Make a Living
+fig 0 right
+**Game mode** is the story: twenty-five jobs for six people with bad ideas.
+**Taxi mode** is honest work. Pick people up, listen to them, and take them where they say.
+$ Everything from the first Neon Borough is here. The streets are new.
+# Getting About
+Walk up to a car and press the button to get in. Press it again to get out. Taking somebody's car brings the police.
++ car Driving: Follow the arrows on the road. Ease off before a corner, or hold the slide button to swing round it.
++ map Map: You are the white mark. The bright pins are where you are wanted.
++ star Stars: Each star is police heat. At three, they close the road ahead.
+Hit a roadblock fast and you go through it. Hit it slowly and you do not.
+! Stay out of sight for a while and they lose interest. Or go to a safehouse, marked H, and wait inside.
+# The Jobs
+| Kind | What to do |
+| Wheels | Get into the marked car |
+| Drop | Drive to the blue pin |
+| Envelopes | Find them all, on foot if it is easier |
+| Getaway | Lose every star |
+| Rival ride | Bump the marked car until it gives up |
+# Driving a Taxi
+fig 1
+Stop at a fare and press the button to let them in, then press it again at the drop. Every ride has a contract that pays a bonus, such as no bumps, no detours or no police.
+$ A clean streak pays more each time. One dent ends it.
+# The City Board
+Fifty small jobs, ten in each part of the city: parcels, races against the clock, token hunts and landmarks to find. Friends ring up now and then too. You can always say no.
+# Baybell
+Forty neighborhoods in five parts. It snows on the northern wharves and the palms start at the southern beaches.
+In the pause menu you can choose night, rain, sunset or day, and look from behind the car, from the driver's seat or from high above, the way the first game did.
+controls

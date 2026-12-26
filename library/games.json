@@ -9200,6 +9200,144 @@
    "readme": "Taxi and delivery jobs around Charleston, West Virginia, in 1995"
   },
   {
+   "id": "liberty-95-remastered",
+   "title": "Liberty ’95 Remastered",
+   "path": "../games/liberty-95-remastered/index.html",
+   "manual": "manuals/books/liberty-95-remastered.txt",
+   "tagline": "Liberty ’95 in realistic 3D: a West Virginia river town in the fall, and twenty-five favors.",
+   "kind": "game",
+   "categories": [
+    "Racing",
+    "Action and strategy"
+   ],
+   "tags": [
+    "Driving",
+    "Taxi",
+    "3D",
+    "Realistic",
+    "West Virginia"
+   ],
+   "keywords": [
+    "4k",
+    "realistic",
+    "remaster",
+    "3d",
+    "charleston",
+    "west virginia",
+    "capitol",
+    "river",
+    "taxi",
+    "delivery",
+    "police",
+    "1990s",
+    "open world",
+    "fall",
+    "autumn"
+   ],
+   "genres": [
+    "Driving",
+    "Open world"
+   ],
+   "version": "1.0.0",
+   "added": "2026-12-26",
+   "input": [
+    "Keyboard",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../games/liberty-95-remastered/art/cover.jpg",
+   "spine": {
+    "bg": "#a5271f",
+    "ink": "#fff6dc",
+    "font": "../games/shared/city/fonts/oleo-script-700.woff2",
+    "size": 1.2
+   },
+   "hero": "../games/liberty-95-remastered/art/hero.jpg",
+   "shots": [
+    [
+     "../games/liberty-95-remastered/art/shot1.jpg",
+     "Over the river into downtown, with the Miss Elk at her mooring"
+    ],
+    [
+     "../games/liberty-95-remastered/art/shot2.jpg",
+     "Pumpkins at Capitol Market"
+    ],
+    [
+     "../games/liberty-95-remastered/art/shot3.jpg",
+     "Sunset along the river, with company"
+    ],
+    [
+     "../games/liberty-95-remastered/art/shot4.jpg",
+     "South Hills"
+    ],
+    [
+     "../games/liberty-95-remastered/art/shot5.jpg",
+     "Downtown after dark"
+    ]
+   ],
+   "about": [
+    "The city is yours. The parking is not. Take calls from Vinny Tuna and his friends, borrow a car, and carry questionable parcels around the Kanawha Valley in the fall of 1995.",
+    "This is Liberty ’95 rebuilt as a real place: a gold-domed Capitol, two rivers with seven bridges, a downtown, porches and picket fences, coal barges, and hills covered in red and orange trees.",
+    "The twenty-five jobs, their callers and their jokes are the ones you know. So are the taxi shift and the demo that plays itself. Look from behind the car, from the driver’s seat, or from above like the first game."
+   ],
+   "features": [
+    "25 jobs, a taxi shift and a demo",
+    "Eight districts, two rivers, seven bridges",
+    "Police heat you can outrun",
+    "Day, sunset, night and rain",
+    "Three cameras, pictures up to 3840 wide"
+   ],
+   "controls": [
+    [
+     "Drive or walk",
+     "Left stick",
+     "WASD or arrows"
+    ],
+    [
+     "Gas and brake",
+     "RT and LT",
+     "W and S"
+    ],
+    [
+     "Slide, or run",
+     "B or RB, held",
+     "Shift, held"
+    ],
+    [
+     "Get in or out",
+     "Y, or A on foot",
+     "E"
+    ],
+    [
+     "Talk",
+     "X",
+     "Space"
+    ],
+    [
+     "Horn",
+     "",
+     "H"
+    ],
+    [
+     "Look round",
+     "Right stick",
+     "Drag the picture"
+    ],
+    [
+     "Change the camera",
+     "R3",
+     "V"
+    ],
+    [
+     "Pause",
+     "Start",
+     "P"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr.",
+   "readme": "Liberty ’95 in realistic 3D: twenty-five jobs in a West Virginia river town"
+  },
+  {
    "id": "living-rough",
    "title": "Living Rough",
    "path": "../games/living-rough/index.html",
@@ -10285,6 +10423,135 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "readme": "Taxi jobs and trouble in a neon harbor city, 1993"
+  },
+  {
+   "id": "neon-borough-remastered",
+   "title": "Neon Borough Remastered",
+   "path": "../games/neon-borough-remastered/index.html",
+   "manual": "manuals/books/neon-borough-remastered.txt",
+   "tagline": "Neon Borough in realistic 3D: one pigeon, a borrowed car and forty neighborhoods after dark.",
+   "kind": "game",
+   "categories": [
+    "Racing",
+    "Adventure"
+   ],
+   "tags": [
+    "Driving",
+    "Taxi",
+    "3D",
+    "Realistic",
+    "Police Chase"
+   ],
+   "keywords": [
+    "4k",
+    "realistic",
+    "remaster",
+    "3d",
+    "neon",
+    "taxi",
+    "city",
+    "1990s",
+    "open world",
+    "rain",
+    "night",
+    "pigeon"
+   ],
+   "genres": [
+    "Driving",
+    "Open world"
+   ],
+   "version": "1.0.0",
+   "added": "2026-12-26",
+   "input": [
+    "Keyboard",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../games/neon-borough-remastered/art/cover.jpg",
+   "spine": {
+    "bg": "#0d1430",
+    "ink": "#62e4d4",
+    "font": "../games/shared/city/fonts/monoton.woff2"
+   },
+   "hero": "../games/neon-borough-remastered/art/hero.jpg",
+   "shots": [
+    [
+     "../games/neon-borough-remastered/art/shot1.jpg",
+     "Snow on the northern wharves"
+    ],
+    [
+     "../games/neon-borough-remastered/art/shot2.jpg",
+     "Rook, on foot for once"
+    ],
+    [
+     "../games/neon-borough-remastered/art/shot3.jpg",
+     "Rain, and every sign twice"
+    ],
+    [
+     "../games/neon-borough-remastered/art/shot4.jpg",
+     "Palms at the southern beaches"
+    ],
+    [
+     "../games/neon-borough-remastered/art/shot5.jpg",
+     "Along the harbor at sunset"
+    ]
+   ],
+   "about": [
+    "Baybell City, 1993. You are a pigeon in a red cap with a borrowed car, and Auntie Mags has a job for you. It was only going to be the one.",
+    "This is Neon Borough rebuilt as a real city. All forty neighborhoods stand up in 3D, with lit windows, wet streets, traffic lights that work, snow in the north and palms in the south.",
+    "The twenty-five story jobs, the taxi, the fifty city jobs and the friends who ring you up are all here. Look from behind the car, from the driver’s seat, or from above like the first game."
+   ],
+   "features": [
+    "25 story jobs and 50 taxi contracts",
+    "50 small jobs on the city board",
+    "40 neighborhoods in five regions",
+    "Night, rain, sunset and day",
+    "Three cameras, pictures up to 3840 wide"
+   ],
+   "controls": [
+    [
+     "Drive or walk",
+     "Left stick",
+     "WASD or arrows"
+    ],
+    [
+     "Gas and brake",
+     "RT and LT",
+     "W and S"
+    ],
+    [
+     "Slide, or run",
+     "B or RB, held",
+     "Shift, held"
+    ],
+    [
+     "Get in, get out, talk",
+     "Y, or A on foot",
+     "E or Space"
+    ],
+    [
+     "Look round",
+     "Right stick",
+     "Drag the picture"
+    ],
+    [
+     "City board",
+     "LB",
+     "J"
+    ],
+    [
+     "Change the camera",
+     "R3",
+     "V"
+    ],
+    [
+     "Pause",
+     "Start",
+     "P"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr.",
+   "readme": "Neon Borough in realistic 3D: story jobs, a taxi and forty neighborhoods after dark"
   },
   {
    "id": "night-and-day",
