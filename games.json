@@ -438,7 +438,7 @@
       "path": "games/gorge-nurse/index.html",
       "readme": "Swing, swim and dodge across a flooded gorge as a plush bushbaby nurse with medicine to deliver. An early build: 25 levels and five giant patients.",
       "added": "2026-12-25",
-      "size": 59130695
+      "size": 66298661
     },
     {
       "id": "grapple-cat",
@@ -474,7 +474,7 @@
       "path": "games/heron-knights/index.html",
       "readme": "Duel storm riders on a giant plush heron over a sea of lava. Flap on the beat and get higher to win: 40 waves and ten bosses.",
       "added": "2026-12-25",
-      "size": 62266106
+      "size": 64927553
     },
     {
       "id": "hollow-paws",
@@ -1930,6 +1930,15 @@
       "readme": "Three original 3D games in one, up to 4K: a platform fighter where stone creatures chip and shatter, a kart racer, and a magnetic racer you can flip upside down. 18 maps and 100 robots to battle or race.",
       "added": "2026-12-25",
       "size": 24447571
+    },
+    {
+      "id": "goose-gate",
+      "name": "GOOSE",
+      "title": "Goose Gate",
+      "path": "games/goose-gate/index.html",
+      "readme": "Race a rival plush goose back and forth across ten lanes of traffic, shove her into the road, and turn it gold with a near miss: 35 stages in five places, a story, two players and a lane maker.",
+      "added": "2026-12-25",
+      "size": 51916849
     }
   ]
 }

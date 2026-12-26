@@ -286,7 +286,12 @@ def hornp():
         def at(v): k=int(min(v,3)); f=v-k; return V(*q[k])*(1-f)+V(*q[k+1])*f, R0[k]*(1-f)+R0[k+1]*f
         a,ra=at(u); b,rb=at(u2); t.rod(a,b,ra,rb,(0xe9d8b0 if i%4 else 0xc9a24c,0,.42,0,0 if i%4 else .9),'root',14)
     t.ring((.53,.13,0),.26,.03,BRASS,'root',to((.55,.8,0)),22,7); t.ball((-.5,.24,0),.05,BRASS,'root',None,7); t.tube([(-.36,-.05,0),(-.05,.42,.0),(.36,.05,0)],.018,(0xd8482a,1,1),'root',6,12); t.meta=dict(kind='prop'); return t
-OBJ=dict(lantern=lantern,banner=banner,nest=nest,crates=crates,rod=rodp,pie=pie,pepper=pepper,horn=hornp,bee=bee,moth=moth,drake=drake,howdah=howdah,kettle=kettle,barge=barge,barrel=barrel,seed=seed)
+def thrift(): # sea pinks, the flower of sea cliffs
+    t=Toy(); t.bone('root',None,(0,0,0)); rg=np.random.default_rng(8)
+    for i in range(9): a=i*2.399; r=.05+.035*i; q=V(np.cos(a)*r,0,np.sin(a)*r); h=rg.uniform(.26,.46); e=q*1.5+V(0,h,0); t.rod(q,e,.008,.006,(0x6f8a3c,.5,1),'root',4); t.ball(e+V(0,.02,0),(.062,.05,.062),((0xf07fae,0xe8629a,0xf6a6c6)[i%3],.9,1),'root',None,4)
+    for i in range(16): a=i*2.399; t.feather((np.cos(a)*.05,0,np.sin(a)*.05),(np.cos(a),.75,np.sin(a)),(0,1,0),.24,.035,(0x5f7d34,1,1),(0x8aa84a,1,1),[('root',1)],seg=3,curl=.4)
+    t.meta=dict(kind='prop'); return t
+OBJ=dict(thrift=thrift,lantern=lantern,banner=banner,nest=nest,crates=crates,rod=rodp,pie=pie,pepper=pepper,horn=hornp,bee=bee,moth=moth,drake=drake,howdah=howdah,kettle=kettle,barge=barge,barrel=barrel,seed=seed)
 if __name__=='__main__':
     out=sys.argv[1]; os.makedirs(out,exist_ok=True); want=sys.argv[2:]; tot=0
     HI={'corin','maud','fennel','inkwell','pippa','hail','bee','stoat'}

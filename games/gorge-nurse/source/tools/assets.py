@@ -11,7 +11,7 @@ for t in tex:
         shutil.copy(M+f'tex/{t}{s}.ktx2',O+'tex/')
 shutil.copy(M+'tex/meta.json',O+'tex/'); 
 for f in os.listdir(M+'sky'): shutil.copy(M+'sky/'+f,O+'sky/')
-J=json.load(open(M+'plush/index.json')); toys=['leafback','raccoon','moth','puffcap','newt','crab','cricket','goat','ragbat','hornbill','scaleball','scaleback','gale','hornfather','seepmother','otter']
+J=json.load(open(M+'plush/index.json')); toys=[]
 K={}
 if os.path.exists(O+'plush/index.json'): K=json.load(open(O+'plush/index.json'))
 for t in toys: shutil.copy(M+f'plush/{t}.bin',O+'plush/'); K[t]=J[t]

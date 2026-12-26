@@ -1,0 +1,10 @@
+// Goose Gate. Produced by Jack Orville Rose Jr. Saves: three slots, an autosave after every match, and a backup copy of each. In the Windows app they are files; in a browser they stay in the browser.
+const D = typeof window !== 'undefined' && window.desk, K = 'goosegate.';
+export function read(n) { if (D) return D.load(n); for (const k of [K + n, K + n + '.bak']) try { const v = JSON.parse(localStorage.getItem(k)); if (v) return v; } catch {} return null; }
+export function write(n, v) { if (D) return D.save(n, v); try { const o = localStorage.getItem(K + n); if (o) localStorage.setItem(K + n + '.bak', o); localStorage.setItem(K + n, JSON.stringify(v)); return true; } catch { return false; } }
+export function wipe(n) { if (D) { D.save(n, null); D.save(n, null); return; } try { localStorage.removeItem(K + n); localStorage.removeItem(K + n + '.bak'); } catch {} }
+export const VERSION = 1;
+export const fresh = () => ({ v: VERSION, at: Date.now(), who: 0, diff: 'normal', round: 0, open: 1, st: {}, goals: {}, wear: ['scarf', 'kerchief'], own: ['scarf', 'kerchief', 'cap'], tint: [null, null], seen: {}, stats: { cross: 0, wins: 0, play: 0, hits: 0, near: 0, gold: 0, bump: 0, shove: 0, shoved: 0, ducks: 0, items: 0, turnip: 0, loaf: 0, bell: 0, chain: 1, combo: 0, splash: 0, secs: 0, two: 0, endless: 0, endBest: 0, daily: 0, dayLast: '', made: 0, clean: 0, tie: 0, soak: 0, ghost: 0, best: 0, brutal: 0, hard: 0, giant: 0 }, dailyBest: {}, done: false });
+export function upgrade(s) { if (!s || typeof s !== 'object') return null; const f = fresh(); for (const k in f) if (s[k] === undefined) s[k] = f[k]; for (const k in f.stats) if (s.stats[k] === undefined) s.stats[k] = f.stats[k]; s.v = VERSION; return s; }
+export const SET0 = { quality: 'auto', scale: true, fps: false, mode: 'full', uncap: false, music: 70, sfx: 85, geese: 85, ui: 60, shake: 70, flash: true, hold: false, vib: true, swipe: 50, hints: true, marks: true, gentle: false, text: 100, bright: 100, ghost: true, keys: {}, pad: {}, slot: 0 };
+export const rosettes = s => Object.values(s.st).reduce((a, q) => a + (q.r & 1) + (q.r >> 1 & 1) + (q.r >> 2 & 1), 0);

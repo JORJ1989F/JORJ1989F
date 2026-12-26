@@ -1,14 +1,11 @@
 HERON KNIGHTS
 Produced by Jack Orville Rose Jr
 
-Made for this game: story, places, waves, bosses, code, the plush cast, props, basalt, lava, smoke, music, sound effects, icon and menus.
+Made for this game: story, places, waves, bosses, code, the plush cast, props, basalt, lava, skies and clouds, smoke, music, sound effects, icon and menus.
 
 PHOTOGRAPHED SURFACES, CC0 1.0 public domain (https://creativecommons.org/publicdomain/zero/1.0/)
   basalt: Poly Haven dark_rock_02 (https://polyhaven.com), by way of Amberdeep
-  crust, lavarock, rockdark, rockgrey, rockmoss, sulphur, ashg: ambientCG (https://ambientcg.com) Ground031, Rocks015, Rock014, Rock016, Rock011, Rock009, Ground032, by way of Volcano Ring 1974
-SKIES
-  grey, storm: Poly Haven, CC0, by way of Volcano Ring 1974. night: Poly Haven, CC0, by way of Doing Time 4K
-  morning, gold, glare: made for Fernlight by the same producer
+  crust, lavarock, rockgrey, rockmoss, sulphur, ashg: ambientCG (https://ambientcg.com) Ground031, Rocks015, Rock016, Rock011, Rock009, Ground032, by way of Volcano Ring 1974
 FELT: made for Icebreaker Drift by the same producer
 LETTERS: Cinzel, Copyright 2020 The Cinzel Project Authors. Alegreya Sans, Copyright 2013 The Alegreya Sans Project Authors. SIL Open Font License 1.1, https://openfontlicense.org
 DRAWING: three.js, Copyright 2010-2026 three.js authors, MIT License

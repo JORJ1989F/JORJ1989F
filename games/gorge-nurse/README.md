@@ -18,15 +18,18 @@ Produced by Jack Orville Rose Jr
 | Duck, slide | Down or S | Down | Thumb down |
 | Pause | Esc | Menu | Pause button |
 
+## The cast
+
+22 plush animals, all sewn for this game: Amara the bushbaby, Pim the weaver bird, Bosco Tusk the umbrella-selling warthog, Nana and Kofi from the village, twelve creatures of the gorge and five giant patients.
+
 ## Still to do
 
-- Sew the rest of the cast. Eleven foes and four of the giants are borrowed from Monsoon Orchid
-- Scenery made for each place, and Bosco Tusk and the neighbours on screen
+- Story scenes. For now the story is told in short lines
 - Play all of it by hand on a real graphics card, at 1080p and 4K
 - Key remapping screen, mods folder and the Windows app
 
 ## What is where
 
-`index.html`, `app/`, `assets/`, `basis/` and `fonts/` are the game. `source/` is the code and its robots. To rebuild, copy `assets/`, `basis/`, `fonts/` and `icon.png` into `source/public/`, then run `npm install` and `npx vite build` in `source/`. `node tools/solve.mjs all` lets a robot find its way through every level.
+`index.html`, `app/`, `assets/`, `basis/` and `fonts/` are the game. `source/` is the code and its robots. To rebuild, copy `assets/`, `basis/`, `fonts/` and `icon.png` into `source/public/`, then run `npm install` and `npx vite build` in `source/`. `node tools/solve.mjs all` lets a robot find its way through every level, and `python3 tools/every.py` plays those runs in the real build.
 
 Credits are in `LICENSES.txt`.
