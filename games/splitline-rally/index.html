@@ -1996,7 +1996,7 @@ function drawHUD() {
     if (state.count <= 0) text('GO', W / 2, 310, 34, '#38d14a');
   }
   // hints that teach by doing
-  if (state.stageIdx === 0 && state.t < 11 && state.mode === 'rally') text(pad.connected ? 'RT: throttle    LT: brake    Stick: steer    B: handbrake    A X: gears' : 'Up: throttle    Down: brake    Left Right: steer    Space: handbrake', W / 2, H - 150, 19, '#ffffff');
+  if (!TOUCHUI && state.stageIdx === 0 && state.t < 11 && state.mode === 'rally') text(pad.connected ? 'RT: throttle    LT: brake    Stick: steer    B: handbrake    A X: gears' : 'Up: throttle    Down: brake    Left Right: steer    Space: handbrake', W / 2, H - 150, 19, '#ffffff');
   if (!state.finished && (Math.abs(c.d) > tune.roadHalf + 7 || c.stuck > 1.5)) { box(W / 2 - 170, H - 108, 340, 36, PANEL); text(pad.connected ? 'Y: back on the road (+5 s)' : 'R: back on the road (+5 s)', W / 2, H - 90, 19, YEL); }
   if (c.air && c.airT > 0.25) text('AIR', W / 2, 200, 28, '#ffffff');
   { const r = VIEW_BTN; box(r.x, r.y, r.w, r.h, PANEL); outline(r.x, r.y, r.w, r.h, '#3a3d44', 2); // click the arrows to change the view
