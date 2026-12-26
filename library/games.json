@@ -18025,7 +18025,7 @@
     "Simulation",
     "Life sim"
    ],
-   "version": "1.0.0",
+   "version": "1.1.0",
    "added": "2026-12-26",
    "input": [
     "Keyboard and mouse",
@@ -18063,7 +18063,7 @@
    ],
    "about": [
     "You are arrested, charged and taken through a randomized legal process: first appearance, bail, motions, a plea offer, trial and sentencing. Then you serve the time, day by day, on a real calendar.",
-    "This is Time Served rebuilt as a real place. The courtroom has a jury box and pews. The cells have bunks, a steel sink and a window that looks out on the fence. Doors slide open in the morning, and people sit down to eat, read and play cards.",
+    "This is Time Served rebuilt as a real place. The courtroom has a jury box and pews. The cells have bunks, a steel sink and a window that looks out on the fence. Doors slide open in the morning, and people sit down to eat, read and play cards. People walk, run and stand with movements recorded from real people.",
     "Old penitentiaries have stone walls and barred fronts. Newer prisons, supermax units, campus camps and city jails each look like what they are, inside and out, by day and by night.",
     "Or put on the other uniform. As a correctional officer you work shifts, run counts and rounds, answer requests, handle incidents and earn promotions."
    ],
@@ -18072,7 +18072,8 @@
     "50 states, 293 facilities in five styles",
     "500 charges, 1,000 inmates",
     "Ten furnished rooms, a courtroom and the grounds",
-    "125 camera views, pictures up to 3840 wide"
+    "125 camera views, pictures up to 3840 wide",
+    "Recorded human walks"
    ],
    "controls": [
     [
