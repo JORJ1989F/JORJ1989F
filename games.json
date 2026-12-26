@@ -1159,6 +1159,15 @@
       "size": 1299736
     },
     {
+      "id": "the-quiet-crown",
+      "name": "CROWN",
+      "title": "The Quiet Crown",
+      "path": "games/the-quiet-crown/index.html",
+      "readme": "Carry a stolen crown home, one thing at a time, as a deaf plush hare who feels footsteps through the ground: 56 rooms, five tools, six bosses and a crane that steals what you put down.",
+      "added": "2026-12-25",
+      "size": 101729567
+    },
+    {
       "id": "quiet-within",
       "name": "QUIET",
       "title": "The Quiet Within",

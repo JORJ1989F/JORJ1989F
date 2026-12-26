@@ -1,0 +1,7 @@
+// The Quiet Crown. Produced by Jack Orville Rose Jr
+// Scattered Post: the whole marsh is open, the parcels are anywhere, and everything that steals is awake.
+import { plan } from './grid.js'; import { dist } from './sim.js';
+export const ROUNDS = (n) => ({ n: Math.min(6, 2 + Math.floor((n + 1) / 2)), gold: 60 + 55 * Math.min(6, 2 + Math.floor((n + 1) / 2)) });
+import { ROOMS, POST_ROOMS } from '../data/rooms.js';
+export function startRound(W) { const S = W.S, R = ROUNDS(S.round || 1); S.items = {}; S.post = { left: R.n, all: R.n, t: 0, gold: R.gold }; const L = [...POST_ROOMS]; for (let i = L.length - 1; i > 0; i--) { const j = Math.floor(W.rnd() * (i + 1)); [L[i], L[j]] = [L[j], L[i]]; } for (let i = 0; i < R.n; i++) { const room = L[i], to = L[L.length - 1 - i], [x, y] = W.safeSpot(room); S.items['p' + i] = { id: 'p' + i, type: i === 0 && S.round % 3 === 0 ? 'crown' : 'parcel', room, x, y, to, home: room, met: 1 }; } S.roam.crane.on = true; S.dirty = 1; }
+export function postRound(W, what, dt) { const S = W.S, p = S.post; if (!p) return; if (what === 'step') { if (p.over) return; p.t += dt; for (const i of W.items) if (i.id && i.to === W.id && !i.done && i !== W.hero.carry && !i.thief && (i.z || 0) <= 0) { const [x, y] = W.safeSpot(W.id); if (dist(i, { x, y }) < 1.9) { i.done = 1; p.left--; W.items = W.items.filter((q) => q !== i); S.buttons += 6; W.emit('posted', { x, y, left: p.left }); if (!p.left) { p.over = 1; W.emit('roundover', { t: p.t, gold: p.t <= p.gold }); } } } } }

@@ -1,0 +1,10 @@
+THE QUIET CROWN
+Produced by Jack Orville Rose Jr
+
+Made for this game: rooms, rules, story, plush animals, sounds, icon and menus. The rendering and toy-sewing tools grew out of Monsoon Orchid, another game in this library.
+
+PHOTOGRAPHED MATERIALS, SCANNED ROCKS AND PLANTS, SKIES: Poly Haven (polyhaven.com) and ambientCG (ambientcg.com), CC0 1.0 public domain. They were copied from other games in this library: Seven Lanterns, Monsoon Orchid, Bronze Hill Clans, Harbor Battery, Night and Day 4K and Pew Pew 4K. The file names in assets/tex and assets/props are the original asset names.
+
+FONTS: Cinzel and Alegreya Sans, SIL Open Font License 1.1
+3D ENGINE: Three.js, MIT License, Copyright 2010-2026 three.js authors
+TEXTURE DECODER: Basis Universal by Binomial LLC, Apache License 2.0 (basis folder)
