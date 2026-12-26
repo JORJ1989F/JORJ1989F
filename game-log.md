@@ -33,7 +33,7 @@ Read this first. One line per game: the first stage from the game-making prompts
 |---|---|---|
 | A Walk in the Woods | 6 UI | Phone title was cut off at the top; now fits, buttons in two columns. |
 | Acceptable Losses | None found | Nothing changed. |
-| Amber Orchard | 6 UI | A menu taller than the screen can now be scrolled to its top. |
+| Amber Orchard | 8 Fluff | "Last updated" stamp removed. |
 | Amberdeep | 6 UI | Phone title no longer sits under the menu frame. |
 | Apex Rally | None found | Nothing changed. |
 | Apex Rally X | None found | Nothing changed. |
@@ -57,7 +57,7 @@ Read this first. One line per game: the first stage from the game-making prompts
 | Deep Current | 6 UI | Phone: menu button covered the title. |
 | Deep Signal | 6 UI | Phone: credit was printed over a button. |
 | Desert Drift | 8 Fluff | Credit covered the Start button; now fades after six seconds. "v1.0.0" is baked into the Godot file and needs a rebuild. |
-| Desert Drift Remastered | 6 UI | A menu taller than the screen can now be scrolled to its top. |
+| Desert Drift Remastered | 8 Fluff | Now called Desert Drift Remastered. Badge and version removed. |
 | DoingTime | 2 Playable | Phone: touch controls now start on. Version labels and "New in 1.6" removed. |
 | DoingTime Remastered | 2 Playable | Same as DoingTime. |
 | Duskbell | 8 Fluff | Credit added in Settings. |
@@ -70,7 +70,7 @@ Read this first. One line per game: the first stage from the game-making prompts
 | Fernlight | None found | Nothing changed. |
 | First Loaf | None found | Nothing changed. |
 | First Warm Rain | None found | Nothing changed. |
-| Foundry Nine | 6 UI | A menu taller than the screen can now be scrolled to its top. |
+| Foundry Nine | 8 Fluff | "Last updated" stamp removed. |
 | Four Islands Flying Club | None found | Nothing changed. |
 | Frankenstein's Monster | None found | Nothing changed. |
 | FreePlay | None found | Nothing changed. |
@@ -81,7 +81,7 @@ Read this first. One line per game: the first stage from the game-making prompts
 | Glasshouse Bloom | None found | Nothing changed. |
 | Glazewick | None found | Nothing changed. |
 | Glimmer Tide | None found | Nothing changed. |
-| Goose Gate | 6 UI | A menu taller than the screen can now be scrolled to its top. |
+| Goose Gate | 8 Fluff | "Last updated" stamp removed. |
 | Gorge Nurse | 8 Fluff | "Early build" removed from the title. |
 | Grapple Cat | 6 UI | Phone title can no longer be cut off. |
 | Harbor Battery | 6 UI | Phone no longer shows a second-player keyboard hint. |
@@ -94,8 +94,8 @@ Read this first. One line per game: the first stage from the game-making prompts
 | Hollowbrook Library | 6 UI | Phone title fits; keyboard hints hidden on phones. |
 | HomeFix 3D | 6 UI | Phone: the touch buttons covered Jobs, Inventory and the job list. New sideways layout. Version removed from the pause menu. |
 | Icebreaker Drift | None found | Nothing changed. |
-| Inkbound | 6 UI | A menu taller than the screen can now be scrolled to its top. |
-| Inkbound Remastered | 6 UI | A menu taller than the screen can now be scrolled to its top. |
+| Inkbound | 8 Fluff | "Last updated" stamp and version removed. |
+| Inkbound Remastered | 8 Fluff | Now called Inkbound Remastered. Stamp, badge and version removed. |
 | Iron Perimeter | 6 UI | A menu taller than the screen can now be scrolled to its top. |
 | Ironbeam Rescue | 6 UI | A menu taller than the screen can now be scrolled to its top. |
 | Jingle Jungle Jam | 6 UI | Blue-on-grey buttons were nearly unreadable; now white on navy. Title fits. |
@@ -111,7 +111,7 @@ Read this first. One line per game: the first stage from the game-making prompts
 | Last Ferry Signal | 6 UI | A menu taller than the screen can now be scrolled to its top. |
 | Layer Shift | 8 Fluff | No version number in the pause menu. |
 | Liberty ’95 | 2 Playable | Phone held sideways: Start was off screen and there were no controls. New layout. "Super Nintendo" and "Liberty City" removed. Whole picture fits a computer window. |
-| Lightning Rod | 6 UI | A menu taller than the screen can now be scrolled to its top. |
+| Lightning Rod | 8 Fluff | "Last updated" stamp removed. |
 | Living Rough | 8 Fluff | Version and tool names removed. |
 | Lock and Barrel | None found | Nothing changed. |
 | LockDown | 2 Playable | Phone: touch controls now start on. Version labels removed. |
@@ -122,15 +122,15 @@ Read this first. One line per game: the first stage from the game-making prompts
 | Monsoon Orchid | None found | Nothing changed. |
 | Mothglass | 6 UI | A dark band covered the lower half of every story subtitle. |
 | Neon Borough | 2 Playable | Phone held sideways: Start was off screen and there were no controls. New layout. Map moved beside the street on computers and phones. |
-| Night and Day | 6 UI | A menu taller than the screen can now be scrolled to its top. |
-| Night and Day Remastered | 6 UI | A menu taller than the screen can now be scrolled to its top. |
+| Night and Day | 8 Fluff | Version removed. |
+| Night and Day Remastered | 8 Fluff | Now called Night and Day Remastered. Badge and version removed. |
 | Night Keeper | 6 UI | Phone title fits. Tech wording removed. |
 | Nobody’s Purrfect | 6 UI | Same header fix as Card Arcade. Release notes removed. |
 | Nuuk Drone Sim | None found | Nothing changed. |
 | OffCourseRally | 6 UI | Phone: keyboard keys no longer cover the road; "Hold Gas to drive". Loose buttons moved into Settings. |
 | Offcut Workshop | 4 One more go | The build of the day no longer has a streak to lose. Hints name touch, not WASD, on phones. |
 | Olly Olly Oxen Free | 6 UI | Phone: subtitles ran under the buttons. |
-| Omni Race | 6 UI | A menu taller than the screen can now be scrolled to its top. |
+| Omni Race | 8 Fluff | "Last updated" stamp removed. |
 | One Headlight Pass | None found | Nothing changed. |
 | OneShotE | None found | Nothing changed. |
 | Paint Runner | 6 UI | Phone title can no longer be cut off. |
@@ -160,8 +160,8 @@ Read this first. One line per game: the first stage from the game-making prompts
 | Seamrippers | 8 Fluff | Producer credit added. |
 | Seven Lanterns | None found | Nothing changed. |
 | Shardfolk | None found | Nothing changed. |
-| Six Lantern Towns | 6 UI | A menu taller than the screen can now be scrolled to its top. |
-| Splitline Rally | 2 Playable | Phone: there was no way to drive. Added steering, Gas, Brake, Slide, Reset, View and Pause buttons. The PIN pad is gone. |
+| Six Lantern Towns | 8 Fluff | "Last updated" stamp removed. |
+| Splitline Rally | 2 Playable | Phone: there was no way to drive. Added steering, Gas, Brake, Slide, Reset, View and Pause buttons. Title has touch instructions. The PIN pad is gone. |
 | Steeped · 500 Doors | 6 UI | Phone: subtitles ran under the Light button. |
 | Street Illegal Rally | 6 UI | Same phone fix. Version removed. |
 | Stuffing Showdown | 2 Playable | Phone: touch controls now start on. Version removed. |
@@ -170,7 +170,7 @@ Read this first. One line per game: the first stage from the game-making prompts
 | Tansy Hollow | None found | Nothing changed. |
 | The Deep Archive | 8 Fluff | No version number in the pause menu. |
 | The Grumble of Jollywobble Hollow | 2 Playable | Its stylesheet was never loaded, so on phones Jump, Dash, Snow, Bark and Use sat below the screen. Fixed. Frame counter and diagnostics gone. |
-| The Hundred Nodes | 6 UI | A menu taller than the screen can now be scrolled to its top. |
+| The Hundred Nodes | 8 Fluff | "Last updated" stamp removed. |
 | The Last Warm Thing | 6 UI | Phone hint names the touch buttons, not Arrows. |
 | The Listening Dark | 8 Fluff | Version and tool names removed. |
 | The Quiet Crown | 6 UI | Phone title could not be reached. |

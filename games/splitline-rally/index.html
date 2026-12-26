@@ -87,7 +87,7 @@ function fit() {
 addEventListener('resize', fit);
 const TOUCHUI = matchMedia('(pointer: coarse)').matches; // on a phone the thumb buttons have names, so the words on screen use them
 function text(s, x, y, size, c, align = 'center', weight = '700') {
-  if (TOUCHUI && typeof s === 'string') s = s.replace('P or Esc: ', 'Resume: ').replace(/(R or )?Enter: /, 'Next: ').replace('T: ', 'Quit: ').replace('R: back', 'Reset: back').replace('Resume: resume', 'Resume: go on').replace('Quit: quit', 'Quit: back');
+  if (TOUCHUI && scene !== 'title' && typeof s === 'string') s = s.replace('P or Esc: ', 'Resume: ').replace(/(R or )?Enter: /, 'Next: ').replace('T: ', 'Quit: ').replace('R: back', 'Reset: back').replace('Resume: resume', 'Resume: go on').replace('Quit: quit', 'Quit: back');
   ctx.fillStyle = c; ctx.font = `${weight} ${size}px ${FONT}`; ctx.textAlign = align;
   ctx.textBaseline = 'middle'; ctx.fillText(s, x, y);
 }
@@ -1603,6 +1603,7 @@ canvas.addEventListener('pointerdown', e => { // the title also works with a mou
   const inside = q => x >= q.x && x <= q.x + q.w && y >= q.y && y <= q.y + q.h;
   if (scene === 'play' && inside(VIEW_BTN)) { changeView(x < VIEW_BTN.x + VIEW_BTN.w / 2 ? -1 : 1); return; }
   if (scene !== 'title') return;
+  if (inside({ x: 40, y: 288, w: 560, h: 36 })) { hit.add('KeyT'); return; } // time and weather
   for (let slot = 0; slot < 6; slot++) if (inside(tabRect(slot)) && tabFirst() + slot < EVENTS.length) { setEvent(tabFirst() + slot); return; }
   if (inside({ x: 0, y: 392, w: 40, h: 40 })) countyJump(-1); if (inside({ x: 1244, y: 392, w: 36, h: 40 })) countyJump(1);
   for (let i = 0; i <= LIVERIES.length; i++) if (inside({ x: 926, y: 74 + i * 66, w: 314, h: 62 })) { // vehicle rows, the motorhome last
@@ -2083,9 +2084,9 @@ const scenes = {
       text('SPLITLINE RALLY', 56, 78, 64, '#fff', 'left', '900'); box(56, 112, 120, 6, YEL);
       text('Three stages against the clock. Your co-driver calls every bend before you see it.', 56, 142, 19, '#d0d0d0', 'left', '600');
       text('Produced by Jack Orville Rose Jr', 190, 115, 16, '#e6e6e6', 'left', '600');
-      CONTROLS.forEach((cc, i) => text(cc, 56, 180 + i * 23, 16, '#bcbcbc', 'left', '600'));
+      (TOUCHUI ? ['Tap a stage to choose it. Tap it again to start.', 'Tap a car to drive it. Tap a tab for other events.', 'On the road: steer with the left thumb, Gas and Brake with the right.'] : CONTROLS).forEach((cc, i) => text(cc, 56, 180 + i * 23, 16, '#bcbcbc', 'left', '600'));
       // livery: each choice shows the car painted in it
-      box(918, 36, 330, 306, PANEL); text('VEHICLE', 934, 58, 17, YEL, 'left'); text('Up Down or click', 1232, 58, 15, '#9a9a9a', 'right');
+      box(918, 36, 330, 306, PANEL); text('VEHICLE', 934, 58, 17, YEL, 'left'); text(TOUCHUI ? 'Tap one' : 'Up Down or click', 1232, 58, 15, '#9a9a9a', 'right');
       [...LIVERIES, null].forEach((lv, i) => { // each choice shows what it looks like
         const y = 74 + i * 66; if (i === sel.livery) { box(926, y, 314, 62, '#000'); outline(926, y, 314, 62, YEL, 3); }
         if (lv) drawCarSide(1000, y + 54, 25, lv); else drawRVSide(1004, y + 56, 13.5);
@@ -2122,7 +2123,7 @@ const scenes = {
         text(`BEST ${bests[bestKey(st, selVeh())] ? fmt(bests[bestKey(st, selVeh())]) : '--:--'}`, x + 258, y + 184, 17, bests[bestKey(st, selVeh())] ? YEL : '#8c8c8c', 'left');
       });
       { const k = pad.connected ? ['LB RB', 'LT RT', 'D-pad', 'A'] : ['Q E', 'PgUp PgDn', 'Left Right', 'Enter'];
-        text(`${k[0]}: event    ${k[1]}: county    ${k[2]}: stage    ${k[3]}: ` + (sel.stage === 0 ? 'start the rally from SS1' : `shakedown ${STAGES[sel.stage].id} alone`), W / 2, 696, 18, '#ffffff'); }
+        text((TOUCHUI ? 'Tap the yellow stage to ' : `${k[0]}: event    ${k[1]}: county    ${k[2]}: stage    ${k[3]}: `) + (sel.stage === 0 ? 'start the rally from SS1' : `shakedown ${STAGES[sel.stage].id} alone`), W / 2, 696, 18, '#ffffff'); }
       text(sel.livery < LIVERIES.length ? `${showCar.parts} MODELLED DETAILS ON THE CAR` : `${showRV.parts} DETAILS, HEAVY AND SOFT TO DRIVE`, 934, 356, 15, '#bdbdbd', 'left');
       text(reduced ? 'REDUCED MOTION ON' : '', 1248, 376, 14, YEL, 'right');
       if (pad.connected) text('CONTROLLER CONNECTED', 934, 376, 14, YEL, 'left');

@@ -160,7 +160,7 @@
   surf = function (st) { const s = surf0.apply(this, arguments); if (cur && cur.w.grip && scene === 'play') { s.grip *= cur.w.grip; s.accel *= 0.6 + cur.w.grip * 0.4; } return s; };
   const t0 = scenes.title.update, d0 = scenes.title.draw;
   scenes.title.update = function () { if (hit.has('KeyT') || hit.has('KeyR')) { pi = (pi + (down.has('ShiftLeft') ? PRE.length - 1 : 1)) % PRE.length; try { localStorage.setItem('splitline.time', PRE[pi][0]); } catch (e) { /* private */ } } return t0.apply(this, arguments); };
-  scenes.title.draw = function () { const r = d0.apply(this, arguments); text(`TIME AND WEATHER: ${PRE[pi][1].toUpperCase()}   (${pad.connected ? 'Y' : 'T'} to change)`, 56, 306, 16, YEL, 'left'); return r; };
+  scenes.title.draw = function () { const r = d0.apply(this, arguments); text(`TIME AND WEATHER: ${PRE[pi][1].toUpperCase()}   (${pad.connected ? 'Y' : TOUCHUI ? 'tap' : 'T'} to change)`, 56, 306, 16, YEL, 'left'); return r; };
   // rain and snow round the camera
   const N = 3000, P = new Float32Array(N * 3), wgeo = new THREE.BufferGeometry(); for (let i = 0; i < N * 3; i++) P[i] = (Math.random() - 0.5) * 50;
   wgeo.setAttribute('position', new THREE.BufferAttribute(P, 3));
