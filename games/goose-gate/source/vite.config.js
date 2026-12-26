@@ -1,0 +1,1 @@
+import { defineConfig } from 'vite'; export default defineConfig({ base: './', define: { __BUILT__: JSON.stringify(process.env.BUILT || new Date().toISOString()) }, build: { target: 'es2022', assetsInlineLimit: 0, chunkSizeWarningLimit: 3000 }, server: { port: 5181, strictPort: true, hmr: false } });

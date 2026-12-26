@@ -1930,6 +1930,15 @@
       "readme": "Three original 3D games in one, up to 4K: a platform fighter where stone creatures chip and shatter, a kart racer, and a magnetic racer you can flip upside down. 18 maps and 100 robots to battle or race.",
       "added": "2026-12-25",
       "size": 24447571
+    },
+    {
+      "id": "goose-gate",
+      "name": "GOOSE",
+      "title": "Goose Gate",
+      "path": "games/goose-gate/index.html",
+      "readme": "Race a rival plush goose back and forth across ten lanes of traffic, shove her into the road, and turn it gold with a near miss: 35 stages in five places, a story, two players and a lane maker.",
+      "added": "2026-12-25",
+      "size": 51916849
     }
   ]
 }
