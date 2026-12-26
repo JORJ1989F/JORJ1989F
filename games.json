@@ -1948,6 +1948,15 @@
       "readme": "Race a rival plush goose back and forth across ten lanes of traffic, shove her into the road, and turn it gold with a near miss: 35 stages in five places, a story, two players and a lane maker.",
       "added": "2026-12-25",
       "size": 51916849
+    },
+    {
+      "id": "amber-orchard",
+      "name": "ORCHARD",
+      "title": "Amber Orchard",
+      "path": "games/amber-orchard/index.html",
+      "readme": "Chew tunnels through living amber as a plush hawk moth, charge a seed and launch it at the machine heart inside: five places, ten bosses, endless, boss rush, score attack and two players.",
+      "added": "2026-12-25",
+      "size": 23822130
     }
   ]
 }
