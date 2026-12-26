@@ -8,6 +8,7 @@ Produced by Jack Orville Rose Jr
 
 | Type | What happens |
 | --- | --- |
+| `LIBRARY` | Opens the library shelves: every game and app here, with covers and instruction books |
 | `HELP` | Lists every game and app in this repo, then the commands |
 | a game or app's name | Starts it |
 | `PLASMA` | Runs a real DOS program on a 386 core |
@@ -23,6 +24,7 @@ Put it in a folder with an `index.html`, such as `games/my-game/index.html`, and
 ## What is where
 
 - `dos/` is the whole computer. It doesn't depend on the front page, so `index.html` can be changed or replaced freely.
+- `library/` is the shelf that `LIBRARY` opens. `library/games.json` is its list, and a new game needs a line there to appear on the shelf.
 - `games/` holds the games and apps. Some share code from `games/shared/`, `games/pets-shared/`, `games/twirl-engine/`, `games/practice-deck/` and `games/3d-sims/`, and three load an engine or art from a sister game's folder.
 - The `game-data` branch holds the largest maps, music, books and 3D models, which games and apps fetch as they need them. Do not delete it.
 - `games.json` holds titles and descriptions.

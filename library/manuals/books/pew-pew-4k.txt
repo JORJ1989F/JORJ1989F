@@ -1,0 +1,127 @@
+logo PEW! / PEW! // The 4K edition
+code pew4
+band #5aa9ff
+frame #3a4656
+deep #8a1f1a
+icon robot
+warn Contains flashing light and explosions. Settings has Reduce Silliness for less shaking and slow motion.
+save The game saves by itself in this browser, apart from the original Pew!-Pew!. Stars and unlocks from the original are copied over the first time you open it.
+= story Welcome to the Neon League
+The lights come up. The floor has just been hosed down. Somebody has parked a giant rubber duck on the center line, and nobody will say who.
+In the blue corner: you. In the red corner: a robot with a crown on, warming up a gun that is longer than it is.
+" "Newcomer," says the announcer,
+" "please sign the waiver."
+There are 106 battlers in the league and 115 arenas to dent them in. At the top of the ladder sits Overclock, who has never needed a second waiver.
+= quest Be the One Still Standing
+fig 2 right
+Knock out the other robot. Each knockout is a point, and in a quick match the first to five wins.
+Move with one hand and aim with the other. Dash through trouble, use the scenery, and save your special for when it counts.
+$ The last shot of a match plays again as an instant replay. Try to deserve it.
+# Before You Start
+| Mode | What it is |
+| Quick Duel | First to five against one rival |
+| Tournament | Five rounds, ending with Overclock |
+| Local Versus | Two to four players, everyone for themselves or in pairs |
+| Survival | Waves of rivals, until you drop |
+| King of the Hill | Hold the glowing ring to score |
+| Target Practice | Moving targets, 45 seconds |
+| Daily Duel | The same match for everyone, once a day |
+| Custom Match | Your own rules |
+| Training Room | A short lesson |
+| Racing | Ten courses, eight bots, wheels down |
+**2 PLAYERS** appears on the front page when two controllers are connected. **All Levels** lets you walk straight into any arena.
+There are ten levels of rival, from Training Wheels to Nightmare.
+# Viewing the Screen
+screen 0
+1 10,6 Your robot: Health on top, shield and dash below.
+2 18,6 Special: The ring fills up. When it is full, press the button.
+3 50,5 Score: You are blue. The clock is in the middle.
+4 61,29 You: The bar over your head is your health too.
+5 90,37 Your rival: Pointing that thing at you.
+6 29,80 Shield Node: Part of the arena. Stand near it.
+## Cameras
+**Action** follows the fight. **Wide** shows the whole arena. **Close** stays on you. **Chase** rides behind your robot, and the mouse turns it.
+## Picture settings
+Settings has **Resolution** and **Quality**. Auto sharpens or softens the picture by itself to keep the game moving. If your graphics card is strong, choose 4K and Ultra. If the game feels slow, choose Performance.
+# Using the Controller
+controls
+& Dash: For a moment nothing can catch you. It needs a second or two to come back.
+& Special move: Every battler has one of fourteen.
+& Change camera: Four of them. The pause menu has them too.
+On a touch screen the left thumb moves and the right thumb aims and fires. **CAM** changes the camera.
+! If the keys do nothing, click the arena once. The game may be sitting inside another page that is still listening to them.
+# Racing
+fig 6
+Press **RACING** on the front page. Nobody gets a kart. Your robot folds its legs away, drops its wheels, and is the kart.
+| Race | What it is |
+| Grand Prix | A cup of five races, or all ten in a row. Points for every place |
+| Single Race | One course, eight bots, two, three or five laps |
+| Time Trial | Only you, three nitros and the ghost of your best run |
+Two can race on one screen, on keys or with controllers.
+## Difficulty
+@ star Easy: Slower bots, and a nudge back from the edge.
+@ medal Medium: Proper racing speed. Rivals take the good line.
+@ trophy Hard: Flat out. They slide every corner and save the nasty items for you.
+## Driving
+| | Keyboard | Controller |
+| Go | Up or W | A or RT |
+| Brake and reverse | Down or S | B or LT |
+| Hop and slide | Space or Shift | RB |
+| Use item | E, Enter or click | LB or Y |
+| Look back | Q | Press the right stick |
+| Back on the road | R | |
+On a touch screen the gas looks after itself. Steer with the left thumb, and use **SLIDE**, **ITEM** and **BRAKE** with the right. For a flying start, hold **SLIDE** from "1".
+## Going faster than allowed
+- Hop into a corner and hold the slide. The sparks go blue, orange, then purple. Let go for the boost.
+- Hold the gas from "1" in the countdown for a flying start. Hold it from the beginning on Medium or Hard and you will sit there smoking.
+- Press slide in the air for a boost when you land.
+- Sit behind a rival for a moment and the slipstream pulls you past.
+# The Ten Courses
+fig 7
+| Iron Cup | What to expect |
+| Harbor Run | Concrete, containers and a forklift with right of way |
+| Red Canyon Rally | Dirt, dust and a gap in the road |
+| Glacier Pass | Snow walls and blue ice. Turn early |
+| Timberline | Up through the pines and over the log bridge |
+| Old Town Prix | Cobbles, balconies and nowhere to put a wheel wrong |
+The second cup is the louder one.
+| Thunder Cup | What to expect |
+| Skyline Heights | Rooftop to rooftop |
+| Paradise Cove | Warm sand, a long boardwalk and somebody's duck |
+| Foundry Flats | Under the crane, over the furnace, mind the steam |
+| Jungle Temple | Mud, moss and a tunnel somebody built for giants |
+| Thunder Speedway | Banked corners, a full crowd and rain |
+## What is in the crates
++ bolt Nitro: One long shove. Sometimes three.
++ target Pew Shot: Bounces off walls. Sometimes three.
++ target Seeker: Follows the bot ahead of you.
++ shield Shield: Takes one hit.
+- Oil drums, landmines and giant ducks go behind you.
+- Hold look back while you fire a Pew Shot and it goes that way.
+- Overdrive makes you faster and unhurtable.
+- Blackout slows everyone who is not you.
+- The Crown Buster flies up the road and finds the leader. If you are the leader, keep a shield.
+$ The bots at the back get the better crates. This is considered fair by the bots at the back.
+# Things on the Floor
++ medkit Health: Gives back 40.
++ bolt Rapid Fire: Shoot faster for eight seconds.
++ shield Shield: Soaks up 40.
++ target Spread Shot: Three at a time for eight seconds.
+## Arena furniture
+- Air cushions pop. So do crates.
+- Bounce pads throw you. Conveyors carry you.
+- Mirrors send shots back, including yours.
+- Landmines are exactly what they look like.
+- Nobody knows what the duck is for.
+# The Battlers
+@ robot Light: Quick and thin-skinned. Keep moving and do not trade shots.
+@ s0:61,30,14 Medium: Volt and friends. No bad habits, no excuses.
+@ shield Heavy: Slow, with a shield to start. Pick a corner and make them come to you.
+Fourteen kinds of gun are shared among them, from rail rifles to scatterguns. **Test Pew** on the Battlers page lets you hear one before you choose.
+## Stars
+Matches and achievements earn stars. Spend them in the **Wardrobe** on hats, trails and arena skins. The traffic cone is good value.
+## Hints from the stands
+- Strafe. Standing still is how you become a target.
+- Fire where they are going to be.
+- After about forty seconds a round goes into overtime and everybody starts losing health. Finish it first.
+- Dash sideways, not backwards.

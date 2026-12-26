@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<!-- Kitefur: a 3D adventure trilogy. Produced by Jack Orville Rose Jr -->
+<html lang="en"><head><meta charset="utf-8"><title>Kitefur Trilogy</title>
+<meta name="claude:search" content="Kitefur is a trilogy of 3D platform adventures in the browser, drawn at up to 4K. Glide, tumble and ring a tail-chime as Sorrel Kitefur through nine large maps that change as you play: night turns to morning, the sea drains away, and winter melts into spring. Three bosses, 1,000 sunseeds, hidden kite patches. Works with keys, mouse, controller or touch.">
+<meta name="author" content="Produced by Jack Orville Rose Jr"><meta name="description" content="Three 3D glide-and-tumble adventures, nine maps that wake up as you play, up to 4K.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#12304a"><meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 1l12 12-12 15L4 13z' fill='%23ee6a4d'/%3E%3Cpath d='M16 1v27L4 13z' fill='%23ffc24d'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css"></head>
+<body><canvas id="c" tabindex="-1"></canvas>
+<div id="title" class="layer"><header><h1>Kitefur</h1><p>Three adventures for one small glider. Pick a kite, then a map.</p></header><div class="sky"></div><div class="tail"><p></p><div class="bows"></div></div><div class="foot"><button class="link" data-do="settings">Settings</button><button class="link" data-do="how">How to play</button><div class="swatch"></div></div></div>
+<div id="hud" class="layer"><div class="tl"><div class="count"></div><div class="life"></div></div><div class="tr"><div class="goals"></div><div class="sub"></div></div><div class="timer"></div><div class="boss"></div><div class="toast"><h2></h2><p></p></div><div class="say"><b></b><span></span></div><div class="hint"></div></div>
+<div id="tc"><div class="stick"><div class="nub"></div></div><button data-a="jump">Jump</button><button data-a="chime">Chime</button><button data-a="roll">Roll</button><button data-a="pause">II</button></div>
+<div id="panel" class="layer panel"><div class="cloth" role="dialog" aria-modal="true"></div></div>
+<div id="load" class="layer on"><h2>Kitefur</h2><div class="thread"><i></i></div><p>Weaving the surfaces</p></div>
+<noscript>This game needs JavaScript.</noscript><script src="./game.js"></script></body></html>

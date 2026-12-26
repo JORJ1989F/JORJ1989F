@@ -1,0 +1,252 @@
+logo SEAM / RIPPERS
+code smr
+band #ffcd2e
+frame #24447a
+deep #13213f
+icon paw
+save The game saves by itself in this browser. Options has a save code for moving it to another one.
+warn Contains quick movement and camera shake. Camera shake can be switched off in Options.
+= story After Lights Out
+Nobody remembers which toy found the first board. It was an ice lolly stick with four beads for wheels, and it was under the sofa.
+By the end of the week every plush in the house had one. By the end of the month they had learned which stair creaks, how long the kitchen stays empty, and what a mattress is really for.
+The rules are simple. Be back on the bed by morning. Sew up anyone who comes apart. And if you can grind it, it belongs to everybody.
+= quest Earn All the Patches
+fig 1
+Each career level has six patches to earn: two scores, one big combo, five lost buttons, one job and a golden thimble. Patches open new levels, new boards and stat points. Three of the nine levels are judged competitions with medals.
+$ You do not need every goal in one run. A patch you have earned stays earned.
+# Viewing the Screen
+screen 1
+1 8,5 Score: Points you have banked.
+2 6,10 Fluff meter: Fills as you land combos. When the tape is full you are fully fluffed.
+3 50,6 Clock: Two minutes a run. You may finish the combo you are in when it stops.
+4 96,6 Finds: Buttons on top, the level's job below.
+5 50,89 Combo: What you have done since you last rolled away, and what it is worth.
+# Using the Controller
+controls
+& Ollie: Hold to crouch, let go to jump. A longer hold jumps higher.
+& Flip, grab and grind: Hold a direction at the same time to choose the trick.
+! Let go of a grab before you land, or you will not land it.
+$ Every move, with its buttons and points, is in the move list. Open it from the title screen, a game's main menu or the pause menu.
+## The move list
+- On the menus, choose a move and your plush does it for you.
+- When paused, choose a move to pin it to the screen until you land it.
+- A tick marks each move you have landed.
+## Changing the buttons
+Options, then Change buttons, gives any move a new key or controller button. The move list and tips change to match.
+- Balance help makes rails and manuals steadier.
+- On a touch screen you can make the buttons bigger or put the stick on the right.
+## Controllers
+Xbox, PlayStation, Switch and most other controllers work, by cable or Bluetooth. Options shows the button names for the one you are holding.
+- Push the stick part of the way to turn gently.
+- The right stick looks round. View, or {V} on a keyboard, moves the camera nearer or further.
+- Vibration can be switched off in Options.
+- Connect two controllers for two players.
+## iPhone and iPad
+- Put your left thumb down anywhere on the left. The stick appears under it.
+- Slide your right thumb from one button to the next without lifting it.
+- Swipe the picture to look round.
+- For full screen, open the game in Safari, press Share, then Add to Home Screen.
+# Playing
+## Building a combo
+Every trick you do before rolling away is added together, then multiplied by how many there were. Doing the same trick again and again is worth less each time.
++ star Grind: Come near an edge or a rail in the air and hold grind. Keep the needle upright with left and right.
++ star Manual: Tap up then down, or down then up, as you land. It joins one trick to the next. Press grind to put it down and bank the combo.
++ star Boneless: Tap up twice, then ollie, for a higher jump.
++ star Transfer: Ollie again in the air off a ramp to cross over to the far side.
++ star Wall plant: Ollie as you meet a wall head on in the air.
++ star Power slide: Hold down and a direction while rolling fast. The board kicks sideways and the combo carries on while you slide.
++ star Pump: Hold up through the curve of a ramp to climb higher each time.
++ star Paw flip: Press flip during a manual. Press grab for a heel turn.
++ star Wallride: Hold grind beside a wall. Jump off it for a wallie.
++ star Stall: Ride straight up to the lip of a ramp and hold grind.
++ star Vert: Hold the ollie all the way up a ramp and let go at the lip for the most air.
+## How it rides
+- Every floor feels different. Carpet grips and slows you, marble and enamel are quick and run wide, snow and ice drift.
+- Land a little crooked and you slide straight again. Land right across and you fall.
+- The edge of a rug or a book knocks the wheels and costs a little speed.
+- Stacks, skittles, cans and balls can be ridden through. They never slow you down.
+## Fully fluffed
+When the tape is full your fur puffs out, you ride faster, and your two special tricks work. Tap the two directions, then the button.
+| Special | Do this |
+| Flip | Left, Right, then flip |
+| Grab | Up, Down, then grab |
+| Grind | Down, Up, then grind |
+! Falling empties the tape.
+## Signature moves
+Every rider has two moves nobody else can do, in every game. Press flip and grab together in the air. Hold grab and grind together near a rail.
+| Rider | In the air | On a rail |
+| Biscuit | Honey roll | Picnic |
+| Clover | Burrow hop | Ear to the rail |
+| Moss | Lily pad | Tongue tied |
+| Juniper | Fox trot | Tail light |
+| Domino | Bamboo split | Sit-in |
+| Zip | Belly launch | Ice breaker |
+| Tuba | Trunk call | Grand piano |
+| Pickle | Nine lives | Tightrope |
+| Waffles | Good boy | Paws up |
+| Eucalypta | Snooze button | Hammock |
+| Old Threadbare | Loose thread | Rocking chair |
+| The Moth | Moth to a flame | Dust off |
+## Coming apart
+fig 0 right
+Land sideways, land mid-flip or hit a wall too fast and you lose the combo and some stuffing. You tumble until you stop, then get up where you are.
+# The Riders
+@ paw Biscuit: Teddy bear. Good at everything, best at balance.
+@ paw Clover: Lop rabbit. The highest jump in the toy chest.
+@ paw Moss: Tree frog. Big air, soft landings.
+@ paw Juniper: Red fox. Very fast.
+@ paw Domino: Panda. Almost never falls off a rail.
+@ paw Zip: Penguin. The fastest of all.
+@ paw Tuba: Elephant. Heavy, steady and loud.
+@ paw Pickle: Tabby cat. Spins and lands feet first.
+@ paw Waffles: Spaniel. Jumps, runs, repeats.
+@ paw Eucalypta: Koala. Slow to start, a long time in the air.
+$ Two more riders are waiting to be stitched. One wants three gold medals. The other wants every patch.
+# The Places
+fig 3
+- **The attic**, where everybody starts.
+- **The kitchen**, with a sink to ride and a robot vacuum to avoid.
+- **Bathtub bowl**, the first competition.
+- **The toy shop**, where the tin train never stops.
+- **Raingutter run**, downhill from the roof to the patio.
+- **Snow day**, a competition on Christmas night.
+- **The playground**, just before dark.
+- **The sewing room**, where you were made.
+- **The concert hall**, where every piano key plays its note.
+# Competitions
+Three heats of one minute, and the best two count. The judges like a high score and a lot of different tricks. They do not like falls.
+# Two Players
+fig 7
++ star Score duel: Two minutes on a split screen. The highest score wins.
++ star Patchwork: Trick on a ramp or rail to claim it in your color. Outscore the other rider to steal it.
++ star Unravel: Take turns. Beat the last combo or lose a stitch. Lose five and you come apart.
+Player two can be a friend or the computer.
+= story Lost Luggage
+Somebody packed the toys for the holidays. Somebody else did not tie the bag down.
+It came off the roof rack at the third roundabout. By the time the car reached the sea, the bag was on a shelf in a lost property office with a paper label on it, and twelve plush were looking at each other in the dark.
+It is a long way home. There is a baggage hall in it, and a dinosaur.
+# The Second Game
+fig 9
+Choose Seamrippers 2: Lost Luggage on the title screen. The riders and the controls are the same. The places, goals and progress are its own.
+## Ten goals
+Each of the five career places has ten: three scores, a combo, five luggage tags, a job, three special rails, a flip trick across a gap, a locker key, and all the loose change. Three more places are competitions.
+$ Goals and medals open the next place. A bronze counts for two goals, a silver for four and a gold for six.
+## Money
+Goals, medals and loose change pay in pence. Spend it in the shop on boards, stats and new special tricks. A coin you have found stays found.
+## New things to ride
++ star Belts: They carry you along. Ride with one for speed.
++ star Full pipes: Go in fast and steer up the side. You can go all the way round.
++ star Bumpers: They throw you up and count as a trick.
+## The Places
+fig 12
+- **Lost property**, where the umbrellas make good rails.
+- **Baggage hall**, with a carousel that never stops.
+- **Cake window**, a competition in a bakery.
+- **The launderette**, with a dryer to loop.
+- **The museum**, and one very long dinosaur.
+- **Tilt**, a competition inside a pinball machine.
+- **The greenhouse**, home of a slow snail.
+- **The night train**, the last competition before home.
+= story Sleepwalking
+They made it home on the last train, tired, damp and very proud of themselves. Somebody tucked them in.
+That should have been the end of it. But a toy that has skated all day keeps skating after it shuts its eyes, and twelve plush were asleep in one bed.
+Whose dream is it? It depends who snores first.
+# The Third Game
+fig 18
+Choose Seamrippers 3: Sleepwalking on the title screen. Every place in it is a dream. The riders and the controls are the same, and it keeps its own goals and progress.
+## Change the dream
+Each of the five career dreams has three night lights shaped like a moon. Skate past all three and the dream changes under you, with no stop and no loading. New ramps and rails appear, and some old ones go.
+$ Some feathers, stars and rails are only there after the change. Others are only there before it.
+## Ten goals
+Three scores, a combo, five dream feathers, a job, three special rails, a flip trick across a gap, the three night lights, and three hidden stars with a present.
+$ Every hidden star is a stat point for all your plush. Every present is a new board. More special tricks open at six goals and at fourteen.
+## New moves
++ star Glide: Hold up and ollie while you are in the air. You hang from your blanket and come down slowly. Steer with left and right.
++ star Revert: Spin just as you come down a ramp. The combo carries on, so go straight into a manual.
++ star Rising air: Ride into it and it lifts you. Glide out of the top to go further.
++ star Bouncers: Mattresses, pillows and jellyfish throw you up. Hold ollie to go higher.
++ star Turning gears: They carry you round. Jump off with the turn for more speed.
+## The Dreams
+fig 22
+- **Pillow clouds**, where night falls and a rainbow comes out.
+- **Inside the clock**, with gears to ride and a pendulum to mind.
+- **Honeycomb hall**, a very sticky competition.
+- **The pop-up book**, where the page turns and a castle stands up.
+- **Moon yard**, at half your weight.
+- **The deep end**, a competition with bubbles and jellyfish.
+- **Upside-down house**, which does not stay that way.
+- **Good morning**, the last competition before the alarm.
+## Ghost race and dream relay
+fig 26
++ star Ghost race: Skate beside a blue copy of your own best single session. Beat its score and you become the ghost.
++ star Dream relay: Three dreams, forty-five seconds in each, one total.
+= story Hung Out to Dry
+It was wash day. Twelve plush went round and round, and then somebody pegged them on the line by the ears.
+It was a good drying wind. Then it was rather more than that.
+When it dropped, the line was empty, and it was starting to rain.
+# The Fourth Game
+fig 27
+Choose Seamrippers 4: Hung Out to Dry on the title screen. The riders are the same, and it keeps its own goals and progress.
+## The storm
+In the five career places the weather turns one minute into a run. The label under the clock counts down to it. Wet ground is faster, but you slide. Some ramps blow away and others arrive.
+$ In free skate the storm comes and goes every minute.
+## Ten goals
+Three scores, a combo, the letters P, L, U, S and H, five things to collect, five things to knock over or splash, a flip trick over one gap, a grab over another, and a lost sock.
+## Ranks
+Goals, medals and good runs earn experience. Each new rank is a stat point for every plush. New boards come with lost socks and with some ranks.
+## New moves
++ star Line hang: Hold grind in the air under a line. Up goes faster, down slows you.
++ star Umbrella: Hold up and ollie in the air. The wind will carry you.
+## The Places
+fig 30
+- **Washing day**, in the back garden.
+- **The building site**, with pipes, sand and a swinging hook.
+- **The storm drain**, a competition under the road.
+- **The high street**, shut, wet and lit up.
+- **Crazy golf**, where the windmill makes its own weather.
+- **Over the rooftops**, a competition in the lightning.
+- **After the fair**, switched off until the storm finds it.
+- **The airing cupboard**, the last competition, folded and warm.
+# Making Things
+The second, third and fourth games all have a plush maker and a room builder.
+## Plush maker
+fig 16
+Pick one of eleven animals, dye the fur, choose a pattern, eyes and clothes, and share out twenty-six stat points. You can keep four.
+## Room builder
+fig 17
+Three rooms of your own, eighty squares each. There are eleven styles, the moon and a rainy street among them, and pieces such as trampolines, rising air and turning gears. Click a square, then click again to place the piece. Arrows move, {Space} places, {R} turns, {X} removes, {Q} and {E} change the piece. Skate a room in free skate, a single session or with two players.
+# Hints
+- The meter drains slowly while you are not in a combo, so keep moving.
+- The tape measure in the sewing room is one very long rail.
+- Watch the replay of a good run. It has slow motion and two cameras.
+- Tight trucks balance better. Loose ones turn faster.
+- In the third game, look up. The best things in a dream are usually over your head.
+= story Fresh Fluff
+The bag went to the mountains by mistake. It was meant for the lake.
+Somebody had packed one mitten, half a biscuit and nine snowboards. By the time anyone looked for the toys they were on the first chairlift, waving.
+The snow is new every morning. So are the excuses.
+= quest Race the Clock
+Choose Seamrippers 5: Fresh Fluff on the title screen. Six slopes, each with four badges: reach the bottom in time, beat the time to beat, score enough trick points, and finish without a fall.
+$ Every slope you finish opens the next. Badges open new boards. Twelve of them bring out a rider made of snow.
+## On the clock
+The big number counts down. Each checkpoint adds more seconds. Your best run rides with you as a blue ghost.
+## Riding
++ star Lean: Left and right set an edge. A gentle push makes a wide, quick curve.
++ star Tuck: Hold up to go faster. You turn less.
++ star Skid: Hold down to stand the board across the hill. Add a direction to whip round.
++ star Jump: Hold to crouch, let go at the lip. Lean while you crouch to leave already spinning.
++ star Quick start: Crouch in the gate and hold it as the count ends.
+## Tricks
+- **Spin** with left and right, or faster with the spin buttons.
+- **Flip** once for one whole turn. Keep holding to go round again. The direction you hold picks the flip.
+- **Grab** with a direction, and hold it. You let go by yourself before landing.
+- **Rails, logs and boxes**: hold grind near one in the air.
+- Mix a spin, a flip and a grab for the most points. Land straight and soft and it is stomped, which pays a fifth more and pushes you on.
+! Land mid-flip or right across the hill and you will tumble.
+## The slopes
+- **Button hill**, for finding your feet.
+- **Pine mile**, where the trees do not move.
+- **Frozen falls**, down the gorge and over the ice.
+- **Lamplight run**, through the village after dark.
+- **The Needle**, with a long drop to one side.
+- **Snowman’s leap**, one jump after another.

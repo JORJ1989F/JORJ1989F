@@ -912,9 +912,9 @@
       "name": "PLAYSOME",
       "title": "PlaySomething!",
       "path": "games/play-something/index.html",
-      "readme": "263 games in one cupboard: cards, dice, chess, sudoku, puzzles, quizzes, reflexes and a full arcade, most of them on real-looking 3D tables.",
+      "readme": "263 games in one cupboard: cards, dice, chess, sudoku, word games, roulette, puzzles, quizzes, reflexes and a full arcade, most of them on real-looking 3D tables.",
       "added": "2026-12-25",
-      "size": 16690244
+      "size": 17042787
     },
     {
       "id": "plush-valley",
@@ -1046,9 +1046,9 @@
       "name": "SEAM",
       "title": "Seamrippers",
       "path": "games/seamrippers/index.html",
-      "readme": "Four skateboarding games and a snowboarding one, starring teddy bears and other plush animals, across giant, richly detailed places from the attic to the mountain tops.",
+      "readme": "Eight games starring teddy bears and other plush animals: four on skateboards, three on snow and a downhill street race, across giant, richly detailed places from the attic to the mountain tops.",
       "added": "2026-12-25",
-      "size": 2632028
+      "size": 3134334
     },
     {
       "id": "seven-lanterns",
@@ -1912,6 +1912,24 @@
       "readme": "Fly a plush otter's little airship and lean the rod under it to land long slanted bolts on rogue weather towers: five places, ten bosses, endless, boss rush, score attack and two players.",
       "added": "2026-12-25",
       "size": 23176438
+    },
+    {
+      "id": "kitefur",
+      "name": "KITEFUR",
+      "title": "Kitefur Trilogy",
+      "path": "games/kitefur/index.html",
+      "readme": "Glide, tumble and chime through nine big 3D maps that wake up as you play: night turns to morning, the sea drains away, winter melts. Three games, three bosses, up to 4K.",
+      "added": "2026-12-25",
+      "size": 1320180
+    },
+    {
+      "id": "shardfolk",
+      "name": "SHARD",
+      "title": "Shardfolk",
+      "path": "games/shardfolk/index.html",
+      "readme": "Three original 3D games in one, up to 4K: a platform fighter where stone creatures chip and shatter, a kart racer, and a magnetic racer you can flip upside down. 18 maps and 100 robots to battle or race.",
+      "added": "2026-12-25",
+      "size": 24447571
     }
   ]
 }
