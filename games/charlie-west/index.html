@@ -24,13 +24,14 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;border:0}
 :focus-visible{outline:3px solid var(--mint);outline-offset:3px}
 [hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media (max-height:480px) and (min-width:560px){body #title{padding:14px 28px;gap:8px}body #title h1{font-size:54px;line-height:.9}body #title h1 br{display:none}}
 </style>
 </head>
 <body data-mode="load">
 <canvas id="c" tabindex="-1" aria-label="Game view"></canvas>
 
 <style>
-#title{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:clamp(20px,5vw,72px);gap:14px;background:linear-gradient(75deg,rgba(26,16,22,.86) 0,rgba(26,16,22,.45) 38%,transparent 66%);transition:opacity .5s}
+#title{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:safe flex-end;overflow-y:auto;align-items:flex-start;padding:clamp(20px,5vw,72px);gap:14px;background:linear-gradient(75deg,rgba(26,16,22,.86) 0,rgba(26,16,22,.45) 38%,transparent 66%);transition:opacity .5s}
 body.moving #title h1,body.moving #title p,body.moving #title small,body.moving #start{display:none}body.moving #title{justify-content:center;align-items:center}
 body[data-mode=load] #title{background:linear-gradient(#3b2350,#a8453f 58%,#ffae5c 82%,#1a1016 82.2%)}
 body:not([data-mode=load]):not([data-mode=menu]) #title{opacity:0;pointer-events:none;visibility:hidden}
@@ -44,7 +45,7 @@ body:not([data-mode=load]) #load{display:none}
 #title small{font-size:15px;font-weight:500;opacity:.88;text-shadow:var(--sh)}#title a{color:inherit}
 </style>
 <section id="title">
-  <h1>Charlie<br>West</h1>
+  <h1>Charlie <br>West</h1>
   <p>Clendenin, West Virginia. October 1986. The mine is closed, the leaves are turning, and somebody is buying the valley.</p>
   <button id="start" disabled>Start the engine</button>
   <div id="load"><i><b id="bar"></b></i><span id="ltext">Loading the Kanawha Valley</span></div>

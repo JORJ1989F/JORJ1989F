@@ -42,7 +42,7 @@ p{ margin:8px 0; line-height:1.45; }
 @media(max-width:560px){.createGrid{grid-template-columns:1fr;}.friendlyMode{align-items:flex-start;flex-wrap:wrap;}.friendlyMode .small{max-width:none;width:100%;margin-left:29px;}.transitionLabels{gap:12px;padding:14px 8px;}.mapIndexEntry p{margin-left:4px;}}
 
 /* full screens */
-.screen{ position:absolute; inset:0; display:flex; align-items:center; justify-content:center; background:radial-gradient(ellipse at 50% 30%, #2a2440, #0e0c14 75%); z-index:30; overflow:auto; padding:16px; }
+.screen{ position:absolute; inset:0; display:flex; align-items:safe center; justify-content:center; background:radial-gradient(ellipse at 50% 30%, #2a2440, #0e0c14 75%); z-index:30; overflow:auto; padding:16px; }
 .card{ background:var(--card); border:2px solid var(--line); border-radius:14px; padding:22px 26px; max-width:440px; width:100%; box-shadow:0 10px 40px #0008; }
 .card.wide{ max-width:680px; }
 .logo{ font-size:2em; line-height:1.05; color:var(--acc); text-shadow:0 3px 0 #5a3a20, 0 0 24px #ffd76a40; letter-spacing:.02em; }

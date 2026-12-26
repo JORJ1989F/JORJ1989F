@@ -17,3 +17,5 @@ body{font-family:"Patrick Hand",system-ui,sans-serif;color:#3a2412;background:#8
 .kit-screen .wk button{background:#f3dcb2}.kit-screen .wk button.on{background:#3a2412}.kit-screen .wk button:hover,.kit-screen .wk button:focus-visible{background:#c8371f}
 .card.fl-win>*{max-width:min(500px,100%)}
 .fl .kit-bl{width:100%}.kit-bl li b{font-size:20px}
+/* phone held sideways: short title, buttons in two columns */
+@media(max-height:480px) and (min-width:560px){.fl-title{padding-block:10px}.fl-title h1{font-size:40px;margin:0 0 6px}.fl-title h1 br{display:none}.fl-title p{margin:0 0 8px}.fl-title .fl-menu{display:grid;grid-template-columns:1fr 1fr;gap:0 14px;padding:8px 14px}}

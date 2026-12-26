@@ -14,6 +14,7 @@ canvas{display:block;background:#F3EBDA;touch-action:none;box-shadow:0 0 40px #0
 #touch{display:none;position:fixed;left:0;right:0;bottom:10px;justify-content:space-between;padding:0 16px;pointer-events:none}
 #touch div{display:flex;gap:12px;pointer-events:auto}
 #touch button{width:76px;height:76px;border-radius:50%;border:3px solid #3A2E27;background:#F3EBDAcc;font:700 28px Caveat;color:#3A2E27;touch-action:none}
+#touch.talk [data-k=l],#touch.talk [data-k=r],#touch.talk [data-k=d]{visibility:hidden}#touch.talk{padding:0 2px;bottom:auto;top:12px}
 </style></head><body>
 <div id="wrap"><canvas id="c"></canvas></div>
 <div id="touch"><div><button data-k="l">&larr;</button><button data-k="r">&rarr;</button></div><div><button data-k="d">dash</button><button data-k="j">jump</button></div></div>

@@ -714,7 +714,9 @@ function drawOverworld() {
 }
 
 // ================= main loop =================
+const touchEl = document.getElementById('touch'); let touchScene = '';
 function update() {
+  if (scene !== touchScene) { touchScene = scene; touchEl.classList.toggle('talk', scene === 'cut' || scene === 'credits'); touchEl.querySelector('[data-k=j]').textContent = scene === 'cut' || scene === 'credits' ? 'next' : scene === 'level' ? 'jump' : 'go'; }
   frame++; const inp = readInput();
   if (edge.full) { try { document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen(); } catch (e) { } }
   if (edge.vup || edge.vdn) { Aud.setVol(edge.vup ? .1 : -.1); toasts.push('volume ' + Math.round(Aud.vol * 100) + '%'); }
