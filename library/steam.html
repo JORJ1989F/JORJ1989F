@@ -68,7 +68,7 @@ table{width:100%;border-collapse:collapse;font-size:15.5px}td,th{padding:8px 10p
 /* Shelf */
 .tools{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-bottom:16px}.tools h2{margin:0;margin-right:auto}
 select{height:44px;border:0;border-radius:4px;background:var(--card);padding:0 12px}
-#shelf{container-type:inline-size}
+#shelf,.alike{container-type:inline-size}
 /* --n covers fit across; letter groups sit side by side while they fit on a row */
 .kind{--n:6;--w:calc((100cqw - (var(--n) - 1)*16px)/var(--n) - .1px);padding-block:10px 34px}
 @container (max-width:1080px){.kind{--n:5}}@container (max-width:880px){.kind{--n:4}}@container (max-width:680px){.kind{--n:3}}@container (max-width:460px){.kind{--n:2}}
@@ -80,6 +80,8 @@ select{height:44px;border:0;border-radius:4px;background:var(--card);padding:0 1
 .shelf{display:flex;flex-wrap:wrap;gap:20px 16px;margin:0;padding:0;list-style:none}
 .shelf li{width:var(--w)}
 .tags{display:flex;flex-wrap:wrap;gap:8px}.tags button{min-height:36px;padding:0 12px;border:0;border-radius:4px;background:var(--card);font-size:15px;font-weight:600}.tags button:hover{background:var(--ink);color:#17161a}
+.five{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}.five button{min-height:40px;padding:0 14px;border:0;border-radius:4px;background:var(--ink);color:#17161a;font-size:15px;font-weight:700}.five button:hover{background:var(--hot);color:var(--hotink)}
+.taghead{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;margin-bottom:22px}.taghead h2{margin:0}.taghead span{color:var(--mute);margin-right:auto}
 .none{padding:20px 0 40px}
 .cover{display:block;width:100%;padding:0;border:0;background:none;text-align:left}
 .cover .art{position:relative;aspect-ratio:2/3;border-radius:4px;overflow:hidden;box-shadow:0 10px 24px #0006;transition:transform .16s}
@@ -146,9 +148,15 @@ const fileAs = g => { const t = g.title.normalize('NFD').replace(/[\u0300-\u036f
 const letter = g => { const c = fileAs(g)[0].toUpperCase(); return c >= 'A' && c <= 'Z' ? c : '0–9'; };
 const byName = (a, b) => (letter(b) === '0–9') - (letter(a) === '0–9') || fileAs(a).localeCompare(fileAs(b), 'en', { numeric: true });
 const plain = t => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f'’]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+// Every entry has five tags from one shared list. Picking one shows everything that has it, and pages that share the most, and the rarest, sit under More like this.
+const tags = g => g.tags || [], five = g => tags(g).length ? `<p class="five" role="group" aria-label="Tags">${tags(g).map(t => `<button data-tag="${esc(t)}">${esc(t)}</button>`).join('')}</p>` : '';
+const counts = () => { const n = {}; for (const g of state.games) for (const t of tags(g)) n[t] = (n[t] || 0) + 1; return n; };
+const alike = (g, many) => { const n = counts(), mine = new Set(tags(g)); return state.games.filter(x => x !== g).map(x => [tags(x).reduce((s, t) => s + (mine.has(t) ? 1 / Math.sqrt(n[t]) : 0), 0) + (kindOf(x) === kindOf(g) ? .02 : 0), x]).filter(x => x[0] > .05).sort((a, b) => b[0] - a[0] || byName(a[1], b[1])).slice(0, many).map(x => x[1]); };
+const tagMenu = () => { const n = counts(), l = Object.keys(n).sort((a, b) => a.localeCompare(b, 'en', { numeric: true })); return l.length ? `<select id="tag" aria-label="Tag"><option value="">All tags</option>${l.map(t => `<option value="${esc(t)}" ${t === state.tag ? 'selected' : ''}>${esc(t)} (${n[t]})</option>`).join('')}</select>` : ''; };
+const tagHead = n => state.tag ? `<header class="taghead"><h2>${esc(state.tag)}</h2><span>${n === counts()[state.tag] ? n : `${n} of ${counts()[state.tag] || 0}`} with this tag</span><button class="btn" data-clear>Show everything</button></header>` : '';
 // Every word typed has to turn up: anywhere in the name, or at the start of a word in the category, genre or keywords.
-const matches = g => { const name = plain(g.title), rest = ' ' + plain([kindOf(g), ...cats(g), ...(g.genres || []), ...(g.keywords || [])].join(' ')); return plain(state.q).split(' ').every(w => name.includes(w) || rest.includes(' ' + w)); };
-const inCat = g => !state.cat || (state.cat === '*fav' ? rec(g.id).fav : state.cat === '*film' ? !!g.playthrough : cats(g).includes(state.cat));
+const matches = g => { const name = plain(g.title), rest = ' ' + plain([kindOf(g), ...cats(g), ...tags(g), ...(g.genres || []), ...(g.keywords || [])].join(' ')); return plain(state.q).split(' ').every(w => name.includes(w) || rest.includes(' ' + w)); };
+const inCat = g => (!state.tag || tags(g).includes(state.tag)) && (!state.cat || (state.cat === '*fav' ? rec(g.id).fav : state.cat === '*film' ? !!g.playthrough : cats(g).includes(state.cat)));
 
 const newest = (a, b) => String(b.added || '').localeCompare(a.added || ''), ORDER = { name: byName, recent: (a, b) => (rec(b.id).last - rec(a.id).last) || newest(a, b), time: (a, b) => rec(b.id).secs - rec(a.id).secs || byName(a, b), added: newest };
 // Apps, then games. By name each splits into letters; the other orders are one run with favorites in front.
@@ -168,13 +176,13 @@ const playBtn = g => HOSTED && g.claude ? `<a class="play" data-ext="${esc(g.id)
 const BOOK = $('books').querySelector('svg').outerHTML, bookBtn = g => g.manual && !HOSTED ? `<button class="read" data-book="${esc(g.id)}">${BOOK}Instruction book</button>` : '';
 const stats = g => { const r = rec(g.id); return `${HOSTED || g.action ? '' : `<div class="stat"><b>${played(r.secs, r.runs)}</b><span>Play time</span></div>`}<div class="stat"><b>${when(r.last)}</b><span>${g.action ? 'Last opened' : 'Last played'}</span></div>`; };
 
-const tile = g => `<li><button class="cover" data-open="${esc(g.id)}"><div class="art">${art(g, 'cover').replace('<img ', '<img loading="lazy" ')}</div><b>${rec(g.id).fav ? '<span aria-label="Favorite">★</span> ' : ''}${esc(g.title)}</b><small>${esc(cats(g).join(', '))}</small></button></li>`;
+const tile = g => `<li><button class="cover" data-open="${esc(g.id)}"><div class="art">${art(g, 'cover').replace('<img ', '<img loading="lazy" ')}</div><b>${rec(g.id).fav ? '<span aria-label="Favorite">★</span> ' : ''}${esc(g.title)}</b><small>${esc((tags(g).length ? tags(g).slice(0, 3) : cats(g)).join(', '))}</small></button></li>`;
 function shelf() {
   const all = sections();
   if (!all.length) return `<div class="none"><p>${state.cat === '*fav' && !state.q ? 'No favorites yet. Open an app or game and choose Add to favorites.' : 'Nothing matches. Try another word or category.'}</p><button class="btn" data-clear>Show everything</button></div>`;
-  return all.map(s => `<section class="kind" aria-label="${s.name}"><header><h3>${s.name}<span>${s.n}</span></h3>${s.groups.length > 1 ? `<div class="az" role="group" aria-label="${s.name} by letter">${s.groups.map(([t]) => `<button data-jump="${s.k}-${t}" aria-label="${s.name}, ${t}">${t}</button>`).join('')}</div>` : ''}</header><div class="groups">${s.groups.map(([t, l]) => `<section${t ? ` id="${s.k}-${t}"><h4>${t}</h4>` : '>'}<ul class="shelf">${l.map(tile).join('')}</ul></section>`).join('')}</div></section>`).join('');
+  return tagHead(all.reduce((s, x) => s + x.n, 0)) + all.map(s => `<section class="kind" aria-label="${s.name}"><header><h3>${s.name}<span>${s.n}</span></h3>${s.groups.length > 1 ? `<div class="az" role="group" aria-label="${s.name} by letter">${s.groups.map(([t]) => `<button data-jump="${s.k}-${t}" aria-label="${s.name}, ${t}">${t}</button>`).join('')}</div>` : ''}</header><div class="groups">${s.groups.map(([t, l]) => `<section${t ? ` id="${s.k}-${t}"><h4>${t}</h4>` : '>'}<ul class="shelf">${l.map(tile).join('')}</ul></section>`).join('')}</div></section>`).join('');
 }
-const filtering = () => !!(state.q.trim() || state.cat);
+const filtering = () => !!(state.q.trim() || state.cat || state.tag);
 function catMenu() {
   const n = {}, first = {}; for (const [k] of KINDS) for (const g of state.games) if (kindOf(g) === k) for (const c of cats(g)) { n[c] = (n[c] || 0) + 1; }
   for (const g of state.games) first[cats(g)[0]] = first[cats(g)[0]] === 'app' ? 'app' : kindOf(g);
@@ -186,7 +194,7 @@ function refresh() { const s = $('shelf'); if (s) { s.innerHTML = shelf(); $('to
 function home() {
   state.cur = ''; const used = [...state.games].sort((a, b) => rec(b.id).last - rec(a.id).last)[0], g = used && rec(used.id).last ? used : [...state.games].reverse().sort(newest)[0];
   main.innerHTML = `<div id="top">${g ? `<div class="hero">${art(g, 'hero')}<div class="wrap"><h1>${esc(g.title)}</h1><p>${esc(g.tagline)}</p></div></div><div class="wrap bar">${playBtn(g)}${bookBtn(g)}${stats(g)}<button class="fav" data-open="${esc(g.id)}">Details</button></div>` : ''}</div>
-    <div class="wrap" id="lib"><section><div class="tools"><h2>Library</h2>${catMenu()}<select id="sort" aria-label="Sort">${[['name', 'A to Z'], ['recent', 'Recently used'], ['time', 'Most played'], ['added', 'Newest']].map(([v, n]) => `<option value="${v}" ${v === state.sort ? 'selected' : ''}>${n}</option>`).join('')}</select></div><div id="shelf"></div></section></div>`;
+    <div class="wrap" id="lib"><section><div class="tools"><h2>Library</h2>${catMenu()}${tagMenu()}<select id="sort" aria-label="Sort">${[['name', 'A to Z'], ['recent', 'Recently used'], ['time', 'Most played'], ['added', 'Newest']].map(([v, n]) => `<option value="${v}" ${v === state.sort ? 'selected' : ''}>${n}</option>`).join('')}</select></div><div id="shelf"></div></section></div>`;
   refresh();
 }
 // A playthrough is one or more films shown as one, with chapters. Times in the list count from the start of the first film.
@@ -218,16 +226,17 @@ function filmStart(g) {
 }
 function page(id) {
   const g = state.games.find(x => x.id === id); if (!g) return home(); state.cur = id; const r = rec(id);
-  main.innerHTML = `<div class="hero">${art(g, 'hero')}<div class="wrap"><h1>${esc(g.title)}</h1><p>${esc(g.tagline)}</p></div></div>
+  main.innerHTML = `<div class="hero">${art(g, 'hero')}<div class="wrap"><h1>${esc(g.title)}</h1><p>${esc(g.tagline)}</p>${five(g)}</div></div>
     <div class="wrap bar">${playBtn(g)}${bookBtn(g)}${stats(g)}${g.playthrough && !HOSTED ? '<button class="fav" data-watch>Watch the playthrough</button>' : ''}<button class="fav" data-fav="${esc(id)}" aria-pressed="${!!r.fav}">${r.fav ? '★ Favorite' : '☆ Add to favorites'}</button></div>
     <div class="wrap">${filmHtml(g)}${(g.shots || []).length ? `<section><h2>Screenshots</h2><div class="shots">${g.shots.map(([s, c], i) => `<button data-shot="${i}"><img src="${esc(s)}" alt="${esc(c)}" loading="lazy">${esc(c)}</button>`).join('')}</div></section>` : ''}
     <div class="cols"><section><h2>About</h2>${(g.about || []).map(p => `<p>${esc(p)}</p>`).join('')}${(g.features || []).length ? `<ul class="feat">${g.features.map(f => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}</section>
     <section>${(g.controls || []).length ? `<h2>Controls</h2><table><thead><tr><th></th><th>Controller</th><th>Keyboard</th></tr></thead><tbody>${g.controls.map(c => `<tr>${c.map((x, i) => i ? `<td>${esc(x)}</td>` : `<th scope="row">${esc(x)}</th>`).join('')}</tr>`).join('')}</tbody></table>` : ''}</section></div>
     ${(g.keywords || []).length || (g.categories || []).length ? `<section><h2>Categories and keywords</h2><div class="tags">${(g.categories || []).map(c => `<button data-cat="${esc(c)}">${esc(c)}</button>`).join('')}${(g.keywords || []).map(k => `<button data-word="${esc(k)}">${esc(k)}</button>`).join('')}</div></section>` : ''}
-    <section><h2>Details</h2><table><tbody>${[['Type', kindOf(g) === 'app' ? 'App' : 'Game'], ['Genre', (g.genres || []).join(', ')], ['Works with', (g.input || []).join(', ')], ['Version', g.version], ['Added', g.added && new Date(g.added + 'T12:00').toLocaleDateString(undefined, { dateStyle: 'long' })], ['Credits', g.credits]].filter(x => x[1]).map(([a, b]) => `<tr><th scope="row" style="width:130px">${a}</th><td>${esc(b)}</td></tr>`).join('')}</tbody></table></section></div>`;
+    ${alike(g, 6).length ? `<section class="alike"><h2>More like this</h2><div class="kind" style="padding-block:0"><ul class="shelf">${alike(g, 6).map(tile).join('')}</ul></div></section>` : ''}<section><h2>Details</h2><table><tbody>${[['Type', kindOf(g) === 'app' ? 'App' : 'Game'], ['Genre', (g.genres || []).join(', ')], ['Works with', (g.input || []).join(', ')], ['Version', g.version], ['Added', g.added && new Date(g.added + 'T12:00').toLocaleDateString(undefined, { dateStyle: 'long' })], ['Credits', g.credits]].filter(x => x[1]).map(([a, b]) => `<tr><th scope="row" style="width:130px">${a}</th><td>${esc(b)}</td></tr>`).join('')}</tbody></table></section></div>`;
   main.scrollTop = 0; rail(); filmStart(g);
 }
-const route = () => { let h = location.hash.slice(1); if (h === 'blackdamp') h = 'wild'; if (h.startsWith('play=')) { h = decodeURIComponent(h.slice(5)); history.replaceState(null, '', '#' + h); page(h); play(h); return; } h && h !== 'library' ? page(h) : home(); };
+const route = () => { let h = location.hash.slice(1); if (h === 'blackdamp') h = 'wild'; if (h.startsWith('play=')) { h = decodeURIComponent(h.slice(5)); history.replaceState(null, '', '#' + h); page(h); play(h); return; } if (!h || h === 'library') state.from = ''; else if (state.tag && !h.startsWith('tag=')) state.from = state.tag; state.tag = h.startsWith('tag=') ? decodeURIComponent(h.slice(4)) : ''; h && h !== 'library' && !state.tag ? page(h) : home(); };
+const goTag = t => { main.scrollTop = 0; location.hash = t ? 'tag=' + encodeURIComponent(t) : 'library'; };
 const go = id => { location.hash = id || 'library'; };
 
 /* ---------- playing ---------- */
@@ -255,11 +264,12 @@ for (const a of document.querySelectorAll('#views a[data-to]')) a.href += locati
 
 /* ---------- clicks ---------- */
 document.addEventListener('click', e => {
-  const t = e.target.closest('[data-open],[data-play],[data-book],[data-fav],[data-shot],[data-ext],[data-close],[data-jump],[data-cat],[data-word],[data-clear],[data-chap]'); if (!t) return; const d = t.dataset;
+  const t = e.target.closest('[data-open],[data-play],[data-book],[data-fav],[data-shot],[data-ext],[data-close],[data-jump],[data-cat],[data-tag],[data-word],[data-clear],[data-chap]'); if (!t) return; const d = t.dataset;
   if (d.jump !== undefined) { const s = document.getElementById(d.jump); s.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); s.querySelector('.cover').focus({ preventScroll: true }); }
   else if (d.chap !== undefined) t.closest('.film').chap(+d.chap);
-  else if (d.cat !== undefined || d.word !== undefined || d.clear !== undefined) { state.cat = d.cat || ''; state.q = $('find').value = d.word || ''; main.scrollTop = 0; if (state.cur) go(''); else home(); }
-  else if (d.open !== undefined) go(d.open); else if (d.play !== undefined) play(d.play); else if (d.book !== undefined) book(d.book); else if (d.ext !== undefined) { const r = rec(d.ext); r.runs++; r.last = Date.now(); save(); }
+  else if (d.cat !== undefined || d.word !== undefined || d.clear !== undefined) { state.cat = d.cat || ''; state.q = $('find').value = d.word || ''; main.scrollTop = 0; if (state.cur || state.tag) go(''); else home(); }
+  else if (d.tag !== undefined) { state.cat = ''; state.q = $('find').value = ''; goTag(d.tag); }
+  else if (d.open !== undefined) !d.open && state.from ? goTag(state.from) : go(d.open); else if (d.play !== undefined) play(d.play); else if (d.book !== undefined) book(d.book); else if (d.ext !== undefined) { const r = rec(d.ext); r.runs++; r.last = Date.now(); save(); }
   else if (d.fav !== undefined) { const r = rec(d.fav); r.fav = !r.fav; save(); t.setAttribute('aria-pressed', r.fav); t.textContent = r.fav ? '★ Favorite' : '☆ Add to favorites'; rail(); }
   else if (d.shot !== undefined) { const [s, c] = state.games.find(g => g.id === state.cur).shots[d.shot]; dlg.className = 'pic'; dlg.innerHTML = `<img src="${esc(s)}" alt="${esc(c)}"><p>${esc(c)}</p><button class="btn" data-close>Close</button>`; dlg.showModal(); }
   else if (d.close !== undefined) dlg.close();
@@ -267,7 +277,7 @@ document.addEventListener('click', e => {
 dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
 $('home').addEventListener('click', () => go('')); $('books').addEventListener('click', () => book('')); addEventListener('hashchange', route);
 $('find').addEventListener('input', e => { state.q = e.target.value; if (state.cur) { rail(); return go(''); } refresh(); });
-main.addEventListener('input', e => { if (e.target.id === 'sort') { state.sort = e.target.value; refresh(); } else if (e.target.id === 'cat') { state.cat = e.target.value; refresh(); } });
+main.addEventListener('input', e => { if (e.target.id === 'sort') { state.sort = e.target.value; refresh(); } else if (e.target.id === 'cat') { state.cat = e.target.value; refresh(); } else if (e.target.id === 'tag') goTag(e.target.value); });
 
 /* ---------- controller ---------- */
 const was = {}; let held = 0, dirWas = '', rep = 0;
