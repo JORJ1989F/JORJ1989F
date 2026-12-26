@@ -9,7 +9,7 @@ export async function loadTextures(small, onTick) {
 }
 // Three-way projected PBR: colour, normal and roughness from the baked maps, plus light that soaks through ice, hit flash and fresh-cut heat.
 export function triMat(o) {
-  const M = o.sheen ? new THREE.MeshPhysicalMaterial({ roughness: 1, metalness: 0, sheen: 1, sheenRoughness: 0.55, sheenColor: new THREE.Color(o.sheen) }) : new THREE.MeshStandardMaterial({ roughness: 1, metalness: 0 });
+  const M = o.coat ? new THREE.MeshPhysicalMaterial({ roughness: 1, metalness: 0, clearcoat: o.coat, clearcoatRoughness: 0.12 }) : o.sheen ? new THREE.MeshPhysicalMaterial({ roughness: 1, metalness: 0, sheen: 1, sheenRoughness: 0.55, sheenColor: new THREE.Color(o.sheen) }) : new THREE.MeshStandardMaterial({ roughness: 1, metalness: 0 });
   M.color.set(o.color || 0xffffff); M.vertexColors = true; M.envMapIntensity = o.env ?? 1; if (o.side) M.side = o.side; if (o.transparent) { M.transparent = true; M.opacity = o.opacity ?? 1; }
   const u = { tA: { value: tex[o.tex + 'a'] }, tN: { value: tex[o.tex + 'n'] }, uS: { value: o.scale || 0.25 }, uNs: { value: o.bump ?? 1 }, uSSS: { value: new THREE.Color(o.sss || 0) }, uR: { value: new THREE.Vector2(o.rMul ?? 1, o.rAdd ?? 0) }, uGlow: { value: new THREE.Color(o.glow || 0xff7030) }, uCrack: { value: o.crack || 0 }, uShell: { value: o.shell || 0 }, uHot: { value: o.hot || 0 } };
   M.userData.u = u; M.defines = { ...(M.defines || {}) }; if (o.shells) M.defines.SHELLS = o.shells; if (o.sss) M.defines.SSS = 1; if (o.crack) M.defines.CRACK = 1; if (o.hot) M.defines.HOT = 1; if (o.vfx) M.defines.VFX = 1;
@@ -72,5 +72,5 @@ export function triMat(o) {
       totalEmissiveRadiance += vColor.rgb * vMat.z * (1. + vFx.x * 2.);
       totalEmissiveRadiance += vec3(1.0, 0.93, 0.85) * vFx.x * (0.35 + 0.9 * pow(1. - clamp(dot(normal, Vv), 0., 1.), 1.5)) + uGlow * vFx.y * vMat.w * 2.4 + vec3(1.0, 0.72, 0.22) * vFx.z * (0.3 + 1.2 * pow(1. - clamp(dot(normal, Vv), 0., 1.), 2.));`);
   };
-  M.customProgramCacheKey = () => JSON.stringify([!!o.sheen, M.defines]); return M;
+  M.customProgramCacheKey = () => JSON.stringify([!!o.sheen, !!o.coat, M.defines]); return M;
 }
