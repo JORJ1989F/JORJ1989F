@@ -24,7 +24,7 @@ a{color:inherit}img{display:block;max-width:100%}
 /* Rail */
 #rail{background:var(--rail);display:flex;flex-direction:column;padding:18px 12px;gap:12px;overflow:hidden}
 #home{background:none;border:0;text-align:left;font-weight:800;font-stretch:112%;font-size:22px;line-height:1.1;padding:6px 8px}
-#views{display:grid;grid-template-columns:1fr 1fr;gap:4px}#views a{display:grid;place-items:center;min-height:44px;border-radius:4px;background:var(--card);text-decoration:none;font-weight:700;font-size:15px}#views a:hover{background:#38363f}#views a[aria-current]{background:var(--ink);color:#17161a}
+#views{display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:4px}#views a{display:grid;place-items:center;min-height:44px;border-radius:4px;background:var(--card);text-decoration:none;font-weight:700;font-size:15px}#views a:hover{background:#38363f}#views a[aria-current]{background:var(--ink);color:#17161a}
 #dos{background:none;border:0;text-align:left;font-weight:600;font-size:15px;color:var(--mute);min-height:44px;padding:0 8px}#dos:hover{color:var(--ink)}
 #find{width:100%;height:44px;border:0;background:var(--card);padding:0 12px;border-radius:4px}#find::placeholder{color:var(--mute)}
 #list{overflow-y:auto;flex:1;margin:0;padding:2px;list-style:none}
@@ -109,7 +109,7 @@ dialog h2{font-size:28px;margin-bottom:12px}dialog.pic{padding:0;background:none
 <body>
 <nav id="rail" aria-label="Library">
   <button id="home">J@ck's Projects</button>
-  <div id="views" role="group" aria-label="View"><a href="index.html" data-to>Shelf</a><a href="steam.html" aria-current="page">Steam</a><a hidden href="arcade.html" data-to>Arcade</a></div>
+  <div id="views" role="group" aria-label="View"><a href="index.html" data-to>Shelf</a><a href="steam.html" aria-current="page">Steam</a><a href="arcade.html" data-to>Arcade</a></div>
   <input id="find" type="search" placeholder="Search the library" aria-label="Search apps and games by name, category or keyword" autocomplete="off">
   <button id="books" hidden aria-label="Instruction books"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2 4c4-1.500 7-1 9 .8V21c-2-1.700-5-2.200-9-.8zM22 4c-4-1.500-7-1-9 .8V21c2-1.700 5-2.200 9-.8z"/></svg><span>Instruction books</span></button>
   <ul id="list"></ul>
