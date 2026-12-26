@@ -6,7 +6,7 @@ Read this first. One line per game: the first stage from the game-making prompts
 
 **How it was checked.** A script opened every game in Chrome at 1280 x 720 and as a phone held sideways (844 x 390), pressed start, played with random keys or taps, pressed Esc, and saved pictures. The pictures were then looked at. The code was searched for the "fair to the player" and "fluff" lists.
 
-**What that can and cannot say.** It finds crashes, missing files, hidden buttons, covered text and maker talk. It does not judge fun, difficulty, sound, frame rate, a real gamepad or a real phone. No game has had stage 1, 5 or 7 run on it yet, and no full playthroughs were made. Lantern Row and Factory Floor were too heavy to finish at computer size on the test machine; both ran at phone size.
+**What that can and cannot say.** It finds crashes, missing files, hidden buttons, covered text and maker talk. It does not judge fun, difficulty, sound, frame rate, a real gamepad or a real phone. No game has had stage 1, 5 or 7 run on it yet, and no full playthroughs were made. Lantern Row, Factory Floor and the new Quiet Crown were too heavy to finish at computer size on the test machine; all three ran at phone size.
 
 **Shared fixes.** The pause menu used by the small 3D games and the 3D simulators no longer shows a version. Returning players get the new files, because the offline caches were renamed.
 
@@ -29,6 +29,7 @@ Read this first. One line per game: the first stage from the game-making prompts
 |---|---|---|
 | A Walk in the Woods | 6 UI | Phone title was cut off at the top; now fits, buttons in two columns. |
 | Acceptable Losses | None found | Nothing changed. |
+| Amber Orchard | None found | Nothing changed. |
 | Amberdeep | 6 UI | Phone title no longer sits under the menu frame. |
 | Apex Rally | None found | Nothing changed. |
 | Apex Rally X | None found | Nothing changed. |
@@ -66,6 +67,7 @@ Read this first. One line per game: the first stage from the game-making prompts
 | First Loaf | None found | Nothing changed. |
 | First Warm Rain | None found | Nothing changed. |
 | Foundry Nine | None found | Nothing changed. |
+| Four Islands Flying Club | None found | Nothing changed. |
 | Frankenstein's Monster | None found | Nothing changed. |
 | FreePlay | None found | Nothing changed. |
 | Frizz and the Nine Sunshards | 8 Fluff | Engine name removed from the title. |
@@ -135,7 +137,7 @@ Read this first. One line per game: the first stage from the game-making prompts
 | Pew!-Pew! | 8 Fluff | Version labels and "generated in code" removed. |
 | Pew!-Pew! 4K | 8 Fluff | Same as Pew!-Pew! |
 | ! platformer: 62 styles | None found | Nothing changed. |
-| PlaySomething! | 4 One more go | Day streaks removed; the two streak medals now count any 3 or 7 days. |
+| PlaySomething! | 4 One more go | Day streaks removed; the streak medals now count any 3 or 7 days, in the Jewels game too. What's New tab and version line removed. |
 | Plush Valley | 2 Playable | Phone: touch controls now start on. Release notes, version and debug key text removed. |
 | Plush Valley 4K | 2 Playable | Same as Plush Valley. |
 | Plush Voltage | 8 Fluff | Credit added. |
@@ -182,6 +184,7 @@ Read this first. One line per game: the first stage from the game-making prompts
 | Verdigris | 2 Playable | Phone: three of the four menu buttons were below the screen, and there was no way to move. Menu fits; stick and named buttons added. |
 | Verdigris Elsewhere | None found | Nothing changed. |
 | Vesperine | 6 UI | Phone: buttons covered the story subtitles. Tool credit removed. |
+| Volcano Resort | None found | Nothing changed. |
 | Volcano Ring 1974 | None found | Nothing changed. |
 | Wanderkith | None found | Nothing changed. |
 | Where the River Turns | 6 UI | Larger colour buttons on phones. Tool wording removed. |
