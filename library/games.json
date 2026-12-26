@@ -9467,6 +9467,128 @@
    "readme": "Liberty ’95 in realistic 3D: twenty-five jobs in a West Virginia river town"
   },
   {
+   "id": "liberty-95-4k",
+   "title": "Liberty ’95: October",
+   "path": "../games/liberty-95-4k/index.html",
+   "manual": "manuals/books/liberty-95-4k.txt",
+   "tagline": "Charleston, West Virginia, in the last week of October 1995, and twenty-five jobs you should not take.",
+   "kind": "game",
+   "categories": [
+    "Racing",
+    "Action and strategy"
+   ],
+   "tags": [
+    "Driving",
+    "Taxi",
+    "3D",
+    "Realistic",
+    "West Virginia"
+   ],
+   "keywords": [
+    "4k",
+    "realistic",
+    "remaster",
+    "3d",
+    "october",
+    "fall",
+    "autumn",
+    "charleston",
+    "capitol",
+    "river",
+    "fog",
+    "taxi",
+    "delivery",
+    "police",
+    "1990s"
+   ],
+   "genres": [
+    "Driving",
+    "Open world"
+   ],
+   "version": "1.0.0",
+   "added": "2026-12-26",
+   "input": [
+    "Keyboard",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../games/liberty-95-4k/art/cover.jpg",
+   "spine": {
+    "bg": "#3a2a1e",
+    "ink": "#ffb648",
+    "font": "../games/liberty-95-4k/fonts/barlow-condensed-800i.woff2",
+    "size": 1.25
+   },
+   "hero": "../games/liberty-95-4k/art/hero.jpg",
+   "shots": [
+    [
+     "../games/liberty-95-4k/art/shot1.jpg",
+     "Over the river, with the Capitol through the haze"
+    ],
+    [
+     "../games/liberty-95-4k/art/shot2.jpg",
+     "Past the Capitol in the evening"
+    ],
+    [
+     "../games/liberty-95-4k/art/shot3.jpg",
+     "South Hills under the maples"
+    ],
+    [
+     "../games/liberty-95-4k/art/shot4.jpg",
+     "Downtown on a wet night"
+    ],
+    [
+     "../games/liberty-95-4k/art/shot5.jpg",
+     "Porches in Kanawha City"
+    ],
+    [
+     "../games/liberty-95-4k/art/shot6.jpg",
+     "Capitol Market, late in the day"
+    ]
+   ],
+   "about": [
+    "The hills have turned, the light is low and the phone is ringing. Drive all of Charleston, West Virginia, from the gold dome to South Hills, on jobs that sounded better over the phone.",
+    "It is a second 3D version of Liberty ’95, with a softer and moodier look: long evening sun, wet leaves, river fog and rain.",
+    "The story, the taxi shift and the demo that plays itself are all here, and it keeps its own save."
+   ],
+   "features": [
+    "25 jobs, a taxi shift and a demo",
+    "Four skies, from golden evening to rain on the river",
+    "Three cameras",
+    "Its own save, started from your first Liberty ’95",
+    "Picture settings from light to 4K"
+   ],
+   "controls": [
+    [
+     "Drive or walk",
+     "Left stick",
+     "WASD or arrows"
+    ],
+    [
+     "Get in or out",
+     "X",
+     "E"
+    ],
+    [
+     "Talk",
+     "A",
+     "Space"
+    ],
+    [
+     "Change the camera",
+     "",
+     "C"
+    ],
+    [
+     "Picture settings",
+     "",
+     "F2"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. Barlow font by Jeremy Tribby, SIL Open Font License.",
+   "readme": "Liberty ’95 in the fall: Charleston in 3D, with evening light, fog and rain"
+  },
+  {
    "id": "living-rough",
    "title": "Living Rough",
    "path": "../games/living-rough/index.html",
@@ -10681,6 +10803,136 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
    "readme": "Neon Borough in realistic 3D: story jobs, a taxi and forty neighborhoods after dark"
+  },
+  {
+   "id": "neon-borough-4k",
+   "title": "Neon Borough: After Dark",
+   "path": "../games/neon-borough-4k/index.html",
+   "manual": "manuals/books/neon-borough-4k.txt",
+   "tagline": "Baybell City in the rain: one pigeon, forty neighborhoods and no sign of morning.",
+   "kind": "game",
+   "categories": [
+    "Racing",
+    "Adventure"
+   ],
+   "tags": [
+    "Driving",
+    "Taxi",
+    "3D",
+    "Realistic",
+    "Police Chase"
+   ],
+   "keywords": [
+    "4k",
+    "realistic",
+    "remaster",
+    "3d",
+    "neon",
+    "rain",
+    "night",
+    "snow",
+    "reflections",
+    "taxi",
+    "city",
+    "pigeon",
+    "1990s"
+   ],
+   "genres": [
+    "Driving",
+    "Open world"
+   ],
+   "version": "1.0.0",
+   "added": "2026-12-26",
+   "input": [
+    "Keyboard",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../games/neon-borough-4k/art/cover.jpg",
+   "spine": {
+    "bg": "#160e2a",
+    "ink": "#ff4f8a",
+    "font": "../games/neon-borough-4k/fonts/barlow-condensed-700.woff2",
+    "size": 1.25
+   },
+   "hero": "../games/neon-borough-4k/art/hero.jpg",
+   "shots": [
+    [
+     "../games/neon-borough-4k/art/shot1.jpg",
+     "Cranehook Docks in the rain"
+    ],
+    [
+     "../games/neon-borough-4k/art/shot2.jpg",
+     "Snow on Saltbox Rows"
+    ],
+    [
+     "../games/neon-borough-4k/art/shot3.jpg",
+     "Palms on the south side"
+    ],
+    [
+     "../games/neon-borough-4k/art/shot4.jpg",
+     "Red rock at Kettle Park"
+    ],
+    [
+     "../games/neon-borough-4k/art/shot5.jpg",
+     "Low Tide Blocks"
+    ],
+    [
+     "../games/neon-borough-4k/art/shot6.jpg",
+     "Sparrow Cross, following the arrows"
+    ]
+   ],
+   "about": [
+    "The sun went down on Baybell City and nobody has seen it since. You are a pigeon in a good hat with a parcel you were told not to open.",
+    "It is a second 3D version of Neon Borough, with a darker and wetter look: neon in every puddle, snow in the north, palms in the south and red dust in the west.",
+    "The twenty-five story jobs, the taxi, the city board and the friends who ring you up are all here, and it keeps its own save."
+   ],
+   "features": [
+    "25 story jobs and a taxi mode",
+    "50 small jobs on the city board",
+    "40 neighborhoods, each side with its own weather",
+    "Its own save, started from your first Neon Borough",
+    "Picture settings from light to 4K"
+   ],
+   "controls": [
+    [
+     "Drive or walk",
+     "Left stick",
+     "WASD or arrows"
+    ],
+    [
+     "Get in, get out, talk",
+     "A or X",
+     "E or Space"
+    ],
+    [
+     "City board",
+     "",
+     "J"
+    ],
+    [
+     "Another tip",
+     "",
+     "H"
+    ],
+    [
+     "Change the camera",
+     "",
+     "C"
+    ],
+    [
+     "Pause",
+     "B",
+     "P or Esc"
+    ],
+    [
+     "Picture settings",
+     "",
+     "F2"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. Barlow font by Jeremy Tribby, SIL Open Font License.",
+   "readme": "Neon Borough at night: Baybell City in 3D, in rain, snow and neon"
   },
   {
    "id": "night-and-day",

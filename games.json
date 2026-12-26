@@ -692,6 +692,15 @@
       "size": 41197521
     },
     {
+      "id": "liberty-95-4k",
+      "name": "OCTOBER",
+      "title": "Liberty ’95: October",
+      "path": "games/liberty-95-4k/index.html",
+      "readme": "Liberty ’95 in the fall: Charleston in 3D, with evening light, fog and rain",
+      "added": "2026-12-26",
+      "size": 16672964
+    },
+    {
       "id": "living-rough",
       "name": "LIVING",
       "title": "Living Rough",
@@ -780,6 +789,15 @@
       "readme": "Neon Borough in realistic 3D: story jobs, a taxi and forty neighborhoods after dark",
       "added": "2026-12-26",
       "size": 40992011
+    },
+    {
+      "id": "neon-borough-4k",
+      "name": "AFTRDARK",
+      "title": "Neon Borough: After Dark",
+      "path": "games/neon-borough-4k/index.html",
+      "readme": "Neon Borough at night: Baybell City in 3D, in rain, snow and neon",
+      "added": "2026-12-26",
+      "size": 14669793
     },
     {
       "id": "night-and-day",
@@ -1290,7 +1308,7 @@
       "path": "games/time-served-remastered/index.html",
       "readme": "Time Served in realistic 3D: court, cells, the yard and two uniforms",
       "added": "2026-12-26",
-      "size": 2889151
+      "size": 2889296
     },
     {
       "id": "tis-the-season",

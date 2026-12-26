@@ -1,0 +1,46 @@
+logo NEON / BOROUGH // After Dark
+code neondark
+band #7ef0d8
+frame #2b1645
+deep #0d0b1c
+icon star
+save The story, your money and your taxi record are saved as you go, apart from the other Neon Borough games. A first run copies over your progress from the first one.
+warn Contains flashing lights, neon signs and rain that does not stop.
+= story The Sun Went Down in 1993
+Nobody in Baybell can remember exactly when. It was light, and then the signs came on, and after that there did not seem to be any need for morning.
+You are a pigeon in a good hat. It is raining upward off the road. Somewhere under all that pink light, Auntie Mags has left a parcel.
+" "Do not open it," she said.
+" She said it twice, which is how you knew.
+= quest Night Work
+fig 0 right
+The jobs, the callers and the forty neighborhoods come from the first Neon Borough. The night is new.
+**Game mode** is the story, in twenty-five jobs.
+**Taxi mode** is for people who like the rain and want to be paid for it.
+$ Every puddle shows you the sign you are about to drive past.
+# Viewing the Screen
+screen 0
+1 3,9 Your job: Who wants what, and what to do next.
+2 95,5 Money: Yours, for now.
+3 88,76 Map: You are the white mark. The red line is the way.
+4 50,57 Your ride: Find one on foot, then press the button.
+# Using the Controller
+controls
+# Five Kinds of Night
+| Side of town | What the weather does |
+| North | It snows on the wharves and stays |
+| South | Warm wind and palm trees |
+| East | Rain, jade light and the docks |
+| West | Dust and red rock |
+| Center | All of the signs at once |
+# Making Trouble
+fig 4
++ car Cars: Any car is yours if you are quick. Its owner may not agree.
++ star Heat: Stars bring police. Three of them close the road ahead.
++ map City board: Fifty small jobs, open whenever you want one.
+! A roadblock moves aside for a fast car. A slow one just stops there.
+# The Picture
+Press **F2** or the Picture button for the detail, the size and the sky: neon rain, clear midnight or a pink dawn. If the city stutters, turn the detail down. If it does not, turn it up and look at the road.
+## Things written on the wall behind the fish shop
+- Friends ring when you are busiest. You can let it ring.
+- Dawn is only a setting.
+- The pigeon always knows the way home.
