@@ -86,7 +86,7 @@ function skinShader(m) {
   };
   return m;
 }
-async function image(url) { return cache[url] ||= TL.loadAsync(url).then(t => { t.colorSpace = THREE.SRGBColorSpace; t.flipY = false; t.anisotropy = 8; return t; }); }
+async function image(url) { return cache[url] ||= new Promise((ok, no) => { const t = TL.load(url, () => ok(t), undefined, no); t.colorSpace = THREE.SRGBColorSpace; t.flipY = false; t.anisotropy = 8; }); }
 export async function preloadPerson(name) { await Promise.all([image(`assets/skin_${name}.jpg`), image('assets/eye.jpg')]); }
 
 export async function dressPerson(root, name, look = {}) {

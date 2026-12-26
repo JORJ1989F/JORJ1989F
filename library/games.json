@@ -6918,6 +6918,135 @@
    "credits": "Produced by Jack Orville Rose Jr. IM Fell English font by Igino Marini, SIL Open Font License."
   },
   {
+   "id": "hollow-woods-4k",
+   "title": "Hollow Woods Remastered",
+   "path": "../games/hollow-woods-4k/index.html",
+   "manual": "manuals/books/hollow-woods-4k.txt",
+   "tagline": "Hollow Woods in 3D: a boy, a firefly and all seventy-five levels of the long way through the dark.",
+   "kind": "game",
+   "categories": [
+    "Platformers"
+   ],
+   "tags": [
+    "Platformer",
+    "3D",
+    "Side-Scroller",
+    "Realistic",
+    "Spooky"
+   ],
+   "keywords": [
+    "4k",
+    "realistic",
+    "remaster",
+    "3d",
+    "dark forest",
+    "fog",
+    "firefly",
+    "boy",
+    "spooky",
+    "memories",
+    "endless chase",
+    "story"
+   ],
+   "genres": [
+    "Platformer",
+    "Adventure"
+   ],
+   "version": "1.0.0",
+   "added": "2026-12-26",
+   "input": [
+    "Controller",
+    "Keyboard",
+    "Mouse",
+    "Touch"
+   ],
+   "cover": "../games/hollow-woods-4k/art/cover.jpg",
+   "spine": {
+    "bg": "#22302a",
+    "ink": "#f0ead6",
+    "font": "../games/hollow-woods-4k/fonts/im-fell-english-latin-400-normal.woff2",
+    "size": 1.1
+   },
+   "hero": "../games/hollow-woods-4k/art/hero.jpg",
+   "shots": [
+    [
+     "../games/hollow-woods-4k/art/shot1.jpg",
+     "Fog between the pines"
+    ],
+    [
+     "../games/hollow-woods-4k/art/shot2.jpg",
+     "Sliding down past the crystals in the Mines"
+    ],
+    [
+     "../games/hollow-woods-4k/art/shot3.jpg",
+     "Willows in the Marsh"
+    ],
+    [
+     "../games/hollow-woods-4k/art/shot4.jpg",
+     "The Foundry, with a shield on"
+    ],
+    [
+     "../games/hollow-woods-4k/art/shot5.jpg",
+     "Under the arches of the Citadel"
+    ],
+    [
+     "../games/hollow-woods-4k/art/shot6.jpg",
+     "Toadstools and floating rock in the Void"
+    ]
+   ],
+   "about": [
+    "Something hungry took the only light he had, so the boy went after it. Run, climb, swing and sneak through ten worlds, from the winter woods to a sky of floating ruins.",
+    "This is Hollow Woods rebuilt in three dimensions. The trees have bark, the ground has frost and moss on it, and lanterns light the fog around them. All seventy-five levels are here, stone for stone.",
+    "A firefly goes with you. Ask it to flare and saws, traps and boulders slow to a crawl. Each level hides three memories, and after the story there is the Long Night, one endless chase through every world."
+   ],
+   "features": [
+    "75 levels in ten worlds",
+    "225 hidden memories",
+    "The Long Night endless chase",
+    "Forgiving story mode or five lives",
+    "Picture settings from light to 4K"
+   ],
+   "controls": [
+    [
+     "Move",
+     "Left stick",
+     "Arrow keys or A, D"
+    ],
+    [
+     "Jump, hold for higher",
+     "A",
+     "Space, Up or W"
+    ],
+    [
+     "Crouch",
+     "Stick down",
+     "Down or S"
+    ],
+    [
+     "Pull levers, drag crates and chains",
+     "Hold X",
+     "Hold E"
+    ],
+    [
+     "Firefly flare",
+     "Y",
+     "F or click"
+    ],
+    [
+     "Sneak",
+     "Push gently",
+     "Hold X"
+    ],
+    [
+     "Pause",
+     "Start",
+     "Escape or P"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. IM Fell English font by Igino Marini, SIL Open Font License.",
+   "readme": "Hollow Woods in 3D: a boy, a firefly and seventy-five levels in the dark"
+  },
+  {
    "id": "hollow-woods-2",
    "title": "Hollow Woods II",
    "path": "../games/hollow-woods-2/index.html",

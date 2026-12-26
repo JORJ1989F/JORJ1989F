@@ -495,6 +495,15 @@
       "size": 22475223
     },
     {
+      "id": "hollow-woods-4k",
+      "name": "HOLLOW3D",
+      "title": "Hollow Woods Remastered",
+      "path": "games/hollow-woods-4k/index.html",
+      "readme": "Hollow Woods in 3D: a boy, a firefly and seventy-five levels in the dark",
+      "added": "2026-12-26",
+      "size": 40115199
+    },
+    {
       "id": "hollow-woods-2",
       "name": "HOLLOWII",
       "title": "Hollow Woods II",
@@ -680,7 +689,7 @@
       "path": "games/liberty-95-remastered/index.html",
       "readme": "Liberty ’95 in realistic 3D: twenty-five jobs in a West Virginia river town",
       "added": "2026-12-26",
-      "size": 41197375
+      "size": 41197521
     },
     {
       "id": "living-rough",
@@ -770,7 +779,7 @@
       "path": "games/neon-borough-remastered/index.html",
       "readme": "Neon Borough in realistic 3D: story jobs, a taxi and forty neighborhoods after dark",
       "added": "2026-12-26",
-      "size": 40991865
+      "size": 40992011
     },
     {
       "id": "night-and-day",

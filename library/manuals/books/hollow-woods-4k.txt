@@ -1,0 +1,53 @@
+logo HOLLOW / WOODS // Remastered
+code hw3d
+band #9aa39a
+frame #4d5954
+deep #1f2b27
+icon lantern
+warn A dark game with a frightening thing in it. Best played with the lights on, or very much off.
+save Progress stays in this browser. The remaster keeps its own picture settings and shares nothing with other people.
+= story The Same Woods, Closer
+You have been here before, perhaps, when it was all outlines. The trees were flat then, and so was the boy, and so was the thing behind him.
+The trees have bark now. There is mud on the path, and frost, and moss on the side of the stone that never gets the sun. The boy has a hood and a firefly asleep in it.
+The thing behind him has not changed very much. It did not need to.
+" "He had kept the fire every night.
+" It only had to go out once."
+= quest Follow It Home
+fig 2 right
+Run, climb, swing and sneak through all seventy-five levels, from the winter woods to a sky of floating ruins. They are the same levels, stone for stone, stood up in three dimensions.
+Each level hides three memories. Find enough of them and you earn new scarves and new fireflies.
+$ The floor is where it always was. Trust your feet, not the view.
+# Before You Start
+| Way to play | What it means |
+| Story | Keep trying as often as you like |
+| Classic | Five lives for each level |
+| The Long Night | One endless chase through every world |
+The ten worlds are the Woods, the Mines, the Marsh, the Foundry, the Citadel, the Reef, the Dunes, the Glacier, the Cinders and the Void.
+# Viewing the Screen
+screen 0
+1 3,5 Flare: When the ring is full, the firefly is ready.
+2 39,4 The way: Where you are, with a mark for each lantern on the road.
+3 94,5 Memories: Three to a level. They fill as you find them.
+4 39,77 The boy: That is you. He is small, and it is a large wood.
+5 34,79 The firefly: It lights the ground just ahead of you.
+# Using the Controller
+controls
+& Firefly flare: Everything slows to a crawl, and the shadow draws back.
+& Sneak: For things that are asleep, and floors that are not sure.
+# What You Can Do
++ boot Run and Jump: Hold Jump to go higher. Let go to come down sooner.
++ hand Grab: Levers, crates and chains. Hold the button and walk.
++ rope Swing: Let go at the top of the swing, not the bottom.
++ bulb Flare: Saws, traps and boulders all slow down in its light.
++ lantern Lanterns: Light one and you come back to it when you fall.
+# What Is Out There
+@ s5:39,74,16 Red Toadstools: Land on one and it throws you higher than you can jump.
+@ sawblade Saws and Crushers: They keep perfect time. Watch twice, then go.
+@ spikes Thorns: They were here first.
+# The Picture
+The Picture button is in the corner of the title screen. Automatic suits itself to your computer. If the woods stutter, choose a lighter picture there. If they do not, choose a heavier one and look at the bark.
+## Hints whispered by the firefly
+- Before you flare, know where you are going to run.
+- Crates are for standing on as well as for pushing.
+- Fog hides the far trees. It never hides the ledge you need.
+- A memory is often one step past where it is sensible to go.

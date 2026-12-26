@@ -1,0 +1,23 @@
+Hollow Woods Remastered
+Produced by Jack Orville Rose Jr
+
+The game, story, words, levels, city, characters, sounds and interface were made for this library. It also uses the work below.
+Nothing is loaded from other servers while you play.
+
+THREE.JS (vendor/three.module.min.js and vendor/addons)
+3D graphics. Copyright three.js authors. MIT License, in vendor/LICENSE-three.txt. https://threejs.org
+vendor/addons/libs/meshopt_decoder.module.js: meshoptimizer, Copyright Arseny Kapoulkine. MIT License. https://github.com/zeux/meshoptimizer
+
+EZ-TREE (some of tex/leaf, and the way branches split)
+Bark and some leaf pictures, by Daniel Greenheck. MIT License, in vendor/LICENSE-ez-tree.txt. https://github.com/dgreenheck/ez-tree
+
+PHOTOGRAPHED SURFACES AND SCANNED ROCKS (tex/, mdl/)
+From Poly Haven, https://polyhaven.com, and ambientCG, https://ambientcg.com, released under CC0 1.0 Universal (public domain):
+https://creativecommons.org/publicdomain/zero/1.0/
+They were retoned, combined and repacked. Some, such as sand, ice, snow and small plants, were painted in code.
+
+PEOPLE (mdl/p_*.glb, where used)
+Shaped from the MakeHuman base mesh, CC0 1.0 (public domain). https://www.makehumancommunity.org
+
+LETTERING (fonts/, where used)
+SIL Open Font License 1.1. The license text is in the fonts folder.
