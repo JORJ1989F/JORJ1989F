@@ -921,9 +921,9 @@
       "name": "PLAYSOME",
       "title": "PlaySomething!",
       "path": "games/play-something/index.html",
-      "readme": "263 games in one cupboard: cards, dice, chess, sudoku, word games, roulette, puzzles, quizzes, reflexes and a full arcade, most of them on real-looking 3D tables.",
+      "readme": "263 games in one cupboard: cards, dice, chess, sudoku, word games, roulette, puzzles, quizzes, reflexes and a full arcade, on real-looking 3D tables, with menus in walnut and leather. Solitaire is played by dragging the cards.",
       "added": "2026-12-25",
-      "size": 17042787
+      "size": 19926877
     },
     {
       "id": "plush-valley",
