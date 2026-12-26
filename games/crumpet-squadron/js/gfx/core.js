@@ -1,25 +1,41 @@
 // Crumpet Squadron. Produced by Jack Orville Rose Jr. Light, haze, surfaces and the camera's darkroom.
 import * as THREE from 'three';
+// see-through cloth is drawn once, not back then front, which also stops its shader being looked up again every frame
+Object.defineProperty(THREE.Material.prototype, 'forceSinglePass', { get() { return true; }, set() {} });
+// plainer shadows for modest graphics chips: four blended samples instead of seventeen
+{ const C = THREE.ShaderChunk, s = C.shadowmap_pars_fragment, a = s.indexOf('#if defined( SHADOWMAP_TYPE_PCF )'), b = s.indexOf('#elif defined( SHADOWMAP_TYPE_PCF_SOFT )'); if (a > 0 && b > a) C.shadowmap_pars_fragment = s.slice(0, a) + `#if defined( SHADOWMAP_TYPE_PCF )
+vec2 ts=1./shadowMapSize,su=shadowCoord.xy*shadowMapSize-.5,sf=fract(su);su=(floor(su)+.5)*ts;
+shadow=mix(mix(texture2DCompare(shadowMap,su,shadowCoord.z),texture2DCompare(shadowMap,su+vec2(ts.x,0.),shadowCoord.z),sf.x),mix(texture2DCompare(shadowMap,su+vec2(0.,ts.y),shadowCoord.z),texture2DCompare(shadowMap,su+ts,shadowCoord.z),sf.x),sf.y);
+` + s.slice(b); }
+export const LITE = { on: false }; let DRESSED = [];
+export function setLite(on) { if (LITE.on === on) return; LITE.on = on; DRESSED = DRESSED.filter(r => { const m = r.deref(); if (m) { coat(m); m.needsUpdate = true; } return m; }); }
+function coat(m) { if (m.isShaderMaterial) { if (LITE.on) m.defines.LITE = 1; else delete m.defines.LITE; } else if (m.isMeshPhysicalMaterial) { m.userData.coat ??= m.clearcoat; m.clearcoat = LITE.on ? 0 : m.userData.coat; } }
 export const V3 = (x, y, z) => new THREE.Vector3(x, y, z), col = c => new THREE.Color(c);
 export const U = { time: { value: 0 }, sunDir: { value: V3(0, 1, 0) }, sunCol: { value: col(0xffffff) }, hazeA: { value: col(0x9fb8d0) }, hazeB: { value: col(0xffe0b0) }, fogD: { value: .0011 }, fogH: { value: .012 }, wind: { value: 1 }, shade: { value: .35 }, wet: { value: 0 }, snowy: { value: 0 }, flash: { value: 0 }, night: { value: 0 } };
 const NOISE = `float hh(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
 float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hh(i),hh(i+vec2(1,0)),f.x),mix(hh(i+vec2(0,1)),hh(i+vec2(1,1)),f.x),f.y);}
-float fb(vec2 p){float v=0.,a=.5;for(int i=0;i<4;i++){v+=a*vn(p);p=p*2.03+vec2(3.1,1.7);a*=.5;}return v;}`;
+float fb(vec2 p){float v=0.;
+#ifdef LITE
+float a=.625;for(int i=0;i<2;i++){
+#else
+float a=.5;for(int i=0;i<4;i++){
+#endif
+v+=a*vn(p);p=p*2.03+vec2(3.1,1.7);a*=.5;}return v;}`;
 export { NOISE };
 export const HAZE = `vec3 haze(vec3 c,vec3 v){float d=length(v);vec3 w=transpose(mat3(viewMatrix))*(v/max(d,.001));float h0=cameraPosition.y,h1=h0+w.y*d;float k=fogH;float t=abs(h1-h0)<.01?exp(-h0*k):(exp(-min(h0,h1)*k)-exp(-max(h0,h1)*k))/(k*abs(h1-h0));float f=1.-exp(-max(0.,d-60.)*fogD*t);float s=pow(max(dot(w,sunDir),0.),5.);return mix(c,mix(hazeA,hazeB,s*.85),clamp(f,0.,1.));}`;
 export const HAZE_U = 'uniform vec3 sunDir,sunCol,hazeA,hazeB;uniform float fogD,fogH,time,wind,shade,wet,snowy,flash,night;';
 // every surface goes through here so haze, cloud shadow, wind and snow agree with each other
 export function dress(m, o = {}) {
-  const key = JSON.stringify(o, (k, v) => typeof v === 'function' ? v.toString() : v);
+  const key = JSON.stringify(o, (k, v) => typeof v === 'function' ? v.toString() : v); DRESSED.push(new WeakRef(m)); if (LITE.on) coat(m);
   m.onBeforeCompile = s => {
     Object.assign(s.uniforms, U, o.uniforms || {}); const ins = o.shadow ? 1 : 0;
     s.vertexShader = s.vertexShader.replace('#include <common>', `#include <common>\n${HAZE_U.replace('sunDir,sunCol,hazeA,hazeB', 'sunDir')}varying vec3 vHz;varying vec3 vW;\n${o.vpars || ''}`).replace('#include <fog_vertex>', `vHz=mvPosition.xyz;{vec4 q=vec4(transformed,1.);\n#ifdef USE_INSTANCING\nq=instanceMatrix*q;\n#endif\nvW=(modelMatrix*q).xyz;}${o.vend || ''}`).replace('#include <begin_vertex>', `#include <begin_vertex>\n${o.vert || ''}`).replace('#include <beginnormal_vertex>', `#include <beginnormal_vertex>\n${o.vnorm || ''}`);
-    let f = s.fragmentShader.replace('#include <common>', `#include <common>\n${HAZE_U}varying vec3 vHz;varying vec3 vW;\n${NOISE}\n${HAZE}\n${o.fpars || ''}`).replace('#include <fog_fragment>', `gl_FragColor.rgb+=flash*diffuseColor.rgb*.35;gl_FragColor.rgb=haze(gl_FragColor.rgb,vHz);${o.fend || ''}`);
+    if (LITE.on) s.vertexShader = '#define LITE\n' + s.vertexShader; let f = (LITE.on ? '#define LITE\n' : '') + s.fragmentShader.replace('#include <common>', `#include <common>\n${HAZE_U}varying vec3 vHz;varying vec3 vW;\n${NOISE}\n${HAZE}\n${o.fpars || ''}`).replace('#include <fog_fragment>', `gl_FragColor.rgb+=flash*diffuseColor.rgb*.35;gl_FragColor.rgb=haze(gl_FragColor.rgb,vHz);${o.fend || ''}`);
     if (o.map) f = f.replace('#include <map_fragment>', o.map); else f = f.replace('#include <map_fragment>', `#include <map_fragment>\n${o.albedo || ''}`); f = f.replace('#include <normal_fragment_maps>', o.normal || '#ifdef USE_NORMALMAP_TANGENTSPACE\nnormal=normalize(tbn*vec3((texture2D(normalMap,vNormalMapUv).xy*2.-1.)*normalScale,1.));\n#endif'); if (o.rough) f = f.replace('#include <roughnessmap_fragment>', o.rough); if (o.metal) f = f.replace('#include <metalnessmap_fragment>', o.metal); if (o.emit) f = f.replace('#include <emissivemap_fragment>', o.emit); if (o.alpha) f = f.replace('#include <alphatest_fragment>', o.alpha);
     if (o.clouds !== 0) f = f.replace('#include <lights_fragment_end>', `#include <lights_fragment_end>\n{float cs=smoothstep(.42,.68,fb(vW.xz*.0065+vec2(time*.012,0.)));float k=1.-shade*cs;reflectedLight.directDiffuse*=k;reflectedLight.directSpecular*=k;${o.sss ? `reflectedLight.directDiffuse+=k*diffuseColor.rgb*sunCol*${o.sss}*pow(max(dot(normalize(-vHz),-normalize((viewMatrix*vec4(sunDir,0.)).xyz)),0.),2.);` : ''}${o.lit || ''}}`);
     s.fragmentShader = f; o.after && o.after(s);
   };
-  m.customProgramCacheKey = () => key; return m;
+  m.customProgramCacheKey = () => LITE.on ? 'lite' + key : key; return m;
 }
 /* ---- photographed surfaces ---- */
 const TL = new THREE.TextureLoader(), texC = {}, wait = []; const texURL = new URL('../../tex/', import.meta.url).href; export let ANISO = 8; export const setAniso = v => ANISO = v;
@@ -65,7 +81,7 @@ if(moon<.5){c+=sc*smoothstep(.99935,.99965,s)*13.*(1.-env);}else{float r=acos(cl
 if(stars>0.&&h>0.){vec2 g=vec2(atan(v.x,-v.z)*95.,h*150.);vec2 i=floor(g);float n=hh(i);vec2 f=fract(g)-.5;float tw=.6+.4*sin(time*(2.+n*5.)+n*40.);c+=vec3(.85,.92,1.)*step(.968,n)*smoothstep(.13,.0,length(f+(vec2(hh(i+3.),hh(i+7.))-.5)*.6))*tw*stars*1.5*smoothstep(.02,.3,h);float mw=fb(vec2(v.x*3.+v.y*2.,v.y*4.-v.x)*2.);c+=vec3(.12,.16,.28)*stars*smoothstep(.5,.85,mw)*smoothstep(.05,.5,h);}
 if(h>.015){vec2 p=v.xz/(h+.12)*vec2(1.1,1.5)+vec2(time*.004,0.);float w=fb(p*1.5+fb(p*2.3)*.8);float a=smoothstep(.62-cover*.22,.98-cover*.1,w)*smoothstep(.015,.22,h)*(.35+cover*.5);float w2=fb(vec2(p.x*.7,p.y*4.)+7.);a=max(a,smoothstep(.55,.95,w2)*.35*smoothstep(.1,.4,h)*(1.-cover*.5));vec3 k=mix(ca,cl,smoothstep(.95,.5,w))+sc*pow(s,8.)*.35;c=mix(c,k,a);}
 if(h<0.)c=mix(c,gnd,smoothstep(0.,-.12,h)*env);c+=flash*vec3(.7,.8,1.)*(.5+.5*h);gl_FragColor=vec4(c,1.);}` });
-  const o = new THREE.Mesh(new THREE.SphereGeometry(900, 48, 32), m); o.frustumCulled = false; o.renderOrder = -10; o.userData.u = u; return o;
+  const o = new THREE.Mesh(new THREE.SphereGeometry(900, 48, 32), m); o.frustumCulled = false; o.renderOrder = 1; o.userData.u = u; m.defines = {}; DRESSED.push(new WeakRef(m)); coat(m); return o; // last of the solid things, so hidden sky costs nothing
 }
 const gray = (c, k) => { const l = c.r * .3 + c.g * .55 + c.b * .15; return c.lerp(new THREE.Color(l, l, l), k); };
 export function setTime(env, name, weather) {

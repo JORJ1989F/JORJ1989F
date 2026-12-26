@@ -85,7 +85,7 @@ export async function makePlane(plan, C, o = {}) { // C: {a,b,c}, o: {pilot, foe
   for (const s of [1, -1]) { const bz = S.body[2][1] + .012; decal(G, badge, bk, 1.02, 1.02, T(-1.5, .16, s * (S.body[3][1] * .82 + .03), 0, s < 0 ? PI : 0, 0)).rotation.y += s * -.11; if (o.name) decal(G, signTex(o.name, 'rgba(0,0,0,0)', '#fbf3dc'), 'nm' + o.name, 1.3, .34, T(.55, -.18, s * bz, 0, s < 0 ? PI : 0, 0)); }
   if (o.bombs) { G.userData.rack = []; }
   S.extra && S.extra(k, C, G);
-  if (o.pilot) { const b = await bust(o.pilot); const s = o.ps || .37; b.scale.setScalar(s); b.position.set(S.pit[0] - .05, S.pit[1] + .62, 0); G.add(b); G.userData.pilot = b; if (S.pit2) goon(k, S.pit2[0], S.pit2[1] + .5, .33, 0x5a4030, C.c, !!o.foe); } else goon(k, S.pit[0], S.pit[1] + .5, .36, o.gc, C.c, !!o.foe);
+  if (o.pilot) { const b = await bust(o.pilot, 2); const s = o.ps || .37; b.scale.setScalar(s); b.position.set(S.pit[0] - .05, S.pit[1] + .62, 0); G.add(b); G.userData.pilot = b; if (S.pit2) goon(k, S.pit2[0], S.pit2[1] + .5, .33, 0x5a4030, C.c, !!o.foe); } else goon(k, S.pit[0], S.pit[1] + .5, .36, o.gc, C.c, !!o.foe);
   const sf = scarf(o.scarf ?? (o.foe ? C.c : 0xc9302c)); sf.position.set(S.pit[0] - .3, S.pit[1] + .2, .06); G.add(sf); G.add(k.build()); G.userData.props = [...props, ...(G.userData.px || [])]; G.userData.el = EL; G.userData.ru = RU; return G;
 }
 /* ---- the big slow things ---- */
