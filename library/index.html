@@ -36,6 +36,7 @@ a{color:inherit}img{display:block;max-width:100%}
 #rail{display:flex;align-items:center;gap:var(--s3);padding:10px clamp(16px,3vw,44px);background:var(--board);border-bottom:1px solid var(--edge)}
 #home{background:none;border:0;font-weight:700;font-size:20px;min-height:44px;padding:0 var(--s2) 0 0;flex:none}
 #dos{flex:none}
+#views{display:flex;flex:none}#views a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:2px solid var(--ink);margin-left:-2px;font-weight:700;text-decoration:none;color:var(--ink);background:var(--board)}#views .short{display:none}@media (max-width:1240px){#views .long{display:none}#views .short{display:inline}}@media (max-width:900px){#rail{flex-wrap:wrap}#find{width:auto;flex:1 1 calc(100% - 64px)}#views{order:9;flex:1 0 100%}#views a{flex:1;justify-content:center}}#views a:first-child{border-radius:var(--round,6px) 0 0 var(--round,6px);margin-left:0}#views a:nth-child(2){border-radius:0 var(--round,6px) var(--round,6px) 0}#views a[aria-current]{background:var(--ink);color:var(--board)}#views a:not([aria-current]):hover{background:var(--field)}
 #find{width:min(420px,100%);height:44px;border:0;border-bottom:2px solid var(--ink);background:var(--field);padding:0 12px;border-radius:0}#find::placeholder{color:var(--quiet)}
 #books{display:flex;align-items:center;gap:var(--s2);flex:none;min-height:44px;padding:0 var(--s2);border:0;background:none;font-weight:600}#books:hover span{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}#books svg{width:22px;height:22px;flex:none}
 #pad{font-size:var(--t-small);color:var(--quiet);margin-left:auto}
@@ -183,6 +184,7 @@ html.phone :is(.shots,.az){scrollbar-width:none}html.phone :is(.shots,.az)::-web
   <button id="home">J@ck's Projects</button>
   <input id="find" type="search" placeholder="Find a game or app" aria-label="Search apps and games by name, category or keyword" autocomplete="off">
   <button id="books" hidden aria-label="Instruction books"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2 4c4-1.500 7-1 9 .8V21c-2-1.700-5-2.200-9-.8zM22 4c-4-1.500-7-1-9 .8V21c2-1.700 5-2.200 9-.8z"/></svg><span>Instruction books</span></button>
+  <div id="views" role="group" aria-label="View"><a href="index.html" aria-current="page">Shelf</a><a href="steam.html" data-to>Steam</a><a hidden href="arcade.html" data-to aria-label="View in virtual arcade"><span class="long">View in virtual arcade</span><span class="short">Arcade</span></a></div>
   <div id="pad" role="status"></div>
 </nav>
 <main id="main" tabindex="-1"><div class="wrap" style="padding-top:40px">Opening the library</div></main>
@@ -352,6 +354,7 @@ addEventListener('message', e => { if (live && e.source === live.f.contentWindow
 addEventListener('pagehide', count);
 // The computer in ../dos/ opens this page from its LIBRARY command. This is the way back to its prompt.
 window.libraryPlaying = () => !!live;
+for (const a of document.querySelectorAll('#views a[data-to]')) a.href += location.search;
 $('dos').addEventListener('click', () => { if (parent !== window && new URLSearchParams(location.search).get('library') === 'dos') parent.postMessage({ type: 'library:exit' }, '*'); else location.href = '../index.html'; });
 
 /* ---------- clicks ---------- */
