@@ -459,6 +459,15 @@
       "size": 13599541
     },
     {
+      "id": "heron-knights",
+      "name": "HERON",
+      "title": "Heron Knights",
+      "path": "games/heron-knights/index.html",
+      "readme": "Duel storm riders on a giant plush heron over a sea of lava. Flap on the beat and get higher to win: 40 waves and ten bosses.",
+      "added": "2026-12-25",
+      "size": 62266106
+    },
+    {
       "id": "hollow-paws",
       "name": "HOLLOW",
       "title": "Hollow Paws",
