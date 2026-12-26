@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<!-- Crumpet Squadron. Produced by Jack Orville Rose Jr -->
+<html lang="en"><head><meta charset="utf-8"><title>Crumpet Squadron</title>
+<meta name="author" content="Produced by Jack Orville Rose Jr"><meta name="description" content="A comic flying war over a slice of strudel. Fly side-on through twelve 3D countries and 96 missions, against twelve rival aces. Everybody is a plush toy.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><link rel="icon" href="icon.svg"><link rel="stylesheet" href="css/game.css">
+<script src="../shared/leave.js"></script><script src="../shared/needs3d.js"></script>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script></head><body>
+<canvas id="gl" tabindex="-1" aria-label="Crumpet Squadron, the view outside"></canvas>
+<section class="scr" id="hud" hidden><div id="cream"><canvas width="1280" height="720"></canvas></div><div id="ptrs"></div><div id="pops"></div><div id="finder" hidden></div>
+ <div id="rack" class="en"></div><div id="cr" class="en"><div id="bun"><canvas width="208" height="208"></canvas></div><div class="t"><span id="hpt"></span><small id="spt"></small><div id="heat"><i></i></div></div></div><div id="sc" class="en"><span id="scn">0</span><small id="scs"></small></div>
+ <div id="todo"></div><div id="msg" role="status"></div><div id="bossb" class="en" hidden><span></span><i><u></u></i></div><div id="say" class="en"><img alt=""><div><b></b><span></span></div></div><div id="hint" class="en" hidden></div><button id="pz" class="btn" data-do="pause">Pause</button>
+ <div id="pad"><div id="stick"><i></i></div><button class="tb" id="tb">Bomb</button><button class="tb" id="tf">Fire</button></div></section>
+<section class="scr" id="title" hidden><p id="any">Press any key</p><span class="by">Produced by Jack Orville Rose Jr</span></section>
+<section class="scr" id="hub" hidden><div id="ban" class="en"><span></span><small></small></div><div id="signs"></div><button id="who" class="en" data-do="barracks"></button><div id="corner"><button class="btn lt" data-do="how">How to fly</button><button class="btn lt" data-do="options">Options</button><button class="btn lt" data-do="leave">Library</button></div></section>
+<section class="scr sheet" id="barracks" hidden></section><section class="scr" id="hq" hidden><div id="desk"><div id="board"></div><div id="ord"><div id="list"></div><div id="sheet"></div></div></div></section>
+<section class="scr" id="hangar" hidden></section><section class="scr sheet" id="options" hidden></section><section class="scr sheet" id="how" hidden></section><section class="scr sheet" id="pause" hidden></section><section class="scr sheet" id="result" hidden></section>
+<div id="old"></div><section class="scr" id="load"><h2>Crumpet Squadron</h2><div class="bar"><i></i></div><p id="tip">Putting the kettle on</p></section>
+<script type="module" src="js/main.js"></script></body></html>

@@ -20550,6 +20550,158 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr."
+  },
+  {
+   "id": "crumpet-squadron",
+   "title": "Crumpet Squadron",
+   "path": "../games/crumpet-squadron/index.html",
+   "manual": "manuals/books/crumpet-squadron.txt",
+   "tagline": "A comic flying war over a slice of strudel, fought entirely by plush toys.",
+   "kind": "game",
+   "categories": [
+    "Action and strategy",
+    "Arcade and collections"
+   ],
+   "keywords": [
+    "biplane",
+    "flying",
+    "planes",
+    "pilot",
+    "dogfight",
+    "bombs",
+    "explosions",
+    "side-on",
+    "retro",
+    "1994",
+    "plush",
+    "bear",
+    "zeppelin",
+    "missions",
+    "campaign",
+    "4K",
+    "comedy"
+   ],
+   "genres": [
+    "Action",
+    "Comedy",
+    "Arcade shooter"
+   ],
+   "version": "1.0",
+   "added": "2026-12-26",
+   "input": [
+    "Controller",
+    "Keyboard",
+    "Mouse",
+    "Touch"
+   ],
+   "cover": "../games/crumpet-squadron/art/cover.jpg",
+   "spine": {
+    "bg": "#15305a",
+    "ink": "#f7f2e4",
+    "font": "../games/crumpet-squadron/fonts/shrikhand.woff2",
+    "size": 1.05
+   },
+   "hero": "../games/crumpet-squadron/art/hero.jpg",
+   "shots": [
+    [
+     "../games/crumpet-squadron/art/shot1.jpg",
+     "The airfield: barracks, headquarters, hangar and a teapot"
+    ],
+    [
+     "../games/crumpet-squadron/art/shot2.jpg",
+     "Popping barrage balloons over the tulips"
+    ],
+    [
+     "../games/crumpet-squadron/art/shot3.jpg",
+     "The Coconut Isles, with one cross volcano"
+    ],
+    [
+     "../games/crumpet-squadron/art/shot4.jpg",
+     "A gasholder in Smogworth, no longer holding"
+    ],
+    [
+     "../games/crumpet-squadron/art/shot5.jpg",
+     "The Flying Pantry, above the clouds"
+    ],
+    [
+     "../games/crumpet-squadron/art/shot6.jpg",
+     "Rockets on a timer at Frostbite Sound"
+    ],
+    [
+     "../games/crumpet-squadron/art/shot7.jpg",
+     "Twelve rivals on the pinboard"
+    ],
+    [
+     "../games/crumpet-squadron/art/shot8.jpg",
+     "Four pilots, all stuffed"
+    ]
+   ],
+   "about": [
+    "A wolf called a war because somebody said his strudel was dry. You're a bear, a dog, an owl or a hedgehog with a biplane and a rack of bombs. Pick a rival off the pinboard, read your orders, fly over, make a mess, turn round and land at home in time for tea.",
+    "There are twelve countries, from tulip fens and a canyon to icebergs and an archipelago above the clouds, and eight missions in each. You'll pop balloons, stop trains, put out fires, deliver the post, custard a statue, fly through a barn, sink a carrier and bring down a flying fortress. The war carries on around you, with friends on your wing, dogfights in the distance, crowds, herds, whales and a goose with a kettle.",
+    "It plays the way the comic DOS flying games of the 1990s did. Press V to see it drawn the way they were, or tick Old rules for one plane and no second chances."
+   ],
+   "features": [
+    "96 missions, 12 countries",
+    "64 kinds of order",
+    "12 plush rivals",
+    "10 planes to paint and improve",
+    "Chain-reaction explosions",
+    "24 medals",
+    "Endless Orders of the Day",
+    "1994 look at the press of a key",
+    "Up to 4K",
+    "Works offline"
+   ],
+   "controls": [
+    [
+     "Climb, dive",
+     "D-pad up and down",
+     "Up and Down, or W and S"
+    ],
+    [
+     "Faster, or turn round",
+     "D-pad left and right",
+     "Left and Right, or A and D"
+    ],
+    [
+     "Steer straight to a direction",
+     "Left stick",
+     "Mouse, if picked in Options"
+    ],
+    [
+     "Guns",
+     "A or RT",
+     "Space"
+    ],
+    [
+     "Bomb",
+     "X or B",
+     "Enter or B"
+    ],
+    [
+     "Slow down",
+     "LT",
+     "Shift"
+    ],
+    [
+     "Finish here, once orders are done",
+     "View",
+     "H"
+    ],
+    [
+     "1994 look",
+     "Y",
+     "V"
+    ],
+    [
+     "Pause",
+     "Start",
+     "Esc or P"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. The cast, planes, places, words, music and sounds were made for this game. Photographed surfaces are from Poly Haven and ambientCG (CC0), leaf pictures from EZ-Tree (MIT). 3D graphics by three.js.",
+   "exit": "own"
   }
  ]
 }

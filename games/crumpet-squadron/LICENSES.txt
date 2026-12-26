@@ -1,0 +1,42 @@
+CRUMPET SQUADRON
+Produced by Jack Orville Rose Jr.
+
+The pilots, rivals, planes, places, missions, words, tunes and sounds were made
+for this game. The toys are sculpted in code (tools/sculpt.py, tools/sdf.c), the
+planes, buildings and machines are built in code (js/gfx/), and every tune and
+noise is played live by js/audio.js. No recordings are used.
+
+It follows the way comic biplane games of the 1990s were played. It contains no
+art, sound, music, text, characters or code from any of them.
+
+What follows was made by others, or comes from other games in this library.
+
+
+THREE.JS r160 (vendor/)
+MIT License, Copyright (c) 2010-2023 three.js authors. Full text in
+vendor/LICENSE-three.txt. https://threejs.org
+
+
+TYPEFACES (fonts/)
+Shrikhand, League Gothic, Bitter and Special Elite. Shrikhand, League Gothic and
+Bitter are under the SIL Open Font License 1.1, full text in fonts/OFL.txt.
+Special Elite, Copyright (c) 2010 Astigmatic (Brian J. Bonislawsky), is under the
+Apache License 2.0, full text in fonts/LICENSE-special-elite.txt.
+
+
+SURFACES (tex/)
+Photographed surfaces from Poly Haven (https://polyhaven.com) and ambientCG
+(https://ambientcg.com), CC0 1.0 Universal, and ground, wood, stone and cloth
+made in code for this library, taken from the copies in Plush Valley 4K, Elk
+River Bandit 4K and the shared folder. The exact source names are in those games'
+own licence files.
+
+
+LEAVES (tex/leaves0.webp, tex/leaves1.webp)
+From Elk River Bandit 4K and Plush Valley 4K. Oak, ash, aspen and pine leaf
+pictures are from EZ-Tree, Copyright (c) Daniel Greenheck, MIT License,
+https://github.com/dgreenheck/ez-tree. The rest were made for this library.
+
+
+CLOUDS AND SMOKE (tex/clouds.webp, tex/smoke.webp)
+Made for this game by tools/puffs.c.

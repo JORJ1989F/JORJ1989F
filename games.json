@@ -1975,6 +1975,15 @@
       "readme": "Five plush zoo animals climb a volcano resort to free their keepers: 40 levels and 8 bonus levels in eight places, 200 Gold Tags, 8 bosses, time trials and up to 4K.",
       "added": "2026-12-25",
       "size": 152899016
+    },
+    {
+      "id": "crumpet-squadron",
+      "name": "CRUMPET",
+      "title": "Crumpet Squadron",
+      "path": "games/crumpet-squadron/index.html",
+      "readme": "A comic flying war over a slice of strudel, fought entirely by plush toys. Fly side-on through twelve 3D countries and 96 missions, up to 4K, and blow up nearly everything.",
+      "added": "2026-12-26",
+      "size": 31717465
     }
   ]
 }

@@ -1,0 +1,99 @@
+logo CRUMPET / SQUADRON
+code crump
+band #bf261d
+frame #2f5f8a
+deep #15305a
+icon plane
+save Pilots, planes, stars and medals are kept in this browser. The game also works offline.
+warn Contains a great many explosions and some flashing light. Options has a gentler camera.
+= story A Bit Dry
+Baron Otto von Rumpelstrudel gave a party, and at the party somebody said that his strudel was a bit dry.
+It was only a small remark. He heard it from the other end of a very long table.
+By breakfast there were trenches. By lunch there were zeppelins. The baron is a wolf, and wolves do not like to be told about pastry.
+On this side of the mud there is a field with a shed on it, and in the shed are some biplanes, and beside the biplanes is a cat called Commander Marmalade, who has lost his hat.
+He needs a pilot. He is not fussy.
+Everyone in this war is stuffed with best kapok, so nobody is ever hurt. They only come unstitched.
+= quest Up, Along, Bang, Home
+fig 0 right
+Collect your orders. Do everything on them. Fly back and land.
+There are **twelve rivals**, and each one has a country of their own and eight missions. Finish five to meet the next rival. The eighth is the rival in person.
+$ Each mission has **three stars**: one for carrying out the orders, one for bringing the plane back in one piece, and one for the small print at the bottom of the sheet.
+# Before You Start
+| Where | What for |
+| Barracks | Enlist a pilot, look at your medals |
+| Headquarters | Pick a rival, read your orders |
+| Hangar | Buy planes, paint them, improve them |
+| Take off | You can probably guess |
+Finish a mission on any map and **Any orders** opens beside it. That deals you a fresh sheet every time, for ever.
+## Old rules
+Tick **Old rules** when you enlist, and that pilot gets one plane for each mission. Crash behind the enemy lines and they are captured, and gone from the list.
+# Viewing the Screen
+screen 1
+1 7,6 Bombs: How many are left. Land at home for more.
+2 10,15 Orders: They cross themselves out.
+3 50,6 The crumpet: Your health, eaten a bite at a time. The bar under it is how hot the guns are.
+4 95,6 Score: Hit things quickly, one after another, and each is worth more.
+5 97,45 Arrows: Gold points at your orders, red at an enemy, green at home.
+# Using the Controller
+controls
+& Climb, dive: Hold climb to go all the way round. Let go upside down and the plane rolls itself upright.
+& Faster, or turn round: Press the way you are facing to hurry. Press the other way to turn.
+& Bomb: The gold ring on the ground shows where it will land.
+# Landing
+Come in shallow over the runway and let go of everything. The plane rolls to a stop, and the ground crew mend it and hang new bombs.
+You can land on any flat field. Some orders ask you to.
+! In a hurry? When the orders are done, press {H} or [View] to finish where you are. You lose the landing bonus.
+# Things You Will Be Asked To Do
++ target Pop: Observation balloons, barrage balloons, kites and flying mines. Stand back from the mines.
++ bomb Bomb: Lorries, trains, tanks, railway guns, silos, oil wells, gasholders and one dam.
++ camera Photograph: Fly low over the building and hold steady.
++ parcel Catch: Parcels and pigeons. Fly into them, gently.
++ letter Deliver: Tea, lifebelts, leaflets, letters and custard.
++ water Put out: Fires. Skim the sea to fill the buckets.
++ shield Look after: A balloon, a clipper, a train, our own airfield.
++ gate Squeeze through: A barn, a viaduct, a rock arch, an ice arch and a gantry.
++ medkit Fetch: A friend who has come down somewhere silly. Land beside them.
++ rocket Hurry: Rockets on a timer. The clock is on your orders.
+## Bangs
+Barrels, ammunition, silos and gasholders set each other off. Four in a row is a chain, and chains are worth a good deal.
+# Things That Drift About
++ can Tea: Mends the plane.
++ bomb Bombs: Three more. If you run out with work still to do, somebody throws you some.
++ bottle Jam: Goes in the guns. Three streams for twelve seconds.
++ umbrella Brolly: Nothing gets through it for nine seconds.
+* bird Gertrude: A goose with a grudge and a kettle. Move, or shoot first.
+* bread Tea trolley: Held up by balloons. Shoot it and it is all yours.
+* plane Blue planes: Ours. Try not to bump into them.
+* star Golden planes: Theirs, and very good.
+# The Rivals
+@ paw Pip Squeaker: A mouse. Hides in smoke. Wait for him to come out.
+@ bolt Dame Hilda Thunderclap: A sheep. The pale columns show where the lightning is going. Be elsewhere.
+@ eye The Ditto Twins: Ferrets. When one is beaten the other gets cross.
+@ leaf Major Marsh Mallow: A frog. Shoot the sticky things or fly round them.
+@ bread Chef Bruno Souffle: A pig. A pie in the face covers the screen in cream.
+@ wind Madame Loopita Twirl: A poodle. When she spins, get well away.
+@ boat Captain Coco Nutt: A parrot. She fires sideways. Do not be beside her.
+@ rope Dusty Rhubarb: A mule. His rope chases you, but it cannot turn sharply.
+@ snow Doctor Brr: A polar bear. Her snowballs freeze your guns.
+@ gear Mabel Sprocket: A squirrel. Her rockets follow you. Shoot them, or lead them into a hill.
+@ crown Baron Otto von Rumpelstrudel: The wolf. Pies, then lightning, then the spin.
+@ spool His grandmother: It was her strudel.
+# The Shed
+| Plane | Good at |
+| Teacake | Everything, quite |
+| Meringue | Turning |
+| Shortbread | Not falling apart |
+| Gingersnap | Getting there |
+| Macaroon | Three guns at once |
+| Battenberg | A gunner in the back |
+| Trifle | Turning even more |
+| Eclair | Being gone |
+| Viennese Whirl | A rocket every second |
+| Croquembouche | Everything, loudly |
+# Hints
+- Bombs carry on forwards. Let go early.
+- Bullets bounce off dams and bunkers. Use bombs.
+- Diving gives you speed, and speed gives you height.
+- Fly very low for two seconds to cut the daisies. It pays.
+- Guns stop when they overheat. Short bursts.
+- **1994** in Options, or {V} at any time, shows the whole war the way it would once have been drawn.
