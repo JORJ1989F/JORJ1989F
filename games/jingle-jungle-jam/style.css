@@ -286,3 +286,8 @@ body.touch .help, body.touch .tag + * .hint { display:none; }
 .title-logo { font-size:clamp(34px,min(9vw,14vh),120px); }
 .tag { margin-bottom:2.2vh; }
 @media (max-height:700px) { .screen.center > .tag + div .btn { min-height:40px; padding:.45em 1.2em; font-size:clamp(14px,2.2vh,18px); } .screen.center > .tag + div { gap:4px; } }
+/* plain buttons: readable on snow and on the dark panel */
+.btn.ghost{background:#1c2748;color:#fff}.btn.ghost:hover{background:#2a3a68}
+.screen.center{justify-content:safe center}
+@media (max-height:480px) and (orientation:landscape){.screen.center h1{font-size:34px;line-height:1}.screen.center h1 br{display:none}.screen.center>.tag+div{display:grid!important;grid-template-columns:1fr 1fr;width:min(86vw,560px)!important;gap:8px!important}}
+.screen.center>.tag{color:#fff;opacity:1;background:#1c2748d9;padding:.35em .9em}

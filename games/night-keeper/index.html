@@ -161,6 +161,11 @@ details { margin-top: 10px; } summary { cursor: pointer; color: var(--dim); }
 
 </style>
 <link rel="stylesheet" href="fonts/fonts.css"><link rel="stylesheet" href="skin.css"><script src="../shared/truelight.js" data-look='{"detail":0.9,"scale":0.55,"bump":0.9,"gloss":0.8,"post":0,"wood":0.7}'></script><script src="../shared/leave.js"></script><script src="../shared/needs3d.js"></script><script src="../pets-shared/shell.js" data-menu=".menu-list" data-cls="btn" data-look="fps" data-play="#hud:not(.hidden)" data-block=".panel.show"></script><!-- Produced by Jack Orville Rose Jr --><script src="../shared/ink-emoji/ink.js" data-for="Literata, Special Elite"></script>
+<style>
+/* a phone held sideways */
+#menu{overflow-y:auto;align-items:safe center!important}
+@media (max-height:480px) and (orientation:landscape){body #menu{padding-block:10px!important}body #menu h1{font-size:34px!important;white-space:nowrap}body #menu h1 span{display:inline!important;font-size:1em!important;letter-spacing:.06em!important}}
+</style>
 </head>
 <body>
 <div id="game"></div>
@@ -178,7 +183,7 @@ details { margin-top: 10px; } summary { cursor: pointer; color: var(--dim); }
 <!-- main menu -->
 <div id="menu" class="hidden">
   <div class="menu-inner">
-    <h1>Night<span>Keeper</span></h1>
+    <h1>Night <span>Keeper</span></h1>
     <div class="tagline">Someone has to look after the animals after dark.</div>
     <div class="menu-list">
       <button class="btn primary" id="btn-continue">Continue</button>

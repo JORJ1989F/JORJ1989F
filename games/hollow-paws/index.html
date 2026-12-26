@@ -290,6 +290,11 @@ body.mobile.landscape #toasts { bottom: 120px; }
 
 </style>
 <script src="../shared/ink-emoji/ink.js" data-for="Alegreya Sans, Metamorphous"></script>
+<style>
+/* a phone held sideways */
+#menu{justify-content:safe center!important}
+@media (max-height:480px) and (orientation:landscape){body #menu{padding-block:10px}body #menu h1{font-size:38px!important}body #menu h1 br{display:none}body #menu .sub{margin:2px 0 6px!important}}
+</style>
 </head><body>
 <div id="app"><div id="labels"></div><div id="fx"><div id="vignette"></div><div id="grain"></div><div id="flash"></div></div><div id="ui"></div></div>
 <div id="loading">🕯️ Summoning Hollow Manor…<small>Loading the 3D engine</small></div>
@@ -5261,7 +5266,7 @@ vec3 rotY(vec3 p, float a){ float c = cos(a), s = sin(a); return vec3(p.x * c + 
         </div></div>`;
       };
       $('#menu').innerHTML = `
-        <h1>Hollow<br>Paws</h1>
+        <h1>Hollow <br>Paws</h1>
         <div class="sub">${HP.DATA.count()} strange animals need a home, and yours has a graveyard.</div>
         <div class="mgrid">
           ${card('story', 'Story', 'Five chapters for every kind of animal, all of them under the same moon.')}
@@ -7238,7 +7243,7 @@ vec3 rotY(vec3 p, float a){ float c = cos(a), s = sin(a); return vec3(p.x * c + 
 
   /* ================= SPLASH ================= */
   function splash() {
-    const s = el(`<div id="splash"><div class="sp-grid"></div><div class="sp-in"><h1>Hollow<br>Paws</h1><div class="sp-sub">A scary pet simulator</div><div class="sp-bar"><i></i></div><div class="sp-go" id="spgo">Loading…</div></div></div>`);
+    const s = el(`<div id="splash"><div class="sp-grid"></div><div class="sp-in"><h1>Hollow <br>Paws</h1><div class="sp-sub">A scary pet simulator</div><div class="sp-bar"><i></i></div><div class="sp-go" id="spgo">Loading…</div></div></div>`);
     document.body.appendChild(s);
     const bar = $('.sp-bar i', s), go = $('#spgo', s); let ready = false, t0 = performance.now(), done = false;
     const tick = () => { if (done) return; const k = Math.min(1, (performance.now() - t0) / 700); bar.style.width = k * 100 + '%'; if (k < 1) requestAnimationFrame(tick); else { ready = true; ready = true; leave(); } };

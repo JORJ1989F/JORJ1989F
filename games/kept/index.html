@@ -331,7 +331,12 @@ body.mobile .attrs { grid-template-columns: 1fr; }
 
 </style>
 <script src="../shared/truelight.js" data-look='{"detail":0.8,"scale":0.55,"bump":0.9,"gloss":0.8,"post":0,"wood":0.5}'></script>
-<script src="../pets-shared/vendor/three.min.js"></script><script src="../pets-shared/beast.js"></script><script src="../pets-shared/beast-z.js"></script><link rel="stylesheet" href="fonts/fonts.css"><link rel="stylesheet" href="skin.css"><script src="../shared/leave.js"></script><script src="../shared/needs3d.js"></script><script src="../pets-shared/shell.js" data-menu=".mbtns" data-look="fps" data-play="#hud" data-block=".modal"></script><!-- Produced by Jack Orville Rose Jr --></head>
+<script src="../pets-shared/vendor/three.min.js"></script><script src="../pets-shared/beast.js"></script><script src="../pets-shared/beast-z.js"></script><link rel="stylesheet" href="fonts/fonts.css"><link rel="stylesheet" href="skin.css"><script src="../shared/leave.js"></script><script src="../shared/needs3d.js"></script><script src="../pets-shared/shell.js" data-menu=".mbtns" data-look="fps" data-play="#hud" data-block=".modal"></script><!-- Produced by Jack Orville Rose Jr --><style>
+/* a phone held sideways */
+#menu{overflow-y:auto;justify-content:safe center!important}
+@media (max-height:480px) and (orientation:landscape){body #menu{padding-block:10px 34px!important}body #menu .title h1{font-size:40px!important;line-height:1}body #menu .sub{margin-bottom:6px!important}body #menu .mfoot{position:static!important;margin-top:8px;font-size:12px}body #menu .mbtns{display:grid!important;grid-template-columns:1fr 1fr;width:min(520px,92vw)!important;max-height:none!important;overflow:visible!important;flex:none}}
+</style>
+</head>
 <body>
 <div id="app">
   <div id="vignette"></div>
@@ -8950,7 +8955,7 @@ window.K = window.K || {};
   /* ============================ ABOUT / RELEASE ============================ */
   UI.openAbout = function () {
     const C = D().CATALOG.counts;
-    UI.modal('About KEPT — ' + K.RELEASE, '<div class="about"><h1>KEPT</h1><div class="rel">' + K.RELEASE + ' · version ' + K.VERSION + '</div><p>A first-person horror pet simulator. Adopt, feed, wash, train, dress and bed down more than ' + D().totalBreeds() + ' animals, and keep them safe through the night.</p>' +
+    UI.modal('About KEPT', '<div class="about"><h1>KEPT</h1><p>A first-person horror pet simulator. Adopt, feed, wash, train, dress and bed down more than ' + D().totalBreeds() + ' animals, and keep them safe through the night.</p>' +
       '<div class="gtags"><span class="gt"><i>Breeds</i>' + D().totalBreeds() + '</span><span class="gt"><i>Species</i>' + D().species.length + '</span><span class="gt"><i>Toys</i>' + (C.toys + 12) + '+</span><span class="gt"><i>Beds</i>' + C.beds + '</span><span class="gt"><i>Costumes</i>' + C.wear + '</span><span class="gt"><i>Attributes</i>20</span><span class="gt"><i>Recipes</i>' + D().recipes.length + '</span></div>' +
       '<h4>In this release</h4><ul><li>Hands-on activities for every care task</li><li>Laser pointer play for cats and other chasers</li><li>500 toys, 500 beds, 500 costumes and accessories</li><li>20 personality attributes that change behaviour and care results</li><li>Field Guide with real animal facts</li><li>Zoom, full mobile controls and a 2026 interface</li></ul>' +
       '<div class="credit big">Produced by ' + K.AUTHOR + '</div></div>', {});
@@ -8960,7 +8965,7 @@ window.K = window.K || {};
     oMenu.apply(UI, arguments);
     const sub = UI.menuEl.querySelector('.sub'); if (sub && !sub.querySelector('.rb')) 0;
     const box = UI.menuEl.querySelector('.mbtns'); if (box && !box.querySelector('[data-m=about]')) { const b = document.createElement('button'); b.dataset.m = 'about'; b.textContent = 'About'; b.onclick = () => { K.audio.init(); K.audio.click(); UI.openAbout(); }; box.insertBefore(b, box.querySelector('[data-m=help]') || null); }
-    const cr = UI.menuEl.querySelector('.mfoot .cr'); if (cr) cr.textContent = K.RELEASE + ' · Produced by ' + K.AUTHOR;
+    const cr = UI.menuEl.querySelector('.mfoot .cr'); if (cr) cr.textContent = 'Produced by ' + K.AUTHOR;
   };
 })(window.K);
 

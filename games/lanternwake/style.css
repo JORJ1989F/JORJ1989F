@@ -14,3 +14,4 @@ body{font:400 18px/1.55 Fraunces,Georgia,serif;color:#fbeed4;background:#0a0f1a}
 .kit-pads button{font:700 17px Fraunces;border-color:#ffc56b}
 :root{--sd-btn:#0a0f1acc;--sd-btn-ink:#ffc56b}
 @media(max-width:640px){.kit-screen{align-content:end;background:linear-gradient(0deg,#080c16f7 0,#080c16d9 56%,#080c1600 92%)}}.kit-toast{background:#080c16b8;padding:8px 18px}
+@media (max-height:480px) and (orientation:landscape){.kit-screen .card{padding-block:12px}.kit-screen .card h1{font-size:44px;margin:0 0 6px}.kit-screen .card p{margin:0 0 8px;font-size:16px;line-height:1.35}.kit-screen .card button{min-height:44px;padding:4px 0;font-size:19px}.kit-screen .card button.main{font-size:25px}}

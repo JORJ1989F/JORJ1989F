@@ -771,7 +771,7 @@ function checkPois() {
     const cell = Math.floor(P.x / 250) + ',' + Math.floor(P.y / 250);
     if (!S.foraged.has(cell)) ctxAction = { k: 'forage', cell, label: 'Forage for fruit' };
   }
-  if (ctxAction) { prompt.style.display = 'block'; prompt.innerHTML = `<kbd>E</kbd>${esc(ctxAction.label)}`; }
+  if (ctxAction) { prompt.style.display = 'block'; prompt.innerHTML = `<kbd>${document.querySelector('#touch.on') ? 'Use' : 'E'}</kbd>${esc(ctxAction.label)}`; }
   else prompt.style.display = 'none';
 }
 function interact() {

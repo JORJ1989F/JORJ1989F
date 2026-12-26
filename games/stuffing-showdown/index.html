@@ -46,7 +46,7 @@ canvas{display:block;touch-action:none;image-rendering:auto;border-radius:6px;bo
   var KEY = 'mm:v1';
   var DEF = { on: false, pad: true, opacity: 1, size: 1, gestures: true, left: false, haptics: true, full: true, opFull: 1 };
   var S = Object.assign({}, DEF);
-  try { var raw = JSON.parse(localStorage.getItem(KEY) || 'null'); if (raw && typeof raw === 'object') for (var k in DEF) if (typeof raw[k] === typeof DEF[k]) S[k] = raw[k]; } catch (e) { }
+  try { var raw = JSON.parse(localStorage.getItem(KEY) || 'null'); if (!raw && window.matchMedia && matchMedia('(pointer: coarse)').matches) S.on = true; if (raw && typeof raw === 'object') for (var k in DEF) if (typeof raw[k] === typeof DEF[k]) S[k] = raw[k]; } catch (e) { }
   function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } }
 
   /* ---------- key table ---------- */
@@ -426,7 +426,7 @@ canvas{display:block;touch-action:none;image-rendering:auto;border-radius:6px;bo
     toast(v ? 'Mobile mode on. Tap ⚙ for settings.' : 'Standard mode.');
   }
   function updateChip() {
-    var show = !isPlaying() && !panel.classList.contains('show') && (!cfg.chipOn || cfg.chipOn());
+    var show = !isPlaying() && !panel.classList.contains('show') && (!cfg.chipOn || cfg.chipOn()) && (S.on || navigator.maxTouchPoints > 0);
     chip.classList.toggle('show', show); chip.classList.toggle('on', S.on);
     chip.textContent = S.on ? '📱 Mobile Mode · On  ⚙' : '📱 Mobile Mode';
   }

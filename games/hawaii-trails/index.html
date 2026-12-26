@@ -135,6 +135,17 @@ button.exp .meta{font-size:11.5px;color:#8a7f69;display:flex;gap:8px;flex-wrap:w
 }
 @media (prefers-reduced-motion:reduce){.toast{animation:none}}
 *,*::before,*::after{border-radius:0 !important}
+/* a phone held sideways: walk with the left thumb, act with the right, and keep the trail in view */
+@media (max-height:480px) and (orientation:landscape){
+  #tl{padding:5px 9px;top:6px;left:8px}#tl .date,#tl .wind,#tl .sub~.sub{display:none}
+  #compassWrap{top:4px;width:44vw}#where b{font-size:14px}
+  body:has(#touch.on) #stats{left:8px;bottom:auto;top:62px;width:132px;padding:5px 8px;background:rgba(20,18,16,.55)}body:has(#touch.on) .bar{grid-template-columns:58px 1fr;margin:2px 0}body:has(#touch.on) .bar span:last-child,body:has(#touch.on) #inv{display:none}
+  body:has(#touch.on) #mini{display:none}
+  #stick{left:16px;bottom:14px;width:124px;height:124px}#stick i{left:37px;top:37px}
+  #tbtns{right:10px;bottom:10px;grid-template-columns:repeat(3,56px);gap:6px}
+  #toasts{right:auto;left:50%;transform:translateX(-50%);top:58px;width:min(300px,40vw);align-items:center}#toasts .toast:not(:last-child){display:none}.toast{padding:6px 11px}
+  #prompt{bottom:16px}
+}
 </style>
 </head>
 <body>
@@ -163,7 +174,7 @@ button.exp .meta{font-size:11.5px;color:#8a7f69;display:flex;gap:8px;flex-wrap:w
 
 <div id="start" class="overlay"><div class="card">
   <div class="hero">
-    <div><h1>Hawaiʻi Trails</h1><p class="muted" style="margin-top:10px">A survival hike across every island, from your own OpenStreetMap data.<br>Produced by Jack Orville Rose Jr</p></div>
+    <div><h1>Hawaiʻi Trails</h1><p class="muted" style="margin-top:10px">A survival hike across every island.<br>Produced by Jack Orville Rose Jr</p></div>
     <p class="lede">Pick a trailhead. Keep your water up, eat before you run out, and don't get caught on a high summit after dark. Find springs, camps, waterfalls and peaks to fill your field journal and unlock new places to travel.</p>
   </div>
   <div id="contRow" style="display:none;margin-bottom:16px"><button id="contBtn">Continue your hike</button> <span class="muted" id="contInfo"></span></div>
