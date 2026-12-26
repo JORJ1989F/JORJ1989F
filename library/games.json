@@ -371,7 +371,26 @@
     "More games"
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "cover": "../games/amberdeep/icon.png"
+   "cover": "../games/amberdeep/art/cover.jpg",
+   "hero": "../games/amberdeep/art/hero.jpg",
+   "shots": [
+    [
+     "../games/amberdeep/art/shot1.jpg",
+     "Hob digs. The moles listen"
+    ],
+    [
+     "../games/amberdeep/art/shot2.jpg",
+     "Every pebble is a point, and every stone is a trap"
+    ],
+    [
+     "../games/amberdeep/art/shot3.jpg",
+     "Tunnels go where you go, and so do they"
+    ],
+    [
+     "../games/amberdeep/art/shot4.jpg",
+     "Six blind moles between a badger and an amber lake"
+    ]
+   ]
   },
   {
    "id": "apex-rally",
@@ -702,7 +721,26 @@
     "More games"
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "cover": "../games/aurora-hauler/icon.png"
+   "cover": "../games/aurora-hauler/art/cover.jpg",
+   "hero": "../games/aurora-hauler/art/hero.jpg",
+   "shots": [
+    [
+     "../games/aurora-hauler/art/shot1.jpg",
+     "The bridge has company"
+    ],
+    [
+     "../games/aurora-hauler/art/shot2.jpg",
+     "One of five very large machines"
+    ],
+    [
+     "../games/aurora-hauler/art/shot3.jpg",
+     "Out of the yard and onto the ice"
+    ],
+    [
+     "../games/aurora-hauler/art/shot4.jpg",
+     "Six wheels, one frozen moon"
+    ]
+   ]
   },
   {
    "id": "bedlam-99",
@@ -915,7 +953,22 @@
     "More games"
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "cover": "../games/bronze-hill-clans/icon.png"
+   "cover": "../games/bronze-hill-clans/art/cover.jpg",
+   "hero": "../games/bronze-hill-clans/art/hero.jpg",
+   "shots": [
+    [
+     "../games/bronze-hill-clans/art/shot1.jpg",
+     "Four clans, four corners, one cannonball"
+    ],
+    [
+     "../games/bronze-hill-clans/art/shot2.jpg",
+     "Slide a shield and send it back"
+    ],
+    [
+     "../games/bronze-hill-clans/art/shot3.jpg",
+     "It is molten. Try not to catch it"
+    ]
+   ]
   },
   {
    "id": "cafe-corner",
@@ -1464,7 +1517,34 @@
     "More games"
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "cover": "../games/cathedral-of-light/icon.png"
+   "cover": "../games/cathedral-of-light/art/cover.jpg",
+   "hero": "../games/cathedral-of-light/art/hero.jpg",
+   "shots": [
+    [
+     "../games/cathedral-of-light/art/shot1.jpg",
+     "The Rose Window"
+    ],
+    [
+     "../games/cathedral-of-light/art/shot2.jpg",
+     "The Nave"
+    ],
+    [
+     "../games/cathedral-of-light/art/shot3.jpg",
+     "The Crypt, where it starts"
+    ],
+    [
+     "../games/cathedral-of-light/art/shot4.jpg",
+     "The Bell Loft"
+    ],
+    [
+     "../games/cathedral-of-light/art/shot5.jpg",
+     "The Sky Dome"
+    ],
+    [
+     "../games/cathedral-of-light/art/shot6.jpg",
+     "Wren, a steel ball and two critics"
+    ]
+   ]
   },
   {
    "id": "charlie-west",
@@ -3077,6 +3157,41 @@
     "ink": "#f0a53c",
     "font": "../games/acceptable-losses/fonts/saira-stencil-one-latin-400-normal.woff2"
    },
+   "hero": "../games/doing-time-4k/art/hero.jpg",
+   "shots": [
+    [
+     "../games/doing-time-4k/art/shot1.jpg",
+     "The Big Night: across the gym, under the torches"
+    ],
+    [
+     "../games/doing-time-4k/art/shot2.jpg",
+     "Fights, up close, with officers on the way"
+    ],
+    [
+     "../games/doing-time-4k/art/shot3.jpg",
+     "The dayroom at County, five tiers high"
+    ],
+    [
+     "../games/doing-time-4k/art/shot4.jpg",
+     "Rec in the yard: laps, hoops and actual sky"
+    ],
+    [
+     "../games/doing-time-4k/art/shot5.jpg",
+     "A gallery in The Old Armoury"
+    ],
+    [
+     "../games/doing-time-4k/art/shot6.jpg",
+     "The gym on a bright morning"
+    ],
+    [
+     "../games/doing-time-4k/art/shot7.jpg",
+     "Visiting hours"
+    ],
+    [
+     "../games/doing-time-4k/art/shot8.jpg",
+     "Lights out"
+    ]
+   ],
    "about": [
     "A judge gives you a year. You serve it across five jails with ninety-nine other people who all have names, tempers and opinions about soup. Work a job, take classes, trade ramen, play War, write home, go before the parole board, and be in your cell when the doors roll.",
     "Or do not wait. In The Big Night you break out in person: down the tier, through the dayroom for the keys, across the gym for the bolt cutters and over the yard under two searchlights.",
@@ -3153,7 +3268,8 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr. Built on the jail from LockDown. The jails, furniture and yard are modelled in code; music and sound are made in code. Photographed surfaces and skies are from Poly Haven and ambientCG, and the people are made from MakeHuman data (all CC0). Movement is from the CMU motion capture database. Trees are grown with EZ-Tree and 3D is drawn by three.js (both MIT). Lettering: Barlow Semi Condensed and Saira Stencil One, under the SIL Open Font License. All characters are fictional.",
    "readme": "The same year inside, with every jail, cell, yard and neighbour rebuilt in realistic 3D, up to 4K",
-   "exit": "own"
+   "exit": "own",
+   "cover": "../games/doing-time-4k/art/cover.jpg"
   },
   {
    "id": "duskbell",
@@ -3165,7 +3281,27 @@
    "categories": [
     "More games"
    ],
-   "credits": "Produced by Jack Orville Rose Jr."
+   "credits": "Produced by Jack Orville Rose Jr.",
+   "cover": "../games/duskbell/art/cover.jpg",
+   "hero": "../games/duskbell/art/hero.jpg",
+   "shots": [
+    [
+     "../games/duskbell/art/shot1.jpg",
+     "The sun stopped a hundred days ago"
+    ],
+    [
+     "../games/duskbell/art/shot2.jpg",
+     "Pick four lamplighters for the shift"
+    ],
+    [
+     "../games/duskbell/art/shot3.jpg",
+     "The mayor has good news and bad news"
+    ],
+    [
+     "../games/duskbell/art/shot4.jpg",
+     "The first bell sank with its belfry"
+    ]
+   ]
   },
   {
    "id": "elk-river-bandit",
@@ -4378,7 +4514,30 @@
     "More games"
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "cover": "../games/foundry-nine/icon.png"
+   "cover": "../games/foundry-nine/art/cover.jpg",
+   "hero": "../games/foundry-nine/art/hero.jpg",
+   "shots": [
+    [
+     "../games/foundry-nine/art/shot1.jpg",
+     "One more second. Then go"
+    ],
+    [
+     "../games/foundry-nine/art/shot2.jpg",
+     "Rooms full of talking machines"
+    ],
+    [
+     "../games/foundry-nine/art/shot3.jpg",
+     "The gate just locked itself"
+    ],
+    [
+     "../games/foundry-nine/art/shot4.jpg",
+     "Doors open. Shoot, then leave"
+    ],
+    [
+     "../games/foundry-nine/art/shot5.jpg",
+     "Mina, and the sphere behind her"
+    ]
+   ]
   },
   {
    "id": "frankensteins-monster",
@@ -5113,7 +5272,30 @@
     "More games"
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "cover": "../games/glasshouse-bloom/icon.png"
+   "cover": "../games/glasshouse-bloom/art/cover.jpg",
+   "hero": "../games/glasshouse-bloom/art/hero.jpg",
+   "shots": [
+    [
+     "../games/glasshouse-bloom/art/shot1.jpg",
+     "Hit the vine and it splits"
+    ],
+    [
+     "../games/glasshouse-bloom/art/shot2.jpg",
+     "Otto, a watering can and some advice"
+    ],
+    [
+     "../games/glasshouse-bloom/art/shot3.jpg",
+     "Five prize mushrooms to look after"
+    ],
+    [
+     "../games/glasshouse-bloom/art/shot4.jpg",
+     "It is coming down the bench"
+    ],
+    [
+     "../games/glasshouse-bloom/art/shot5.jpg",
+     "Five glasshouses, 100 seed trays"
+    ]
+   ]
   },
   {
    "id": "glazewick",
@@ -5180,6 +5362,49 @@
     "font": "../games/glazewick/fonts/caprasimo-latin-400-normal.woff2",
     "size": 1
    },
+   "hero": "../games/glazewick/art/hero.jpg",
+   "shots": [
+    [
+     "../games/glazewick/art/shot1.jpg",
+     "A picture made with the brushes, stamps, moss, sand and water"
+    ],
+    [
+     "../games/glazewick/art/shot2.jpg",
+     "Lantern Loop: closing a ring of light around the glow-bugs"
+    ],
+    [
+     "../games/glazewick/art/shot3.jpg",
+     "The front room at night"
+    ],
+    [
+     "../games/glazewick/art/shot4.jpg",
+     "Balloon regatta, half coloured in"
+    ],
+    [
+     "../games/glazewick/art/shot5.jpg",
+     "Clockwork Morning on the music strip"
+    ],
+    [
+     "../games/glazewick/art/shot6.jpg",
+     "Clinker stops to breathe over the chimney tops"
+    ],
+    [
+     "../games/glazewick/art/shot7.jpg",
+     "Tansy and a butterfly on the film stage"
+    ],
+    [
+     "../games/glazewick/art/shot8.jpg",
+     "A stamp made of glazed tiles"
+    ],
+    [
+     "../games/glazewick/art/shot9.jpg",
+     "Old Damp leaps out of the lily pond"
+    ],
+    [
+     "../games/glazewick/art/shot10.jpg",
+     "Press the G and it is morning"
+    ]
+   ],
    "about": [
     "After the last pot is fired, three small creatures run the studio: Tansy, a snail who lives in a teapot, Bodge, a wind-up beetle, and Quill, a hedgehog with paintbrushes for spines. They have left the lamps on for you.",
     "Paint on a 3840 by 2160 sheet with paint that has real thickness and shine, then drag the lamp across it. Colour in five pages, thread a tune onto a paper strip, build stamps from glazed tiles, and send your own actors walking through your picture.",
@@ -5247,7 +5472,8 @@
      "Esc or P"
     ]
    ],
-   "credits": "Produced by Jack Orville Rose Jr. Its characters, places, tunes and sounds are original. The pictures were modelled and rendered for it in Blender, and the music is synthesised while you play. Lettering is Caprasimo, Albert Sans, Kalam and Limelight (SIL Open Font License 1.1)."
+   "credits": "Produced by Jack Orville Rose Jr. Its characters, places, tunes and sounds are original. The pictures were modelled and rendered for it in Blender, and the music is synthesised while you play. Lettering is Caprasimo, Albert Sans, Kalam and Limelight (SIL Open Font License 1.1).",
+   "cover": "../games/glazewick/art/cover.jpg"
   },
   {
    "id": "glimmer-tide",
@@ -5325,7 +5551,26 @@
     "More games"
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "cover": "../games/gorge-nurse/icon.png"
+   "cover": "../games/gorge-nurse/art/cover.jpg",
+   "hero": "../games/gorge-nurse/art/hero.jpg",
+   "shots": [
+    [
+     "../games/gorge-nurse/art/shot1.jpg",
+     "Swing across the canopy"
+    ],
+    [
+     "../games/gorge-nurse/art/shot2.jpg",
+     "Mind your breath at the river"
+    ],
+    [
+     "../games/gorge-nurse/art/shot3.jpg",
+     "Warm air does the lifting here"
+    ],
+    [
+     "../games/gorge-nurse/art/shot4.jpg",
+     "The village at the end of the gorge"
+    ]
+   ]
   },
   {
    "id": "grapple-cat",
@@ -5440,7 +5685,27 @@
    "categories": [
     "More games"
    ],
-   "credits": "Produced by Jack Orville Rose Jr."
+   "credits": "Produced by Jack Orville Rose Jr.",
+   "cover": "../games/harbor-battery/art/cover.jpg",
+   "hero": "../games/harbor-battery/art/hero.jpg",
+   "shots": [
+    [
+     "../games/harbor-battery/art/shot1.jpg",
+     "Hold the line in a high sea"
+    ],
+    [
+     "../games/harbor-battery/art/shot2.jpg",
+     "They come in formation"
+    ],
+    [
+     "../games/harbor-battery/art/shot3.jpg",
+     "First bell. The town is dark"
+    ],
+    [
+     "../games/harbor-battery/art/shot4.jpg",
+     "Ada, on watch"
+    ]
+   ]
   },
   {
    "id": "hawaii-trails",
@@ -5554,7 +5819,30 @@
     "More games"
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "cover": "../games/heron-knights/icon.png"
+   "cover": "../games/heron-knights/art/cover.jpg",
+   "hero": "../games/heron-knights/art/hero.jpg",
+   "shots": [
+    [
+     "../games/heron-knights/art/shot1.jpg",
+     "Under the arch, lance first"
+    ],
+    [
+     "../games/heron-knights/art/shot2.jpg",
+     "The long climb to Crown Rock"
+    ],
+    [
+     "../games/heron-knights/art/shot3.jpg",
+     "Higher wins"
+    ],
+    [
+     "../games/heron-knights/art/shot4.jpg",
+     "The vents give you a lift"
+    ],
+    [
+     "../games/heron-knights/art/shot5.jpg",
+     "First wingbeat"
+    ]
+   ]
   },
   {
    "id": "hollow-paws",
@@ -6152,7 +6440,26 @@
     "More games"
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "cover": "../games/icebreaker-drift/icon.png"
+   "cover": "../games/icebreaker-drift/art/cover.jpg",
+   "hero": "../games/icebreaker-drift/art/hero.jpg",
+   "shots": [
+    [
+     "../games/icebreaker-drift/art/shot1.jpg",
+     "Rocks cut along the line of your shot"
+    ],
+    [
+     "../games/icebreaker-drift/art/shot2.jpg",
+     "Turn, burn and keep drifting"
+    ],
+    [
+     "../games/icebreaker-drift/art/shot3.jpg",
+     "The pieces shut the only road home"
+    ],
+    [
+     "../games/icebreaker-drift/art/shot4.jpg",
+     "Oren takes the small ship"
+    ]
+   ]
   },
   {
    "id": "inkbound",
@@ -6583,7 +6890,18 @@
     "More games"
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "cover": "../games/ironbeam-rescue/icon.png"
+   "cover": "../games/ironbeam-rescue/art/cover.jpg",
+   "hero": "../games/ironbeam-rescue/art/hero.jpg",
+   "shots": [
+    [
+     "../games/ironbeam-rescue/art/shot1.jpg",
+     "Rain, posters and a very tall building"
+    ],
+    [
+     "../games/ironbeam-rescue/art/shot2.jpg",
+     "Hold to jump higher"
+    ]
+   ]
   },
   {
    "id": "jingle-jungle-jam",
@@ -7393,7 +7711,27 @@
    "categories": [
     "More games"
    ],
-   "credits": "Produced by Jack Orville Rose Jr."
+   "credits": "Produced by Jack Orville Rose Jr.",
+   "cover": "../games/larkpost/art/cover.jpg",
+   "hero": "../games/larkpost/art/hero.jpg",
+   "shots": [
+    [
+     "../games/larkpost/art/shot1.jpg",
+     "If somebody wrote it, somebody gets it"
+    ],
+    [
+     "../games/larkpost/art/shot2.jpg",
+     "Twenty past six, and still in the hammock"
+    ],
+    [
+     "../games/larkpost/art/shot3.jpg",
+     "A red postbox saves your journey"
+    ],
+    [
+     "../games/larkpost/art/shot4.jpg",
+     "Posy’s loft, from the stairs"
+    ]
+   ]
   },
   {
    "id": "layershift",
@@ -7711,7 +8049,22 @@
     "More games"
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "cover": "../games/lock-and-barrel/icon.png"
+   "cover": "../games/lock-and-barrel/art/cover.jpg",
+   "hero": "../games/lock-and-barrel/art/hero.jpg",
+   "shots": [
+    [
+     "../games/lock-and-barrel/art/shot1.jpg",
+     "Stand under a crab and bump the floor"
+    ],
+    [
+     "../games/lock-and-barrel/art/shot2.jpg",
+     "One sandwich. Two keepers"
+    ],
+    [
+     "../games/lock-and-barrel/art/shot3.jpg",
+     "Gus and Etta, not speaking"
+    ]
+   ]
   },
   {
    "id": "lockdown",
@@ -8475,7 +8828,30 @@
     "More games"
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "cover": "../games/monsoon-orchid/icon.png"
+   "cover": "../games/monsoon-orchid/art/cover.jpg",
+   "hero": "../games/monsoon-orchid/art/hero.jpg",
+   "shots": [
+    [
+     "../games/monsoon-orchid/art/shot1.jpg",
+     "Fern Gate"
+    ],
+    [
+     "../games/monsoon-orchid/art/shot2.jpg",
+     "Tar Seeps"
+    ],
+    [
+     "../games/monsoon-orchid/art/shot3.jpg",
+     "Rope Gorge"
+    ],
+    [
+     "../games/monsoon-orchid/art/shot4.jpg",
+     "Bat Caves"
+    ],
+    [
+     "../games/monsoon-orchid/art/shot5.jpg",
+     "Cloud Ridge"
+    ]
+   ]
   },
   {
    "id": "neon-borough",
@@ -9503,7 +9879,22 @@
     "More games"
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "cover": "../games/one-headlight-pass/icon.png"
+   "cover": "../games/one-headlight-pass/art/cover.jpg",
+   "hero": "../games/one-headlight-pass/art/hero.jpg",
+   "shots": [
+    [
+     "../games/one-headlight-pass/art/shot1.jpg",
+     "The road, one post at a time"
+    ],
+    [
+     "../games/one-headlight-pass/art/shot2.jpg",
+     "For the whole pass? In this fog?"
+    ],
+    [
+     "../games/one-headlight-pass/art/shot3.jpg",
+     "Medicine to deliver and one good light"
+    ]
+   ]
   },
   {
    "id": "one-shot-e",
@@ -10409,7 +10800,7 @@
     "Casino",
     "Arcade"
    ],
-   "version": "3.8",
+   "version": "4.0",
    "added": "2026-12-21",
    "input": [
     "Mouse",
@@ -10422,15 +10813,288 @@
     "ink": "#ffeec2",
     "font": "../games/play-something/src/slab.woff2"
    },
+   "hero": "../games/play-something/art/hero.jpg",
+   "shots": [
+    [
+     "../games/play-something/art/shot1.jpg",
+     "Three games dealt, each with a picture of the real thing"
+    ],
+    [
+     "../games/play-something/art/shot55.jpg",
+     "The new game select: every game on a wooden shelf, with its name in a brass label holder"
+    ],
+    [
+     "../games/play-something/art/shot56.jpg",
+     "The menus are walnut, leather and brass, inside every game too"
+    ],
+    [
+     "../games/play-something/art/shot57.jpg",
+     "Klondike: click and drag the cards on a real table"
+    ],
+    [
+     "../games/play-something/art/shot58.jpg",
+     "Flag Finder: cloth flags on a brass pole"
+    ],
+    [
+     "../games/play-something/art/shot59.jpg",
+     "Continent Sort with a globe"
+    ],
+    [
+     "../games/play-something/art/shot60.jpg",
+     "Factors & Multiples: which key fits the lock?"
+    ],
+    [
+     "../games/play-something/art/shot61.jpg",
+     "GCD & LCM on two gears"
+    ],
+    [
+     "../games/play-something/art/shot62.jpg",
+     "Simon Echo: watch the lamps, then repeat them"
+    ],
+    [
+     "../games/play-something/art/shot63.jpg",
+     "Compare Sizes on brass scales"
+    ],
+    [
+     "../games/play-something/art/shot64.jpg",
+     "Ratios with marbles in two bowls"
+    ],
+    [
+     "../games/play-something/art/shot65.jpg",
+     "Fraction Sums by the slice"
+    ],
+    [
+     "../games/play-something/art/shot66.jpg",
+     "Emoji Recall in ivory tiles"
+    ],
+    [
+     "../games/play-something/art/shot67.jpg",
+     "Clock Reader"
+    ],
+    [
+     "../games/play-something/art/shot68.jpg",
+     "Cards and table: backs, cloth, and Tap to move for those who miss it"
+    ],
+    [
+     "../games/play-something/art/shot48.jpg",
+     "Sudoku: the numbers you put down are solid blocks too"
+    ],
+    [
+     "../games/play-something/art/shot49.jpg",
+     "Word Guess with letter tiles that turn over, and a real keyboard"
+    ],
+    [
+     "../games/play-something/art/shot50.jpg",
+     "Hangman: every miss pops a balloon"
+    ],
+    [
+     "../games/play-something/art/shot51.jpg",
+     "Phrase Wheel: a prize wheel with brass pegs"
+    ],
+    [
+     "../games/play-something/art/shot52.jpg",
+     "Honey Words: a honeycomb of letters, and a bee"
+    ],
+    [
+     "../games/play-something/art/shot53.jpg",
+     "Roulette: a turned wooden wheel and clay chips"
+    ],
+    [
+     "../games/play-something/art/shot54.jpg",
+     "Scratch Cards: scratch off the foil"
+    ],
+    [
+     "../games/play-something/art/shot17.jpg",
+     "Chess with carved boxwood and ebony pieces; captured pieces stand beside the board"
+    ],
+    [
+     "../games/play-something/art/shot40.jpg",
+     "Whack-a-Mole: furry moles in a lawn, and a wooden mallet"
+    ],
+    [
+     "../games/play-something/art/shot41.jpg",
+     "Lane Dodge with model cars, kerbs and trees going by"
+    ],
+    [
+     "../games/play-something/art/shot42.jpg",
+     "Speed Typist on an old typewriter"
+    ],
+    [
+     "../games/play-something/art/shot43.jpg",
+     "Beat Tapper: marbles roll to the gate, a drum to hit in time"
+    ],
+    [
+     "../games/play-something/art/shot44.jpg",
+     "Tower Stack: a crane lowers painted beams"
+    ],
+    [
+     "../games/play-something/art/shot45.jpg",
+     "Bigger or Smaller on brass scales"
+    ],
+    [
+     "../games/play-something/art/shot46.jpg",
+     "Stop the Line: a brass gauge and a big red button"
+    ],
+    [
+     "../games/play-something/art/shot47.jpg",
+     "Reaction Time: tap when the lamp turns green"
+    ],
+    [
+     "../games/play-something/art/shot26.jpg",
+     "Snakes & Ladders with wooden ladders, coiled snakes and a rolling die"
+    ],
+    [
+     "../games/play-something/art/shot27.jpg",
+     "Property Tycoon with green houses, red hotels and pewter pieces"
+    ],
+    [
+     "../games/play-something/art/shot33.jpg",
+     "Shut the Box: numbered wooden tiles that flip shut"
+    ],
+    [
+     "../games/play-something/art/shot34.jpg",
+     "Yacht with dice in a lined tray and a handwritten score sheet"
+    ],
+    [
+     "../games/play-something/art/shot35.jpg",
+     "Beetle: every roll adds a piece to yours"
+    ],
+    [
+     "../games/play-something/art/shot36.jpg",
+     "Dice Race Ludo on a round wooden board"
+    ],
+    [
+     "../games/play-something/art/shot37.jpg",
+     "Dice Golf: roll the ball towards the flag"
+    ],
+    [
+     "../games/play-something/art/shot38.jpg",
+     "Qwixx Solo with lacquered number tiles"
+    ],
+    [
+     "../games/play-something/art/shot39.jpg",
+     "Liar's Dice after the cups are lifted"
+    ],
+    [
+     "../games/play-something/art/shot28.jpg",
+     "Four Drop: discs fall into a blue rack"
+    ],
+    [
+     "../games/play-something/art/shot30.jpg",
+     "Pentago: glass marbles in four wooden blocks that lift and turn"
+    ],
+    [
+     "../games/play-something/art/shot29.jpg",
+     "Fox & Geese on a drilled wooden cross"
+    ],
+    [
+     "../games/play-something/art/shot31.jpg",
+     "Hex in red and blue lacquer"
+    ],
+    [
+     "../games/play-something/art/shot32.jpg",
+     "Breakthrough with turned wooden pawns"
+    ],
+    [
+     "../games/play-something/art/shot20.jpg",
+     "Sudoku in wood: dark tiles for the given numbers, ivory tiles for yours"
+    ],
+    [
+     "../games/play-something/art/shot21.jpg",
+     "Word Search with wooden letters and strips of coloured glass"
+    ],
+    [
+     "../games/play-something/art/shot22.jpg",
+     "Water Sort with glass tubes in a wooden rack"
+    ],
+    [
+     "../games/play-something/art/shot23.jpg",
+     "Lights Out with bulbs that light up the board"
+    ],
+    [
+     "../games/play-something/art/shot24.jpg",
+     "2048 in ivory, enamel and gold"
+    ],
+    [
+     "../games/play-something/art/shot25.jpg",
+     "Queens on a board of coloured marble"
+    ],
+    [
+     "../games/play-something/art/shot16.jpg",
+     "Mahjong Solitaire: the classic Turtle, in ivory-coloured tiles with engraved faces"
+    ],
+    [
+     "../games/play-something/art/shot3.jpg",
+     "Mancala with glass stones on a carved walnut board"
+    ],
+    [
+     "../games/play-something/art/shot18.jpg",
+     "Checkers with turned wooden discs and gold-crowned kings"
+    ],
+    [
+     "../games/play-something/art/shot19.jpg",
+     "Chinese Checkers: glass marbles on a drilled star board"
+    ],
+    [
+     "../games/play-something/art/shot14.jpg",
+     "Jewels Game: a rainbow star firing at every ruby on the board"
+    ],
+    [
+     "../games/play-something/art/shot15.jpg",
+     "Jewels Game on a ring board, with the crystal cave behind"
+    ],
+    [
+     "../games/play-something/art/shot11.jpg",
+     "Klondike on the 3D table, with the traditional casino deck"
+    ],
+    [
+     "../games/play-something/art/shot12.jpg",
+     "Hold'em on red speed cloth, with clay chips in the pot"
+    ],
+    [
+     "../games/play-something/art/shot13.jpg",
+     "Blackjack, dealt and flipped in 3D"
+    ],
+    [
+     "../games/play-something/art/shot7.jpg",
+     "Hearts against three tin robots, with a held hand of cards"
+    ],
+    [
+     "../games/play-something/art/shot2.jpg",
+     "Quack Shot, Hop Across and Pipe Hopper 2 in their new realistic look"
+    ],
+    [
+     "../games/play-something/art/shot5.jpg",
+     "Roulette, with the ball on its way round"
+    ],
+    [
+     "../games/play-something/art/shot6.jpg",
+     "Brick mazes, glass bubbles and painted brickwork"
+    ],
+    [
+     "../games/play-something/art/shot8.jpg",
+     "Star Invaders over a planet, on a computer"
+    ],
+    [
+     "../games/play-something/art/shot9.jpg",
+     "Sky Guard at dusk, Pipe Hopper 3 and Rock Blaster"
+    ],
+    [
+     "../games/play-something/art/shot10.jpg",
+     "Six ivory dice down in Farkle"
+    ]
+   ],
    "about": [
-    "Solitaire, sudoku, chess, poker, roulette, dice, word games, quizzes, memory tests, math drills and a full arcade, all in one page that also works offline. The 47 card games are played on a 3D table with a real casino deck and clay chips, sharp enough for a 4K screen. The jewel game has gems cut facet by facet and lit in real time, with 200 play-tested levels. Mahjong Solitaire is stacked in real tiles with engraved faces, and Mancala is played with glass stones on a carved wooden board. Chess, Checkers and Chinese Checkers have solid 3D pieces you can tap or drag. Sudoku, Word Search and all 25 Brain Teasers are real objects too: wooden and ivory tiles, glass bulbs and tubes, marbles, copper pipes and brick walls. The other 15 board games have solid boards and pieces as well, from the falling discs of Four Drop to the ladders, snakes and rolling dice. All 25 dice games are played with real tumbling dice in lined wooden trays, with leather cups, chips, score sheets and beetles to build. The 20 reflex games have furry moles, dart targets, a typewriter, a drum, brass scales, a crane and model cars on a real road. Every game has a realistic look, from felt, wood and slate to modelled ducks, cars and spaceships.",
-    "Can't decide? Pick a mood, such as quick, thinky or relaxing, and get dealt three games to choose from. Three quests a day and every win add points to your level.",
+    "Solitaire, sudoku, chess, poker, roulette, dice, word games, quizzes, memory tests, math drills and a full arcade, all in one page that also works offline. The 47 card games are played on a 3D table with a real casino deck and clay chips. The jewel game has gems cut facet by facet and lit in real time, with 200 play-tested levels. Mahjong Solitaire is stacked in real tiles with engraved faces, and Mancala is played with glass stones on a carved wooden board. Chess, Checkers and Chinese Checkers have solid 3D pieces you can tap or drag. Sudoku, Word Search and all 25 Brain Teasers are real objects too: wooden and ivory tiles, glass bulbs and tubes, marbles, copper pipes and brick walls. The other 15 board games have solid boards and pieces as well, from the falling discs of Four Drop to the ladders, snakes and rolling dice. All 25 dice games are played with real tumbling dice in lined wooden trays, with leather cups, chips, score sheets and beetles to build. The 20 reflex games have furry moles, dart targets, a typewriter, a drum, brass scales, a crane and model cars on a real road. All 25 word games are played with wooden and ivory letter tiles and a proper keyboard, and the casino has a roulette wheel, a prize wheel, dice trays, bingo balls and scratch cards you can almost pick up. The memory, quiz and math games have ivory tiles, brass scales, clocks, a globe, cloth flags, gears and a padlock with keys. Every game has a realistic look, from felt, wood and slate to modelled ducks, cars and spaceships.",
+    "Can't decide? Pick a mood, such as quick, thinky or relaxing, and get dealt three games to choose from. Three quests a day and every win add points to your level. Every game stands on a wooden shelf, and all the menus are made of walnut, leather and brass.",
+    "Solitaire is played by hand: click and drag the cards. If you would rather tap them, switch on Tap to move in the menu.",
     "Casino games use pretend chips. There is no real money, no sign-up and no ads, and saves stay on your device."
    ],
    "features": [
     "263 games in 16 categories",
     "Deal me three",
     "Daily quests and levels",
+    "Menus in walnut, leather and brass",
     "46 adventures of 500 levels",
     "432 board tour",
     "3D card tables with 61 decks, all sharp at 4K",
@@ -10442,6 +11106,9 @@
     "All 19 board games on solid 3D boards",
     "25 dice games with real rolling dice",
     "20 reflex games with real moles, cars and lamps",
+    "25 word games with real letter tiles",
+    "Roulette, craps, keno, bingo and prize wheels in 3D",
+    "25 memory, 25 quiz and 25 math games with real objects",
     "Works offline"
    ],
    "controls": [
@@ -10476,7 +11143,8 @@
      "/"
     ]
    ],
-   "credits": "Produced by Jack Orville Rose Jr. Display font from Alfa Slab One and chalk lettering from Patrick Hand, under the SIL Open Font License. The casino deck uses Adrian Kennard's public-domain (CC0) court cards, with numbers in Domine. The Chinese characters on the mahjong tiles are LXGW WenKai TC, under the SIL Open Font License. Some surfaces are CC0 photographs from Poly Haven and ambientCG."
+   "credits": "Produced by Jack Orville Rose Jr. Display font from Alfa Slab One and chalk lettering from Patrick Hand, under the SIL Open Font License. The casino deck uses Adrian Kennard's public-domain (CC0) court cards, with numbers in Domine. The Chinese characters on the mahjong tiles are LXGW WenKai TC, under the SIL Open Font License. Some surfaces are CC0 photographs from Poly Haven and ambientCG. Flags from flag-icons (MIT). Map outlines from Natural Earth and the US Census Bureau by way of world-atlas and us-atlas (ISC).",
+   "cover": "../games/play-something/art/cover.jpg"
   },
   {
    "id": "plush-valley",
@@ -10758,6 +11426,41 @@
     "font": "../games/shared/hubfonts/archivo-black-latin-400-normal.woff2",
     "size": 1
    },
+   "hero": "../games/plush-voltage/art/hero.jpg",
+   "shots": [
+    [
+     "../games/plush-voltage/art/shot1.jpg",
+     "The ducks have one question: got any grapes?"
+    ],
+    [
+     "../games/plush-voltage/art/shot2.jpg",
+     "An extra-stuffed fox wears a gold ring and takes two hits"
+    ],
+    [
+     "../games/plush-voltage/art/shot3.jpg",
+     "The Gobbler rolls in through the door you used"
+    ],
+    [
+     "../games/plush-voltage/art/shot4.jpg",
+     "From the second maze on, the plushies shoot back"
+    ],
+    [
+     "../games/plush-voltage/art/shot5.jpg",
+     "Every wall is live"
+    ],
+    [
+     "../games/plush-voltage/art/shot6.jpg",
+     "Leave through any open side and the next room slides in"
+    ],
+    [
+     "../games/plush-voltage/art/shot7.jpg",
+     "Biscuit and friends on the title screen"
+    ],
+    [
+     "../games/plush-voltage/art/shot8.jpg",
+     "Twelve games to choose from"
+    ]
+   ],
    "about": [
     "A power surge has sent the toy workshop's stuffed animals haywire, and Biscuit the bear has a cork blaster. Cross maze after maze of live wire, pop what you can, and get out by any open side.",
     "Plushies are not careful. They walk into walls, bump into each other and hit each other with their own shots, and every one that pops counts for you, however it happens.",
@@ -10800,7 +11503,8 @@
      "F"
     ]
    ],
-   "credits": "Produced by Jack Orville Rose Jr. An original game in the style of early 1980s maze shooters. Its toys, mazes, music and sounds were made for it."
+   "credits": "Produced by Jack Orville Rose Jr. An original game in the style of early 1980s maze shooters. Its toys, mazes, music and sounds were made for it.",
+   "cover": "../games/plush-voltage/art/cover.jpg"
   },
   {
    "id": "pocket-paws",
@@ -11267,7 +11971,23 @@
    "categories": [
     "More games"
    ],
-   "credits": "Produced by Jack Orville Rose Jr."
+   "credits": "Produced by Jack Orville Rose Jr.",
+   "cover": "../games/quiltwake/art/cover.jpg",
+   "hero": "../games/quiltwake/art/hero.jpg",
+   "shots": [
+    [
+     "../games/quiltwake/art/shot1.jpg",
+     "Inside the quilt, as the note said"
+    ],
+    [
+     "../games/quiltwake/art/shot2.jpg",
+     "Who was on nights?"
+    ],
+    [
+     "../games/quiltwake/art/shot3.jpg",
+     "Everybody’s dreams are in there"
+    ]
+   ]
   },
   {
    "id": "racing-world",
@@ -12048,7 +12768,27 @@
    "categories": [
     "More games"
    ],
-   "credits": "Produced by Jack Orville Rose Jr."
+   "credits": "Produced by Jack Orville Rose Jr.",
+   "cover": "../games/ridge-runner-nine/art/cover.jpg",
+   "hero": "../games/ridge-runner-nine/art/hero.jpg",
+   "shots": [
+    [
+     "../games/ridge-runner-nine/art/shot1.jpg",
+     "Shoot the drone, then catch who falls"
+    ],
+    [
+     "../games/ridge-runner-nine/art/shot2.jpg",
+     "A gleaner, right above you"
+    ],
+    [
+     "../games/ridge-runner-nine/art/shot3.jpg",
+     "The valley wraps all the way round"
+    ],
+    [
+     "../games/ridge-runner-nine/art/shot4.jpg",
+     "One rescue jet left"
+    ]
+   ]
   },
   {
    "id": "ridgeline-roads",
@@ -12115,7 +12855,7 @@
    "path": "../games/seamrippers/index.html",
    "manual": "manuals/books/seamrippers.txt",
    "exit": "own",
-   "tagline": "Four plush skateboarding games and a snowboarding one, in one box. Stuffed animals, giant places and a lot of loose stuffing.",
+   "tagline": "Nine plush games in one box: four on skateboards, three on snow, a downhill street race and a wrestling ring. Stuffed animals, giant places and a lot of loose stuffing.",
    "kind": "game",
    "categories": [
     "Arcade and collections",
@@ -12134,6 +12874,13 @@
     "combos",
     "grind",
     "half pipe",
+    "boardercross",
+    "tournament",
+    "slalom",
+    "scooter",
+    "roller skates",
+    "street race",
+    "downhill",
     "plush",
     "teddy bear",
     "stuffed animals",
@@ -12171,14 +12918,13 @@
     "fairground",
     "crazy golf",
     "3D",
-    "4k",
     "offline"
    ],
    "genres": [
     "Sports",
     "Arcade"
    ],
-   "version": "7.2",
+   "version": "11.0",
    "added": "2026-12-25",
    "input": [
     "Keyboard",
@@ -12192,30 +12938,251 @@
     "font": "../games/seamrippers/fonts/bagel-fat-one.woff2",
     "size": 1
    },
+   "hero": "../games/seamrippers/art/hero.jpg",
+   "shots": [
+    [
+     "../games/seamrippers/art/shot1.jpg",
+     "Juniper holds a grab over the toy train's tunnel"
+    ],
+    [
+     "../games/seamrippers/art/shot2.jpg",
+     "The attic, with a pencil for a rail"
+    ],
+    [
+     "../games/seamrippers/art/shot3.jpg",
+     "Zip grinds the kitchen sink"
+    ],
+    [
+     "../games/seamrippers/art/shot4.jpg",
+     "Christmas night in the snow pipe"
+    ],
+    [
+     "../games/seamrippers/art/shot5.jpg",
+     "Raingutter run is downhill from the roof to the patio"
+    ],
+    [
+     "../games/seamrippers/art/shot6.jpg",
+     "Moss drops in from the velvet curtain"
+    ],
+    [
+     "../games/seamrippers/art/shot7.jpg",
+     "A five-trick combo on the edge of the paddling pool"
+    ],
+    [
+     "../games/seamrippers/art/shot8.jpg",
+     "Score duel, on a split screen in the sewing room"
+    ],
+    [
+     "../games/seamrippers/art/shot9.jpg",
+     "Biscuit, ready for bed"
+    ],
+    [
+     "../games/seamrippers/art/shot10.jpg",
+     "Lost Luggage starts in the lost property office"
+    ],
+    [
+     "../games/seamrippers/art/shot11.jpg",
+     "Riding the carousel in the baggage hall"
+    ],
+    [
+     "../games/seamrippers/art/shot12.jpg",
+     "The launderette, with a dryer big enough to loop"
+    ],
+    [
+     "../games/seamrippers/art/shot13.jpg",
+     "Domino grinds a dinosaur, tail to nose"
+    ],
+    [
+     "../games/seamrippers/art/shot14.jpg",
+     "Tilt is the inside of a pinball machine"
+    ],
+    [
+     "../games/seamrippers/art/shot15.jpg",
+     "Waffles over the lily pond in the greenhouse"
+    ],
+    [
+     "../games/seamrippers/art/shot16.jpg",
+     "The night train, one long half pipe"
+    ],
+    [
+     "../games/seamrippers/art/shot17.jpg",
+     "The plush maker"
+    ],
+    [
+     "../games/seamrippers/art/shot18.jpg",
+     "The room builder"
+    ],
+    [
+     "../games/seamrippers/art/shot19.jpg",
+     "Sleepwalking: Clover glides on a blanket after night falls on the clouds"
+    ],
+    [
+     "../games/seamrippers/art/shot20.jpg",
+     "Pickle on the great wheel, inside the clock"
+    ],
+    [
+     "../games/seamrippers/art/shot21.jpg",
+     "Honeycomb hall, a competition"
+    ],
+    [
+     "../games/seamrippers/art/shot22.jpg",
+     "Juniper in the pop-up book, before the page turns"
+    ],
+    [
+     "../games/seamrippers/art/shot23.jpg",
+     "Tuba on the moon, at half the weight"
+    ],
+    [
+     "../games/seamrippers/art/shot24.jpg",
+     "Moss grinds the coral"
+    ],
+    [
+     "../games/seamrippers/art/shot25.jpg",
+     "Waffles skates on the ceiling of the upside-down house"
+    ],
+    [
+     "../games/seamrippers/art/shot26.jpg",
+     "Good morning, the last run before the alarm"
+    ],
+    [
+     "../games/seamrippers/art/shot27.jpg",
+     "Ghost race: chasing your own best run"
+    ],
+    [
+     "../games/seamrippers/art/shot28.jpg",
+     "Hung Out to Dry: Biscuit hangs from the washing line"
+    ],
+    [
+     "../games/seamrippers/art/shot29.jpg",
+     "Tuba on the building site"
+    ],
+    [
+     "../games/seamrippers/art/shot30.jpg",
+     "The storm drain, where the water carries you along"
+    ],
+    [
+     "../games/seamrippers/art/shot31.jpg",
+     "Juniper on the high street in a storm"
+    ],
+    [
+     "../games/seamrippers/art/shot32.jpg",
+     "Clover on the crazy golf course"
+    ],
+    [
+     "../games/seamrippers/art/shot33.jpg",
+     "Over the rooftops, a competition in the worst of it"
+    ],
+    [
+     "../games/seamrippers/art/shot34.jpg",
+     "After the fair, once lightning has turned it back on"
+    ],
+    [
+     "../games/seamrippers/art/shot35.jpg",
+     "Waffles in the airing cupboard, home and dry"
+    ],
+    [
+     "../games/seamrippers/art/shot36.jpg",
+     "Pickle comes down by umbrella"
+    ],
+    [
+     "../games/seamrippers/art/shot37.jpg",
+     "Biscuit carves down Button hill in Fresh Fluff, the snowboarding game"
+    ],
+    [
+     "../games/seamrippers/art/shot38.jpg",
+     "Lamplight run goes through the village after dark"
+    ],
+    [
+     "../games/seamrippers/art/shot39.jpg",
+     "Zip crosses the ice below Frozen falls"
+    ],
+    [
+     "../games/seamrippers/art/shot40.jpg",
+     "Moss off the big jump on The Needle"
+    ],
+    [
+     "../games/seamrippers/art/shot41.jpg",
+     "Eight riders leave the gates in Cold Paws, the racing game"
+    ],
+    [
+     "../games/seamrippers/art/shot42.jpg",
+     "Under the viaduct in Rosehip canyon"
+    ],
+    [
+     "../games/seamrippers/art/shot43.jpg",
+     "Moss in the night half pipe"
+    ],
+    [
+     "../games/seamrippers/art/shot44.jpg",
+     "Juniper on the big jump, under the moon"
+    ],
+    [
+     "../games/seamrippers/art/shot45.jpg",
+     "Side by side in the slalom, in Peak Season"
+    ],
+    [
+     "../games/seamrippers/art/shot46.jpg",
+     "Past the ice castle on The Pincushion"
+    ],
+    [
+     "../games/seamrippers/art/shot47.jpg",
+     "Waffles on a long rail in the slopestyle"
+    ],
+    [
+     "../games/seamrippers/art/shot48.jpg",
+     "A snow bear watches the boarder cross on Thimble Peak"
+    ],
+    [
+     "../games/seamrippers/art/shot49.jpg",
+     "Down to the sea on Harbour hill, in Loose Wheels"
+    ],
+    [
+     "../games/seamrippers/art/shot50.jpg",
+     "Juniper skates the wall of the storm drain"
+    ],
+    [
+     "../games/seamrippers/art/shot51.jpg",
+     "Through a hoop in the old market"
+    ],
+    [
+     "../games/seamrippers/art/shot52.jpg",
+     "Moss takes a scooter through the metro"
+    ]
+   ],
    "about": [
     "The house is asleep and the toys are not. Pick a plush, set up a board, and skate the attic, the kitchen worktop, an empty bathtub, a toy shop, a snowy garden and a grand piano, all at the size of a teddy bear.",
     "String flips, grabs, grinds, stalls, wallrides and manuals into one long combo, fill the tape measure, and pull off a special trick with your fur standing on end. Land it badly and you lose the combo and some stuffing.",
     "The first game has thirty-six patches to earn, with new levels, boards, stat points and riders to open. Three judged competitions have medals, and two can play side by side.",
     "In the second game, Lost Luggage, the toys fall off the roof rack and have to skate home. Eight new places have ten goals each or a competition: moving belts in a baggage hall, a dinosaur to grind, a pinball machine to bounce around in and a night train. Goals and loose change pay for boards, stats and special tricks, and there is a plush maker and a room builder.",
     "In the third game, Sleepwalking, everybody is back in bed and skating in their dreams. Switch on three night lights and the dream changes while you ride: night falls on the clouds, a page turns in a pop-up book, a house rolls over. Ride rising air, glide on a blanket, revert out of a ramp to keep a combo going, and race the ghost of your own best run.",
-    "In the fourth game, Hung Out to Dry, a gust takes the toys off the washing line and they skate home through real weather. Half way through a run the storm arrives: the ground gets wet and quick, drains blow, fences come down and lightning switches a dark fair back on. Hang from lines, cross over the top of ramps, push off walls and come down by umbrella. Goals earn experience, and each rank makes every plush better."
+    "In the fourth game, Hung Out to Dry, a gust takes the toys off the washing line and they skate home through real weather. Half way through a run the storm arrives: the ground gets wet and quick, drains blow, fences come down and lightning switches a dark fair back on. Hang from lines, cross over the top of ramps, push off walls and come down by umbrella. Goals earn experience, and each rank makes every plush better.",
+    "The fifth game, Fresh Fluff, swaps wheels for snow. Six slopes, a clock to beat, checkpoints, tricks off every jump and a ghost of your best run.",
+    "The sixth, Cold Paws, is a winter tour for eight riders. Each of eight rounds opens with a big jump or a half pipe, and where you finish there is where you start the race. Points add up to a podium.",
+    "The seventh, Peak Season, has five mountains and a six-event tournament on each: boarder cross, slopestyle, half pipe, big air, slalom and downhill. String tricks into combos, shove your rivals, and spend a meter of puff on a burst of speed.",
+    "The eighth, Loose Wheels, is a downhill street race for eight on skateboards, roller skates and scooters. Six streets run from a harbour to a castle. Ride through hoops, shove whoever is beside you, and spend your winnings in the workshop.",
+    "The ninth is Plush Bedlam '99, a wrestling game with the same toys and 170 more. It opens from the title screen."
    ],
    "features": [
     "Twelve plush riders with real-looking fur",
-    "Four games, chosen on the title screen",
+    "Nine games, chosen on the title screen",
     "Thirty-three places, twelve of them competitions",
     "186 goals, twenty-nine boards and two hidden riders",
     "Dreams that change while you skate them",
     "Weather that turns during a run, with reflections in wet ground",
     "A plush maker and a room builder",
     "Ghost race and relay",
+    "Snowboarding on forty-four courses, with real edges, deep snow, ice and trees that do not move",
+    "Races against seven rivals who bump, a tour of eight rounds, and five mountain tournaments",
+    "Street races on boards, roller skates and scooters, with hoops, shoving and a workshop",
+    "Slalom with sprung flags, downhill, slopestyle combos, big jumps and half pipes",
+    "Two signature moves for every rider",
     "Flips, grabs, grinds, stalls, wallrides, manuals and specials",
     "A move list on the title, main and pause menus, with your plush showing each move",
     "Buttons you can change, balance help, and a left-handed touch layout",
     "Free skate, single session and high scores",
     "Three games for two, against a friend or the computer",
     "Replays with slow motion",
-    "Seventeen original songs",
+    "Thirty-three original songs",
     "Soft shadows, warm lamps and cool shade in every place",
     "Every place rebuilt in close-up detail, up to 4K: light through dusty air, real leaves, wet reflections, shelves full of things",
     "Xbox, PlayStation and other controllers, with vibration and gentle steering",
@@ -13467,7 +14434,26 @@
     "More games"
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "cover": "../games/last-ferry-signal/icon.png"
+   "cover": "../games/last-ferry-signal/art/cover.jpg",
+   "hero": "../games/last-ferry-signal/art/hero.jpg",
+   "shots": [
+    [
+     "../games/last-ferry-signal/art/shot1.jpg",
+     "Marek has pancakes promised"
+    ],
+    [
+     "../games/last-ferry-signal/art/shot2.jpg",
+     "Down on the slip, out of sight"
+    ],
+    [
+     "../games/last-ferry-signal/art/shot3.jpg",
+     "Something useful in the net shed"
+    ],
+    [
+     "../games/last-ferry-signal/art/shot4.jpg",
+     "The last ferry, leaving"
+    ]
+   ]
   },
   {
    "id": "last-warm-thing",
@@ -13748,7 +14734,26 @@
     "More games"
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "cover": "../games/the-quiet-crown/icon.png"
+   "cover": "../games/the-quiet-crown/art/cover.jpg",
+   "hero": "../games/the-quiet-crown/art/hero.jpg",
+   "shots": [
+    [
+     "../games/the-quiet-crown/art/shot1.jpg",
+     "One thing at a time, so choose"
+    ],
+    [
+     "../games/the-quiet-crown/art/shot2.jpg",
+     "Home, and already late"
+    ],
+    [
+     "../games/the-quiet-crown/art/shot3.jpg",
+     "She feels the footsteps first"
+    ],
+    [
+     "../games/the-quiet-crown/art/shot4.jpg",
+     "There is a crown in this one"
+    ]
+   ]
   },
   {
    "id": "quiet-within",
@@ -14140,7 +15145,19 @@
    "categories": [
     "More games"
    ],
-   "credits": "Produced by Jack Orville Rose Jr."
+   "credits": "Produced by Jack Orville Rose Jr.",
+   "cover": "../games/tidelost/art/cover.jpg",
+   "hero": "../games/tidelost/art/hero.jpg",
+   "shots": [
+    [
+     "../games/tidelost/art/shot1.jpg",
+     "What is wrong with the moon?"
+    ],
+    [
+     "../games/tidelost/art/shot2.jpg",
+     "Who is crewing the ferry today?"
+    ]
+   ]
   },
   {
    "id": "tidewright",
@@ -16354,6 +17371,61 @@
     "font": "../games/windhusk/f/rakkas.woff2",
     "size": 1.15
    },
+   "hero": "../games/windhusk/art/hero.jpg",
+   "shots": [
+    [
+     "../games/windhusk/art/shot1.jpg",
+     "The Flower Veld, where the trouble starts"
+    ],
+    [
+     "../games/windhusk/art/shot2.jpg",
+     "A runaway cart in Whirligig Meadow"
+    ],
+    [
+     "../games/windhusk/art/shot3.jpg",
+     "Ring the chime and the bridge holds, for a while"
+    ],
+    [
+     "../games/windhusk/art/shot4.jpg",
+     "Swinging over the drop at Twin Spans"
+    ],
+    [
+     "../games/windhusk/art/shot5.jpg",
+     "Cold Tarn, and nothing in it is friendly"
+    ],
+    [
+     "../games/windhusk/art/shot6.jpg",
+     "Lostwood, where the stumps spit"
+    ],
+    [
+     "../games/windhusk/art/shot7.jpg",
+     "Slingers on every step of the Redrock Shelves"
+    ],
+    [
+     "../games/windhusk/art/shot8.jpg",
+     "Embers and rams in the Hollow Vale"
+    ],
+    [
+     "../games/windhusk/art/shot9.jpg",
+     "A turning wheel under the moon in the Sky Steps"
+    ],
+    [
+     "../games/windhusk/art/shot10.jpg",
+     "Black Ice, one of the eight hard stages"
+    ],
+    [
+     "../games/windhusk/art/shot11.jpg",
+     "The Listening House: they move while you move"
+    ],
+    [
+     "../games/windhusk/art/shot12.jpg",
+     "King Hush, who could not bear noise"
+    ],
+    [
+     "../games/windhusk/art/shot13.jpg",
+     "The map, with a flag for every gate you open"
+    ]
+   ],
    "about": [
     "In the night King Hush bottled the seven winds and locked them in seven keeps. Gourds, roots, shells and baskets woke up with nothing inside them but stolen breath. Rooi is a caracal with one breeze left, caught in the tufts of his ears, and he is going to let the rest of it out.",
     "Run, leap, dive, climb and swim through 75 stages in nine regions, from flower fields and crystal caves to rope bridges, a forest that turns you round, red canyons and islands above the clouds. Twenty-one stages have a second, hidden gate, so there are 96 ways out to find, and some of them open whole new paths on the map.",
@@ -16410,7 +17482,8 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. Rooi, the husks, the stages, the map, the story, the rules and the music were made for this game. Its surfaces, skies, plants, rocks and objects are photographs and scans from Poly Haven (CC0). The music is played on the FluidR3 GM instruments by Frank Wen (MIT). 3D graphics by three.js (MIT), with meshoptimizer (MIT). Lettering: Rakkas and Alegreya Sans, under the SIL Open Font License 1.1.",
-   "readme": "Run, leap and glide as a caracal through 75 realistic 3D stages with 96 ways out, to free seven stolen winds, up to 4K"
+   "readme": "Run, leap and glide as a caracal through 75 realistic 3D stages with 96 ways out, to free seven stolen winds, up to 4K",
+   "cover": "../games/windhusk/art/cover.jpg"
   },
   {
    "id": "zoo-garden",
@@ -16677,7 +17750,26 @@
     "More games"
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "cover": "../games/sunless-atlas/icon.png"
+   "cover": "../games/sunless-atlas/art/cover.jpg",
+   "hero": "../games/sunless-atlas/art/hero.jpg",
+   "shots": [
+    [
+     "../games/sunless-atlas/art/shot1.jpg",
+     "Into the sinkhole, on a line"
+    ],
+    [
+     "../games/sunless-atlas/art/shot2.jpg",
+     "Too late, somebody mapped it yesterday"
+    ],
+    [
+     "../games/sunless-atlas/art/shot3.jpg",
+     "Every ledge goes on the chart"
+    ],
+    [
+     "../games/sunless-atlas/art/shot4.jpg",
+     "Rhea, the winch and the way down"
+    ]
+   ]
   },
   {
    "id": "volcano-ring-1974",
@@ -16690,7 +17782,26 @@
     "More games"
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "cover": "../games/volcano-ring-1974/icon.png"
+   "cover": "../games/volcano-ring-1974/art/cover.jpg",
+   "hero": "../games/volcano-ring-1974/art/hero.jpg",
+   "shots": [
+    [
+     "../games/volcano-ring-1974/art/shot1.jpg",
+     "The grid at Harbour Loop"
+    ],
+    [
+     "../games/volcano-ring-1974/art/shot2.jpg",
+     "Flat out past the bunting"
+    ],
+    [
+     "../games/volcano-ring-1974/art/shot3.jpg",
+     "The town is part of the track"
+    ],
+    [
+     "../games/volcano-ring-1974/art/shot4.jpg",
+     "Built in a shed, painted by hand"
+    ]
+   ]
   },
   {
    "id": "six-lantern-towns",
@@ -16702,7 +17813,27 @@
    "categories": [
     "More games"
    ],
-   "credits": "Produced by Jack Orville Rose Jr."
+   "credits": "Produced by Jack Orville Rose Jr.",
+   "cover": "../games/six-lantern-towns/art/cover.jpg",
+   "hero": "../games/six-lantern-towns/art/hero.jpg",
+   "shots": [
+    [
+     "../games/six-lantern-towns/art/shot1.jpg",
+     "Six towns, three batteries"
+    ],
+    [
+     "../games/six-lantern-towns/art/shot2.jpg",
+     "They curve on the way down"
+    ],
+    [
+     "../games/six-lantern-towns/art/shot3.jpg",
+     "Stars do not move, Iver"
+    ],
+    [
+     "../games/six-lantern-towns/art/shot4.jpg",
+     "Tove and the star chart"
+    ]
+   ]
   },
   {
    "id": "workbench-war",
@@ -16715,7 +17846,30 @@
     "More games"
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "cover": "../games/workbench-war/icon.png"
+   "cover": "../games/workbench-war/art/cover.jpg",
+   "hero": "../games/workbench-war/art/hero.jpg",
+   "shots": [
+    [
+     "../games/workbench-war/art/shot1.jpg",
+     "Tin Can Alley"
+    ],
+    [
+     "../games/workbench-war/art/shot2.jpg",
+     "Homemade tanks on a real bench"
+    ],
+    [
+     "../games/workbench-war/art/shot3.jpg",
+     "Loser sweeps the floor"
+    ],
+    [
+     "../games/workbench-war/art/shot4.jpg",
+     "Settle it on the bench"
+    ],
+    [
+     "../games/workbench-war/art/shot5.jpg",
+     "The drivers"
+    ]
+   ]
   },
   {
    "id": "factory-floor",
@@ -16727,7 +17881,27 @@
    "categories": [
     "More games"
    ],
-   "credits": "Produced by Jack Orville Rose Jr."
+   "credits": "Produced by Jack Orville Rose Jr.",
+   "cover": "../games/factory-floor/art/cover.jpg",
+   "hero": "../games/factory-floor/art/hero.jpg",
+   "shots": [
+    [
+     "../games/factory-floor/art/shot1.jpg",
+     "Bricks: mixing the paste"
+    ],
+    [
+     "../games/factory-floor/art/shot2.jpg",
+     "Bricks: squeezing out the slug"
+    ],
+    [
+     "../games/factory-floor/art/shot3.jpg",
+     "Pick something to see made"
+    ],
+    [
+     "../games/factory-floor/art/shot4.jpg",
+     "Twenty-seven things, start to finish"
+    ]
+   ]
   },
   {
    "id": "labsim",
@@ -20472,7 +21646,27 @@
    "categories": [
     "More games"
    ],
-   "credits": "Produced by Jack Orville Rose Jr."
+   "credits": "Produced by Jack Orville Rose Jr.",
+   "cover": "../games/mothglass/art/cover.jpg",
+   "hero": "../games/mothglass/art/hero.jpg",
+   "shots": [
+    [
+     "../games/mothglass/art/shot1.jpg",
+     "The Frozen Quay"
+    ],
+    [
+     "../games/mothglass/art/shot2.jpg",
+     "They split in two when you hit them"
+    ],
+    [
+     "../games/mothglass/art/shot3.jpg",
+     "The keeper of the last lamp"
+    ],
+    [
+     "../games/mothglass/art/shot4.jpg",
+     "Moths round a lighthouse"
+    ]
+   ]
   },
   {
    "id": "headcam-simulators",
@@ -20484,7 +21678,23 @@
    "categories": [
     "More games"
    ],
-   "credits": "Produced by Jack Orville Rose Jr."
+   "credits": "Produced by Jack Orville Rose Jr.",
+   "cover": "../games/headcam-simulators/art/cover.jpg",
+   "hero": "../games/headcam-simulators/art/hero.jpg",
+   "shots": [
+    [
+     "../games/headcam-simulators/art/shot1.jpg",
+     "Wingsuit: lower is worth more"
+    ],
+    [
+     "../games/headcam-simulators/art/shot2.jpg",
+     "Downhill, with a wall on one side"
+    ],
+    [
+     "../games/headcam-simulators/art/shot3.jpg",
+     "Forty-two things to try in a helmet"
+    ]
+   ]
   },
   {
    "id": "lightning-rod",
@@ -20496,7 +21706,27 @@
    "categories": [
     "More games"
    ],
-   "credits": "Produced by Jack Orville Rose Jr."
+   "credits": "Produced by Jack Orville Rose Jr.",
+   "cover": "../games/lightning-rod/art/cover.jpg",
+   "hero": "../games/lightning-rod/art/hero.jpg",
+   "shots": [
+    [
+     "../games/lightning-rod/art/shot1.jpg",
+     "The old weather towers woke up angry"
+    ],
+    [
+     "../games/lightning-rod/art/shot2.jpg",
+     "Lean the rod, then let go"
+    ],
+    [
+     "../games/lightning-rod/art/shot3.jpg",
+     "A badger with bad news"
+    ],
+    [
+     "../games/lightning-rod/art/shot4.jpg",
+     "The airship, in a good mood"
+    ]
+   ]
   },
   {
    "id": "shardfolk",
@@ -20550,6 +21780,319 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr."
+  },
+  {
+   "id": "plush-bedlam-99",
+   "title": "Plush Bedlam '99",
+   "path": "../games/plush-bedlam-99/index.html",
+   "manual": "manuals/books/plush-bedlam-99.txt",
+   "exit": "own",
+   "tagline": "Late-1990s wrestling where everyone is a stuffed animal: 192 soft toys, 31 giants, and stuffing everywhere.",
+   "kind": "game",
+   "categories": [
+    "Action and strategy"
+   ],
+   "keywords": [
+    "wrestling",
+    "plush",
+    "teddy bear",
+    "stuffed animals",
+    "cute",
+    "fighting",
+    "brawler",
+    "tables",
+    "ladders",
+    "cage",
+    "weapons",
+    "1990s",
+    "retro",
+    "two players",
+    "create a toy",
+    "season",
+    "offline",
+    "giants",
+    "combos",
+    "taunts"
+   ],
+   "genres": [
+    "Wrestling",
+    "Fighting"
+   ],
+   "version": "1.1",
+   "added": "2026-12-26",
+   "input": [
+    "Keyboard and mouse",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../games/plush-bedlam-99/art/cover.jpg",
+   "spine": {
+    "bg": "#7a1440",
+    "ink": "#ffd23a",
+    "font": "../games/plush-bedlam-99/fonts/anton.woff2",
+    "size": 1.05
+   },
+   "hero": "../games/plush-bedlam-99/art/hero.jpg",
+   "shots": [
+    [
+     "../games/plush-bedlam-99/art/shot1.jpg",
+     "Biscuit lifts Zip for a powerbomb"
+    ],
+    [
+     "../games/plush-bedlam-99/art/shot2.jpg",
+     "Dumpling and Juniper lock up at Neon Row"
+    ],
+    [
+     "../games/plush-bedlam-99/art/shot3.jpg",
+     "A purple octopus picks up a dragon twice its size"
+    ],
+    [
+     "../games/plush-bedlam-99/art/shot5.jpg",
+     "Six in the ring, and a full house of teddy bears"
+    ],
+    [
+     "../games/plush-bedlam-99/art/shot4.jpg",
+     "Domino sends Clover over backwards"
+    ]
+   ],
+   "about": [
+    "Bedlam '99 with every wrestler swapped for a stuffed animal. Biscuit the bear, Juniper the fox, Zip the penguin and the rest of the Seamrippers toys lead a cast of 192, each with its own moves, finishers, taunts and entrance. Real fur, felt ring gear, button eyes and rubbery limbs.",
+    "All the matches, arenas, backstage rooms and weapons are here: cages, ladders, tables, royals, two seasons, the title run and The Tape. When a toy gets hit it squeaks and loses stuffing. Nobody gets hurt.",
+    "Sew your own toy from 57 animals: fur, pattern, eyes, horns, mask, hat, cape, ring gear, stats and moves. One or two players."
+   ],
+   "features": [
+    "192 stuffed-animal brawlers in 14 crews",
+    "31 giant toys",
+    "Fur, felt and button eyes",
+    "Stuffing flies and squeakers squeak",
+    "Different moves for every toy, listed on the pause screen",
+    "98 match types",
+    "29 arenas, 60 backstage rooms",
+    "Over 500 weapons",
+    "2 seasons, a title run and The Tape",
+    "Sew your own toy",
+    "2 players"
+   ],
+   "controls": [
+    [
+     "Move, run",
+     "Left stick or D-pad, R1 or R2",
+     "W A S D, Shift"
+    ],
+    [
+     "Strike",
+     "X",
+     "J"
+    ],
+    [
+     "Grapple, throw a weapon",
+     "B",
+     "K"
+    ],
+    [
+     "Counter",
+     "Y",
+     "L"
+    ],
+    [
+     "Pin, climb, pick up a weapon",
+     "A",
+     "I"
+    ],
+    [
+     "Finisher, or Overkill at three marks",
+     "L1",
+     "Space"
+    ],
+    [
+     "Taunt, with a direction for more",
+     "Select",
+     "U or O"
+    ],
+    [
+     "Pause",
+     "Start",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. Its toys, places, art, music and sounds are original and made in code. Walls, floors and some furniture use photographed materials and scans from Poly Haven and ambientCG (CC0 1.0). 3D drawing uses three.js (MIT). The Anton and Barlow Condensed typefaces are under the SIL Open Font License 1.1, and Permanent Marker is under the Apache License 2.0.",
+   "readme": "Late-1990s arcade wrestling where all 192 brawlers are stuffed animals, led by the Seamrippers toys"
+  },
+  {
+   "id": "kitefur",
+   "title": "Kitefur Trilogy",
+   "path": "../games/kitefur/index.html",
+   "kind": "game",
+   "tagline": "Glide, tumble and chime through nine big 3D maps that wake up as you play: night turns to morning, the sea drains away, winter melts.",
+   "added": "2026-12-25",
+   "categories": [
+    "Platformers"
+   ],
+   "credits": "Produced by Jack Orville Rose Jr.",
+   "cover": "../games/kitefur/art/cover.jpg",
+   "hero": "../games/kitefur/art/hero.jpg",
+   "shots": [
+    [
+     "../games/kitefur/art/shot1.jpg",
+     "Nightcap Harbour, before the sun-lamps"
+    ],
+    [
+     "../games/kitefur/art/shot2.jpg",
+     "Over the fence and into the flowers"
+    ],
+    [
+     "../games/kitefur/art/shot3.jpg",
+     "A sleeper, sleeping"
+    ],
+    [
+     "../games/kitefur/art/shot4.jpg",
+     "Sunseeds light the way"
+    ],
+    [
+     "../games/kitefur/art/shot5.jpg",
+     "Three adventures for one small glider"
+    ]
+   ]
+  },
+  {
+   "id": "goose-gate",
+   "title": "Goose Gate",
+   "path": "../games/goose-gate/index.html",
+   "kind": "game",
+   "tagline": "Race a rival plush goose back and forth across ten lanes of traffic, shove her into the road, and turn it gold with a near miss.",
+   "added": "2026-12-25",
+   "categories": [
+    "Arcade and collections"
+   ],
+   "credits": "Produced by Jack Orville Rose Jr.",
+   "cover": "../games/goose-gate/art/cover.jpg",
+   "hero": "../games/goose-gate/art/hero.jpg",
+   "shots": [
+    [
+     "../games/goose-gate/art/shot1.jpg",
+     "One lane at a time"
+    ],
+    [
+     "../games/goose-gate/art/shot2.jpg",
+     "A near miss is worth having"
+    ],
+    [
+     "../games/goose-gate/art/shot3.jpg",
+     "Maud is ahead"
+    ],
+    [
+     "../games/goose-gate/art/shot4.jpg",
+     "A farm road, just before bread"
+    ]
+   ]
+  },
+  {
+   "id": "amber-orchard",
+   "title": "Amber Orchard",
+   "path": "../games/amber-orchard/index.html",
+   "kind": "game",
+   "tagline": "Chew tunnels through living amber as a plush hawk moth, charge a seed and launch it at the machine heart inside.",
+   "added": "2026-12-25",
+   "categories": [
+    "Arcade and collections"
+   ],
+   "credits": "Produced by Jack Orville Rose Jr.",
+   "cover": "../games/amber-orchard/art/cover.jpg",
+   "hero": "../games/amber-orchard/art/hero.jpg",
+   "shots": [
+    [
+     "../games/amber-orchard/art/shot1.jpg",
+     "Chewed clean through to the heart"
+    ],
+    [
+     "../games/amber-orchard/art/shot2.jpg",
+     "Fill up on amber, then line it up"
+    ],
+    [
+     "../games/amber-orchard/art/shot3.jpg",
+     "The whole orchard is stuck"
+    ],
+    [
+     "../games/amber-orchard/art/shot4.jpg",
+     "Nine hundred miles for breakfast"
+    ]
+   ]
+  },
+  {
+   "id": "volcano-resort",
+   "title": "Volcano Resort",
+   "path": "../games/volcano-resort/index.html",
+   "kind": "game",
+   "tagline": "Five plush zoo animals climb a volcano resort to free their keepers: 40 levels, 8 bonus levels and 8 bosses in eight places.",
+   "added": "2026-12-25",
+   "categories": [
+    "Platformers"
+   ],
+   "credits": "Produced by Jack Orville Rose Jr.",
+   "cover": "../games/volcano-resort/art/cover.jpg",
+   "hero": "../games/volcano-resort/art/hero.jpg",
+   "shots": [
+    [
+     "../games/volcano-resort/art/shot1.jpg",
+     "Towel Row"
+    ],
+    [
+     "../games/volcano-resort/art/shot2.jpg",
+     "Laundry Works"
+    ],
+    [
+     "../games/volcano-resort/art/shot3.jpg",
+     "Toy Hangar"
+    ],
+    [
+     "../games/volcano-resort/art/shot4.jpg",
+     "Hot Springs"
+    ],
+    [
+     "../games/volcano-resort/art/shot5.jpg",
+     "Cable Heights"
+    ],
+    [
+     "../games/volcano-resort/art/shot6.jpg",
+     "Night Garden"
+    ],
+    [
+     "../games/volcano-resort/art/shot7.jpg",
+     "Magma Kitchen"
+    ]
+   ]
+  },
+  {
+   "id": "four-islands-flying-club",
+   "title": "Four Islands Flying Club",
+   "path": "../games/four-islands-flying-club/index.html",
+   "kind": "game",
+   "tagline": "Join a scruffy flying club as a plush rabbit: seven aircraft with working cockpits, forty flights, and a Rim to fly at sunrise.",
+   "added": "2026-12-25",
+   "categories": [
+    "Walking and exploring"
+   ],
+   "credits": "Produced by Jack Orville Rose Jr.",
+   "cover": "../games/four-islands-flying-club/art/cover.jpg",
+   "hero": "../games/four-islands-flying-club/art/hero.jpg",
+   "shots": [
+    [
+     "../games/four-islands-flying-club/art/shot1.jpg",
+     "Over Clifftop Field, with balloons about"
+    ],
+    [
+     "../games/four-islands-flying-club/art/shot2.jpg",
+     "The Dabchick: honest, slow and hard to upset"
+    ],
+    [
+     "../games/four-islands-flying-club/art/shot3.jpg",
+     "Turning for the coast"
+    ],
+    [
+     "../games/four-islands-flying-club/art/shot4.jpg",
+     "The club, such as it is"
+    ]
+   ]
   }
  ]
 }

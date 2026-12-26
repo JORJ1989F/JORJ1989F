@@ -63,6 +63,7 @@ Every trick you do before rolling away is added together, then multiplied by how
 ## How it rides
 - Every floor feels different. Carpet grips and slows you, marble and enamel are quick and run wide, snow and ice drift.
 - Land a little crooked and you slide straight again. Land right across and you fall.
+- Ride or fly into a wall, a box, a bench or a rail with any speed and you are knocked over. Brush past at a slant and you only slide along it. Jump over it, or hold grind to land on it.
 - The edge of a rug or a book knocks the wheels and costs a little speed.
 - Stacks, skittles, cans and balls can be ridden through. They never slow you down.
 ## Fully fluffed
@@ -250,3 +251,88 @@ The big number counts down. Each checkpoint adds more seconds. Your best run rid
 - **Lamplight run**, through the village after dark.
 - **The Needle**, with a long drop to one side.
 - **Snowman’s leap**, one jump after another.
+= story Cold Paws
+A letter came under the door. It was a very small letter, about the size of a stamp.
+It said there was to be a winter tour: eight slopes, eight riders, and a tin cup lined with felt. Entries closed yesterday. Nobody minded.
+= quest The Winter Tour
+Choose Seamrippers 6: Cold Paws on the title screen. The tour has eight rounds, and every round has two halves.
+fig 43
+$ First a big jump or a half pipe, two goes each, and the better one counts. Your place there is your lane on the start line.
+$ Then the race. Eight riders, one slope, and a clock that each checkpoint tops up.
+## Points
+A race pays 10, 8, 6, 5, 4, 3, 2 and 1. The top three in the first half earn 3, 2 and 1. Each round needs a certain total before the next one opens. If you fall short, ride the round again.
+## Racing
+fig 41
+- Riders bump. The heavy ones, such as Tuba and Domino, give more than they get.
+- Hold jump in the gate and let it build as the lights change.
+- Tuck on the straights, stand up for the bends.
+## The half pipe
++ star Drop across: Steer for a wall instead of straight down the middle.
++ star Leave the lip: Hold jump as you climb and let go at the top.
++ star Come back: You turn over in the air by yourself and land on the same wall. Spins, flips and grabs all work.
+## Other ways to ride
+- **Single race**: any slope you have reached, with gentle, steady or fierce rivals.
+- **Race the clock**: four badges on each slope, as in the fifth game.
+- **Big jump and half pipe**: on their own, for the points.
+## The slopes
+- **Paddock creek**, down through the farm.
+- **Hotel row**, and the tunnel under the ballroom.
+- **Rosehip canyon**, with banked walls.
+- **Sawmill wood**, between the timber stacks.
+- **Twin tunnels**, through the mountain and out again.
+- **Stovepipe gorge**, under the old heating pipes.
+- **Moonmitten pass**, by lamp and northern lights.
+- **The long thaw**, the final.
+= story Peak Season
+The lift map had five peaks on it. Somebody had crossed out the prices and written "free if you are small".
+So they stayed for the whole season.
+fig 48
+= quest Five Mountains
+Choose Seamrippers 7: Peak Season on the title screen. Each mountain holds a tournament of six events. A win is worth 500 points. Come in the top three at the end and the next mountain opens.
+## The six events
+- **Boarder cross**: eight riders, one way down.
+- **Slopestyle**: rails, boxes and jumps, two goes.
+- **Half pipe**: two goes.
+- **Big air**: one jump, two goes.
+- **Slalom**: between every pair of flags, beside a rival. A missed gate adds two seconds.
+- **Downhill**: alone, against everybody's times.
+## New moves
++ star Shove: Grab, on the ground, with somebody beside you. It works in the sixth game too.
++ star Burst: Flip, on the ground, once the puff meter is a third full.
++ star Combo: In slopestyle, start the next trick within about three seconds of landing the last. Each one adds more.
+$ Landing tricks fills the puff meter. Save a third of it for the finish.
+## The mountains
+fig 46
+- **Mount Marzipan**, soft, sweet and forgiving.
+- **Thimble Peak**, with logs, larches and one good rail.
+- **Old Kettle**, all steam, ice and bad weather.
+- **Lantern Fell**, only open after dark.
+- **The Pincushion**, where nobody comes by accident.
+= story Loose Wheels
+The thaw came, and with it a problem. Nobody had packed a lift back up.
+What they did have was a skateboard, two roller skates that nearly matched, and a scooter somebody had outgrown. Everything from here was downhill.
+fig 49
+= quest The Street League
+Choose Seamrippers 8: Loose Wheels on the title screen, or Downhill street race under More ways to skate in the third and fourth games. There are three leagues of six streets, for eight riders. The top three go up.
+## On the road
++ star Hoops: Ride through them for 50 points, and 25 more for each one in a row.
++ star Shove: Grab, on the ground, with somebody beside you.
++ star Burst: Flip, on the ground, once the puff meter is a third full.
++ star Brake: Hold down. Add a direction to slide the tail out.
+$ Your clock tops up at every checkpoint. If it runs out you are last.
+## Wheels
+- **Skateboards** do everything fairly well.
+- **Roller skates** turn best.
+- **Scooters** are quickest in a straight line.
+## The workshop
+Places, hoops and tricks pay buttons. Spend them on wheels, bearings, grip tape and elastic. It all counts, whatever you ride.
+## The streets
+fig 51
+- **Harbour hill**, from the lighthouse road down to the boats.
+- **Storm drain**, under the city along the dry channel.
+- **Botanic garden**, after the gates are shut.
+- **The metro**, down the up escalator and along the line.
+- **Old market**, all cobbles, awnings and washing.
+- **Castle mile**, off the battlements and out of the gate.
+# Seamrippers 9: Plush Bedlam '99
+The last box on the title screen is a wrestling game. The skate park toys are in it, and 170 others. It has its own book, under Plush Bedlam '99, and its own Moves page in the title and pause menus. Choose Back to Seamrippers in its menu to come home.
