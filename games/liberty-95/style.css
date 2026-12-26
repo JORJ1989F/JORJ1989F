@@ -102,3 +102,16 @@ canvas{display:block;width:100%;height:100%;image-rendering:pixelated}
 }
 @media(hover:none){button{ -webkit-tap-highlight-color:transparent } .main-button:hover,.secondary-button:hover{transform:none}}
 .title-credit{position:absolute;right:16px;bottom:15px;font:600 13px/1.3 system-ui,sans-serif;color:#fff;text-shadow:0 1px 4px #000,0 0 2px #000}@media(max-width:700px){.title-credit{bottom:34px;right:auto;left:10%}}
+/* the whole picture fits the window */
+@media(min-width:701px) and (min-height:481px){.game-shell{width:min(100%,1080px,calc((100dvh - 190px)*1.6 + 64px));padding-block:14px 12px}}
+/* a phone held sideways: full-height game, thumbs at the edges, job along the top */
+@media(max-height:480px) and (orientation:landscape){
+  body{display:block;overflow:hidden}.topbar,.scanlines{display:none}
+  .game-shell{position:fixed;inset:0;width:100%;max-width:none;padding:0;filter:none}
+  .screen-wrap{position:absolute;inset:0;margin:auto;height:100dvh;width:min(100vw,160dvh);aspect-ratio:auto;border:0;overflow:visible}
+  .touch-controls{display:block;position:fixed;inset:auto 0 0 0;height:0;z-index:4}
+  .touch-controls button{width:52px;height:50px}.dpad{left:max(10px,env(safe-area-inset-left))}.dpad>button{margin-left:55px}.touch-actions{right:max(12px,env(safe-area-inset-right))}.touch-actions button{width:62px;height:62px}.touch-actions small{font-size:11px}
+  .hudbar{position:fixed;top:0;left:0;right:0;z-index:4;margin:0;display:flex;gap:6px;padding:4px 8px;background:#0c1414b8;border:0}.hudbar>div{min-height:0;padding:2px 8px;border:0;background:none}.hudbar .hud-label,.hudbar small{display:none}.hudbar .mission-chip{flex:1}.hudbar strong{font-size:14px}
+  .overlay{z-index:6}.title-screen{padding:12px 7%}.title-screen h1{font-size:34px;margin-block:6px}.title-stamp{margin-bottom:8px}.title-sub{margin-block:4px 10px}.title-actions{max-width:none;flex-wrap:wrap}.title-actions button{min-height:48px}.title-controls{display:none}.title-credit{bottom:10px;right:16px;left:auto}
+}
+@media(max-height:480px) and (orientation:landscape){.screen-wrap:has(.overlay:not(.hidden)) .touch-controls{display:none}.game-shell:has(.title-screen:not(.hidden)) .hudbar{display:none}}

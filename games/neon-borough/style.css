@@ -43,3 +43,22 @@ html.hud-zoom .game-frame.playing .map-hud{transform:scale(5)!important;z-index:
 .city-board-button:disabled{opacity:.35;cursor:not-allowed}.activity-board button:disabled{opacity:.4;cursor:not-allowed}.game-frame.board-open #activity-board{display:block}
 
 @media(max-width:640px){.controls{display:flex;padding:5px 3px 1px}.control-keys:not(.control-right){display:none}.control-right{width:100%;justify-content:space-between;gap:12px}.control-right>span{display:none}.city-board-button{font-size:8px}}
+/* the whole picture fits the window */
+@media(min-width:841px) and (min-height:481px){.shell{width:min(1040px,100%,calc((100dvh - 200px)*1.143))}}
+/* a phone held sideways: full-height game in the middle, thumbs and job on either side */
+@media(max-height:480px) and (orientation:landscape){
+  body{padding:0;display:block;overflow:hidden}.shell{position:fixed;inset:0;width:100%}.topline{position:fixed;left:8px;top:4px;width:calc(50vw - 57dvh - 14px);height:auto;border:0;margin:0;padding:0;display:block}.topline .brand,.divider{display:none}.status{flex-direction:column;align-items:flex-start;gap:2px;font-size:13px}
+  .game-frame{position:absolute;inset:0;margin:auto;width:114.3dvh;height:100dvh;aspect-ratio:auto;border:0;box-shadow:none}
+  .mission-row{position:fixed;left:8px;top:48px;width:calc(50vw - 57dvh - 14px);margin:0;padding:0;border:0;background:none;display:block}.mission-title{font-size:14px;white-space:normal}.mission-line{font-size:13px;white-space:normal}.mission-meta{display:none}.wanted{margin-top:4px}
+  .controls{display:none}.mobile-controls{display:flex;position:fixed;inset:auto 0 0 0;padding:0 max(10px,env(safe-area-inset-right)) 12px max(10px,env(safe-area-inset-left));pointer-events:none;z-index:9}.mobile-controls>*{pointer-events:auto}
+  .dpad>button,.dpad div button{width:52px;height:50px}.interact-touch{width:76px;height:76px}.interact-touch small{font-size:12px}.start-button{min-height:48px}.title-foot,.title-signature{display:none}
+}
+@media(max-height:480px) and (orientation:landscape){
+  .shell .mobile-controls{left:0;right:0;width:100vw;max-width:none;box-sizing:border-box}.shell .interact-touch{margin-left:auto}
+  .shell:has(.title-screen:not(.hidden)) .mobile-controls{display:none}
+  .shell .game-frame.playing .map-hud,.shell .game-frame.playing .map-hud:hover,.shell .game-frame.playing .map-hud:focus-within{transform:none;position:fixed;zoom:1.8;top:4px;right:5px}
+  .shell .game-frame.playing .guidance-hud,.shell .game-frame.playing .guidance-hud:hover,.shell .game-frame.playing .guidance-hud:focus-within{transform:none}
+}
+/* computers: the map sits beside the street, not over it */
+@media(min-width:1200px) and (min-height:481px){.shell .game-frame.playing .map-hud,.shell .game-frame.playing .map-hud:hover,.shell .game-frame.playing .map-hud:focus-within{transform:none;position:fixed;zoom:2.4;top:30px;right:10px}}
+@media(max-width:1199px) and (min-width:641px) and (min-height:481px){.shell .game-frame.playing .map-hud,.shell .game-frame.playing .map-hud:hover{transform:scale(1.9)}}

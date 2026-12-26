@@ -360,7 +360,7 @@ export class UI{
       {label:'New Game',run:()=>this.newGame()},...(latest?[{label:'Load',run:()=>this.saves(false)}]:[]),{label:'Settings',run:()=>this.settings()},
       {label:'How to Play',run:()=>this.help()},{label:'Support & Resources',run:()=>this.resources()},{label:'Credits',run:()=>this.credits()},...(g.lib?[{label:'Back to the library',run:()=>g.lib.exit()}]:[])]));
     n.push(mk('p','note','This game depicts homelessness, cold, hunger, illness and loss, plainly and with respect. Nobody in it is a joke.'));
-    this.show('menu','Living\nRough','',n);if(!$('credit')){const c=mk('div');c.id='credit';document.body.appendChild(c);}$('credit').textContent='Produced by Jack Orville Rose Jr  ·  '+VERSION;
+    this.show('menu','Living\nRough','',n);if(!$('credit')){const c=mk('div');c.id='credit';document.body.appendChild(c);}$('credit').textContent='Produced by Jack Orville Rose Jr';
   }
   newGame(){
     const g=this.g,N=this.ng=this.ng||{map:'city',bs:'eviction',diff:'realistic',name:'Sam',seed:String(10000+Math.floor(Math.random()*89999)),perma:false},w=mk('div','ng'),A=mk('div'),B=mk('div');w.appendChild(A);w.appendChild(B);
