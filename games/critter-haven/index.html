@@ -1019,6 +1019,7 @@ void main(){
   else { albedo *= mix(0.94, 1.04, hash21(floor(vUV * 220.0))); }
   float rough = mix(0.75, 0.55, vShell) * (1.0 - uWet * 0.7);
   vec3 col = shade(albedo, N, V, rough, 0.0, shadow, uSheen, uWrap) * ao;
+  { float pl = dot(col, vec3(.2126, .7152, .0722)); col = max(vec3(0.0), mix(vec3(pl), col, 1.12)) * 1.16 + (albedo * 0.7 + 0.12) * pow(1.0 - max(dot(N, V), 0.0), 3.0) * 0.45; }   // the animal stands out
   outColor = vec4(finish(col), 1.0);
 #elif defined(EYE)
   vec3 d = normalize(vLocal);
@@ -1049,6 +1050,7 @@ void main(){
   vec3 albedo = base * mix(0.25, 1.15, t);
   vec3 col = shade(albedo, normalize(vec3(N.x, abs(N.y) + 0.4, N.z)), V, 0.6, 0.0, shadow, 0.3, 0.5);
   col += uSunCol * albedo * 0.35 * pow(max(dot(-V, uSunDir), 0.0), 4.0) * t * shadow;
+  col *= 0.86;   // the grass steps back
   outColor = vec4(finish(col), 1.0);
 #elif defined(BLOCK)
   float ty = vInst.z;

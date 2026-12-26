@@ -988,6 +988,11 @@ void main(){
   }
   col+=uEmissive;
   if(uXray>0.){ float fr=pow(1.-max(dot(normalize(vNrm),V),0.),1.5); col=mix(col,vec3(.25,.65,1.)*(fr*2.4+.1),uXray); alpha=mix(alpha,clamp(fr*.85+.07,0.,1.),uXray); }
+#ifdef FUR
+  { float pl=dot(col,vec3(.2126,.7152,.0722)); col=max(vec3(0.),mix(vec3(pl),col,1.12))*1.16+(base*.7+.12)*pow(1.-max(dot(normalize(vNrm),V),0.),3.)*.45; }   // the animal stands out
+#else
+  if(uUnlit<.5) col*=.88;   // and its surroundings step back
+#endif
   float fd=length(vWPos-uCamPos); col=mix(col,uFogCol,1.-exp(-uFogDen*fd));
   #ifdef TONEMAP_INLINE
   col=pow(aces(grade(col)*uExposure),vec3(1./2.2));
