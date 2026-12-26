@@ -1,0 +1,5 @@
+// pictures for the library shelf
+import { open, start, ff, frames, grab } from './h.mjs'; const g = await open({ w: 1600, h: 900, q: 'high' }); const { page } = g; const clr = () => page.evaluate(() => { __dc.fadeV = __dc.fadeG = 0; });
+await clr(); await page.evaluate(() => { document.querySelector('#ui').style.display = 'none'; }); await frames(page, 8); await grab(page, 'a_title'); await page.evaluate(() => { document.querySelector('#ui').style.display = ''; });
+for (const [z, u, n] of [['kelp', "w.wave>=3&&w.foes.filter(f=>!f.dead&&f.wait<=0&&Math.abs(f.x)<9).length>=4", 'a_kelp'], ['reactor', "w.wave>=2&&w.foes.filter(f=>!f.dead&&f.wait<=0&&Math.abs(f.x)<9).length>=3", 'a_reactor'], ['trench', "w.wave>=3&&w.foes.filter(f=>!f.dead&&f.wait<=0&&Math.abs(f.x)<9).length>=3", 'a_trench']]) { await start(page, { zone: z, seed: 21 }, .5); await ff(page, u, 200); await clr(); await frames(page, 10); await grab(page, n); }
+await page.evaluate(() => { void __dc.playScene('intro'); }); await page.waitForTimeout(900); await page.evaluate(() => __dc.sceneNext?.(false)); await clr(); await frames(page, 6); await grab(page, 'a_scene'); await g.close();

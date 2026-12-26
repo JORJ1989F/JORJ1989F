@@ -2011,6 +2011,15 @@
       "readme": "Defend a flying seed cabinet, then land and lower a basket on a cable to bring strange plush animals home in pairs before a red sun arrives: five worlds, ten landings, ten bosses, endless, boss rush, score attack and two players.",
       "added": "2026-12-26",
       "size": 50243995
+    },
+    {
+      "id": "domes-of-coral",
+      "name": "DOMES",
+      "title": "Domes of Coral",
+      "path": "games/domes-of-coral/index.html",
+      "readme": "Guard seven glass domes on a glowing reef with three snail-shell guns as trawlers pass lower each time; a lost dome goes dark until you light it again: five 4K places, ten bosses, endless, boss rush, score attack and two players.",
+      "added": "2026-12-26",
+      "size": 79105695
     }
   ]
 }

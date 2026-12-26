@@ -25024,6 +25024,83 @@
      "Not long before the sun gets here"
     ]
    ]
+  },
+  {
+   "id": "domes-of-coral",
+   "title": "Domes of Coral",
+   "path": "../games/domes-of-coral/index.html",
+   "manual": "manuals/books/domes-of-coral.txt",
+   "tagline": "Three guns, seven glass domes and a fleet of trawlers. Every light you lose stays dark until you win it back.",
+   "kind": "game",
+   "added": "2026-12-26",
+   "categories": [
+    "Arcade and collections"
+   ],
+   "tags": [
+    "Shooter",
+    "Arcade",
+    "3D",
+    "Plush",
+    "Boss Fights"
+   ],
+   "controls": [
+    [
+     "Left gun",
+     "X",
+     "J"
+    ],
+    [
+     "Center gun",
+     "Y",
+     "K"
+    ],
+    [
+     "Right gun",
+     "B",
+     "L"
+    ],
+    [
+     "Lean the lines",
+     "Left stick",
+     "A D"
+    ],
+    [
+     "Aim and fire",
+     "Right stick, RT",
+     "Mouse"
+    ],
+    [
+     "Call the whale",
+     "A",
+     "Space"
+    ],
+    [
+     "Pause",
+     "Menu",
+     "Esc"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr.",
+   "cover": "../games/domes-of-coral/art/cover.jpg",
+   "hero": "../games/domes-of-coral/art/hero.jpg",
+   "shots": [
+    [
+     "../games/domes-of-coral/art/shot1.jpg",
+     "The Marrowbone swings its anchor"
+    ],
+    [
+     "../games/domes-of-coral/art/shot2.jpg",
+     "The Reactor Dome beats, and the domes answer"
+    ],
+    [
+     "../games/domes-of-coral/art/shot3.jpg",
+     "Something large answers the whale call"
+    ],
+    [
+     "../games/domes-of-coral/art/shot4.jpg",
+     "Dot has news"
+    ]
+   ]
   }
  ]
 }

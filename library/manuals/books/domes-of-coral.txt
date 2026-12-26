@@ -1,0 +1,42 @@
+logo DOMES / OF CORAL
+code domes
+band #F58A72
+frame #0E4F66
+deep #083442
+icon flag
+save The game saves by itself at the start of every wave. There are three slots. Choose Carry on to come back.
+= story Seven Lights
+Pell Reyes keeps the last lit city on the reef. Seven glass domes, three guns, one very good scarf.
+Then the trawlers came, with nets as wide as streets.
+" "Pell. Boats at the kelp. Big ones, with nets."
+= quest Keep Them Lit
+Hold five places, from Kelp Gate to Surface Storm. When a dome goes dark you lose its help and its note in the music. Glass from wrecks lights it again.
+# Before You Start
++ flag Fire: Each gun has its own button. Two guns on one boat make a crossfire.
++ clock Passes: A boat that crosses comes back lower. Sink it early for more.
++ gears Settings: Picture, sound, buttons, hints and game speed.
+## Difficulty
+| Setting | What it is like |
+| Calm water | Slower boats, soft hits |
+| Rough water | The way it was meant |
+| Deep water | Faster, and they lead their shots |
+| Black water | They dodge, trick you and skip a pass |
+# The Seven Domes
+| Dome | What it does while it is lit |
+| Nursery | Chains last longer |
+| Bakery | Guns load faster |
+| Library | Shows where trawlers will go |
+| Lantern Hall | Shells bend to near targets |
+| Greenhouse | Mends one crack for free |
+| Workshop | New shells come sooner |
+| Bell House | The whale answers sooner |
+# The Five Places
+| Place | Watch for |
+| Kelp Gate | The tide pushes your shells |
+| Glass Gardens | Lenses split one shell into three |
+| Reactor Dome | Fire on the pulse for heavy shells |
+| Trench Wall | Shoot the shelves down, call the whale |
+| Surface Storm | Lightning takes the highest boat |
+! Every place hides one small bell.
+# Using the Controller
+controls
