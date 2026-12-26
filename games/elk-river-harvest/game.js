@@ -7414,7 +7414,7 @@ function updateHUD(){
   parts.push(fmtElev(e.y)+' elev'); parts.push(ll[0].toFixed(4)+'°N '+Math.abs(ll[1]).toFixed(4)+'°W');
   $('locInfo').textContent=parts.join('  ·  ');
   const yaw=S.mode==='2d'?0:CAM.yaw; const deg=((yaw*180/Math.PI)%360+360)%360; $('compass').textContent=DIRS[Math.round(deg/45)%8]+' '+Math.round(deg)+'°';
-  const pr=$('prompt'); let txt=''; if(P.mode==='drive')txt='<b>E</b> exit car'; else if(P.mode==='walk'&&Math.hypot(P.x-CAR.x,P.z-CAR.z)<12)txt='<b>E</b> drive the '+VEHS[CURV].name; if(!inWorld(e.x+(Math.sign(e.x)*8),e.z)&&false)txt='Edge of the mapped area';
+  const pr=$('prompt'),EK=document.getElementById('tch')?'<b>Use:</b>':'<b>E</b>'; let txt=''; if(P.mode==='drive')txt=EK+' exit car'; else if(P.mode==='walk'&&Math.hypot(P.x-CAR.x,P.z-CAR.z)<12)txt=EK+' drive the '+VEHS[CURV].name; if(!inWorld(e.x+(Math.sign(e.x)*8),e.z)&&false)txt='Edge of the mapped area';
   if(txt){pr.innerHTML=txt;pr.style.display='block';}else pr.style.display='none';
   const sp=$('speedo'); if(P.mode==='drive'||P.mode==='fly'){sp.style.display='block';const v=P.speed;$('spdv').textContent=S.units==='ft'?Math.round(v*2.23694):Math.round(v*3.6);$('spdl').textContent=(S.units==='ft'?'mph':'km/h')+(P.mode==='drive'?(CAR.v<-.3?' · R':Math.abs(CAR.v)<.2?' · P':' · D')+(CRUISE.on?' · CRUISE':''):'')+(P.mode==='drive'&&CAR.surf?' · '+SURF[CAR.surf].n+' · '+(CAR.grade>0?'+':'')+CAR.grade+'%'+(CAR.air>.15?' · AIR':''):'')+(P.mode==='fly'?' · flying':'');} else sp.style.display='none';
 }

@@ -56,9 +56,9 @@ Read this first. One line per game: the first stage from the game-making prompts
 | DoingTime | 2 Playable | Phone: touch controls now start on. Version labels and "New in 1.6" removed. |
 | DoingTime 4K | 2 Playable | Same as DoingTime. |
 | Duskbell | 8 Fluff | Credit added in Settings. |
-| Elk River Bandit | 3 Feel | A jump pressed up to 0.12 s before landing now counts. What's New page removed. |
+| Elk River Bandit | 3 Feel | A jump pressed up to 0.12 s before landing now counts. What's New page removed. No key list on phones. |
 | Elk River Bandit 4K | 3 Feel | Same early-jump fix. |
-| Elk River Harvest | 8 Fluff | "From your OpenStreetMap file" and "generated in code" wording removed. |
+| Elk River Harvest | 2 Playable | Phone: there was no way to walk. Added a stick, drag to look, and Jump, Run, View and Use buttons. Start screen fits. Tool wording removed. |
 | Ember Sky | None found | Nothing changed. |
 | Factory Floor Simulator | 6 UI | A menu taller than the screen can now be scrolled to its top. |
 | Farm | 6 UI | Menu can always be scrolled to the top. |
@@ -75,17 +75,18 @@ Read this first. One line per game: the first stage from the game-making prompts
 | Glasshouse Bloom | None found | Nothing changed. |
 | Glazewick | None found | Nothing changed. |
 | Glimmer Tide | None found | Nothing changed. |
+| Goose Gate | None found | Nothing changed. |
 | Gorge Nurse | 8 Fluff | "Early build" removed from the title. |
 | Grapple Cat | 6 UI | Phone title can no longer be cut off. |
 | Harbor Battery | 6 UI | Phone no longer shows a second-player keyboard hint. |
 | Hawaiʻi Trails | 6 UI | Phone: three buttons were off the top and messages, meters and map overlapped. New sideways layout. Prompts name the Use button. |
 | Headcam Simulators | 6 UI | A menu taller than the screen can now be scrolled to its top. |
-| Heron Knights | None found | Nothing changed. |
+| Heron Knights | 6 UI | Phone: story lines say "Tap for next", not Space and Esc. |
 | Hollow Paws | 6 UI | Phone title was cut off and could not be reached. |
 | Hollow Woods | None found | Nothing changed. |
 | Hollow Woods II | 2 Playable | Phone: touch controls now start on; the chip is gone on computers. |
 | Hollowbrook Library | 6 UI | Phone title fits; keyboard hints hidden on phones. |
-| HomeFix 3D | 8 Fluff | No version number in the pause menu. |
+| HomeFix 3D | 6 UI | Phone: the touch buttons covered Jobs, Inventory and the job list. New sideways layout. Version removed from the pause menu. |
 | Icebreaker Drift | None found | Nothing changed. |
 | Inkbound | None found | Nothing changed. |
 | Inkbound 4K | None found | Nothing changed. |
@@ -121,7 +122,7 @@ Read this first. One line per game: the first stage from the game-making prompts
 | Nobody’s Purrfect | 6 UI | Same header fix as Card Arcade. Release notes removed. |
 | Nuuk Drone Sim | None found | Nothing changed. |
 | OffCourseRally | 6 UI | Phone: keyboard keys no longer cover the road; "Hold Gas to drive". Loose buttons moved into Settings. |
-| Offcut Workshop | 4 One more go | The build of the day no longer has a streak to lose. |
+| Offcut Workshop | 4 One more go | The build of the day no longer has a streak to lose. Hints name touch, not WASD, on phones. |
 | Olly Olly Oxen Free | 6 UI | Phone: subtitles ran under the buttons. |
 | Omni Race | None found | Nothing changed. |
 | One Headlight Pass | None found | Nothing changed. |
@@ -153,7 +154,7 @@ Read this first. One line per game: the first stage from the game-making prompts
 | Seven Lanterns | None found | Nothing changed. |
 | Shardfolk | None found | Nothing changed. |
 | Six Lantern Towns | None found | Nothing changed. |
-| Splitline Rally | None found | Nothing changed. |
+| Splitline Rally | 2 Playable | Phone: there was no way to drive. Added steering, Gas, Brake, Slide, Reset, View and Pause buttons. The PIN pad is unchanged. |
 | Steeped · 500 Doors | 6 UI | Phone: subtitles ran under the Light button. |
 | Street Illegal Rally | 6 UI | Same phone fix. Version removed. |
 | Stuffing Showdown | 2 Playable | Phone: touch controls now start on. Version removed. |
@@ -178,7 +179,7 @@ Read this first. One line per game: the first stage from the game-making prompts
 | Tumblewick, Rainhare and Hourmouse | 8 Fluff | Tool credit removed. |
 | TurfWarRally | 6 UI | Same phone fix. Loose buttons moved into Settings. |
 | Updraft | None found | Nothing changed. |
-| Verdigris | 2 Playable | Phone: three of the four menu buttons were below the screen. |
+| Verdigris | 2 Playable | Phone: three of the four menu buttons were below the screen, and there was no way to move. Menu fits; stick and named buttons added. |
 | Verdigris Elsewhere | None found | Nothing changed. |
 | Vesperine | 6 UI | Phone: buttons covered the story subtitles. Tool credit removed. |
 | Volcano Ring 1974 | None found | Nothing changed. |
