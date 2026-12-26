@@ -122,11 +122,11 @@ fig 7
 + star Patchwork: Trick on a ramp or rail to claim it in your color. Outscore the other rider to steal it.
 + star Unravel: Take turns. Beat the last combo or lose a stitch. Lose five and you come apart.
 Player two can be a friend or the computer.
-= story Lost Luggage
+# The Second Game
+-- Lost Luggage
 Somebody packed the toys for the holidays. Somebody else did not tie the bag down.
 It came off the roof rack at the third roundabout. By the time the car reached the sea, the bag was on a shelf in a lost property office with a paper label on it, and twelve plush were looking at each other in the dark.
 It is a long way home. There is a baggage hall in it, and a dinosaur.
-# The Second Game
 fig 9
 Choose Seamrippers 2: Lost Luggage on the title screen. The riders and the controls are the same. The places, goals and progress are its own.
 ## Ten goals
@@ -148,11 +148,11 @@ fig 12
 - **Tilt**, a competition inside a pinball machine.
 - **The greenhouse**, home of a slow snail.
 - **The night train**, the last competition before home.
-= story Sleepwalking
+# The Third Game
+-- Sleepwalking
 They made it home on the last train, tired, damp and very proud of themselves. Somebody tucked them in.
 That should have been the end of it. But a toy that has skated all day keeps skating after it shuts its eyes, and twelve plush were asleep in one bed.
 Whose dream is it? It depends who snores first.
-# The Third Game
 fig 18
 Choose Seamrippers 3: Sleepwalking on the title screen. Every place in it is a dream. The riders and the controls are the same, and it keeps its own goals and progress.
 ## Change the dream
@@ -181,11 +181,11 @@ fig 22
 fig 26
 + star Ghost race: Skate beside a blue copy of your own best single session. Beat its score and you become the ghost.
 + star Dream relay: Three dreams, forty-five seconds in each, one total.
-= story Hung Out to Dry
+# The Fourth Game
+-- Hung Out to Dry
 It was wash day. Twelve plush went round and round, and then somebody pegged them on the line by the ears.
 It was a good drying wind. Then it was rather more than that.
 When it dropped, the line was empty, and it was starting to rain.
-# The Fourth Game
 fig 27
 Choose Seamrippers 4: Hung Out to Dry on the title screen. The riders are the same, and it keeps its own goals and progress.
 ## The storm
@@ -222,11 +222,11 @@ Three rooms of your own, eighty squares each. There are eleven styles, the moon 
 - Watch the replay of a good run. It has slow motion and two cameras.
 - Tight trucks balance better. Loose ones turn faster.
 - In the third game, look up. The best things in a dream are usually over your head.
-= story Fresh Fluff
+# Race the Clock
+-- Fresh Fluff
 The bag went to the mountains by mistake. It was meant for the lake.
 Somebody had packed one mitten, half a biscuit and nine snowboards. By the time anyone looked for the toys they were on the first chairlift, waving.
 The snow is new every morning. So are the excuses.
-= quest Race the Clock
 Choose Seamrippers 5: Fresh Fluff on the title screen. Six slopes, each with four badges: reach the bottom in time, beat the time to beat, score enough trick points, and finish without a fall.
 $ Every slope you finish opens the next. Badges open new boards. Twelve of them bring out a rider made of snow.
 ## On the clock
@@ -251,10 +251,10 @@ The big number counts down. Each checkpoint adds more seconds. Your best run rid
 - **Lamplight run**, through the village after dark.
 - **The Needle**, with a long drop to one side.
 - **Snowman’s leap**, one jump after another.
-= story Cold Paws
+# The Winter Tour
+-- Cold Paws
 A letter came under the door. It was a very small letter, about the size of a stamp.
 It said there was to be a winter tour: eight slopes, eight riders, and a tin cup lined with felt. Entries closed yesterday. Nobody minded.
-= quest The Winter Tour
 Choose Seamrippers 6: Cold Paws on the title screen. The tour has eight rounds, and every round has two halves.
 fig 43
 $ First a big jump or a half pipe, two goes each, and the better one counts. Your place there is your lane on the start line.
@@ -283,11 +283,11 @@ fig 41
 - **Stovepipe gorge**, under the old heating pipes.
 - **Moonmitten pass**, by lamp and northern lights.
 - **The long thaw**, the final.
-= story Peak Season
+# Five Mountains
+-- Peak Season
 The lift map had five peaks on it. Somebody had crossed out the prices and written "free if you are small".
 So they stayed for the whole season.
 fig 48
-= quest Five Mountains
 Choose Seamrippers 7: Peak Season on the title screen. Each mountain holds a tournament of six events. A win is worth 500 points. Come in the top three at the end and the next mountain opens.
 ## The six events
 - **Boarder cross**: eight riders, one way down.
@@ -308,11 +308,11 @@ fig 46
 - **Old Kettle**, all steam, ice and bad weather.
 - **Lantern Fell**, only open after dark.
 - **The Pincushion**, where nobody comes by accident.
-= story Loose Wheels
+# The Street League
+-- Loose Wheels
 The thaw came, and with it a problem. Nobody had packed a lift back up.
 What they did have was a skateboard, two roller skates that nearly matched, and a scooter somebody had outgrown. Everything from here was downhill.
 fig 49
-= quest The Street League
 Choose Seamrippers 8: Loose Wheels on the title screen, or Downhill street race under More ways to skate in the third and fourth games. There are three leagues of six streets, for eight riders. The top three go up.
 ## On the road
 + star Hoops: Ride through them for 50 points, and 25 more for each one in a row.
