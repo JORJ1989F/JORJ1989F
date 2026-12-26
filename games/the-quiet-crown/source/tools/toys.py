@@ -32,26 +32,28 @@ def capehood(t,col,lin,back=.40,lo=.42,R=.30): # a shoulder cape that swings on 
     f.box=(V(-.62,lo-.02,-.55),V(.25,1.09,.55)); t.add('chest cloth1 cloth2 cloth3',f,col,paint=[(HALF((0,1,0),lo+.045),lin,.008)],fur=.25,mat='cloth',res=.0165)
     t.add('chest',U(.03,TOR((-.02,1.05,0),.19,.05,rot(z=10),(1,1,1.1)),E((-.20,1.06,0),(.10,.09,.17))),col,fur=.25,mat='cloth',res=.017)
 # ---------------------------------------------------------------- the lead
-def isolde():
-    t=Toy('isolde',BIP(tail=(-.24,.58),ear=.20)); F='#c49a64'; W='#ecdcba'; P='#cf8478'; R='#a62a20'
-    t.add('head',U(.07,E((.0,1.32,0),(.27,.265,.265)),E((.20,1.23,0),(.14,.115,.155))),F,seam='z',res=.0175,paint=[(E((.29,1.19,0),(.18,.12,.17)),W,.02),(E((.19,1.42,.15),(.09,.035,.06)),W),(E((.19,1.42,-.15),(.09,.035,.06)),W)])
-    t.add('earL ear2L',SUB(.02,P2([(-.03,1.53,.14),(-.05,1.60,.26),(-.05,1.50,.38),(-.03,1.28,.42),(.0,1.06,.405)],[.055,.075,.085,.10,.075]),E((.06,1.24,.44),(.05,.20,.06))),F,paint=[(E((.075,1.24,.44),(.075,.23,.10)),P,.015)],mirror=True,res=.0165,fur=1.1)
-    t.eye('head',(.232,1.345,.128),.05); t.add('head',U(.012,E((.332,1.262,.014),(.022,.02,.022)),E((.332,1.262,-.014),(.022,.02,.022))),P,fur=.1,mat='velvet',res=.0085); smile(t,.325,1.205,.05,.026); t.thread('head',[(.34,1.247,0),(.334,1.205,0)],.006); whiskers(t,.27,1.22,.12,.13)
+def on(f,y,z,out=.004,x0=.6): # the point on the front of a shape at this height and side
+    xs=np.linspace(x0,0,1201); d=f(np.stack([xs,np.full(1201,y),np.full(1201,z)],1)); i=int(np.argmax(d<0)); return (xs[i]+out,y,z)
+def isolde(big=False): # big: the close-up on the title and in the corner of the screen
+    t=Toy('isoldeup' if big else 'isolde',BIP(tail=(-.24,.58),ear=.20)); F='#b9874c'; W='#f0e2c4'; P='#e6b3a4'; R='#a62a20'; N='#c9786c'
+    H=U(.07,E((.0,1.32,0),(.27,.265,.275)),E((.19,1.225,0),(.135,.105,.165)))
+    t.add('head',H,F,seam='z',res=.0175,fur=.5 if big else 1,paint=[(E((.29,1.19,0),(.18,.125,.19)),W,.03),*[(E(on(H,1.235,s*.198,-.01),(.05,.034,.045)),'#dd9a80',.03) for s in (1,-1)]])
+    t.add('earL ear2L',SUB(.02,P2([(-.03,1.53,.14),(-.05,1.60,.26),(-.05,1.50,.38),(-.03,1.28,.42),(.0,1.06,.405)],[.055,.075,.085,.10,.075]),E((.06,1.24,.44),(.05,.20,.06))),F,paint=[(E((.075,1.22,.42),(.07,.20,.062)),P,.02)],mirror=True,res=.0165,fur=1.1)
+    x,y,z=on(H,1.325,.135,-.012); x+=.010; t.eye('head',(x,y,z),.060)
+    for s in (1,-1): t.add('head',E((x+.040,y+.026,s*(z-.012)),(.012,.017,.015)),'#ffffff',fur=0,mat='cloth',res=.0045); t.add('head',E((x+.043,y-.020,s*(z+.018)),(.007,.008,.008)),'#cfd6e4',fur=0,mat='cloth',res=.003)
+    nx,ny,_=on(H,1.262,0,.004); t.add('head',U(.014,E((nx,ny+.004,.017),(.02,.017,.022)),E((nx,ny+.004,-.017),(.02,.017,.022)),E((nx,ny-.010,0),(.018,.014,.014))),N,fur=.1,mat='velvet',res=.0075)
+    ln=lambda pts,r: t.thread('head',[on(H,q,w,.003) for q,w in pts],r,'#4a281e',k=.002)
+    ln([(1.246,0),(1.205,0)],.0052)
+    for s in (1,-1): ln([(1.205-.022*np.sin(np.pi*min(1,u*1.12)),s*.078*u) for u in np.linspace(0,1,14)],.0062)
+    for s in (1,-1):
+        for k in (-1,0,1): t.thread('head',[on(H,1.222+k*.016,s*.135,-.004),(.26,1.222+k*.03,s*.215),(.215,1.215+k*.05,s*.29)],.0036,'#fbf3e0',k=.002)
     body(t,F,W); limbs(t,F,F,hand=W,foot=W,sh=.22,pad=P,fl=.225,res=.0195)
     capehood(t,R,'#e0a84a'); t.add('chest',E((.165,1.035,0),(.02,.035,.035)),'#d8b25a',fur=0,mat='metal',res=.008)
     t.add('hips',B((-.02,.60,-.335),(.135,.11,.05),.03,rot(x=8)),'#7a4a26',fur=0,mat='leather',res=.012); t.add('hips',B((-.01,.655,-.375),(.14,.06,.03),.02,rot(x=10)),'#8f5a30',fur=0,mat='leather',res=.012); t.add('hips',E((-.01,.61,-.412),(.022,.022,.01)),'#d8b25a',fur=0,mat='metal',res=.006)
     t.add('hips',B((.02,.70,-.335),(.09,.05,.018),.006,rot(x=8,z=6)),'#efe3c6',fur=0,mat='cloth',res=.009); t.add('spine chest',LAYER(torso(),.013,SLAB((0,.72,.70),.545,.021)),'#7a4a26',fur=0,mat='leather',res=.0115)
     t.add('tail1',E((-.28,.60,0),(.10,.10,.10)),W,fur=1.8,res=.018)
-    t.add('head',U(.025,CYL((-.035,1.575,0),.05,.165,.175,.03,rot(z=7)),CYL((.0,1.535,0),.012,.19,.19,.01,rot(z=7)),B((.17,1.535,0),(.085,.011,.115),.01,rot(z=-9))),R,fur=.25,mat='velvet',res=.0145); t.add('head',B((.125,1.60,0),(.012,.032,.045),.008,rot(z=7)),'#e2b451',fur=0,mat='metal',res=.0075); t.add('head',TOR((-.02,1.548,0),.176,.011,rot(z=7)),'#e2b451',fur=0,mat='metal',res=.0085); return t
-def paws(): # the big pair you look at all day: x is right, y up, z toward you
-    t=Toy('paws',{'pl':(None,(-.5,-.4,0)),'pr':(None,(.5,-.4,0))}); F='#c49a64'; W='#ecdcba'; P='#cf8478'; R='#a62a20'
-    for b,s in (('pl',-1),('pr',1)):
-        X=lambda x,y,z:(s*x,y,z)
-        t.add(b,U(.07,C(X(1.02,-1.30,.75),X(.60,-.62,.18),.27,.235),E(X(.47,-.40,.0),(.345,.245,.36)),E(X(.24,-.30,.20),(.13,.115,.15)),*[E(X(.60-.17*i,-.36,-.30),(.115,.13,.16)) for i in range(3)]),F,paint=[(U(.05,E(X(.44,-.20,-.02),(.26,.13,.30)),*[E(X(.60-.17*i,-.25,-.32),(.09,.10,.13)) for i in range(3)]),W,.03)],fur=1.15,res=.027)
-        t.add(b,U(.02,E(X(.45,-.165,.03),(.135,.035,.12)),*[E(X(.60-.17*i,-.235,-.27),(.055,.03,.055)) for i in range(3)]),P,fur=.25,mat='velvet',res=.016)
-        d=V(s*.42,-.68,.57); d/=np.linalg.norm(d); yy=-d; xx=np.cross(yy,V(0,0,1)); xx/=np.linalg.norm(xx); zz=np.cross(xx,yy); Rm=np.stack([xx,yy,zz],1)
-        t.add(b,U(.03,C(X(.80,-.94,.45),X(1.06,-1.36,.80),.325,.36),TOR(X(.79,-.925,.435),.285,.062,Rm)),R,fur=.3,mat='cloth',res=.026); t.add(b,TOR(X(.835,-1.0,.495),.325,.016,Rm),'#e2b451',fur=0,mat='metal',res=.015)
-    return t
+    t.add('head',U(.025,CYL((-.035,1.575,0),.05,.165,.175,.03,rot(z=7)),CYL((.0,1.535,0),.012,.19,.19,.01,rot(z=7)),B((.17,1.535,0),(.085,.011,.115),.01,rot(z=-9))),R,fur=.25,mat='velvet',res=.0145); t.add('head',B((.140,1.60,0),(.014,.032,.045),.008,rot(z=7)),'#e2b451',fur=0,mat='metal',res=.0075); t.add('head',TOR((-.02,1.548,0),.176,.011,rot(z=7)),'#e2b451',fur=0,mat='metal',res=.0085); return t
+def isoldeup(): return isolde(True)
 def P2(pts,rs):
     f=U(.05,*[C(pts[i],pts[i+1],rs[i],rs[i+1]) for i in range(len(pts)-1)]); sc=V(.62,1,1); c=V(-.03,0,0)
     g=lambda p:f((p-c)/sc+c)*.62; g.box=(f.box[0],f.box[1]); return g
@@ -224,9 +226,9 @@ def warden():
     t=Toy('warden',BIP(hd=1.06,sh=.30,tail=(-.32,.6),ear=.2),scale=1.85); knightly(t,'#8a8684','#f7f3ea','#1c191b','#c3ccd4','#e6e9ee',plume='#e6e9ee'); t.add('foreL',C((.12,.05,.50),(.12,1.55,.50),.028,.026),'#3a2c22',fur=0,mat='leather',res=.0145); t.add('foreL',U(.03,B((.12,1.55,.50),(.22,.13,.12),.03),CYL((.12,1.72,.50),.03,.05,.03,.01)),'#9aa6b0',fur=0,mat='metal',res=.0155); t.add('chest',INT(E((.30,.92,0),(.06,.13,.13)),HALF((-1,0,0),-.26)),'#d8b25a',fur=0,mat='metal',res=.0125); return t
 def frogling(): # sings at the end
     t=Toy('frogling',QUAD(.2,.1,.12)); G='#7fae4a'; t.add('body head',U(.05,E((-.02,.19,0),(.18,.14,.16)),E((.11,.26,0),(.13,.10,.145)),E((.11,.355,.08),.05),E((.11,.355,-.08),.05)),G,fur=.4,res=.0145,paint=[(E((.16,.15,0),(.15,.08,.16)),'#e4e4b0',.015)]); t.eye('head',(.148,.37,.09),.03); smile(t,.232,.24,.10,.02,.006); t.add('leg1L',U(.02,C((.06,.14,.13),(.10,.03,.16),.032,.026),E((.13,.018,.165),(.055,.016,.04))),G,fur=.3,mirror=True,res=.0115); t.add('leg2L',U(.03,E((-.11,.12,.16),(.11,.075,.05)),E((-.02,.02,.19),(.11,.018,.05))),G,fur=.3,mirror=True,res=.0125); return t
-CAST=[isolde,paws,tobit,corin,marrow,pippa,nessel,alder,wilmot,juniper,quince,ondine,coot,toadlet,newt,moldwarp,urchin,weasel,cray,moth,eel,rat,bat,snapper,owl,guard,cuckoo,sallow,withy,fathom,gullet,pilfer,warden,frogling]
+CAST=[isolde,isoldeup,tobit,corin,marrow,pippa,nessel,alder,wilmot,juniper,quince,ondine,coot,toadlet,newt,moldwarp,urchin,weasel,cray,moth,eel,rat,bat,snapper,owl,guard,cuckoo,sallow,withy,fathom,gullet,pilfer,warden,frogling]
 def go(f):
-    import time; import plushlib; T=time.time(); lim={'isolde':32000,'paws':44000}[f.__name__] if f.__name__ in ('isolde','paws') else 44000 if f.__name__ in('sallow','withy','fathom','gullet','pilfer','warden') else 26000; plushlib.RK=1.0; toy=f(); n=sum(len(p[8]) for p in toy.parts)
+    import time; import plushlib; T=time.time(); lim={'isolde':32000,'isoldeup':84000}[f.__name__] if f.__name__ in ('isolde','isoldeup') else 44000 if f.__name__ in('sallow','withy','fathom','gullet','pilfer','warden') else 26000; plushlib.RK=1.0; toy=f(); n=sum(len(p[8]) for p in toy.parts)
     if n>lim: plushlib.RK=(n/lim)**.5*1.01; toy=f()
     r=toy.save(OUT); print(toy.name,r['v'],'verts',r['t'],'tris %.1fs'%(time.time()-T),r['box'],flush=True); return toy.name,r
 if __name__=='__main__':
