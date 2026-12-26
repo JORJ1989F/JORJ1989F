@@ -6,7 +6,7 @@ Read this first. One line per game: the first stage from the game-making prompts
 
 **How it was checked.** A script opened every game in Chrome at 1280 x 720 and as a phone held sideways (844 x 390), pressed start, played with random keys or taps, pressed Esc, and saved pictures. The pictures were then looked at. The code was searched for the "fair to the player" and "fluff" lists.
 
-**What that can and cannot say.** It finds crashes, missing files, hidden buttons, covered text and maker talk. It does not judge fun, difficulty, sound, frame rate, a real gamepad or a real phone. No game has had stage 1, 5 or 7 run on it yet, and no full playthroughs were made.
+**What that can and cannot say.** It finds crashes, missing files, hidden buttons, covered text and maker talk. It does not judge fun, difficulty, sound, frame rate, a real gamepad or a real phone. No game has had stage 1, 5 or 7 run on it yet, and no full playthroughs were made. Lantern Row and Factory Floor were too heavy to finish at computer size on the test machine; both ran at phone size.
 
 **Shared fixes.** The pause menu used by the small 3D games and the 3D simulators no longer shows a version. Returning players get the new files, because the offline caches were renamed.
 
@@ -59,7 +59,7 @@ Read this first. One line per game: the first stage from the game-making prompts
 | Elk River Bandit | 3 Feel | A jump pressed up to 0.12 s before landing now counts. What's New page removed. No key list on phones. |
 | Elk River Bandit 4K | 3 Feel | Same early-jump fix. |
 | Elk River Harvest | 2 Playable | Phone: there was no way to walk. Added a stick, drag to look, and Jump, Run, View and Use buttons. Start screen fits. Tool wording removed. |
-| Ember Sky | None found | Nothing changed. |
+| Ember Sky | 2 Playable | A very quick tap on a stick no longer raises an error. |
 | Factory Floor Simulator | 6 UI | A menu taller than the screen can now be scrolled to its top. |
 | Farm | 6 UI | Menu can always be scrolled to the top. |
 | Fernlight | None found | Nothing changed. |
@@ -81,7 +81,7 @@ Read this first. One line per game: the first stage from the game-making prompts
 | Harbor Battery | 6 UI | Phone no longer shows a second-player keyboard hint. |
 | Hawaiʻi Trails | 6 UI | Phone: three buttons were off the top and messages, meters and map overlapped. New sideways layout. Prompts name the Use button. |
 | Headcam Simulators | 6 UI | A menu taller than the screen can now be scrolled to its top. |
-| Heron Knights | 6 UI | Phone: story lines say "Tap for next", not Space and Esc. |
+| Heron Knights | 6 UI | Phone: story lines say "Tap for next", not Space and Esc. The speech line no longer covers the level name. |
 | Hollow Paws | 6 UI | Phone title was cut off and could not be reached. |
 | Hollow Woods | None found | Nothing changed. |
 | Hollow Woods II | 2 Playable | Phone: touch controls now start on; the chip is gone on computers. |
