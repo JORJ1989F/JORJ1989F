@@ -17566,6 +17566,141 @@
    "credits": "Produced by Jack Orville Rose Jr. 3D graphics by three.js (MIT), kept in games/time-served/vendor/. All characters are fictional adults. State rules, prices and facility details are approximations, and none of it is legal advice."
   },
   {
+   "id": "time-served-remastered",
+   "title": "Time Served Remastered",
+   "path": "../games/time-served-remastered/index.html",
+   "manual": "manuals/books/time-served-remastered.txt",
+   "tagline": "Time Served in realistic 3D: the courtroom, the cell and the yard, as a prisoner or as an officer.",
+   "kind": "game",
+   "categories": [
+    "Life sims"
+   ],
+   "tags": [
+    "Life Sim",
+    "Prison",
+    "Simulator",
+    "3D",
+    "Realistic"
+   ],
+   "keywords": [
+    "4k",
+    "realistic",
+    "remaster",
+    "3d",
+    "prison",
+    "jail",
+    "court",
+    "trial",
+    "justice system",
+    "officer",
+    "inmate",
+    "parole",
+    "daily challenge"
+   ],
+   "genres": [
+    "Simulation",
+    "Life sim"
+   ],
+   "version": "1.0.0",
+   "added": "2026-12-26",
+   "input": [
+    "Keyboard and mouse",
+    "Controller",
+    "Touch"
+   ],
+   "cover": "../games/time-served-remastered/art/cover.jpg",
+   "spine": {
+    "bg": "#26343c",
+    "ink": "#f3efe2",
+    "font": "../games/time-served-remastered/fonts/public-sans.woff2"
+   },
+   "hero": "../games/time-served-remastered/art/hero.jpg",
+   "shots": [
+    [
+     "../games/time-served-remastered/art/shot1.jpg",
+     "The courtroom, with the jury in"
+    ],
+    [
+     "../games/time-served-remastered/art/shot2.jpg",
+     "Day 47 in the dayroom"
+    ],
+    [
+     "../games/time-served-remastered/art/shot3.jpg",
+     "Booking, and the board with your name"
+    ],
+    [
+     "../games/time-served-remastered/art/shot4.jpg",
+     "The yard in the afternoon"
+    ],
+    [
+     "../games/time-served-remastered/art/shot5.jpg",
+     "Chow at noon"
+    ]
+   ],
+   "about": [
+    "You are arrested, charged and taken through a randomized legal process: first appearance, bail, motions, a plea offer, trial and sentencing. Then you serve the time, day by day, on a real calendar.",
+    "This is Time Served rebuilt as a real place. The courtroom has a jury box and pews. The cells have bunks, a steel sink and a window that looks out on the fence. Doors slide open in the morning, and people sit down to eat, read and play cards.",
+    "Old penitentiaries have stone walls and barred fronts. Newer prisons, supermax units, campus camps and city jails each look like what they are, inside and out, by day and by night.",
+    "Or put on the other uniform. As a correctional officer you work shifts, run counts and rounds, answer requests, handle incidents and earn promotions."
+   ],
+   "features": [
+    "Prisoner and officer modes",
+    "50 states, 293 facilities in five styles",
+    "500 charges, 1,000 inmates",
+    "Ten furnished rooms, a courtroom and the grounds",
+    "125 camera views, pictures up to 3840 wide"
+   ],
+   "controls": [
+    [
+     "Move",
+     "Left stick",
+     "W A S D"
+    ],
+    [
+     "Look",
+     "Right stick",
+     "Mouse or arrows"
+    ],
+    [
+     "Interact",
+     "A",
+     "E"
+    ],
+    [
+     "Sprint, crouch",
+     "RT, LT",
+     "Shift, X"
+    ],
+    [
+     "Change camera",
+     "LB, RB",
+     "V, [ and ]"
+    ],
+    [
+     "Go to a place",
+     "",
+     "Y"
+    ],
+    [
+     "Pause time",
+     "",
+     "Space"
+    ],
+    [
+     "Faster, slower",
+     "D-pad",
+     "+ and -"
+    ],
+    [
+     "Emotes, photo mode",
+     "LT with a face button",
+     "F4, F8"
+    ]
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. All characters are fictional adults. State rules, prices and facility details are approximations, and none of it is legal advice.",
+   "readme": "Time Served in realistic 3D: court, cells, the yard and two uniforms"
+  },
+  {
    "id": "tis-the-season",
    "title": "Tis the Season",
    "path": "../games/tis-the-season/index.html",

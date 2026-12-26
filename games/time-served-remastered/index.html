@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<script src="../shared/needs3d.js"></script>
+<!-- Time Served Remastered. Produced by Jack Orville Rose Jr --><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#0d0f12">
+<title>Time Served Remastered</title>
+<link rel="icon" href="data:,">
+<meta name="author" content="Jack Orville Rose Jr">
+<link rel="stylesheet" href="style.css"><script type="importmap">{"imports":{"three":"../shared/city/lib/three.module.min.js","three/addons/":"../shared/city/lib/jsm/"}}</script>
+<!-- speed: files asked for early, all together -->
+<link rel="preload" as="font" type="font/woff2" href="./fonts/public-sans.woff2" crossorigin>
+<link rel="modulepreload" href="./game.js">
+<link rel="modulepreload" href="../shared/city/lib/three.module.min.js">
+<link rel="modulepreload" href="./cast.js">
+<link rel="modulepreload" href="./world.js">
+<link rel="modulepreload" href="./rooms.js">
+<link rel="modulepreload" href="./outside.js">
+<link rel="modulepreload" href="../shared/city/js/actor.js">
+<link rel="modulepreload" href="../shared/city/js/core.js">
+<link rel="modulepreload" href="../shared/city/js/build.js">
+<link rel="modulepreload" href="../shared/city/js/flora.js">
+<link rel="modulepreload" href="../shared/city/js/cars.js">
+<link rel="modulepreload" href="../shared/city/lib/jsm/loaders/GLTFLoader.js">
+<link rel="modulepreload" href="../shared/city/lib/jsm/utils/SkeletonUtils.js">
+<link rel="modulepreload" href="../shared/city/js/people.js">
+<link rel="modulepreload" href="../shared/city/lib/jsm/postprocessing/EffectComposer.js">
+<link rel="modulepreload" href="../shared/city/lib/jsm/postprocessing/RenderPass.js">
+<link rel="modulepreload" href="../shared/city/lib/jsm/postprocessing/GTAOPass.js">
+<link rel="modulepreload" href="../shared/city/lib/jsm/postprocessing/UnrealBloomPass.js">
+<link rel="modulepreload" href="../shared/city/lib/jsm/postprocessing/OutputPass.js">
+<link rel="modulepreload" href="../shared/city/lib/jsm/postprocessing/ShaderPass.js">
+<link rel="modulepreload" href="../shared/city/lib/jsm/shaders/LuminosityHighPassShader.js">
+<link rel="modulepreload" href="../shared/city/lib/three.core.min.js">
+<link rel="modulepreload" href="../shared/city/lib/jsm/utils/BufferGeometryUtils.js">
+<link rel="modulepreload" href="../shared/city/lib/jsm/shaders/CopyShader.js">
+<link rel="modulepreload" href="../shared/city/lib/jsm/postprocessing/MaskPass.js">
+<link rel="modulepreload" href="../shared/city/lib/jsm/postprocessing/Pass.js">
+<link rel="modulepreload" href="../shared/city/lib/jsm/shaders/GTAOShader.js">
+<link rel="modulepreload" href="../shared/city/lib/jsm/shaders/PoissonDenoiseShader.js">
+<link rel="modulepreload" href="../shared/city/lib/jsm/math/SimplexNoise.js">
+<link rel="modulepreload" href="../shared/city/lib/jsm/shaders/OutputShader.js">
+<link rel="preload" as="fetch" href="./light.webp" crossorigin>
+<!-- /speed -->
+</head><body>
+<canvas id="c"></canvas><canvas id="grain" width="160" height="100"></canvas><div id="fx"></div><div id="fxstamp"></div><div id="gridlbl"></div><div id="povlbl"></div><div id="caminfo"></div><div id="fade"></div>
+<div id="hud"><div id="hudl"></div><div id="camname">2. Third person — close</div><div id="prompt"></div><div id="subs"></div><div id="timebar"></div>
+ <div id="compass"></div><canvas id="mini" width="200" height="150" title="Click to walk there"></canvas><div id="hint"></div><div id="ctx"></div><div id="lookhint">Drag the mouse or use the arrow keys to look around · C: camera options · Y: go to…</div><div id="camopt"></div>
+ <div id="touch"><div id="joy"><div id="knob"></div></div>
+  <div id="tbtns"><button class="tbtn big" id="tE">✋</button><button class="tbtn" id="tSp">🏃</button><button class="tbtn" id="tCr">🧎</button><button class="tbtn" id="tEm">😀</button><button class="tbtn" id="tC">🎥▸</button><button class="tbtn" id="tCp">◂🎥</button></div>
+  <div id="tside"><button class="tbtn s" id="tM">☰</button><button class="tbtn s" id="tCam">🎥</button><button class="tbtn s" id="tCO">⚙</button><button class="tbtn s" id="tGo">🧭</button><button class="tbtn s" id="tFull">⛶</button><button class="tbtn s" id="tMore">⋯</button>
+   <span class="drw"><button class="tbtn s" id="tTab">📱</button><button class="tbtn s" id="tInv">🎒</button><button class="tbtn s" id="tCase">⚖️</button></span></div>
+  <div id="tpush"><button class="tbtn big" id="tPL">◀</button><button class="tbtn big" id="tPR">▶</button></div></div></div>
+<div id="funfx"></div><div id="photobar"></div><div id="stam"><i></i></div><div id="rotate"><div>📱↻</div><p>Turn your device sideways for the best view.</p><button id="rotok">Play in portrait anyway</button></div><div id="toasts"></div>
+<div id="modal"><div id="mbox"></div></div>
+<div id="splash"><div class="bars"></div><div class="logo"><div class="t1">TIME</div><div class="t2">SERVED</div><div class="tag3">a life-behind-bars simulation</div></div><div class="press">Press any key or click to begin</div><div class="disc2">Fictional characters · not legal advice</div><div class="ver">VERSION 2.0 · THE CINEMATIC UPDATE</div></div>
+<div id="daycard"></div>
+<div id="title"><div id="tl"><header><h1>Time Served</h1><p>Stand trial, do the time, and get out.</p></header>
+ <nav id="tmenu"><button id="tnew">Start a sentence</button><button id="tcont" hidden>Continue <small></small></button><button id="toff">Work as an officer</button><button id="ttrail">Watch the trailer</button><button id="tset">Settings</button></nav>
+ <form id="tform" hidden autocomplete="off"><h2 id="fhead">Your booking</h2>
+  <div class="tbs" role="tablist"><button type="button" class="tb on" data-t="you" role="tab" aria-selected="true">You</button><button type="button" class="tb" data-t="place" role="tab" aria-selected="false">Place</button><button type="button" class="tb" data-t="more" role="tab" aria-selected="false">Options</button></div>
+  <div class="pane" data-p="you">
+   <div class="two"><label class="f">Name<input id="nm" value="Alex Doe" maxlength="30"></label><label class="f sm">Age<input id="ag" type="number" min="18" max="85" value="30"></label></div>
+   <div class="f">Skin tone<div class="sw" id="pskin"></div></div><div class="f">Hair<div class="ch" id="phair"></div></div><div class="f">Build<div class="ch" id="pbuild"></div></div>
+   <label class="f">Height, <output id="hto"></output><input id="pht" type="range" min="58" max="80" step="1"></label><label class="ck"><input type="checkbox" id="pbeard"> Beard</label>
+   <select id="sk" hidden><option value="0">1</option><option value="1">2</option><option value="2" selected>3</option><option value="3">4</option><option value="4">5</option><option value="5">6</option><option value="6">7</option><option value="7">8</option></select><select id="role" hidden><option value="prisoner">Prisoner</option><option value="guard">Officer</option></select></div>
+  <div class="pane" data-p="place" hidden><div class="two"><label class="f">State<select id="st"></select></label><label class="f">Facility for<select id="gd"><option value="M">Men</option><option value="F">Women</option></select></label></div>
+   <label class="f prow">Jail where you are booked<select id="fac_j"></select></label><label class="f prow">Prison for a long sentence<select id="fac_p"></select></label>
+   <label class="f grow" style="display:none">Where you work<select id="gfac"></select></label><label class="f grow" style="display:none">Shift<select id="gshift"><option value="day">Day, 06:00 to 14:00</option><option value="swing">Swing, 14:00 to 22:00</option><option value="night">Night, 22:00 to 06:00</option></select></label>
+   <div id="facinfo" class="prow"></div></div>
+  <div class="pane" data-p="more" hidden><label class="f">Date and time you go in<span class="in"><input id="sdt" type="datetime-local"><button type="button" id="ss_now">Now</button></span></label>
+   <div class="two"><label class="f">Controls<select id="ss_scheme"><option value="classic">Keyboard and mouse</option><option value="tank">Tank</option><option value="click">Click to move</option></select></label><label class="f">First camera<select id="ss_cam"></select></label></div>
+   <label class="f">Volume<input id="ss_vol" type="range" min="0" max="1" step=".05"></label>
+   <label class="ck"><input type="checkbox" id="ss_day"> Show the calendar page each new day</label><label class="ck"><input type="checkbox" id="ss_rm"> Reduce motion</label><label class="ck"><input type="checkbox" id="ss_sub"> Subtitles</label>
+   <p><button type="button" id="ss_all">All settings</button> <button type="button" id="ss_keys">List of controls</button></p>
+   <details><summary>Choose the charge and other set-ups</summary><label class="f">Charge<select id="fch2"></select></label><div class="two"><label class="f">Cellmate<select id="fc2"><option value="">Random</option><option value="1">Yes</option><option value="0">No</option></select></label><label class="f">A second charge pending<select id="fp2"><option value="">Random</option><option value="1">Yes</option><option value="0">No</option></select></label></div><label class="f">Seed, to replay the same run<input id="sd" placeholder="Random"></label><button type="button" id="ttest">Run self-tests</button></details></div>
+  <footer><button type="button" id="tback">Back</button><button type="submit" id="go">Go to court</button></footer></form>
+ <p class="disc">Produced by Jack Orville Rose Jr. The characters are fictional adults. Most rules and prices are approximations, and none of this is legal advice.</p></div></div>
+<div id="court"><div class="cbox"><div id="ctext"></div><div style="text-align:right"><button id="cskip">Skip</button> <button id="cnext">Next ▸</button></div></div></div>
+<script src="sim.js"></script>
+<script type="module" src="game.js"></script>
+</body></html>

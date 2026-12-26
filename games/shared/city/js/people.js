@@ -87,7 +87,8 @@ function skinShader(m) {
   };
   return m;
 }
-async function image(url) { return cache[url] ||= TL.loadAsync(url).then(t => { t.colorSpace = THREE.SRGBColorSpace; t.flipY = false; t.anisotropy = 8; return t; }); }
+/* which way up is settled before the picture arrives, because some builds of three.js unpack it at once */
+async function image(url) { return cache[url] ||= new Promise((ok, no) => { const t = TL.load(url, () => ok(t), undefined, no); t.colorSpace = THREE.SRGBColorSpace; t.flipY = false; t.anisotropy = 8; }); }
 export async function preloadPerson(name) { await Promise.all([image(`${ASSETS}skin_${name}.jpg`), image(ASSETS + 'eye.jpg')]); }
 
 export async function dressPerson(root, name, look = {}) {
@@ -106,6 +107,6 @@ export async function dressPerson(root, name, look = {}) {
     hat: name === 'juno' || name === 'theo' ? (cache['helmet' + name] ||= new THREE.MeshPhysicalMaterial({ color: L.hat, roughness: .35, clearcoat: .7, clearcoatRoughness: .2, side: 2 })) : fabric(L.hat || '#444', 'wool'),
     vent: std({ color: '#141414', roughness: .95, side: 2 }), strap: std({ color: '#1b1b1b', roughness: .9, side: 2 })
   };
-  root.traverse(o => { if (o.isMesh) { o.material = mats[o.material.name] || o.material; o.castShadow = o.receiveShadow = true; o.frustumCulled = false; if (o.material === mats.lash) o.castShadow = false; } });
+  root.traverse(o => { if (o.isMesh) { o.userData.partName ||= o.material.name; o.material = mats[o.material.name] || o.material; o.castShadow = o.receiveShadow = true; o.frustumCulled = false; if (o.material === mats.lash) o.castShadow = false; } });
   return root;
 }

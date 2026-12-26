@@ -680,7 +680,7 @@
       "path": "games/liberty-95-remastered/index.html",
       "readme": "Liberty ’95 in realistic 3D: twenty-five jobs in a West Virginia river town",
       "added": "2026-12-26",
-      "size": 40355306
+      "size": 41197375
     },
     {
       "id": "living-rough",
@@ -770,7 +770,7 @@
       "path": "games/neon-borough-remastered/index.html",
       "readme": "Neon Borough in realistic 3D: story jobs, a taxi and forty neighborhoods after dark",
       "added": "2026-12-26",
-      "size": 40149796
+      "size": 40991865
     },
     {
       "id": "night-and-day",
@@ -1273,6 +1273,15 @@
       "readme": "Life inside the US justice system, from the courtroom to release, as a prisoner or as an officer.",
       "added": "2026-12-25",
       "size": 2000144
+    },
+    {
+      "id": "time-served-remastered",
+      "name": "SERVED3D",
+      "title": "Time Served Remastered",
+      "path": "games/time-served-remastered/index.html",
+      "readme": "Time Served in realistic 3D: court, cells, the yard and two uniforms",
+      "added": "2026-12-26",
+      "size": 2889151
     },
     {
       "id": "tis-the-season",
