@@ -51,7 +51,7 @@ function itemPicker(target, scene) {
   for (const [c, n] of cats) {
     const ks = Object.keys(ITEMS).filter(k => (ITEMS[k].cat || 'other') === c); if (!ks.length) continue;
     items.push({ type: 'head', label: n.toUpperCase() });
-    for (const k of ks) items.push({ label: ITEMS[k].n, right: () => 'x' + have(k), sub: 'Press to add one to ' + into + '. ' + (ITEMS[k].v13 ? 'New in 1.3.' : ''), act: () => add(k, 1) });
+    for (const k of ks) items.push({ label: ITEMS[k].n, right: () => 'x' + have(k), sub: 'Press to add one to ' + into + '. ', act: () => add(k, 1) });
   }
   const rest = Object.keys(ITEMS).filter(k => !cats.some(c => c[0] === (ITEMS[k].cat || 'other')));
   if (rest.length) { items.push({ type: 'head', label: 'OTHER' }); for (const k of rest) items.push({ label: ITEMS[k].n, right: () => 'x' + have(k), act: () => add(k, 1) }); }

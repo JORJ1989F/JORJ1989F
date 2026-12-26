@@ -435,7 +435,7 @@ function hookFun() {
   Game.renderCommon = function (ctx) { Fun.draw(ctx); common.call(this, ctx); };
   const sw = Game.switchTo;
   Game.switchTo = function (name, p) { if (Fun.st && !/NightSortie|NightHome|HomeDay/.test(name)) Fun.st = null; if (/^(NightSortie|NightHome|HomeDay|Walk|Panel|Market)$/.test(name)) Fun.stamp = null; Fun.pops.length = 0; sw.call(this, name, p); };
-  const entry = { label: 'Feats and Renown', sub: 'Your streaks, grades, medals and title. New in 1.6.', act: () => Game.push(funOverlay()) };
+  const entry = { label: 'Feats and Renown', sub: 'Your streaks, grades, medals and title.', act: () => Game.push(funOverlay()) };
   const TE = TitleScene.prototype.enter;
   TitleScene.prototype.enter = function (p) { const r = TE.call(this, p); if (this.menu) { this.menu.items.splice(Math.min(9, this.menu.items.length - 1), 0, Object.assign({}, entry)); this.menu.fix(1); } return r; };
   const TR = TitleScene.prototype.render;
