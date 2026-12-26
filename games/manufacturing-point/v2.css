@@ -11,7 +11,7 @@
 #kp-start #mp-setupbtn{order:3;align-self:center;margin-top:12px}#kp-start #mp-foot{order:4;margin-top:10px}#kp-start #kp-splash>*:not(#mp-gear):not(h1):not(.sub):not(#kp-campbox):not(#mp-cards):not(#mp-foot){order:3}
 #v2-lib{position:absolute;left:14px;top:14px;z-index:3;min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border-radius:8px;background:#d3d8da;border:1px solid #a2a6a9;color:#1c1f21;text-decoration:none;font-weight:600}
 @media(max-width:860px){#kp-start #mp-cards{grid-template-columns:1fr 1fr;grid-template-rows:none}#kp-start #mp-cards #kp-sb{grid-row:auto;grid-column:1/-1}#kp-start #kp-campbox{grid-template-columns:1fr}#kp-start #mp-cards .tx b{font-size:23px}#kp-start #mp-gear{margin-top:46px}}
-@media(max-width:860px){#mp-updated{position:static!important;order:9;align-self:center;margin:0 0 12px;background:none}#kp-start{display:flex;flex-direction:column}}
+@media(max-width:860px){#kp-start{display:flex;flex-direction:column}}
 @media(max-width:460px){#kp-start #mp-cards button.big:not(#kp-sb) .pv{height:48px}}
 /* inspector tabs: one group at a time */
 #tabs .v2g{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px;padding:4px;margin-bottom:6px;background:#ced2d5;border-radius:9px}#tabs .v2g button{min-height:36px;font:600 14px Barlow,sans-serif;color:#303335;background:none;border:0;border-radius:6px;cursor:pointer;padding:0 6px}#tabs .v2g .on{background:#dee2e5;color:#131718}

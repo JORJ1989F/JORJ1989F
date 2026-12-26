@@ -203,8 +203,6 @@ for old, new in (
             raise SystemExit('not found: ' + old[:70])
         html = html.replace(old, new)
 
-today = datetime.datetime.now().strftime('%Y-%m-%d')
-html = re.sub(r'Last updated: \d{4}-\d\d-\d\d[^<]*', 'Last updated: ' + today, html, count=1)
 
 with open(INDEX, 'w', encoding='utf-8', newline='') as f:
     f.write(html)

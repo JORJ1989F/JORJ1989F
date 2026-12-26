@@ -7,7 +7,6 @@ const blank = () => ({ v: 1, prog: { stats: {}, goals: {}, reached: 0, scenes: {
 class Game {
   constructor() { this.D = { balance, enemies, zones, bosses, story, looks, goals }; this.state = 'load'; this.acc = 0; this.last = 0; this.freeze = 0; this.slow = 0; this.fade = 0; this.fadeTo = 0; this.time = 0; this.radioQ = []; this.stepD = [0, 0]; this.navT = 0; this.skipT = 0; }
   async boot() {
-    const st = document.getElementById('stamp'), d = new Date(__BUILD__); st.textContent = `Last updated ${d.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' })} ${d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' })}`;
     const root = document.getElementById('ui'), bar = h('div', { class: 'holes' }, Array.from({ length: 16 }, () => h('i', { class: 'f' }))), msg = h('p', { class: 'dim' }, 'Lighting the furnaces'); const ld = h('div', { class: 'scr', id: 'loading' }, h('div', { class: 'card' }, h('div', { class: 'body' }, h('h1', {}, 'Foundry Nine'), msg), bar, h('div', { class: 'body', style: 'padding:.3em' }))); root.append(ld); const prog = k => { [...bar.children].forEach((e, i) => { if (i < k * 16) e.className = ''; }); };
     try {
       for (const m of await store.mods()) { merge(this.D, m); this.modN = (this.modN || 0) + 1; }

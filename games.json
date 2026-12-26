@@ -191,12 +191,13 @@
     },
     {
       "id": "dab-4k",
-      "name": "DAB4K",
-      "title": "Dab and the Colourless Book 4K",
+      "name": "DABRE",
+      "title": "Dab and the Colourless Book Remastered",
       "path": "games/dab-4k/index.html",
-      "readme": "Dab's picture book again, with every page modelled in 3D and drawn for 4K screens",
+      "readme": "Dab's picture book again, with every page modelled in 3D",
       "added": "2026-12-25",
-      "size": 38807436
+      "size": 38807436,
+      "was": "DAB4K"
     },
     {
       "id": "dead-mile",
@@ -236,12 +237,13 @@
     },
     {
       "id": "desert-drift-4k",
-      "name": "DESERT4K",
-      "title": "Desert Drift 4K",
+      "name": "DESERTRE",
+      "title": "Desert Drift Remastered",
       "path": "games/desert-drift-4k/index.html",
-      "readme": "Desert Drift in realistic 3D: the same five tracks, four cars and drift trials, up to 4K",
+      "readme": "Desert Drift in realistic 3D: the same five tracks, four cars and drift trials",
       "added": "2026-12-25",
-      "size": 31928904
+      "size": 31928904,
+      "was": "DESERT4K"
     },
     {
       "id": "doing-time",
@@ -255,7 +257,7 @@
     {
       "id": "doing-time-4k",
       "name": "DOING",
-      "title": "DoingTime 4K",
+      "title": "DoingTime Remastered",
       "path": "games/doing-time-4k/index.html",
       "readme": "Serve a year across five realistic 3D jails with ninety-nine neighbours, or break out in person on the Big Night.",
       "added": "2026-12-25",
@@ -280,12 +282,13 @@
     },
     {
       "id": "elk-river-bandit-4k",
-      "name": "ELK4K",
-      "title": "Elk River Bandit 4K",
+      "name": "ELKRE",
+      "title": "Elk River Bandit Remastered",
       "path": "games/elk-river-bandit-4k/index.html",
-      "readme": "The river heist with every map, animal and object made real in 3D, up to 4K",
+      "readme": "The river heist with every map, animal and object made real in 3D",
       "added": "2026-12-25",
-      "size": 48715076
+      "size": 48715076,
+      "was": "ELK4K"
     },
     {
       "id": "elk-river-harvest",
@@ -319,7 +322,7 @@
       "name": "FERNLIGH",
       "title": "Fernlight",
       "path": "games/fernlight/index.html",
-      "readme": "Ride through six fossil formations and photograph 20 lifelike prehistoric species, scored by a picture desk, up to 4K",
+      "readme": "Ride through six fossil formations and photograph 20 lifelike prehistoric species, scored by a picture desk",
       "added": "2026-12-25",
       "size": 110563286
     },
@@ -418,7 +421,7 @@
       "name": "GLAZE",
       "title": "Glazewick",
       "path": "games/glazewick/index.html",
-      "readme": "Paint in 4K, colour in, write tunes and make films in a midnight pottery studio, then catch glow-bugs with a ribbon of light.",
+      "readme": "Paint, colour in, write tunes and make films in a midnight pottery studio, then catch glow-bugs with a ribbon of light.",
       "added": "2026-12-25",
       "size": 5227707
     },
@@ -550,12 +553,13 @@
     },
     {
       "id": "inkbound-4k",
-      "name": "INKBOU4K",
-      "title": "Inkbound 4K",
+      "name": "INKBOURE",
+      "title": "Inkbound Remastered",
       "path": "games/inkbound-4k/index.html",
-      "readme": "Inkbound again, with every page, creature and map modelled in 3D and drawn for 4K screens, and a 2D look that brings back the hand-drawn pages",
+      "readme": "Inkbound again, with every page, creature and map modelled in 3D, and a 2D look that brings back the hand-drawn pages",
       "added": "2026-12-25",
-      "size": 46583367
+      "size": 46583367,
+      "was": "INKBOU4K"
     },
     {
       "id": "iron-perimeter",
@@ -702,12 +706,13 @@
     },
     {
       "id": "lockdown-4k",
-      "name": "LOCKDO4K",
-      "title": "LockDown 4K",
+      "name": "LOCKDORE",
+      "title": "LockDown Remastered",
       "path": "games/lockdown-4k/index.html",
-      "readme": "The same siege winter, made real: every room, object, item and person modelled and lit in 3D, up to 4K.",
+      "readme": "The same siege winter, made real: every room, object, item and person modelled and lit in 3D.",
       "added": "2026-12-25",
-      "size": 36410149
+      "size": 36410149,
+      "was": "LOCKDO4K"
     },
     {
       "id": "lodgepole",
@@ -741,7 +746,7 @@
       "name": "MONSOON",
       "title": "Monsoon Orchid",
       "path": "games/monsoon-orchid/index.html",
-      "readme": "Race a monsoon through 255 screens of remastered 4K cloud forest as a plush red panda botanist, with five giant bosses.",
+      "readme": "Race a monsoon through 255 screens of cloud forest as a plush red panda botanist, with five giant bosses.",
       "added": "2026-12-25",
       "size": 117729884
     },
@@ -765,12 +770,13 @@
     },
     {
       "id": "night-and-day-4k",
-      "name": "NIGHT4K",
-      "title": "Night and Day 4K",
+      "name": "NIGHTRE",
+      "title": "Night and Day Remastered",
       "path": "games/night-and-day-4k/index.html",
-      "readme": "Night and Day in realistic 3D: the same 96 levels and 25th Hour in 24 lands with a moving sun and moon, up to 4K",
+      "readme": "Night and Day in realistic 3D: the same 96 levels and 25th Hour in 24 lands with a moving sun and moon",
       "added": "2026-12-25",
-      "size": 38323978
+      "size": 38323978,
+      "was": "NIGHT4K"
     },
     {
       "id": "night-keeper",
@@ -909,12 +915,13 @@
     },
     {
       "id": "pew-pew-4k",
-      "name": "PEW4K",
-      "title": "Pew!-Pew! 4K",
+      "name": "PEWRE",
+      "title": "Pew!-Pew! Remastered",
       "path": "games/pew-pew-4k/index.html",
-      "readme": "Battle robots in realistic 3D, up to 4K: 115 arenas to fight in and ten courses to race on",
+      "readme": "Battle robots in realistic 3D: 115 arenas to fight in and ten courses to race on",
       "added": "2026-12-25",
-      "size": 20423216
+      "size": 20423216,
+      "was": "PEW4K"
     },
     {
       "id": "play-something",
@@ -945,12 +952,13 @@
     },
     {
       "id": "plush-valley-4k",
-      "name": "PLUSH4K",
-      "title": "Plush Valley 4K",
+      "name": "PLUSHRE",
+      "title": "Plush Valley Remastered",
       "path": "games/plush-valley-4k/index.html",
-      "readme": "The cozy farming story again, with every map, plushie, building and turnip rebuilt in realistic 3D, up to 4K",
+      "readme": "The cozy farming story again, with every map, plushie, building and turnip rebuilt in realistic 3D",
       "added": "2026-12-25",
-      "size": 38071058
+      "size": 38071058,
+      "was": "PLUSH4K"
     },
     {
       "id": "plush-voltage",
@@ -1019,7 +1027,7 @@
       "name": "RAIN",
       "title": "Rain Walk",
       "path": "games/rain-walk/index.html",
-      "readme": "A quiet first-person walk through 272 places in up to 4K, from a rainy jungle river to a giant’s garden, a palace of ice and the edge of a black hole",
+      "readme": "A quiet first-person walk through 272 places, from a rainy jungle river to a giant’s garden, a palace of ice and the edge of a black hole",
       "added": "2026-12-25",
       "size": 45808332
     },
@@ -1909,7 +1917,7 @@
       "name": "MOTH",
       "title": "Mothglass",
       "path": "games/mothglass/index.html",
-      "readme": "Roll a plush fox's lamp cart along the rail and shoot stained-glass moths that split in two and dive to the beat: five frozen 4K places, ten bosses, endless, boss rush, score attack and two players.",
+      "readme": "Roll a plush fox's lamp cart along the rail and shoot stained-glass moths that split in two and dive to the beat: five frozen places, ten bosses, endless, boss rush, score attack and two players.",
       "added": "2026-12-25",
       "size": 63390563
     },
@@ -1918,7 +1926,7 @@
       "name": "HEADCAM",
       "title": "Headcam Simulators",
       "path": "games/headcam-simulators/index.html",
-      "readme": "Ski, surf, fly, dive and fight fires through a helmet camera: 42 first-person simulators in realistic 3D, up to 4K.",
+      "readme": "Ski, surf, fly, dive and fight fires through a helmet camera: 42 first-person simulators in realistic 3D.",
       "added": "2026-12-25",
       "size": 47538690
     },
@@ -1936,7 +1944,7 @@
       "name": "KITEFUR",
       "title": "Kitefur Trilogy",
       "path": "games/kitefur/index.html",
-      "readme": "Glide, tumble and chime through nine big 3D maps that wake up as you play: night turns to morning, the sea drains away, winter melts. Three games, three bosses, up to 4K.",
+      "readme": "Glide, tumble and chime through nine big 3D maps that wake up as you play: night turns to morning, the sea drains away, winter melts. Three games, three bosses.",
       "added": "2026-12-25",
       "size": 1320180
     },
@@ -1945,7 +1953,7 @@
       "name": "SHARD",
       "title": "Shardfolk",
       "path": "games/shardfolk/index.html",
-      "readme": "Three original 3D games in one, up to 4K: a platform fighter where stone creatures chip and shatter, a kart racer, and a magnetic racer you can flip upside down. 18 maps and 100 robots to battle or race.",
+      "readme": "Three original 3D games in one: a platform fighter where stone creatures chip and shatter, a kart racer, and a magnetic racer you can flip upside down. 18 maps and 100 robots to battle or race.",
       "added": "2026-12-25",
       "size": 24447571
     },
@@ -1972,7 +1980,7 @@
       "name": "VOLCANOR",
       "title": "Volcano Resort",
       "path": "games/volcano-resort/index.html",
-      "readme": "Five plush zoo animals climb a volcano resort to free their keepers: 40 levels and 8 bonus levels in eight places, 200 Gold Tags, 8 bosses, time trials and up to 4K.",
+      "readme": "Five plush zoo animals climb a volcano resort to free their keepers: 40 levels and 8 bonus levels in eight places, 200 Gold Tags, 8 bosses and time trials.",
       "added": "2026-12-25",
       "size": 152899016
     }

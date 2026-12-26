@@ -8,7 +8,6 @@ body.play.keys #view{cursor:none}
 #ui{position:fixed;inset:0;pointer-events:none}
 #ui .scr{position:absolute;inset:0;padding:max(2.2em,env(safe-area-inset-top)) max(2.6em,env(safe-area-inset-right)) max(2.2em,env(safe-area-inset-bottom)) max(2.6em,env(safe-area-inset-left));display:flex;pointer-events:auto;animation:inn .16s ease-out}
 @keyframes inn{from{opacity:0;transform:translateY(.6em)}}
-#stamp{position:fixed;right:4px;bottom:2px;font:500 8pt/1 Barlow,sans-serif;color:var(--bone);opacity:.72;pointer-events:none;text-shadow:0 1px 2px #000;z-index:50}
 h1,h2,h3,.t{font-family:Saira,sans-serif;margin:0;line-height:.95}
 h1{font-weight:800;font-size:5.2em;letter-spacing:-.01em}
 h2{font-weight:800;font-size:2.5em}

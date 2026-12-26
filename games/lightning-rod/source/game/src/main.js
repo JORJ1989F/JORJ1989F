@@ -3,7 +3,6 @@
 import './ui/style.css';
 import { World, STEP } from './game/sim.js'; import { robot } from './game/robot.js'; import { View } from './gfx/view.js'; import { Sound } from './core/audio.js'; import { Input, KEYS0, PAD0 } from './core/input.js'; import { Save, freshSlot } from './core/save.js'; import { UI, num, tm } from './ui/ui.js'; import { ZONES, ZONE, BOSS_NAME, DIFF, WAVES, RULES, FOE, BOSS_HP } from './data/tables.js'; import MUSIC from './data/music.json'; import STORY from './data/story.json';
 const BUILT = __BUILT__, CREDIT = 'Produced by Jack Orville Rose Jr', TEST = new URLSearchParams(location.search).has('test'); const $ = s => document.querySelector(s), clamp = (x, a, b) => Math.max(a, Math.min(b, x)); const bridge = globalThis.lightningrod;
-$('#stamp').textContent = 'Last updated ' + new Date(BUILT).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' });
 class App {
   constructor() { this.state = 'load'; this.last = 0; this.left = 0; this.w = null; this.fadeV = 1; this.fadeT = 0; this.lines = []; this.bot = null; this.stepN = 0; this.unlockAll = false; }
   async boot() {

@@ -460,7 +460,4 @@ body #rk .rk-fx { outline: 3px solid #fff !important; outline-offset: 2px !impor
 @media (max-width: 600px) and (pointer: coarse) { .hud.touchmode .hud-bottom { top: 92px; } #rkNx { top: 206px !important; left: 12px !important; transform: none !important; } #rkNx div:not(:first-child) { display: none; } #rkHow { display: none !important; } .tsm { top: 96px; } }
 #hub-back { font-family: var(--f-ui) !important; }
 @media (pointer: coarse) { .title-screen.kit .credit { padding-bottom: 28px; } }
-
-/* last updated, every screen, bottom right */
-#updated { position: fixed; right: 5px; bottom: 3px; z-index: 2147483000; font: 500 8pt/1 var(--f-ui); color: rgba(255,255,255,.72); text-shadow: 0 0 2px #000, 0 1px 1px #000; pointer-events: none; white-space: nowrap; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .spin i { width: 100%; margin: 0; } }

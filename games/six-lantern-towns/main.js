@@ -1,8 +1,7 @@
 // Six Lantern Towns. Produced by Jack Orville Rose Jr
 import {Stage,QUALITY} from './gfx/stage.js'; import {Sim} from './game/sim.js'; import {Hud} from './ui/hud.js'; import {screens} from './ui/screens.js'; import {Audio6,ZONE_MUSIC} from './core/audio.js'; import {Input,DEFAULT_KEYS,DEFAULT_PAD,keyName,padName} from './core/input.js'; import * as SV from './core/save.js';
 import {T} from './data/tuning.js'; import {ZONES} from './data/zones.js'; import {ENEMIES} from './data/enemies.js'; import {UPGRADES} from './data/upgrades.js'; import {TOWNS} from './data/towns.js'; import {BADGES,PALETTES} from './data/badges.js'; import {LINES,CUES,PEOPLE,BOSS_NAMES,CREWS} from './data/story.js'; import {lamps} from './ui/screens.js';
-export const BUILD='Last updated 2026-12-25 07:23 ET';
-const $=id=>document.getElementById(id), el=$('screen'); $('stamp').textContent=BUILD;
+const $=id=>document.getElementById(id), el=$('screen');
 const deep=(a,b)=>{for(const k in b)if(b[k]&&typeof b[k]==='object'&&!Array.isArray(b[k])&&a[k])deep(a[k],b[k]);else a[k]=b[k];return a;};
 if(SV.desktop)for(const m of SV.desktop.mods()||[])try{deep(T,m.tuning||{});deep(ENEMIES,m.enemies||{});if(m.waves)for(const k in m.waves){const[z,w]=k.split('-');Object.assign(ZONES[z].waves[w],m.waves[k]);}}catch(e){console.warn('mod',e);}
 const small=matchMedia('(pointer:coarse)').matches; const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;

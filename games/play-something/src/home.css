@@ -5,7 +5,7 @@ html.ps2 body:before,html.ps2 body:after{display:none!important}
 html.ps2 .wrap{max-width:1280px!important;padding:0 20px!important;margin:0 auto!important}
 html.ps2 .wrap>*:not(#ps2){display:none!important}
 html.ps2 #ps2#ps2#ps2{display:block!important}
-html.ps2 #impgear,html.ps2 #u2top#u2top#u2top,html.ps2 #lchtop#lchtop#lchtop,html.ps2 #lastUpdateStamp,html.ps2 #jorj-credit,html.ps2 #ui50hi{display:none!important}
+html.ps2 #impgear,html.ps2 #u2top#u2top#u2top,html.ps2 #lchtop#lchtop#lchtop,html.ps2 #jorj-credit,html.ps2 #ui50hi{display:none!important}
 #ps2,#ps2 *{box-sizing:border-box}
 #ps2 button{font-family:var(--sans);cursor:pointer;-webkit-tap-highlight-color:transparent}
 #ps2 :focus-visible{outline:3px solid #ffe08a!important;outline-offset:3px!important}

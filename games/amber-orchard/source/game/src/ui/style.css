@@ -7,7 +7,6 @@
 html,body{height:100%;background:var(--tar);color:var(--cream);font:400 var(--u)/1.3 "Alegreya Sans",sans-serif;overflow:hidden;overscroll-behavior:none;font-variant-numeric:lining-nums;user-select:none;-webkit-user-select:none;touch-action:none}
 canvas#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}.playing canvas#c.nocur{cursor:none}
 #hud,#ui{position:fixed;inset:0;pointer-events:none}#ui>*{pointer-events:auto}
-#stamp{position:fixed;right:calc(6px + var(--sr));bottom:calc(3px + var(--sb));font:400 8pt/1 "Alegreya Sans",sans-serif;color:var(--cream);text-shadow:0 0 3px #000,0 1px 2px #000,0 0 6px #000;z-index:9;pointer-events:none}
 h1,h2,h3,.logo{font-family:Cinzel,serif;font-weight:700;line-height:1.08;text-wrap:balance}h1{font-size:2.5em;color:var(--honey);text-shadow:0 .04em 0 #4d1d03,0 .1em .3em #000}h2{font-size:1.6em}h3{font-size:1.15em;color:var(--honey)}
 .scr{position:absolute;inset:0 0 calc(5.4em + var(--sb));display:flex;flex-direction:column;padding:calc(1.5em + var(--st)) calc(2.4em + var(--sr)) 1em calc(2.4em + var(--sl));gap:.9em;overflow-y:auto;overflow-x:hidden;touch-action:pan-y;scrollbar-width:thin;scrollbar-color:var(--honey) transparent}
 .shade::before,.full::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none}.shade::before{background:linear-gradient(90deg,rgba(26,21,18,.88),rgba(26,21,18,.6) 30%,rgba(26,21,18,0) 52%)}.full::before{background:rgba(26,21,18,.90)}.center{align-items:center;justify-content:center;text-align:center}
