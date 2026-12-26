@@ -1,4 +1,4 @@
-// Night and Day 4K. The game keeps its own rules and runs in Godot; this draws its worlds.
+// Night and Day Remastered. The game keeps its own rules and runs in Godot; this draws its worlds.
 import * as T from 'three';
 import { UBER_V, UBER_F, DEPTH_F, FSQ_V, SKY_F, COMMON, LIGHT, NL } from './shaders.js';
 import * as FX from './fx.js';
@@ -75,7 +75,7 @@ async function begin(j) { const me = ++token; ready = false; loadP = 0; info = j
     entities(j);
     const names = layers.names; loadP = .3;
     if (!same || arr.names.length !== names.length) { makeArrays(names, endless ? 512 : Q > 1 ? 1024 : 512); await fill(arr.names, k => { if (me === token) loadP = .3 + k * .65; }); if (me !== token) return; bakeTrees(bg, bg.slot); mips(); }
-    if (!bg.group) addBg(bg); bg.group.visible = true; await useWorldLook(j.world); if (me !== token) return; far = [null, null]; loadP = 1; ready = true; warm(); if (j.next) nextWorld(j.next); } catch (e) { console.error('Night and Day 4K:', e); if (me === token) { failed = true; window.ND_FLAT && ND_FLAT(); } } }
+    if (!bg.group) addBg(bg); bg.group.visible = true; await useWorldLook(j.world); if (me !== token) return; far = [null, null]; loadP = 1; ready = true; warm(); if (j.next) nextWorld(j.next); } catch (e) { console.error('Night and Day Remastered:', e); if (me === token) { failed = true; window.ND_FLAT && ND_FLAT(); } } }
 let A_ready = null, lastEndless = false, far = [null, null]; const resetFn = layers.reset;
 const _begin = j => { layers.reset = resetFn; return begin(j); };
 function warm() { S = S || null; size(); }

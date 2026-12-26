@@ -1,5 +1,5 @@
 /* ==========================================================================
-   DOINGTIME 4K - THE POD
+   DOINGTIME REMASTERED - THE POD
    Hands the renderer everybody on this floor, then letters the picture with
    names, signs and speech.        Produced by Jack Orville Rose Jr
    ========================================================================== */

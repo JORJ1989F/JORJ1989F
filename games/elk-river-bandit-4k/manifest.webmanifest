@@ -1,6 +1,6 @@
 {
-  "name": "Elk River Bandit 4K",
-  "short_name": "River Bandit 4K",
+  "name": "Elk River Bandit Remastered",
+  "short_name": "River Bandit",
   "description": "Run, jump and spell your way down the river as a raccoon trash bandit, in realistic 3D.",
   "id": "./",
   "start_url": "./index.html?source=pwa",

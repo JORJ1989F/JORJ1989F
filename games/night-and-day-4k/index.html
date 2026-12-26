@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 
-<title>Night and Day 4K</title>
-<meta name="description" content="Night and Day rebuilt in realistic 3D, up to 4K: 24 lands under a moving sun and moon, and the same 96 levels.">
+<title>Night and Day Remastered</title>
+<meta name="description" content="Night and Day rebuilt in realistic 3D: 24 lands under a moving sun and moon, and the same 96 levels.">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
 <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, viewport-fit=cover">
@@ -35,20 +35,20 @@ p{margin:18px 0 0;font-size:clamp(17px,2.6vh,24px);color:#fff;paint-order:stroke
 <div id="still" aria-hidden="true"><img alt=""><img alt=""></div>
 <script>if (!ND_IS_FLAT) document.write('<script src="nd3d.js?v=813a5187"><\/script>'); else document.getElementById('view').remove();</script>
 <canvas id="canvas">Your browser does not support the canvas tag.</canvas>
-<div id="status" role="status" aria-label="Loading Night and Day 4K">
-  <div class="half night"><h1>Night<small>and</small>Day<small>4K</small></h1><p>Lighting the lantern</p></div>
-  <div class="half day" aria-hidden="true"><h1>Night<small>and</small>Day<small>4K</small></h1><p>Lighting the lantern</p></div>
+<div id="status" role="status" aria-label="Loading Night and Day Remastered">
+  <div class="half night"><h1>Night<small>and</small>Day</h1><p>Lighting the lantern</p></div>
+  <div class="half day" aria-hidden="true"><h1>Night<small>and</small>Day</h1><p>Lighting the lantern</p></div>
 </div>
 <script>
 // The engine (Godot 4.7.2, MIT) is stored gzip-compressed in ../inkbound/engine.bin, which the games share, and unpacked here.
-const PCK = 3317308; const SIZE = { 'index.wasm': ['../inkbound/engine.bin', 10084298], 'index.pck': ['index.pck', PCK] }, got = {};
+const PCK = 3369884; const SIZE = { 'index.wasm': ['../inkbound/engine.bin', 10084298], 'index.pck': ['index.pck', PCK] }, got = {};
 const fetch0 = window.fetch.bind(window), box = document.getElementById('status');
 const say = t => box.querySelectorAll('p').forEach(p => { p.textContent = t; });
 const show = () => box.style.setProperty('--k', Math.min(1, Object.values(got).reduce((a, b) => a + b, 0) / (10084298 + PCK) * .8 + .2 * (window.ND3D ? ND3D.progress() : 1)));
 window.fetch = async (u, o) => {
   const name = String(u.url || u).split(/[?#]/)[0].split('/').pop(), f = SIZE[name];
   if (!f) return fetch0(u, o);
-  const r = await fetch0(f[0] + (name === 'index.pck' ? '?v=35462342' : '')); if (!r.ok) throw new Error('Could not load ' + f[0] + ' (' + r.status + ')');
+  const r = await fetch0(f[0] + (name === 'index.pck' ? '?v=7f700bbf' : '')); if (!r.ok) throw new Error('Could not load ' + f[0] + ' (' + r.status + ')');
   let s = r.body.pipeThrough(new TransformStream({ transform(c, k) { got[name] = (got[name] || 0) + c.length; show(); k.enqueue(c); } }));
   if (name === 'index.wasm') s = s.pipeThrough(new DecompressionStream('gzip'));
   return new Response(s, { headers: { 'content-type': name === 'index.wasm' ? 'application/wasm' : 'application/octet-stream' } });
@@ -60,7 +60,7 @@ window.fetch = async (u, o) => {
   const engine = new Engine({ canvas: document.getElementById('canvas'), args: [], canvasResizePolicy: 2, executable: 'index', mainPack: 'index.pck', focusCanvas: true, gdextensionLibs: [], fileSizes: { 'index.pck': PCK, 'index.wasm': 39514754 } });
   const missing = Engine.getMissingFeatures({ threads: false });
   if (missing.length) say('This browser is missing: ' + missing.join(', '));
-  else engine.startGame({}).then(async () => { say('Building the land'); while (window.ND3D && !ND3D.ready()) { show(); await new Promise(r => setTimeout(r, 80)); } await new Promise(r => setTimeout(r, 120)); box.classList.add('gone'); setTimeout(() => box.remove(), 600); }, e => { console.error(e); say('Night and Day 4K could not start: ' + (e.message || e)); });
+  else engine.startGame({}).then(async () => { say('Building the land'); while (window.ND3D && !ND3D.ready()) { show(); await new Promise(r => setTimeout(r, 80)); } await new Promise(r => setTimeout(r, 120)); box.classList.add('gone'); setTimeout(() => box.remove(), 600); }, e => { console.error(e); say('Night and Day Remastered could not start: ' + (e.message || e)); });
 }
 </script>
 </body>

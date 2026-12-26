@@ -1,4 +1,4 @@
-/* Plush Valley 4K: starts the 3D engine and hands the game a small set of drawing calls. Produced by Jack Orville Rose Jr. */
+/* Plush Valley Remastered: starts the 3D engine and hands the game a small set of drawing calls. Produced by Jack Orville Rose Jr. */
 import { THREE, V3, U, Q, M, TAU, Proto, allLoaded, onProgress, clamp, lerp, sstep, col, tx, h2 } from './kit.js';
 import { Post } from './post.js';
 import { loadGround } from './land.js';

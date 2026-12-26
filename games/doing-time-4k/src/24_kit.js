@@ -1,5 +1,5 @@
 /* ==========================================================================
-   DOINGTIME 4K - THE KIT
+   DOINGTIME REMASTERED - THE KIT
    Everything that does not move is built from these shapes: rounded boxes,
    pipes, turned metal, cushions and lettering. One material draws them all
    from photographed surfaces, with worn edges, grime, waxed floors and the

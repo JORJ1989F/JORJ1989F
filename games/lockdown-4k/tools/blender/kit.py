@@ -1,4 +1,4 @@
-# LockDown 4K sprite kit: a small Blender toolbox. 1 Blender unit = 1 game unit (about 4 cm). x right, y away from the viewer, z up.
+# LockDown Remastered sprite kit: a small Blender toolbox. 1 Blender unit = 1 game unit (about 4 cm). x right, y away from the viewer, z up.
 import bpy, bmesh, math, os, sys, random, json, time
 from mathutils import Vector, Matrix, Euler
 R='/home/claude/start/games/'; TX=R+'bedlam-99/tx/'; DM=R+'dead-mile/surf/'; SL=R+'seven-lanterns/assets/tex/'; WK=R+'wanderkith/surf/'; CH=R+'cardboard-hero/tex/'

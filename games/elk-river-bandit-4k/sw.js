@@ -1,6 +1,6 @@
-/* Elk River Bandit 4K, offline. The program is fetched fresh when there is a connection; pictures, models and songs are kept once seen.
+/* Elk River Bandit Remastered, offline. The program is fetched fresh when there is a connection; pictures, models and songs are kept once seen.
    Raise VERSION when a picture, model or song changes. */
-const VERSION="4.0.1",CACHE="rb4k-"+VERSION;
+const VERSION="4.0.2",CACHE="rb4k-"+VERSION;
 const CORE=["./","index.html","style.css","launch.css","app.js","launch.js","config.js","version.js","manifest.webmanifest","fonts/display.woff2",
 "gfx/start.js","gfx/engine.js","gfx/actors.js","gfx/air.js","gfx/base.js","gfx/beast.js","gfx/kit.js","gfx/land.js","gfx/maps.js","gfx/mats.js","gfx/people.js","gfx/post.js","gfx/props.js","gfx/rooms.js","gfx/sights.js","gfx/sky.js","gfx/stage.js","gfx/water.js","gfx/world.js",
 "vendor/three.module.js","vendor/three.core.js","vendor/addons/loaders/GLTFLoader.js","vendor/addons/utils/BufferGeometryUtils.js","vendor/addons/utils/SkeletonUtils.js","icons/icon-192.png","icons/favicon-32.png"];

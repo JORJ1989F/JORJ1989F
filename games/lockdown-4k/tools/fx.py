@@ -1,4 +1,4 @@
-# flames, smoke and skies for LockDown 4K -> gfx/
+# flames, smoke and skies for LockDown Remastered -> gfx/
 import numpy as np, cv2, os, sys
 from PIL import Image
 G='/home/claude/start/games/lockdown-4k/gfx/'; SKY='/home/claude/start/games/wanderkith/surf/'

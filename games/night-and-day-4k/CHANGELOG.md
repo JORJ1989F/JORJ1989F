@@ -1,4 +1,4 @@
-# Night and Day 4K changelog
+# Night and Day Remastered changelog
 
 ## 1.0 (Dec 24, 2026)
 

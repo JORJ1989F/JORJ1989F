@@ -1,4 +1,4 @@
-/* Pew!-Pew! 4K - the camera, the lights and the bridge from the game's rules to the 3D picture.
+/* Pew!-Pew! Remastered - the camera, the lights and the bridge from the game's rules to the 3D picture.
    The game still thinks in a flat 1280 x 720 arena; this file reads its state every frame and never changes it. */
 import * as THREE from 'three';
 import { Core } from './core.js';

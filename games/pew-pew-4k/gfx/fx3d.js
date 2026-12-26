@@ -1,4 +1,4 @@
-/* Pew!-Pew! 4K - fire, smoke, sparks, debris, light and energy bolts.
+/* Pew!-Pew! Remastered - fire, smoke, sparks, debris, light and energy bolts.
    Fx3 answers the same calls the game already makes (emit, burst, ring, confetti...), so every rule and timing stays the same. */
 import * as THREE from 'three';
 import { SETS, onRebake } from './materials.js';

@@ -1,4 +1,4 @@
-/* Pew!-Pew! 4K - the game. Produced by Jack Orville Rose Jr.
+/* Pew!-Pew! Remastered - the game. Produced by Jack Orville Rose Jr.
    Rules, battlers, arenas, AI, modes and sound come from Pew!-Pew! 4.0; the drawing is now done in 3D by gfx/view.js.
    This file owns the 2D layer on top: menus, scoreboard, bars and touch controls. */
 import { raceScenes } from './race/ui.js';
@@ -8,7 +8,7 @@ export function boot(view) {
 /* =====================================================================
    1. CONSTANTS, UTILITIES, EVENT BUS, TWEENS, SAVE SYSTEM
    ===================================================================== */
-const VERSION = '7.0.0 4K';
+const VERSION = '7.0.0';
 const DEBUG = /[?&]debug/.test(location.search);
 const WW = 1280, WH = 720;            // arena world size
 const TICK = 1 / 60, TAU = Math.PI * 2;

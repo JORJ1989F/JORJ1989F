@@ -1,5 +1,5 @@
 /* ==========================================================================
-   SECTION 56: LOCKDOWN 4K - THE BLOCK FROM THE STREET, CUTSCENES, THE LONG WALK
+   SECTION 56: LOCKDOWN REMASTERED - THE BLOCK FROM THE STREET, CUTSCENES, THE LONG WALK
    ========================================================================== */
 Object.assign(Real, {
   /* a light that suits a scene with no lamps of its own */

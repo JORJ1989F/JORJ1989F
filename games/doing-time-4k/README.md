@@ -1,4 +1,4 @@
-# DoingTime 4K
+# DoingTime Remastered
 
 Produced by Jack Orville Rose Jr
 

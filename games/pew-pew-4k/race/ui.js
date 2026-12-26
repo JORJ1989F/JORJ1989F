@@ -1,4 +1,4 @@
-/* Pew!-Pew! 4K racing - the screens: picking a race, driving it, the finish and the cup table. Uses the game's own menus, sounds and saves. */
+/* Pew!-Pew! Remastered racing - the screens: picking a race, driving it, the finish and the cup table. Uses the game's own menus, sounds and saves. */
 import { Track, wrapA } from './track.js';
 import { COURSES, CUPS, courseById } from './courses.js';
 import { Race, LEVELS, POINTS, ITEMS, LAPS } from './sim.js';

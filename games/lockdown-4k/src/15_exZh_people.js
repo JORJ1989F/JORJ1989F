@@ -1,5 +1,5 @@
 /* ==========================================================================
-   SECTION 51: LOCKDOWN 4K - PEOPLE
+   SECTION 51: LOCKDOWN REMASTERED - PEOPLE
    Everyone is a real 3D figure: a MakeHuman body with clothes, painted skin
    and a face that blinks, talks, smiles and worries. The figures are posed
    from the same rig channels as before (stride, knees, elbows, lean, jaw),

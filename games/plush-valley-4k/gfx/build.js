@@ -1,4 +1,4 @@
-/* Plush Valley 4K: houses, shops, farm buildings, furniture and everything you can place. Produced by Jack Orville Rose Jr. */
+/* Plush Valley Remastered: houses, shops, farm buildings, furniture and everything you can place. Produced by Jack Orville Rose Jr. */
 import { THREE, V3, U, TAU, NOISE, B, M, proto, mat, glow, enh, tx, rng, h2, fbm, lerp, clamp, leafGeo, col } from './kit.js';
 import { Leaves, leafMat, rosette, gourd, boulderGeo } from './nature.js';
 import { shape, tool, bale, heartShape } from './items.js';

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   DOINGTIME 4K - WHERE THE CAMERAS STAND        Produced by Jack Orville Rose Jr
+   DOINGTIME REMASTERED - WHERE THE CAMERAS STAND        Produced by Jack Orville Rose Jr
    ========================================================================== */
 /* where the cameras stand now that there are walls to respect */
 (() => {

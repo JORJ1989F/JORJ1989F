@@ -1,4 +1,4 @@
-/* Pew!-Pew! 4K racing - ten courses. pts: [x, z, height, { w half width, v: [left, right] verge, e: [left, right] edges, surf, tun, bridge, bank }].
+/* Pew!-Pew! Remastered racing - ten courses. pts: [x, z, height, { w half width, v: [left, right] verge, e: [left, right] edges, surf, tun, bridge, bank }].
    Options stay on until a later point changes w, v or e; surf, tun, bridge and bank belong to the stretch that starts at their point.
    Places along the lap: a share of it (0 to 1), or [point, metres after it]. */
 export const COURSES = [

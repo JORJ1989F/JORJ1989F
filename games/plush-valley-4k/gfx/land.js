@@ -1,4 +1,4 @@
-/* Plush Valley 4K: ground, water, grass, sky and light. Produced by Jack Orville Rose Jr. */
+/* Plush Valley Remastered: ground, water, grass, sky and light. Produced by Jack Orville Rose Jr. */
 import { THREE, V3, U, Q, TAU, NOISE, clamp, lerp, sstep, h2, rng, vnoise, fbm, tx, enh, pixels, track, mat, B } from './kit.js';
 export const T = { GRASS: 0, PATH: 1, WATER: 2, SAND: 3, WOOD: 4, CAVE: 5, WALL: 6, BRIDGE: 7, HEDGE: 8, COBBLE: 9, FIELD: 10, TILE: 11, RUG: 12, DEEP: 13 };
 const LAY = ['grass', 'dirt', 'sand', 'cobble', 'field', 'litter', 'snow', 'rock', 'moss', 'pebble'];

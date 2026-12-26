@@ -2299,7 +2299,7 @@
     "bg": "#8f2f1f",
     "ink": "#f6e9cf",
     "font": "../games/dab-4k/fonts/caveat-latin-700-normal.woff2",
-    "size": 1.2
+    "size": 0.73
    },
    "hero": "../games/dab-4k/art/hero.jpg",
    "shots": [
@@ -2801,7 +2801,7 @@
     "bg": "#8a3f1a",
     "ink": "#ffd48a",
     "font": "../games/desert-drift-4k/fonts/barlow-condensed-latin-800-italic.woff2",
-    "size": 1.35
+    "size": 1.09
    },
    "hero": "../games/desert-drift-4k/art/hero.jpg",
    "shots": [
@@ -3068,7 +3068,8 @@
    "spine": {
     "bg": "#1c2026",
     "ink": "#f0a53c",
-    "font": "../games/acceptable-losses/fonts/saira-stencil-one-latin-400-normal.woff2"
+    "font": "../games/acceptable-losses/fonts/saira-stencil-one-latin-400-normal.woff2",
+    "size": 0.9
    },
    "about": [
     "A judge gives you a year. You serve it across five jails with ninety-nine other people who all have names, tempers and opinions about soup. Work a job, take classes, trade ramen, play War, write home, go before the parole board, and be in your cell when the doors roll.",
@@ -3277,7 +3278,7 @@
     "bg": "#17261c",
     "ink": "#ffcf6a",
     "font": "../games/elk-river-bandit-4k/fonts/display.woff2",
-    "size": 1.25
+    "size": 1.03
    },
    "hero": "../games/elk-river-bandit-4k/art/hero.jpg",
    "shots": [
@@ -6315,7 +6316,8 @@
    "cover": "../games/inkbound-4k/art/cover.jpg",
    "spine": {
     "bg": "#18369c",
-    "ink": "#fbf4e4"
+    "ink": "#fbf4e4",
+    "size": 0.98
    },
    "hero": "../games/inkbound-4k/art/hero.jpg",
    "shots": [
@@ -7881,7 +7883,7 @@
    "spine": {
     "bg": "#1d2233",
     "ink": "#ffc27a",
-    "size": 1.3
+    "size": 0.99
    },
    "hero": "../games/lockdown-4k/art/hero.jpg",
    "shots": [
@@ -8694,7 +8696,8 @@
    "spine": {
     "bg": "#14182f",
     "ink": "#f0c25a",
-    "font": "../games/night-and-day-4k/fonts/caprasimo.woff2"
+    "font": "../games/night-and-day-4k/fonts/caprasimo.woff2",
+    "size": 0.81
    },
    "hero": "../games/night-and-day-4k/art/hero.jpg",
    "shots": [
@@ -10228,7 +10231,7 @@
     "bg": "#14171d",
     "ink": "#6fb6ff",
     "font": "../games/pew-pew-4k/fonts/display.woff2",
-    "size": 1.35
+    "size": 1.05
    },
    "hero": "../games/pew-pew-4k/art/hero.jpg",
    "shots": [
@@ -10406,7 +10409,7 @@
     "font": "../games/play-something/src/slab.woff2"
    },
    "about": [
-    "Solitaire, sudoku, chess, poker, roulette, dice, word games, quizzes, memory tests, math drills and a full arcade, all in one page that also works offline. The 47 card games are played on a 3D table with a real casino deck and clay chips, sharp enough for a 4K screen. The jewel game has gems cut facet by facet and lit in real time, with 200 play-tested levels. Mahjong Solitaire is stacked in real tiles with engraved faces, and Mancala is played with glass stones on a carved wooden board. Chess, Checkers and Chinese Checkers have solid 3D pieces you can tap or drag. Sudoku, Word Search and all 25 Brain Teasers are real objects too: wooden and ivory tiles, glass bulbs and tubes, marbles, copper pipes and brick walls. The other 15 board games have solid boards and pieces as well, from the falling discs of Four Drop to the ladders, snakes and rolling dice. All 25 dice games are played with real tumbling dice in lined wooden trays, with leather cups, chips, score sheets and beetles to build. The 20 reflex games have furry moles, dart targets, a typewriter, a drum, brass scales, a crane and model cars on a real road. Every game has a realistic look, from felt, wood and slate to modelled ducks, cars and spaceships.",
+    "Solitaire, sudoku, chess, poker, roulette, dice, word games, quizzes, memory tests, math drills and a full arcade, all in one page that also works offline. The 47 card games are played on a 3D table with a real casino deck and clay chips. The jewel game has gems cut facet by facet and lit in real time, with 200 play-tested levels. Mahjong Solitaire is stacked in real tiles with engraved faces, and Mancala is played with glass stones on a carved wooden board. Chess, Checkers and Chinese Checkers have solid 3D pieces you can tap or drag. Sudoku, Word Search and all 25 Brain Teasers are real objects too: wooden and ivory tiles, glass bulbs and tubes, marbles, copper pipes and brick walls. The other 15 board games have solid boards and pieces as well, from the falling discs of Four Drop to the ladders, snakes and rolling dice. All 25 dice games are played with real tumbling dice in lined wooden trays, with leather cups, chips, score sheets and beetles to build. The 20 reflex games have furry moles, dart targets, a typewriter, a drum, brass scales, a crane and model cars on a real road. Every game has a realistic look, from felt, wood and slate to modelled ducks, cars and spaceships.",
     "Can't decide? Pick a mood, such as quick, thinky or relaxing, and get dealt three games to choose from. Three quests a day and every win add points to your level.",
     "Casino games use pretend chips. There is no real money, no sign-up and no ads, and saves stay on your device."
    ],
@@ -10568,7 +10571,8 @@
    "spine": {
     "bg": "#4f7a3a",
     "ink": "#fff4df",
-    "font": "../games/plush-valley-4k/fonts/gluten-800.woff2"
+    "font": "../games/plush-valley-4k/fonts/gluten-800.woff2",
+    "size": 0.81
    },
    "hero": "../games/plush-valley-4k/art/hero.jpg",
    "shots": [

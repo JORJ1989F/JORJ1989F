@@ -1,4 +1,4 @@
-/* Plush Valley 4K: every item as a small model. Used in the world, in paws and for the menu pictures. Produced by Jack Orville Rose Jr. */
+/* Plush Valley Remastered: every item as a small model. Used in the world, in paws and for the menu pictures. Produced by Jack Orville Rose Jr. */
 import { THREE, V3, TAU, B, M, proto, mat, glow, rng, h2, fbm, lerp, clamp, leafGeo, col } from './kit.js';
 import { gourd, rosette } from './nature.js';
 const cap = (b, m, x, y, z, r, c) => b.sph(m, r, x, y, z, { c, seg: 12 });

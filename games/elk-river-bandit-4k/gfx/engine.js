@@ -1,4 +1,4 @@
-/* Elk River Bandit 4K: reads the rules every frame and shows them as a real place. Produced by Jack Orville Rose Jr. */
+/* Elk River Bandit Remastered: reads the rules every frame and shows them as a real place. Produced by Jack Orville Rose Jr. */
 import { THREE, AIR, TAU, clamp, lerp, sstep, damp, hash } from './base.js';
 import { Stage, QUAL } from './stage.js'; import { World } from './world.js'; import { Weather } from './air.js'; import { riverMap, forestMap, platMap, roomMap, introMap } from './maps.js';
 import { Cast, Fx, warm, body, defOf, PEOPLE, THINGS } from './actors.js'; import { loadProps, proto } from './props.js'; import { Beast, G as BG } from './beast.js'; import { texReady, BASE } from './mats.js'; import { PUSH } from './land.js'; import { Room, Opening } from './rooms.js'; import { loadPerson } from './people.js';

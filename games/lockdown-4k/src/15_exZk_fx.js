@@ -1,5 +1,5 @@
 /* ==========================================================================
-   SECTION 54: LOCKDOWN 4K - SMOKE, STEAM, SPARKS AND WEATHER
+   SECTION 54: LOCKDOWN REMASTERED - SMOKE, STEAM, SPARKS AND WEATHER
    ========================================================================== */
 const FxReal = {
   puff(ctx, x, y, r, a, k, dark) { const im = Real.img('smoke'); if (!im) return false; ctx.globalAlpha = clamp(a, 0, 1); ctx.drawImage(im, (k & 3) * 256 + 1, dark ? 257 : 1, 254, 254, x - r, y - r, r * 2, r * 2); ctx.globalAlpha = 1; return true; },

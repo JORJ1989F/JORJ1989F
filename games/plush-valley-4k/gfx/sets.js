@@ -1,4 +1,4 @@
-/* Plush Valley 4K: festival grounds, story set-pieces, the title view and cutscene stages. Produced by Jack Orville Rose Jr. */
+/* Plush Valley Remastered: festival grounds, story set-pieces, the title view and cutscene stages. Produced by Jack Orville Rose Jr. */
 import { THREE, V3, U, TAU, B, M, proto, mat, glow, rng, h2, lerp, clamp, col, leafGeo } from './kit.js';
 import { T } from './land.js';
 import * as N from './nature.js';

@@ -1,4 +1,4 @@
-/* Desert Drift 4K: ties the rules, the picture, the sound and the menus together. Produced by Jack Orville Rose Jr. */
+/* Desert Drift Remastered: ties the rules, the picture, the sound and the menus together. Produced by Jack Orville Rose Jr. */
 import { THREE } from './core.js'; import { World } from './world.js'; import { TRACKS } from './data.js'; import { Race } from './race.js'; import { Rig, VIEWS } from './cameras.js'; import { CarView } from './carview.js'; import { Car } from './car.js'; import * as V from './save.js'; import * as I from './input.js'; import * as Au from './audio.js'; import { ui, touchPads } from './ui.js';
 const S = V.S, el = id => document.getElementById(id), STEP = 1 / 60, SIZES = { auto: [3840, 2160], 720: [1280, 720], 1080: [1920, 1080], 1440: [2560, 1440], 2160: [3840, 2160] }, LEVELS = ['low', 'medium', 'high', 'ultra'];
 let w, rig, race, paused = false, last = 0, acc = 0, fps = 60, room = null, roomToken = 0, busy = false, level = 'high', started = false;

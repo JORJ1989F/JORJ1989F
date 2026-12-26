@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 
-<title>Inkbound 4K</title>
-<meta name="description" content="Inkbound remade with realistic 3D-rendered art up to 4K: draw your own platforms with ink that drips away.">
+<title>Inkbound Remastered</title>
+<meta name="description" content="Inkbound remade with realistic 3D-rendered art: draw your own platforms with ink that drips away.">
 <link rel="icon" href="icon.png">
 <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
 <meta name="author" content="Jack Orville Rose Jr">
@@ -38,7 +38,7 @@ if (inkLook.get() === '2d') document.write('<script src="../shared/truelight.js"
 <div id="status"><img id="drop" src="icon.png" alt=""><div id="msg">Filling the pen…</div><div id="bar"><div id="fill"></div></div><div style="font-size:16px">Produced by Jack Orville Rose Jr</div></div>
 <script>
 // The engine (Godot 4.7.2, MIT) is stored gzip-compressed in ../inkbound/engine.bin and unpacked here.
-const PCK = inkLook.get() === '2d' ? ['index2d.pck?v=b6ab5bac', 6842640] : ['index.pck?v=1dfa12aa', 6861400];
+const PCK = inkLook.get() === '2d' ? ['index2d.pck?v=bb71ec96', 6864224] : ['index.pck?v=338c03b2', 6887576];
 const SIZE = { 'index.wasm': ['../inkbound/engine.bin', 10084298], 'index.pck': PCK }, got = {};
 const fetch0 = window.fetch.bind(window), fill = document.getElementById('fill'), msg = document.getElementById('msg');
 const show = () => { fill.style.width = Math.min(100, Object.values(got).reduce((a, b) => a + b, 0) / (10084298 + PCK[1]) * 100) + '%'; };
@@ -57,7 +57,7 @@ window.fetch = async (u, o) => {
   const engine = new Engine({ args: [], canvasResizePolicy: 2, executable: 'index', mainPack: 'index.pck', focusCanvas: true, gdextensionLibs: [], fileSizes: { 'index.pck': PCK[1], 'index.wasm': 39514754 } });
   const missing = Engine.getMissingFeatures({ threads: false });
   if (missing.length) msg.textContent = 'This browser is missing: ' + missing.join(', ');
-  else engine.startGame({}).then(() => document.getElementById('status').remove(), e => { console.error(e); msg.textContent = 'Inkbound 4K could not start: ' + (e.message || e); });
+  else engine.startGame({}).then(() => document.getElementById('status').remove(), e => { console.error(e); msg.textContent = 'Inkbound Remastered could not start: ' + (e.message || e); });
 }
 </script>
 </body>

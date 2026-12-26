@@ -1,5 +1,5 @@
 /* ==========================================================================
-   DOINGTIME 4K - THE YARD
+   DOINGTIME REMASTERED - THE YARD
    Open sky, worn grass, a rubber track, iron, half a court, two towers and a
    double fence, with a town, trees and hills on the far side of it.
    Produced by Jack Orville Rose Jr

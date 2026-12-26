@@ -1,6 +1,6 @@
 {
- "name": "Pew!-Pew! 4K",
- "short_name": "Pew!-Pew! 4K",
+ "name": "Pew!-Pew! Remastered",
+ "short_name": "Pew!-Pew! Remastered",
  "start_url": "./index.html",
  "scope": "./",
  "display": "standalone",

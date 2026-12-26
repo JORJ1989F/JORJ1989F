@@ -1,4 +1,4 @@
-/* Desert Drift 4K. Produced by Jack Orville Rose Jr. */
+/* Desert Drift Remastered. Produced by Jack Orville Rose Jr. */
 @font-face{font-family:DDDisplay;src:url(fonts/barlow-condensed-latin-800-italic.woff2) format("woff2");font-weight:800;font-style:italic;font-display:block}
 @font-face{font-family:DDCond;src:url(fonts/barlow-condensed-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:block}
 @font-face{font-family:DDText;src:url(fonts/barlow-semi-condensed-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:block}
@@ -6,7 +6,7 @@
 :root{--sand:#ffc35c;--ink:#fff8ec;--dim:#d9c9b0;--night:#1a120b;--red:#ff5a3c;--ok:#a7e26b;--u:clamp(12px,min(1.05vw,1.9vh),30px);--st:env(safe-area-inset-top,0px);--sl:env(safe-area-inset-left,0px);--sr:env(safe-area-inset-right,0px);--sb:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--night);color:var(--ink);overflow:hidden;overscroll-behavior:none;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;font:500 calc(var(--u)*1.15)/1.4 DDText,"Arial Narrow",sans-serif}
 #gl{position:fixed;inset:0;width:100%;height:100%;display:block;outline:none}#ui{position:fixed;inset:0;pointer-events:none}
-.logo{font:italic 800 calc(var(--u)*7.2)/.82 DDDisplay,Impact,sans-serif;letter-spacing:-.012em;text-transform:uppercase;color:var(--ink);display:block;text-shadow:0 .03em .3em rgba(30,14,2,.45)}.logo i{color:var(--sand);font-size:.42em;margin-left:.22em;vertical-align:.86em;letter-spacing:0}
+.logo{font:italic 800 calc(var(--u)*7.2)/.82 DDDisplay,Impact,sans-serif;letter-spacing:-.012em;text-transform:uppercase;color:var(--ink);display:block;text-shadow:0 .03em .3em rgba(30,14,2,.45)}
 button{font:inherit;color:inherit}
 .scr{position:absolute;inset:0;pointer-events:auto;display:none;opacity:0;transition:opacity .28s}.scr.on{display:block;opacity:1}
 .b{appearance:none;border:0;background:rgba(26,16,8,.62);color:var(--ink);font:700 calc(var(--u)*1.75)/1 DDCond,sans-serif;letter-spacing:.015em;padding:.62em 1.05em .66em;min-height:44px;text-align:left;cursor:pointer;border-radius:3px;transition:background .12s,color .12s,transform .12s}

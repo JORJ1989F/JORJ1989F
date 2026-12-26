@@ -1,4 +1,4 @@
-# LockDown 4K: shapes, dresses and paints every person in the game from the CC0 MakeHuman base mesh and wardrobe
+# LockDown Remastered: shapes, dresses and paints every person in the game from the CC0 MakeHuman base mesh and wardrobe
 import os; os.environ.setdefault('MH','./work/dl/mh/makehuman/data'); os.environ.setdefault('MHA','./work/dl/ara/package/assets')
 import bakery; import bakery as B
 from bakery import *

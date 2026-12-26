@@ -1,4 +1,4 @@
-/* Plush Valley 4K: furniture, village props, machines and buildables. Origin: middle of the tile's south edge. Produced by Jack Orville Rose Jr. */
+/* Plush Valley Remastered: furniture, village props, machines and buildables. Origin: middle of the tile's south edge. Produced by Jack Orville Rose Jr. */
 import { THREE, V3, U, TAU, B, M, proto, mat, glow, rng, h2, fbm, lerp, clamp, leafGeo, col } from './kit.js';
 import { Leaves, leafMat, rosette, gourd, boulderGeo, scan } from './nature.js';
 import { shape, tool, bale, heartShape, starProto } from './items.js';

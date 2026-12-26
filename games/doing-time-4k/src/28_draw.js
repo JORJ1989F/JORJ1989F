@@ -1,5 +1,5 @@
 /* ==========================================================================
-   DOINGTIME 4K - DRAWING IT
+   DOINGTIME REMASTERED - DRAWING IT
    One pass for every camera that stands in the world: the light of the room,
    soft shadows under people, the waxed floor's reflection, the haze in the
    air, then shade in the corners, glare and film. Up to 3840 x 2160.

@@ -1,4 +1,4 @@
-/* Pew!-Pew! 4K racing - what stands beside the road on each of the ten courses. */
+/* Pew!-Pew! Remastered racing - what stands beside the road on each of the ten courses. */
 import * as THREE from 'three';
 import { rbox, cyl, pipe, ball, torus, lathe, ext, crease, tube, PI, TAU } from '../gfx/kit.js';
 import { CONT, rockGeo, fbm3 } from '../gfx/cover.js';

@@ -1,4 +1,4 @@
-/* Plush Valley 4K: the cast. Stuffed toys with real pile: layered fur shells over a soft body, button eyes, stitched mouths, hats and tools.
+/* Plush Valley Remastered: the cast. Stuffed toys with real pile: layered fur shells over a soft body, button eyes, stitched mouths, hats and tools.
    Produced by Jack Orville Rose Jr. */
 import { THREE, V3, U, Q, TAU, B, M, proto, mat, glow, tx, rng, h2, lerp, clamp, sstep, leafGeo, col } from './kit.js';
 import { toolProto, itemProto } from './props.js';

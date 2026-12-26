@@ -1,6 +1,6 @@
 /* =====================================================================
    PLUSH VALLEY — a cozy felt-and-thread farming story.
-   4K edition: the same game with its picture rebuilt in 3D (see gfx/). Sound and music are generated.
+   The same game with its picture rebuilt in 3D (see gfx/). Sound and music are generated.
    Sections: CONFIG & UTILS / DATA TABLES / ENGINE (events, input, audio,
    save, tween, particles) / DRAWING / WORLD & TILES / ENTITIES & AI /
    SYSTEMS (time, farming, director, story, economy, fishing) / UI /
@@ -13,7 +13,7 @@ window.__mmPlaying = function () { return (game.sceneName === 'world' && game.wo
 /* =====================================================================
    SECTION: CONFIG & UTILS
    ===================================================================== */
-const VERSION = '4K 3.1';
+const VERSION = '3.1';
 let VIEW_W = 960;
 const VIEW_H = 540, TILE = 32;
 /* ----- play-area zoom (V key, or ZOOM on the phone controller) ----- */
@@ -3909,7 +3909,7 @@ class SettingsScene extends Scene {
 }
 /* ---------- Credits (plushies dance), with the post-credits stinger ---------- */
 class CreditsScene extends Scene {
-  enter(arg) { this.arg = arg || {}; this.t = 0; this.stung = false; game.audio.setMusic('victory'); this.lines = ['PLUSH VALLEY', '', 'Produced by', 'Jack Orville Rose Jr', '', '4K edition', 'Every map, plushie and turnip rebuilt in 3D', '', 'With thanks to', 'three.js (3D engine)', 'Poly Haven and ambientCG (surfaces and scans, CC0)', 'EZ-Tree by Daniel Greenheck (leaves)', '', 'Starring', ...VILLAGERS.map(v => v.name), '', 'Playable plushies', ...CHARACTERS.slice(0, 8).map(c => c.name), '', 'Special thanks', 'The Sleeping Giant (for snoring responsibly)', 'The tiny mouse with the sign', 'Every dust bunny that said "boing"', '', 'Thank you for playing!', 'The farm goes on...']; }
+  enter(arg) { this.arg = arg || {}; this.t = 0; this.stung = false; game.audio.setMusic('victory'); this.lines = ['PLUSH VALLEY', '', 'Produced by', 'Jack Orville Rose Jr', '', 'Every map, plushie and turnip rebuilt in 3D', '', 'With thanks to', 'three.js (3D engine)', 'Poly Haven and ambientCG (surfaces and scans, CC0)', 'EZ-Tree by Daniel Greenheck (leaves)', '', 'Starring', ...VILLAGERS.map(v => v.name), '', 'Playable plushies', ...CHARACTERS.slice(0, 8).map(c => c.name), '', 'Special thanks', 'The Sleeping Giant (for snoring responsibly)', 'The tiny mouse with the sign', 'Every dust bunny that said "boing"', '', 'Thank you for playing!', 'The farm goes on...']; }
   update(dt, m) { this.t += dt; if (m.back || m.ok || this.t > this.lines.length * 1.1 + 6) { if (this.arg.stinger && !this.stung) { this.stung = true; game.playCutscenes(['stinger'], () => (this.arg.back ? this.arg.back() : game.setScene('title'))); return; } if (!this.stung) { if (this.arg.back) this.arg.back(); else game.setScene('title'); } } }
   render(ctx) { ctx.fillStyle = PAL.navy; ctx.fillRect(0, 0, VIEW_W, VIEW_H); for (let i = 0; i < 40; i++) drawStar(ctx, hash2(i, 3) * VIEW_W, hash2(i, 4) * VIEW_H, 1.5 + Math.sin(game.time * 2 + i), '#fff', 0);
     this.lines.forEach((l, i) => { const y = VIEW_H + 40 + i * 40 - this.t * 40; if (y < -40 || y > VIEW_H + 40) return; drawText(ctx, l, VIEW_W / 2, y, { size: i === 0 ? 40 : l && this.lines[i - 1] === '' ? 20 : 16, align: 'center', col: i === 0 ? PAL.tomato : PAL.cream }); });

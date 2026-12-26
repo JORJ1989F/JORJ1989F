@@ -1,4 +1,4 @@
-/* Pew!-Pew! 4K - photographed surfaces (Poly Haven and ambientCG, CC0).
+/* Pew!-Pew! Remastered - photographed surfaces (Poly Haven and ambientCG, CC0).
    Each one is two small pictures, colour and relief. They are turned on the graphics card into the same two maps the rest of the
    game uses, loaded when an arena needs them, and dropped again when nobody does. */
 import * as THREE from 'three';

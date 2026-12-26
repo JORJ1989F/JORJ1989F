@@ -1,4 +1,4 @@
-# DoingTime 4K: gathers the photographed surfaces the maps are built from, evens them out so that they can be
+# DoingTime Remastered: gathers the photographed surfaces the maps are built from, evens them out so that they can be
 # tinted, and packs colour + (normal x, normal y, roughness). Sources are CC0, from Poly Haven and ambientCG.
 import sys,os,numpy as np,cv2; from PIL import Image
 sys.path.insert(0,'/home/claude/work/ppl'); from pack4k import pack

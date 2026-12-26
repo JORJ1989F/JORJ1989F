@@ -1,4 +1,4 @@
-/* Elk River Bandit 4K — launch layer: settings, downloads, stats, achievements, offline, backups. */
+/* Elk River Bandit Remastered — launch layer: settings, downloads, stats, achievements, offline, backups. */
 (function(){
 "use strict";
 var CFG=window.ERB_CONFIG||{repo:"",siteUrl:""},VER=window.ERB_VERSION||"1.0.0",BUILD=window.ERB_BUILD||"";
@@ -141,10 +141,10 @@ function isStandalone(){return navigator.standalone===true||(window.matchMedia&&
 /* ---------- install / share / update ---------- */
 var deferred=null;
 addEventListener("beforeinstallprompt",function(e){e.preventDefault();deferred=e;$("#bInstall").hidden=false});
-addEventListener("appinstalled",function(){deferred=null;$("#bInstall").hidden=true;toast("📲 Installed! Find Elk River Bandit 4K on your home screen.")});
+addEventListener("appinstalled",function(){deferred=null;$("#bInstall").hidden=true;toast("📲 Installed! Find Elk River Bandit Remastered on your home screen.")});
 $("#bInstall").onclick=function(){if(deferred){deferred.prompt();deferred.userChoice.then(function(){deferred=null;$("#bInstall").hidden=true})}else toast("Tap the Share button, then “Add to Home Screen”.",null,null,7000)};
 $("#bShare").onclick=function(){var url=CFG.siteUrl||location.href;
-  if(navigator.share)navigator.share({title:"Elk River Bandit 4K",text:"Run, jump and spell your way down the river!",url:url}).catch(function(){});
+  if(navigator.share)navigator.share({title:"Elk River Bandit Remastered",text:"Run, jump and spell your way down the river!",url:url}).catch(function(){});
   else if(navigator.clipboard)navigator.clipboard.writeText(url).then(function(){toast("🔗 Link copied")},function(){toast(url)});else toast(url)};
 var swReg=null;
 if(!isNative&&"serviceWorker" in navigator&&(location.protocol==="https:"||location.hostname==="localhost"||location.hostname==="127.0.0.1")){
@@ -184,7 +184,7 @@ addEventListener("error",function(e){errors.push(new Date().toISOString().slice(
 addEventListener("unhandledrejection",function(e){errors.push("promise: "+(e.reason&&e.reason.message||e.reason));if(errors.length>15)errors.shift()});
 function diagText(){
   var n=0,b=0;try{n=Object.keys(localStorage).filter(mine).length;Object.keys(localStorage).filter(mine).forEach(function(k){b+=k.length+localStorage.getItem(k).length})}catch(e){}
-  return["Elk River Bandit 4K v"+VER+(BUILD?" ("+BUILD+")":""),"Platform: "+plat()+(isNative?" (app)":isStandalone()?" (installed)":" (browser)"),"Online: "+navigator.onLine,"Offline cache: "+(("serviceWorker" in navigator&&navigator.serviceWorker.controller)?"active":"off"),
+  return["Elk River Bandit Remastered v"+VER+(BUILD?" ("+BUILD+")":""),"Platform: "+plat()+(isNative?" (app)":isStandalone()?" (installed)":" (browser)"),"Online: "+navigator.onLine,"Offline cache: "+(("serviceWorker" in navigator&&navigator.serviceWorker.controller)?"active":"off"),
    "Storage works: "+storeOK+" ("+n+" items, ~"+Math.round(b/1024)+" KB)","Screen: "+innerWidth+"x"+innerHeight+" @"+(window.devicePixelRatio||1)+"x","Game state: "+api.state(),"Picture: "+(window.erb3d&&erb3d.about?erb3d.about():"not started"),"Browser: "+navigator.userAgent,"Recent errors: "+(errors.length?"\n  "+errors.join("\n  "):"none")].join("\n")}
 function diag(){$("#diagTxt").textContent=diagText()}
 $("#bDiag").onclick=function(){var t=diagText();navigator.clipboard?navigator.clipboard.writeText(t).then(function(){toast("📋 Copied")},function(){toast("Select the text and copy it by hand.")}):toast("Select the text and copy it by hand.")};

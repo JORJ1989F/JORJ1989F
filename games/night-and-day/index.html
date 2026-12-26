@@ -38,14 +38,14 @@ p{margin:18px 0 0;font-size:clamp(17px,2.6vh,24px);color:#fff;paint-order:stroke
 </div>
 <script>
 // The engine (Godot 4.7.2, MIT) is stored gzip-compressed in ../inkbound/engine.bin, which both games share, and unpacked here.
-const SIZE = { 'index.wasm': ['../inkbound/engine.bin', 10084298], 'index.pck': ['index.pck', 2615876] }, got = {};
+const SIZE = { 'index.wasm': ['../inkbound/engine.bin', 10084298], 'index.pck': ['index.pck', 2640132] }, got = {};
 const fetch0 = window.fetch.bind(window), box = document.getElementById('status');
 const say = t => box.querySelectorAll('p').forEach(p => { p.textContent = t; });
-const show = () => box.style.setProperty('--k', Math.min(1, Object.values(got).reduce((a, b) => a + b, 0) / (10084298 + 2615876)));
+const show = () => box.style.setProperty('--k', Math.min(1, Object.values(got).reduce((a, b) => a + b, 0) / (10084298 + 2640132)));
 window.fetch = async (u, o) => {
   const name = String(u.url || u).split(/[?#]/)[0].split('/').pop(), f = SIZE[name];
   if (!f) return fetch0(u, o);
-  const r = await fetch0(f[0] + (name === 'index.pck' ? '?v=5ab5130b' : '')); if (!r.ok) throw new Error('Could not load ' + f[0] + ' (' + r.status + ')');
+  const r = await fetch0(f[0] + (name === 'index.pck' ? '?v=af305a36' : '')); if (!r.ok) throw new Error('Could not load ' + f[0] + ' (' + r.status + ')');
   let s = r.body.pipeThrough(new TransformStream({ transform(c, k) { got[name] = (got[name] || 0) + c.length; show(); k.enqueue(c); } }));
   if (name === 'index.wasm') s = s.pipeThrough(new DecompressionStream('gzip'));
   return new Response(s, { headers: { 'content-type': name === 'index.wasm' ? 'application/wasm' : 'application/octet-stream' } });
@@ -54,7 +54,7 @@ window.fetch = async (u, o) => {
 <script src="index.js"></script>
 <script>
 {
-  const engine = new Engine({ args: [], canvasResizePolicy: 2, executable: 'index', mainPack: 'index.pck', focusCanvas: true, gdextensionLibs: [], fileSizes: { 'index.pck': 2615876, 'index.wasm': 39514754 } });
+  const engine = new Engine({ args: [], canvasResizePolicy: 2, executable: 'index', mainPack: 'index.pck', focusCanvas: true, gdextensionLibs: [], fileSizes: { 'index.pck': 2640132, 'index.wasm': 39514754 } });
   const missing = Engine.getMissingFeatures({ threads: false });
   if (missing.length) say('This browser is missing: ' + missing.join(', '));
   else engine.startGame({}).then(() => { box.classList.add('gone'); setTimeout(() => box.remove(), 600); }, e => { console.error(e); say('Night and Day could not start: ' + (e.message || e)); });

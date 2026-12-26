@@ -1,4 +1,4 @@
-/* DoingTime 4K keeps its own saves. The first time it opens, it takes a copy of whatever you had in DoingTime.
+/* DoingTime Remastered keeps its own saves. The first time it opens, it takes a copy of whatever you had in DoingTime.
    Produced by Jack Orville Rose Jr */
 (() => { try { if (localStorage.getItem('doingtime4k-v1') == null) for (const k of ['v1', 'year-1', 'ghosts', 'book']) { const v = localStorage.getItem('doingtime-' + k); if (v != null) localStorage.setItem('doingtime4k-' + k, v); } } catch (e) { /* no storage */ } })();
 
@@ -5138,7 +5138,7 @@ class SplashScene {
     if (a2 > 0) {
       ctx.globalAlpha = a2; ctx.fillStyle = grey(140); ctx.fillRect(cx - 150 * a2, cy + 82, 300 * a2, 1.5);
       txt(ctx, 'p r e s e n t s', cx, cy + 104, 13, G.bone, 'center', { outline: false });
-      txt(ctx, 'DoingTime 4K', cx, cy + 144, 22, G.paper, 'center', { serif: true, rot: -0.01 });
+      txt(ctx, 'DoingTime Remastered', cx, cy + 144, 22, G.paper, 'center', { serif: true, rot: -0.01 });
       txt(ctx, 'one year, five jails', cx, cy + 168, 11, G.dust, 'center', { outline: false, normal: true });
       ctx.globalAlpha = 1;
     }
@@ -15703,7 +15703,7 @@ function dtFill(people, meId, rng) {
 })();
 
 /* ==========================================================================
-   DOINGTIME 4K - LIGHT
+   DOINGTIME REMASTERED - LIGHT
    Every map is lit by light that was traced ahead of time and stored in small
    3D grids: one for the lamps, one for daylight, one for what is left on at
    night. Walls, floors, objects and people all read the same grids, so a
@@ -15787,7 +15787,7 @@ const Real = {
 };
 
 /* ==========================================================================
-   DOINGTIME 4K - PEOPLE
+   DOINGTIME REMASTERED - PEOPLE
    Real bodies: eight builds of inmate, two of officer and four of visitor,
    with skin, hair, beards, creased uniforms and shoes. They walk, stand and
    talk with recorded motion. Punches, pull-ups, crouching and the rest are
@@ -15960,7 +15960,7 @@ class CrowdP {
 CrowdP.v = V3(); CrowdP.o = V3(1, 1, 1); CrowdP.m = new THREE.Matrix4(); CrowdP.t = new THREE.Matrix4(); CrowdP.b = new THREE.Matrix4(); CrowdP.e = new THREE.Euler(); CrowdP.q = new THREE.Quaternion(); CrowdP.q2 = new THREE.Quaternion(); CrowdP.r = Array.from({ length: 28 }, () => new THREE.Quaternion());
 
 /* ==========================================================================
-   DOINGTIME 4K - THE KIT
+   DOINGTIME REMASTERED - THE KIT
    Everything that does not move is built from these shapes: rounded boxes,
    pipes, turned metal, cushions and lettering. One material draws them all
    from photographed surfaces, with worn edges, grime, waxed floors and the
@@ -16108,7 +16108,7 @@ class Signs3 {
 }
 
 /* ==========================================================================
-   DOINGTIME 4K - THE MAPS
+   DOINGTIME REMASTERED - THE MAPS
    The cell block, five storeys round one well, dressed five ways; the gym,
    segregation, the infirmary and the visiting room. Same plan as the game
    has always walked on, so every door and table is where it was.
@@ -16339,7 +16339,7 @@ const MAP4 = {
 };
 
 /* ==========================================================================
-   DOINGTIME 4K - THE YARD
+   DOINGTIME REMASTERED - THE YARD
    Open sky, worn grass, a rubber track, iron, half a court, two towers and a
    double fence, with a town, trees and hills on the far side of it.
    Produced by Jack Orville Rose Jr
@@ -16459,7 +16459,7 @@ const Sky4 = {
 };
 
 /* ==========================================================================
-   DOINGTIME 4K - DRAWING IT
+   DOINGTIME REMASTERED - DRAWING IT
    One pass for every camera that stands in the world: the light of the room,
    soft shadows under people, the waxed floor's reflection, the haze in the
    air, then shade in the corners, glare and film. Up to 3840 x 2160.
@@ -16678,7 +16678,7 @@ Object.assign(RX, {
 try { RX.gentle = sessionStorage.getItem('dt.gentle') === '1'; } catch (e) { /* private */ }
 
 /* ==========================================================================
-   DOINGTIME 4K - THE POD
+   DOINGTIME REMASTERED - THE POD
    Hands the renderer everybody on this floor, then letters the picture with
    names, signs and speech.        Produced by Jack Orville Rose Jr
    ========================================================================== */
@@ -16828,7 +16828,7 @@ const FPV = {
 })();
 
 /* ==========================================================================
-   DOINGTIME 4K - WHERE THE CAMERAS STAND        Produced by Jack Orville Rose Jr
+   DOINGTIME REMASTERED - WHERE THE CAMERAS STAND        Produced by Jack Orville Rose Jr
    ========================================================================== */
 /* where the cameras stand now that there are walls to respect */
 (() => {
@@ -16974,7 +16974,6 @@ function dtBars(ctx) {
 function dtLogo(ctx, x, y, size) {
   setFont(ctx, size, { serif: true, fixed: true }); ctx.textAlign = 'left'; const w = ctx.measureText('Doing').width;
   for (const [s, dx, c] of [['Doing', 0, G.bone], ['Time', w + size * 0.04, Look_E()]]) { ctx.fillStyle = 'rgba(0,0,0,0.85)'; ctx.fillText(s, x + dx + 3, y + 4); ctx.fillStyle = c; ctx.fillText(s, x + dx, y); }
-  const tw = w + size * 0.04 + ctx.measureText('Time').width; setFont(ctx, size * 0.34, { serif: true, fixed: true }); ctx.fillStyle = 'rgba(0,0,0,0.85)'; ctx.fillText('4K', x + tw + size * 0.09 + 2, y - size * 0.42 + 3); ctx.fillStyle = G.bone; ctx.fillText('4K', x + tw + size * 0.09, y - size * 0.42);
 }
 function dtTally(ctx, x, y, n, per) {   // five-bar gates scratched in the wall
   ctx.lineWidth = 2; ctx.lineCap = 'round';

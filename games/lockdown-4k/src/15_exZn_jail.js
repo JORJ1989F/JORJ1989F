@@ -1,5 +1,5 @@
 /* ==========================================================================
-   SECTION 57: LOCKDOWN 4K - THE FIVE JAILS
+   SECTION 57: LOCKDOWN REMASTERED - THE FIVE JAILS
    The same map, seen from the ceiling: photographed floors and masonry,
    steel furniture modelled in 3D, and real figures seen from above.
    ========================================================================== */
