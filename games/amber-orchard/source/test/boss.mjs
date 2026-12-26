@@ -1,4 +1,0 @@
-import { open, play, ff, frames } from './shot.mjs';
-const [,, list, q='high', extra='6'] = process.argv; const s = await open({ q, w: +(process.env.W||1280), h: +(process.env.H||720) }); if (s.errs.length) console.log(s.errs.filter(e=>!/Driver/.test(e)).join('\n'));
-for (const it of list.split(',')) { const [z, id, ph=0] = it.split(':'); await play(s.page, { cfg: { zone: z, mode: 'practice' }, god: true }); await s.page.evaluate(([id, ph]) => { const g = __ao; g.w.startBoss(id, false); }, [id]); console.log(id, await ff(s.page, 'w.phase=="boss"', 10)); await s.page.evaluate(ph => { for (let i = 0; i < ph; i++) __ao.w.B.next(__ao.w); }, +ph); await ff(s.page, 'false', +extra); await frames(s.page, 10, 1/14); await s.page.screenshot({ path: `/home/claude/ao/out/s_b_${id}.png` }); }
-console.log(s.errs.filter(e=>!/Driver/.test(e)).slice(0,6).join('\n')); await s.close();

@@ -1,6 +1,0 @@
-import { open, play, ff, frames } from './shot.mjs';
-const s = await open({ q: 'high', w: 1920, h: 1080 }); const z = process.argv[2] || 'grove'; await play(s.page, { cfg: { zone: z, mode: 'practice' }, god: true });
-await s.page.evaluate(() => { const w = __ao.w; w.phase = 'wave'; for (const f of w.foes) f.on = false; const k = ['snip','puffer','patcher','warden','lobber','borer','glim','spinner','bobbin','jar']; __ao.bot = 0; });
-await frames(s.page, 3, 1/60);
-await s.page.evaluate(() => { const w = __ao.w; w.step = () => {}; w.shots.forEach?.(q => q.on = false); for (const q of w.walls) q.on = false; const k = ['snip','puffer','patcher','warden','lobber','borer','glim','spinner','bobbin','jar']; w.foes.forEach(f => f.on = false); k.forEach((n, i) => { const f = w.foes[i]; Object.assign(f, { k: n, on: true, x: w.camx - 9 + (i % 5) * 4.4, y: i < 5 ? 8.6 : 5.0, a: 0, fc: 1, flash: 0, hid: false, st: 0, ph: 0, t: 1, wall: null }); }); const p = w.players[0]; p.x = w.camx - 9; p.y = 11.6; p.turn = p.face = 1; p.sap = 1; });
-await frames(s.page, 4, 1/60); await s.page.screenshot({ path: '/home/claude/ao/out/s_foes.png' }); console.log(s.errs.filter(e=>!/Driver/.test(e)).slice(0,5).join('\n')); await s.close();

@@ -1,2 +1,0 @@
-// Amberdeep. Produced by Jack Orville Rose Jr. The minifier drops comments, so the credit line is put back on top of the built program.
-import fs from 'fs'; for (const f of fs.readdirSync('dist/assets')) if (/\.(js|css)$/.test(f)) { const p = 'dist/assets/' + f, s = fs.readFileSync(p, 'utf8'); if (!s.startsWith('/*! AMBERDEEP')) fs.writeFileSync(p, '/*! AMBERDEEP. Produced by Jack Orville Rose Jr. */\n' + s); }

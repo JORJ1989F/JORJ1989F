@@ -4,12 +4,13 @@
 Each game's spine is set in that game's own lettering. This cuts every font down to the
 letters its title needs and packs them into spines.css, one small file.
 
-Run it from inside the library folder after adding a game or renaming one:
+The fonts are in the games' own repos, so JORJ1989F01 to JORJ1989F09 have to sit next to this
+repo's folder. Run it from inside the library folder after adding a game or renaming one:
     pip install fonttools brotli
     python3 make-spines.py
 
 A game's entry in games.json says what its spine looks like:
-    "spine": { "bg": "#12345a", "ink": "#ffffff", "font": "games/my-game/fonts/title.woff2", "size": 1 }
+    "spine": { "bg": "#12345a", "ink": "#ffffff", "font": "../../JORJ1989F01/games/my-game/fonts/title.woff2", "size": 1 }
 All of it is optional. A game without a spine gets a plain one.
 """
 import base64, io, json, os

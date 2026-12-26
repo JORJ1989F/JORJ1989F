@@ -1,1 +1,0 @@
-for v in d dw n nw; do for z in bench fern orchidroom cellar dome; do s=$(date +%s); nice -n 12 python3 bl/final.py $z $v >/tmp/f.log 2>&1 || tail -3 /tmp/f.log; echo $z $v $(( $(date +%s)-s ))s; done; done

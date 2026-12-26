@@ -1,1 +1,0 @@
-{"type":"module","name":"goose-gate","productName":"Goose Gate","version":"1.0.0","description":"Goose Gate. Produced by Jack Orville Rose Jr","author":"Jack Orville Rose Jr","private":true,"scripts":{"dev":"vite","build":"vite build"},"dependencies":{"@electron/packager":"^20.3.1","@fontsource/bungee":"^6.0.0","@fontsource/rubik":"^6.0.0","three":"^0.188.0","vite":"^8.4.6"}}

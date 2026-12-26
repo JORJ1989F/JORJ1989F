@@ -1,2 +1,0 @@
-import { LIFE } from '/home/claude/flying/src/render/lifegeo.js';
-let t = 0; for (const k in LIFE) try { const g = LIFE[k](), n = g.attributes.position.count / 3; g.computeBoundingBox(); const b = g.boundingBox; if (g.attributes.position.array.some(Number.isNaN)) console.log('NaN', k); console.log(k.padEnd(10), String(n).padStart(6), Object.keys(g.attributes).length, b.min.toArray().map(v => v.toFixed(1)).join(), b.max.toArray().map(v => v.toFixed(1)).join()); t += n; } catch (e) { console.log('ERR', k, e.message); }

@@ -1,9 +1,0 @@
-// Workbench War. Produced by Jack Orville Rose Jr
-// The five places: light, surface, dust, edge and mood of each.
-export const PLACES = [
-  { id: 'bench', name: 'Bench Top', line: 'Clear morning sun, open wood, sawdust.', ground: 'bench', gs: .036, tint: 0xffffff, dust: 0xe2bd85, dustK: .62, edge: 'edge_batten', lip: 'batten', sky: 0, skyR: 1.57, env: .7, bg: 2.6, sun: [-.62, .56, -.4], sunC: 0xffdcaa, sunK: 6.6, fill: .32, exp: 1.22, haze: 0xdcb98a, hazeK: .0022, motes: .7, under: 'concrete', wood: 1 },
-  { id: 'shelf', name: 'Paint Shelf', line: 'Golden afternoon among the tins.', ground: 'shelf', gs: .042, tint: 0xf4ead8, dust: 0xd8cdb8, dustK: .3, edge: 'edge_lip', lip: 'lip', sky: 1, skyR: 1.16, env: 1.1, bg: 1.0, sun: [.78, .4, -.34], sunC: 0xffb562, sunK: 6.4, fill: .5, exp: 1.42, haze: 0xffd2a0, hazeK: .0018, motes: .5, under: 'concrete' },
-  { id: 'block', name: 'Engine Block', line: 'Cold strip lights, hot oil, steam.', ground: 'block', gs: .03, tint: 0xb9c9c4, dust: 0x4a443c, dustK: .4, edge: 'edge_cast', lip: 'cast', sky: 2, skyR: 1.2, env: .5, bg: .8, sun: [.58, .66, .34], sunC: 0xe6f0ff, sunK: 6.2, fill: .22, exp: 1.42, haze: 0x9fb4c4, hazeK: .0026, motes: .25, under: 'concrete', flick: 1 },
-  { id: 'rug', name: 'Rug Plain', line: 'Sunbeams through leaves on the old rug.', ground: 'rug', gs: .06, tint: 0xffffff, dust: 0xcdb79a, dustK: .22, edge: 'edge_fence', lip: 'fence', sky: 3, skyR: -1.82, env: .62, bg: .9, sun: [-.6, .6, .5], sunC: 0xffe6c0, sunK: 6.2, fill: .5, exp: 1.22, haze: 0xf4e2cc, hazeK: .0018, motes: .8, under: 'parquet', gobo: 1 },
-  { id: 'attic', name: 'Attic Beams', line: 'Dusty window light, a long way up.', ground: 'attic', gs: .045, tint: 0xe6d3c0, dust: 0xb9a68c, dustK: .7, edge: 'edge_batten', lip: 'batten', sky: 4, skyR: -.45, env: .6, bg: .6, sun: [.62, .5, .3], sunC: 0xffe3bf, sunK: 7.6, fill: .42, exp: 1.34, haze: 0xd8c4a8, hazeK: .0026, motes: 1, under: 'parquet', gobo: 2 },
-];

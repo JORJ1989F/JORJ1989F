@@ -1,1 +1,0 @@
-export default { base: './', build: { target: 'es2022', assetsInlineLimit: 0, chunkSizeWarningLimit: 4000, rollupOptions: { input: process.env.VIEW ? ['index.html', 'view.html'] : ['index.html'] } }, server: { host: '127.0.0.1' } };

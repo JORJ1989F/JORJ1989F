@@ -1,8 +1,0 @@
-import * as T from 'three';import {getCar,seatDriver} from '../src/game/carview.js';import {CARS} from '../src/data/cars.js';import {CAST} from '../src/data/cast.js';import {RoomEnvironment} from 'three/examples/jsm/environments/RoomEnvironment.js';
-const r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setSize(innerWidth,innerHeight);r.toneMapping=T.AgXToneMapping;r.toneMappingExposure=1.1;r.shadowMap.enabled=true;document.body.append(r.domElement);
-await Promise.all([document.fonts.load('20px "Racing Sans One"'),document.fonts.load('600 20px "Barlow Semi Condensed"')]);
-const s=new T.Scene();s.background=new T.Color('#1d1a18');const pm=new T.PMREMGenerator(r);s.environment=pm.fromScene(new RoomEnvironment(),.04).texture;s.environmentIntensity=.35;const q=new URLSearchParams(location.search);
-const k=new T.SpotLight('#ffe2b8',400,0,.7,.6);k.position.set(5,7,8);k.castShadow=true;k.shadow.mapSize.set(2048,2048);k.shadow.bias=-.0005;s.add(k,k.target);const b=new T.DirectionalLight('#7fa8ff',1.4);b.position.set(-3,3,-5);s.add(b);
-const f=new T.Mesh(new T.PlaneGeometry(60,60),new T.MeshStandardMaterial({color:'#4a4038',roughness:.7}));f.rotation.x=-Math.PI/2;f.receiveShadow=true;s.add(f);
-const ks=(q.get('k')||Object.keys(CARS).join()).split(',');const n=Math.min(4,ks.length);for(let i=0;i<ks.length;i++){const v=await getCar(ks[i]);await seatDriver(v,CAST[CARS[ks[i]].owner].kind,8);v.driver.update(.016);v.lamp(3);v.group.position.set(((i%n)-(n-1)/2)*2.9,0,-Math.floor(i/n)*6.0);v.group.rotation.y=+(q.get('r')||.7);s.add(v.group)}
-const c=new T.PerspectiveCamera(28,innerWidth/innerHeight,.1,90);const z=+(q.get('z')||17);c.position.set(0,z*.27,z);c.lookAt(0,.6,ks.length>4?-2:0);r.render(s,c);document.title='ready';

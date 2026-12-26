@@ -367,9 +367,9 @@ document.addEventListener('click', e => {
   else if (d.open !== undefined) go(d.open); else if (d.play !== undefined) play(d.play); else if (d.book !== undefined) book(d.book); else if (d.ext !== undefined) { const r = rec(d.ext); r.runs++; r.last = Date.now(); save(); }
   else if (d.fav !== undefined) { const r = rec(d.fav); r.fav = !r.fav; save(); t.setAttribute('aria-pressed', r.fav); t.textContent = r.fav ? '★ Favorite' : '☆ Add to favorites'; const n = main.querySelector('.spine.on'); if (n) n.outerHTML = spine(state.games.find(g => g.id === d.fav), true); fit(); }
   else if (d.shot !== undefined) { const [s, c] = state.games.find(g => g.id === state.cur).shots[d.shot]; dlg.className = 'pic'; dlg.innerHTML = `<img src="${esc(s)}" alt="${esc(c)}"><p>${esc(c)}</p><button class="btn" data-close>Close</button>`; dlg.showModal(); }
-  else if (d.add !== undefined) { dlg.className = ''; dlg.innerHTML = `<h2>Add an app or game</h2><ol><li>Put it in its own folder, such as <code>library/games/my-game/</code>, with an <code>index.html</code> inside.</li><li>Add an entry to <code>library/games.json</code>. This is enough:</li></ol><pre>{ "id": "my-game",
+  else if (d.add !== undefined) { dlg.className = ''; dlg.innerHTML = `<h2>Add an app or game</h2><ol><li>Put it in its own folder, such as <code>games/my-game/</code> in one of the repos JORJ1989F01 to JORJ1989F09, with an <code>index.html</code> inside.</li><li>Add an entry to <code>library/games.json</code>. This is enough:</li></ol><pre>{ "id": "my-game",
   "title": "My game",
-  "path": "games/my-game/index.html",
+  "path": "../../JORJ1989F01/games/my-game/index.html",
   "kind": "${d.add === 'app' ? 'app' : 'game'}",
   "categories": ["Adventure"],
   "keywords": ["cave", "treasure"] }</pre><p>Use <code>"app"</code> for something that is not a game. It files itself under its letter. Cover art, a spine, screenshots, controls and the rest are optional. The README lists every field.</p><button class="btn" data-close>Got it</button>`; dlg.showModal(); }

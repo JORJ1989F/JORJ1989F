@@ -1,3 +1,0 @@
-// finds places too low to stand or swim through
-import { all } from './solve.mjs'; import { compile } from '../src/game/level.js';
-for (const d of await all()) { const L = compile(d); for (const r of L.solids) if (!r.one && r.b > -90 && r.k !== 'edge') for (const g of L.solids) if (g !== r && !g.one && g.k !== 'edge') { const a = Math.max(r.x0, g.x0), b = Math.min(r.x1, g.x1); if (b - a < 0.1) continue; for (const x of [a + 0.02, b - 0.02]) { const t = g.yl + (g.yr - g.yl) * (x - g.x0) / (g.x1 - g.x0), c = r.b - t; if (c > 0.05 && c < (L.place === 'rock' || L.place === 'ember' ? 0.9 : 1.5)) { console.log(L.id, 'tight', c.toFixed(2), 'at', x.toFixed(1), t.toFixed(1)); break; } } } }

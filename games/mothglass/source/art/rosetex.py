@@ -1,7 +1,0 @@
-import numpy as np, cv2, rose
-from lib_noise import fbm
-N = 2048; O = '/home/claude/mg/game/public/tex/'; c = rose.draw(N).astype(np.float32)/255; L = rose.draw(N, True, False)[..., 0].astype(np.float32)/255
-Y, X = np.mgrid[0:N, 0:N]/N; d = cv2.distanceTransform((L < .5).astype(np.uint8), cv2.DIST_L2, 5)/N; di = cv2.distanceTransform((L >= .5).astype(np.uint8), cv2.DIST_L2, 5)/N
-mo = fbm(X*26, Y*26, 4, 3); st = fbm(X*5, Y*20, 5, 2); g = c[..., :3]*(.62+.55*st)[..., None]*(.8+.4*mo)[..., None]*(.35+.65*np.clip(d/.012, 0, 1)**.6)[..., None]+(.4*np.clip(st-.62, 0, 1))[..., None]*(1-c[..., :3]); lead = np.array([.105, .11, .125])*(.6+.8*fbm(X*30, Y*30, 3, 4))[..., None]; k = L[..., None]; C = g*(1-k)+lead*k
-H = np.where(L > .5, .5+.8*np.sqrt(np.clip(di/.006, 0, 1)), .3*np.clip(d/.016, 0, 1)**.5+.16*mo+.1*fbm(X*60, Y*60, 3, 7)).astype(np.float32); H = cv2.GaussianBlur(H, (0, 0), 1.4); gx = cv2.Sobel(H, cv2.CV_32F, 1, 0)*5*2; gy = cv2.Sobel(H, cv2.CV_32F, 0, 1)*5*2; n = np.stack([-gx, gy, np.ones_like(gx)], -1); n /= np.linalg.norm(n, axis=-1, keepdims=True); n = n*.5+.5
-A = c[..., 3]; cv2.imwrite(O+'rose.webp', (np.dstack([C[..., ::-1], A]).clip(0, 1)*255).astype(np.uint8), [cv2.IMWRITE_WEBP_QUALITY, 90]); cv2.imwrite(O+'rose_n.webp', cv2.resize((np.dstack([L, n[..., 1], n[..., 0]]).clip(0, 1)*255).astype(np.uint8), (1024, 1024), interpolation=cv2.INTER_AREA), [cv2.IMWRITE_WEBP_QUALITY, 88])

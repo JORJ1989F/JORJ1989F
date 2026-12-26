@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<!-- The games moved from this repo to JORJ1989F01 to JORJ1989F09. An old address such as /JORJ1989F/games/windhusk/ is sent on
+     to the game's new home, with anything after the ? or # kept. Produced by Jack Orville Rose Jr -->
+<html lang="en"><head><meta charset="utf-8"><title>JORJ-DOS</title>
+<meta name="author" content="Produced by Jack Orville Rose Jr">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>html{background:#0b0d0e;color:#c4c3ba;font:18px/1.6 monospace}body{margin:2rem}a{color:#ffe066}</style></head>
+<body><p id="m">Looking for that page.</p><p><a id="d" href="/JORJ1989F/dos/index.html">Start JORJ-DOS</a></p>
+<script>
+(async () => {
+  const at = location.pathname.match(/^(.*?\/)games\/([^/]+)(\/.*)?$/), root = at ? at[1] : location.pathname.match(/^\/[^/]*\/?/)[0].replace(/\/?$/, '/'), m = document.getElementById('m'); document.getElementById('d').href = root + 'dos/index.html';
+  if (at) try {
+    const { games } = await (await fetch(root + 'games.json')).json(), name = '/games/' + at[2] + '/', g = games.find(g => g.path.includes(name));
+    if (g) { const p = g.path; location.replace(root + p.slice(0, p.indexOf(name)) + '/games/' + at[2] + (at[3] || '/') + location.search + location.hash); return; }
+  } catch (e) { /* say so below */ }
+  m.textContent = 'There is no page at this address.';
+})();
+</script></body></html>

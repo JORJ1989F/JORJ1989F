@@ -1,10 +1,21 @@
 {
+  "shelves": [
+    "JORJ1989F01",
+    "JORJ1989F02",
+    "JORJ1989F03",
+    "JORJ1989F04",
+    "JORJ1989F05",
+    "JORJ1989F06",
+    "JORJ1989F07",
+    "JORJ1989F08",
+    "JORJ1989F09"
+  ],
   "games": [
     {
       "id": "platformer-62",
       "name": "PLATFORM",
       "title": "! platformer: 62 styles",
-      "path": "games/platformer-62/index.html",
+      "path": "../JORJ1989F03/games/platformer-62/index.html",
       "readme": "Thirty levels drawn in 62 looks, with 26 characters to play",
       "added": "2026-12-25",
       "size": 6504005
@@ -13,7 +24,7 @@
       "id": "walk-in-the-woods",
       "name": "WALK",
       "title": "A Walk in the Woods",
-      "path": "games/walk-in-the-woods/index.html",
+      "path": "../JORJ1989F04/games/walk-in-the-woods/index.html",
       "readme": "A stroll through 500 places in living light or 355 painted styles, with furnished houses, a camera and field notes",
       "added": "2026-12-25",
       "size": 7792570
@@ -22,7 +33,7 @@
       "id": "acceptable-losses",
       "name": "ACCEPTAB",
       "title": "Acceptable Losses",
-      "path": "games/acceptable-losses/index.html",
+      "path": "../JORJ1989F05/games/acceptable-losses/index.html",
       "readme": "The world ended over a software update. You have been put in charge of what is left.",
       "added": "2026-12-25",
       "size": 3028792
@@ -31,7 +42,7 @@
       "id": "amberdeep",
       "name": "AMBER",
       "title": "Amberdeep",
-      "path": "games/amberdeep/index.html",
+      "path": "../JORJ1989F03/games/amberdeep/index.html",
       "readme": "Tunnel through clay, bone and glowing amber as a plush badger, and drop stones on blind plush moles that hunt by sound, in 35 mazes.",
       "added": "2026-12-25",
       "size": 21236426
@@ -40,7 +51,7 @@
       "id": "apex-rally",
       "name": "APEX",
       "title": "Apex Rally",
-      "path": "games/apex-rally/index.html",
+      "path": "../JORJ1989F06/games/apex-rally/index.html",
       "readme": "Win a championship against eleven rivals, on gravel, snow and tarmac around the world, in 135 vehicles.",
       "added": "2026-12-25",
       "size": 95507983
@@ -49,7 +60,7 @@
       "id": "apex-rally-x",
       "name": "APEXX",
       "title": "Apex Rally X",
-      "path": "games/apex-rally-x/index.html",
+      "path": "../JORJ1989F09/games/apex-rally-x/index.html",
       "readme": "Seven rally games in one: over 11,200 stages and real roads, 505 vehicles, police chases, a garage and a county quilt.",
       "added": "2026-12-25",
       "size": 150756767
@@ -58,7 +69,7 @@
       "id": "aurora-hauler",
       "name": "AURORA",
       "title": "Aurora Hauler",
-      "path": "games/aurora-hauler/index.html",
+      "path": "../JORJ1989F08/games/aurora-hauler/index.html",
       "readme": "Jump craters and shoot ahead and up in an ice rover with a plush crew: 26 checkpoints, five giant machines and a harder second run.",
       "added": "2026-12-25",
       "size": 55766505
@@ -67,7 +78,7 @@
       "id": "bedlam-99",
       "name": "BEDLAM",
       "title": "Bedlam '99",
-      "path": "games/bedlam-99/index.html",
+      "path": "../JORJ1989F02/games/bedlam-99/index.html",
       "readme": "Fast, brutal masked wrestling: 192 brawlers in 14 crews (31 giants), 555 moves, 84 match types, nine arenas, 55 backstage rooms and over 500 weapons",
       "added": "2026-12-25",
       "size": 12616243
@@ -76,7 +87,7 @@
       "id": "bronze-hill-clans",
       "name": "BRONZE",
       "title": "Bronze Hill Clans",
-      "path": "games/bronze-hill-clans/index.html",
+      "path": "../JORJ1989F04/games/bronze-hill-clans/index.html",
       "readme": "Bounce a molten cannonball off bronze shields as one of four plush hill clans, in 25 events, a story and matches for up to four.",
       "added": "2026-12-25",
       "size": 33339861
@@ -85,7 +96,7 @@
       "id": "cafe-corner",
       "name": "CAFE",
       "title": "Cafe Corner",
-      "path": "games/cafe-corner/index.html",
+      "path": "../JORJ1989F08/games/cafe-corner/index.html",
       "readme": "Run a corner cafe in realistic 3D: brew, bake, serve and decorate your way to Cafe of the Year",
       "added": "2026-12-25",
       "size": 45131180
@@ -94,7 +105,7 @@
       "id": "calculator-museum",
       "name": "CALCULAT",
       "title": "Calculator Museum",
-      "path": "games/calculator-museum/index.html",
+      "path": "../JORJ1989F01/games/calculator-museum/index.html",
       "readme": "Walk a hall of 51 working calculators and fill a stamp book by using them.",
       "added": "2026-12-25",
       "size": 18751142
@@ -103,7 +114,7 @@
       "id": "card-arcade",
       "name": "CARD",
       "title": "Card Arcade",
-      "path": "games/card-arcade/index.html",
+      "path": "../JORJ1989F06/games/card-arcade/index.html",
       "readme": "Solitaire, board games, word games and two collectible card games",
       "added": "2026-12-25",
       "size": 20287984
@@ -112,7 +123,7 @@
       "id": "cardboard-hero",
       "name": "CARDBOAR",
       "title": "Cardboard Hero",
-      "path": "games/cardboard-hero/index.html",
+      "path": "../JORJ1989F01/games/cardboard-hero/index.html",
       "readme": "Fold yourself flat, round or square to post yourself across a cardboard world",
       "added": "2026-12-25",
       "size": 8211201
@@ -121,7 +132,7 @@
       "id": "cat-quest",
       "name": "CAT",
       "title": "Cat Quest",
-      "path": "games/cat-quest/index.html",
+      "path": "../JORJ1989F09/games/cat-quest/index.html",
       "readme": "A cat platformer and thirteen more cat games in one box",
       "added": "2026-12-25",
       "size": 4139938
@@ -130,7 +141,7 @@
       "id": "cathedral-of-light",
       "name": "LIGHT",
       "title": "Cathedral of Light",
-      "path": "games/cathedral-of-light/index.html",
+      "path": "../JORJ1989F06/games/cathedral-of-light/index.html",
       "readme": "Break a sealed cathedral of tinted glass with a steel ball as a plush wren, across 100 windows in five realistic 3D places.",
       "added": "2026-12-25",
       "size": 36155522
@@ -139,7 +150,7 @@
       "id": "charlie-west",
       "name": "CHARLIE",
       "title": "Charlie West",
-      "path": "games/charlie-west/index.html",
+      "path": "../JORJ1989F06/games/charlie-west/index.html",
       "readme": "An open-world caper through Clendenin and Charleston, West Virginia, in 1986, with 160 story missions, 1,000 side missions and 30 camera views",
       "added": "2026-12-25",
       "size": 49401887
@@ -148,7 +159,7 @@
       "id": "chess-coach",
       "name": "CHESS",
       "title": "Chess Coach",
-      "path": "games/chess-coach/index.html",
+      "path": "../JORJ1989F02/games/chess-coach/index.html",
       "readme": "Play the computer, ask for hints and learn from every move",
       "added": "2026-12-25",
       "size": 362742
@@ -157,7 +168,7 @@
       "id": "chonk-and-slim",
       "name": "CHONK",
       "title": "Chonk & Slim vs. the Baddies",
-      "path": "games/chonk-and-slim/index.html",
+      "path": "../JORJ1989F05/games/chonk-and-slim/index.html",
       "readme": "Two dinosaurs brawl through a forest and a desert to bring the boys home to Gran before bedtime",
       "added": "2026-12-25",
       "size": 3084722
@@ -166,7 +177,7 @@
       "id": "cinderglaze",
       "name": "CINDERGL",
       "title": "Cinderglaze",
-      "path": "games/cinderglaze/index.html",
+      "path": "../JORJ1989F08/games/cinderglaze/index.html",
       "readme": "A first-person adventure about a power-line rigger against walking porcelain, in eight missions with storms, snow and a land yacht",
       "added": "2026-12-25",
       "size": 150125475
@@ -175,7 +186,7 @@
       "id": "critter-haven",
       "name": "CRITTER",
       "title": "Critter Haven",
-      "path": "games/critter-haven/index.html",
+      "path": "../JORJ1989F02/games/critter-haven/index.html",
       "readme": "Raise 394 breeds in a cottage garden, with a vet clinic, a kitchen and a parade",
       "added": "2026-12-25",
       "size": 1900296
@@ -184,7 +195,7 @@
       "id": "dab",
       "name": "DAB",
       "title": "Dab and the Colourless Book",
-      "path": "games/dab/index.html",
+      "path": "../JORJ1989F08/games/dab/index.html",
       "readme": "A drop of paint runs through a picture book and colours it back in",
       "added": "2026-12-25",
       "size": 4798451
@@ -193,7 +204,7 @@
       "id": "dab-4k",
       "name": "DAB4K",
       "title": "Dab and the Colourless Book 4K",
-      "path": "games/dab-4k/index.html",
+      "path": "../JORJ1989F07/games/dab-4k/index.html",
       "readme": "Dab's picture book again, with every page modelled in 3D and drawn for 4K screens",
       "added": "2026-12-25",
       "size": 38807436
@@ -202,7 +213,7 @@
       "id": "dead-mile",
       "name": "DEAD",
       "title": "Dead Mile",
-      "path": "games/dead-mile/index.html",
+      "path": "../JORJ1989F05/games/dead-mile/index.html",
       "readme": "Outrun a zombie horde through 58 zones, while more of them come at you head-on.",
       "added": "2026-12-25",
       "size": 18905956
@@ -211,7 +222,7 @@
       "id": "deep-current",
       "name": "DEEPCURR",
       "title": "Deep Current",
-      "path": "games/deep-current/index.html",
+      "path": "../JORJ1989F01/games/deep-current/index.html",
       "readme": "Pilot a small submarine through four dives, riding currents and hiding from a leviathan",
       "added": "2026-12-25",
       "size": 825744
@@ -220,7 +231,7 @@
       "id": "deep-signal",
       "name": "DEEP",
       "title": "Deep Signal",
-      "path": "games/deep-signal/index.html",
+      "path": "../JORJ1989F01/games/deep-signal/index.html",
       "readme": "Swim a sunken city you can only see by sonar, with a blind hunter listening",
       "added": "2026-12-25",
       "size": 861324
@@ -229,7 +240,7 @@
       "id": "desert-drift",
       "name": "DESERT",
       "title": "Desert Drift",
-      "path": "games/desert-drift/index.html",
+      "path": "../JORJ1989F09/games/desert-drift/index.html",
       "readme": "Slide a car across the dunes and spend the winnings in the garage",
       "added": "2026-12-25",
       "size": 671590
@@ -238,7 +249,7 @@
       "id": "desert-drift-4k",
       "name": "DESERT4K",
       "title": "Desert Drift 4K",
-      "path": "games/desert-drift-4k/index.html",
+      "path": "../JORJ1989F04/games/desert-drift-4k/index.html",
       "readme": "Desert Drift in realistic 3D: the same five tracks, four cars and drift trials, up to 4K",
       "added": "2026-12-25",
       "size": 31928904
@@ -247,7 +258,7 @@
       "id": "doing-time",
       "name": "DOINGTIM",
       "title": "DoingTime",
-      "path": "games/doing-time/index.html",
+      "path": "../JORJ1989F05/games/doing-time/index.html",
       "readme": "One year, five jails, a hundred neighbours. Then break out with a bar of soap.",
       "added": "2026-12-25",
       "size": 5492574
@@ -256,7 +267,7 @@
       "id": "doing-time-4k",
       "name": "DOING",
       "title": "DoingTime 4K",
-      "path": "games/doing-time-4k/index.html",
+      "path": "../JORJ1989F05/games/doing-time-4k/index.html",
       "readme": "Serve a year across five realistic 3D jails with ninety-nine neighbours, or break out in person on the Big Night.",
       "added": "2026-12-25",
       "size": 34249508
@@ -264,7 +275,7 @@
     {
       "id": "duskbell",
       "title": "Duskbell",
-      "path": "games/duskbell/index.html",
+      "path": "../JORJ1989F02/games/duskbell/index.html",
       "readme": "Relight a stuck sunset with four lamplighters, in a turn-based adventure where elements chain into chords.",
       "added": "2026-12-25",
       "size": 2291843
@@ -273,7 +284,7 @@
       "id": "elk-river-bandit",
       "name": "ELK",
       "title": "Elk River Bandit",
-      "path": "games/elk-river-bandit/index.html",
+      "path": "../JORJ1989F06/games/elk-river-bandit/index.html",
       "readme": "Run, jump and spell your way down the river as a trash-loving raccoon",
       "added": "2026-12-25",
       "size": 9340738
@@ -282,7 +293,7 @@
       "id": "elk-river-bandit-4k",
       "name": "ELK4K",
       "title": "Elk River Bandit 4K",
-      "path": "games/elk-river-bandit-4k/index.html",
+      "path": "../JORJ1989F06/games/elk-river-bandit-4k/index.html",
       "readme": "The river heist with every map, animal and object made real in 3D, up to 4K",
       "added": "2026-12-25",
       "size": 48715076
@@ -291,7 +302,7 @@
       "id": "elk-river-harvest",
       "name": "ELKHARV",
       "title": "Elk River Harvest",
-      "path": "games/elk-river-harvest/index.html",
+      "path": "../JORJ1989F09/games/elk-river-harvest/index.html",
       "readme": "Farm and explore a real map of the Elk River Valley",
       "added": "2026-12-25",
       "size": 2583051
@@ -300,7 +311,7 @@
       "id": "ember-sky",
       "name": "EMBER",
       "title": "Ember Sky",
-      "path": "games/ember-sky/index.html",
+      "path": "../JORJ1989F03/games/ember-sky/index.html",
       "readme": "Defend 140 real places from an alien invasion by gun, helicopter, armoured car and jet, or play as the aliens",
       "added": "2026-12-25",
       "size": 15531184
@@ -309,7 +320,7 @@
       "id": "farm",
       "name": "FARM",
       "title": "Farm",
-      "path": "games/farm/index.html",
+      "path": "../JORJ1989F03/games/farm/index.html",
       "readme": "A farming life in a storybook valley: 38 crops, animals, fishing, a 40-floor mine, festivals, 51 neighbours and a table to fill",
       "added": "2026-12-25",
       "size": 4588897
@@ -318,7 +329,7 @@
       "id": "fernlight",
       "name": "FERNLIGH",
       "title": "Fernlight",
-      "path": "games/fernlight/index.html",
+      "path": "../JORJ1989F09/games/fernlight/index.html",
       "readme": "Ride through six fossil formations and photograph 20 lifelike prehistoric species, scored by a picture desk, up to 4K",
       "added": "2026-12-25",
       "size": 110563286
@@ -327,7 +338,7 @@
       "id": "first-loaf",
       "name": "FIRST",
       "title": "First Loaf",
-      "path": "games/first-loaf/index.html",
+      "path": "../JORJ1989F07/games/first-loaf/index.html",
       "readme": "Throw warm bread from a bakery bike into every basket, as Juno or Theo, across 25 very different towns",
       "added": "2026-12-25",
       "size": 69676904
@@ -336,7 +347,7 @@
       "id": "first-warm-rain",
       "name": "FIRSRAIN",
       "title": "First Warm Rain",
-      "path": "games/first-warm-rain/index.html",
+      "path": "../JORJ1989F08/games/first-warm-rain/index.html",
       "readme": "Lead a line of salamanders over wet roads, toxic swamps, railways and runways to a clean pool.",
       "added": "2026-12-25",
       "size": 15879920
@@ -345,7 +356,7 @@
       "id": "foundry-nine",
       "name": "FOUNDRY",
       "title": "Foundry Nine",
-      "path": "games/foundry-nine/index.html",
+      "path": "../JORJ1989F08/games/foundry-nine/index.html",
       "readme": "Run and shoot out of an abandoned foundry as a plush red panda, and dare to stay one second longer while the inspection sphere rolls in: five places, five bosses, two players.",
       "added": "2026-12-25",
       "size": 32288511
@@ -354,7 +365,7 @@
       "id": "frankensteins-monster",
       "name": "FRANKENS",
       "title": "Frankenstein's Monster",
-      "path": "games/frankensteins-monster/index.html",
+      "path": "../JORJ1989F07/games/frankensteins-monster/index.html",
       "readme": "Throw his arms, his legs and even his head to win back the friend a storm blew to pieces.",
       "added": "2026-12-25",
       "size": 7309522
@@ -363,7 +374,7 @@
       "id": "freeplay",
       "name": "FREEPLAY",
       "title": "FreePlay",
-      "path": "games/freeplay/index.html",
+      "path": "../JORJ1989F02/games/freeplay/index.html",
       "readme": "A 28-floor arcade tower with a different game on every floor, and a kart track out front.",
       "added": "2026-12-25",
       "size": 38172956
@@ -372,7 +383,7 @@
       "id": "frizz",
       "name": "FRIZZ",
       "title": "Frizz and the Nine Sunshards",
-      "path": "games/frizz/index.html",
+      "path": "../JORJ1989F07/games/frizz/index.html",
       "readme": "The worst mail carrier on Wobble Atoll has to deliver the light back to a lighthouse.",
       "added": "2026-12-25",
       "size": 1557748
@@ -381,7 +392,7 @@
       "id": "frostbite-frenzy",
       "name": "FROSTBIT",
       "title": "Frostbite Frenzy",
-      "path": "games/frostbite-frenzy/index.html",
+      "path": "../JORJ1989F07/games/frostbite-frenzy/index.html",
       "readme": "A 3D corridor platformer with a snowman who wants Christmas back",
       "added": "2026-12-25",
       "size": 1345571
@@ -390,7 +401,7 @@
       "id": "frostbound",
       "name": "FROSTBOU",
       "title": "Frostbound",
-      "path": "games/frostbound/index.html",
+      "path": "../JORJ1989F08/games/frostbound/index.html",
       "readme": "Five Christmas games starring one determined snowman",
       "added": "2026-12-25",
       "size": 6519825
@@ -399,7 +410,7 @@
       "id": "gatepost-83",
       "name": "GATEPOST",
       "title": "Gatepost 83",
-      "path": "games/gatepost-83/index.html",
+      "path": "../JORJ1989F05/games/gatepost-83/index.html",
       "readme": "Squeeze a 1983 rally coupe through stone gates on thirty stages of tarmac, gravel and snow.",
       "added": "2026-12-25",
       "size": 2906817
@@ -408,7 +419,7 @@
       "id": "glasshouse-bloom",
       "name": "BLOOM",
       "title": "Glasshouse Bloom",
-      "path": "games/glasshouse-bloom/index.html",
+      "path": "../JORJ1989F07/games/glasshouse-bloom/index.html",
       "readme": "Fly a watering can with Otto the plush mole, and split a giant living vine before it eats the prize mushrooms: five glasshouses, five bosses and 100 seed trays.",
       "added": "2026-12-25",
       "size": 67892862
@@ -417,7 +428,7 @@
       "id": "glazewick",
       "name": "GLAZE",
       "title": "Glazewick",
-      "path": "games/glazewick/index.html",
+      "path": "../JORJ1989F07/games/glazewick/index.html",
       "readme": "Paint in 4K, colour in, write tunes and make films in a midnight pottery studio, then catch glow-bugs with a ribbon of light.",
       "added": "2026-12-25",
       "size": 5227707
@@ -426,7 +437,7 @@
       "id": "glimmer-tide",
       "name": "GLIMMER",
       "title": "Glimmer Tide",
-      "path": "games/glimmer-tide/index.html",
+      "path": "../JORJ1989F05/games/glimmer-tide/index.html",
       "readme": "Carry a lantern over a dark sea",
       "added": "2026-12-25",
       "size": 197370
@@ -435,7 +446,7 @@
       "id": "gorge-nurse",
       "name": "GORGE",
       "title": "Gorge Nurse",
-      "path": "games/gorge-nurse/index.html",
+      "path": "../JORJ1989F04/games/gorge-nurse/index.html",
       "readme": "Swing, swim and dodge across a flooded gorge as a plush bushbaby nurse with medicine to deliver. An early build: 25 levels and five giant patients.",
       "added": "2026-12-25",
       "size": 66298661
@@ -444,7 +455,7 @@
       "id": "grapple-cat",
       "name": "GRAPPLE",
       "title": "Grapple Cat",
-      "path": "games/grapple-cat/index.html",
+      "path": "../JORJ1989F01/games/grapple-cat/index.html",
       "readme": "Swing across city rooftops on a ball of yarn, home by dawn",
       "added": "2026-12-25",
       "size": 1105442
@@ -453,7 +464,7 @@
       "id": "harbor-battery",
       "name": "HARBOR",
       "title": "Harbor Battery",
-      "path": "games/harbor-battery/index.html",
+      "path": "../JORJ1989F03/games/harbor-battery/index.html",
       "readme": "Defend a stormy harbor as a plush otter gunner through 40 waves and ten giant sea machines, plus 128 rule-bending drills.",
       "added": "2026-12-25",
       "size": 92522439
@@ -462,7 +473,7 @@
       "id": "hawaii-trails",
       "name": "HAWAII",
       "title": "Hawaiʻi Trails",
-      "path": "games/hawaii-trails/index.html",
+      "path": "../JORJ1989F09/games/hawaii-trails/index.html",
       "readme": "A survival hike across every main Hawaiian island",
       "added": "2026-12-25",
       "size": 13599541
@@ -471,7 +482,7 @@
       "id": "heron-knights",
       "name": "HERON",
       "title": "Heron Knights",
-      "path": "games/heron-knights/index.html",
+      "path": "../JORJ1989F06/games/heron-knights/index.html",
       "readme": "Duel storm riders on a giant plush heron over a sea of lava. Flap on the beat and get higher to win: 40 waves and ten bosses.",
       "added": "2026-12-25",
       "size": 64927553
@@ -480,7 +491,7 @@
       "id": "hollow-paws",
       "name": "HOLLOW",
       "title": "Hollow Paws",
-      "path": "games/hollow-paws/index.html",
+      "path": "../JORJ1989F02/games/hollow-paws/index.html",
       "readme": "Adopt 443 strange animals at a crooked house beside a graveyard",
       "added": "2026-12-25",
       "size": 1369554
@@ -489,7 +500,7 @@
       "id": "hollow-woods",
       "name": "HOLLWOOD",
       "title": "Hollow Woods",
-      "path": "games/hollow-woods/index.html",
+      "path": "../JORJ1989F06/games/hollow-woods/index.html",
       "readme": "A boy, a firefly, and the long way through the dark.",
       "added": "2026-12-25",
       "size": 22475223
@@ -498,7 +509,7 @@
       "id": "hollow-woods-2",
       "name": "HOLLOWII",
       "title": "Hollow Woods II",
-      "path": "games/hollow-woods-2/index.html",
+      "path": "../JORJ1989F06/games/hollow-woods-2/index.html",
       "readme": "Fifty levels, each torn in two, with another world on the far side.",
       "added": "2026-12-25",
       "size": 16276631
@@ -507,7 +518,7 @@
       "id": "hollowbrook-library",
       "name": "HOLLOWBR",
       "title": "Hollowbrook Library",
-      "path": "games/hollowbrook-library/index.html",
+      "path": "../JORJ1989F01/games/hollowbrook-library/index.html",
       "readme": "Wander nine floors by day. After hours, find nine lost pages by flashlight.",
       "added": "2026-12-25",
       "size": 11653028
@@ -516,7 +527,7 @@
       "id": "homefix3d",
       "name": "HOMEFIX",
       "title": "HomeFix 3D",
-      "path": "games/3d-sims/homefix3d/index.html",
+      "path": "../JORJ1989F01/games/3d-sims/homefix3d/index.html",
       "readme": "Five house calls a day. Find the fault, fix it once, and keep your stars.",
       "added": "2026-12-25",
       "size": 1120932
@@ -525,7 +536,7 @@
       "id": "four-islands-flying-club",
       "name": "FLYING",
       "title": "Four Islands Flying Club",
-      "path": "games/four-islands-flying-club/index.html",
+      "path": "../JORJ1989F07/games/four-islands-flying-club/index.html",
       "readme": "Join a scruffy flying club as a plush rabbit: seven aircraft with working cockpits, forty flights over five busy places with trains, a fair, boats and balloons, and a Rim to fly at sunrise.",
       "added": "2026-12-25",
       "size": 48239626
@@ -534,7 +545,7 @@
       "id": "icebreaker-drift",
       "name": "ICE",
       "title": "Icebreaker Drift",
-      "path": "games/icebreaker-drift/index.html",
+      "path": "../JORJ1989F03/games/icebreaker-drift/index.html",
       "readme": "Drift with real inertia through a shattered ice moon as a plush otter, cutting rocks along your shots in five places with five bosses.",
       "added": "2026-12-25",
       "size": 37078299
@@ -543,7 +554,7 @@
       "id": "inkbound",
       "name": "INKBOUND",
       "title": "Inkbound",
-      "path": "games/inkbound/index.html",
+      "path": "../JORJ1989F05/games/inkbound/index.html",
       "readme": "Draw your own platforms before the ink drips away.",
       "added": "2026-12-25",
       "size": 18642327
@@ -552,7 +563,7 @@
       "id": "inkbound-4k",
       "name": "INKBOU4K",
       "title": "Inkbound 4K",
-      "path": "games/inkbound-4k/index.html",
+      "path": "../JORJ1989F05/games/inkbound-4k/index.html",
       "readme": "Inkbound again, with every page, creature and map modelled in 3D and drawn for 4K screens, and a 2D look that brings back the hand-drawn pages",
       "added": "2026-12-25",
       "size": 46583367
@@ -561,7 +572,7 @@
       "id": "iron-perimeter",
       "name": "IRON",
       "title": "Iron Perimeter",
-      "path": "games/iron-perimeter/index.html",
+      "path": "../JORJ1989F02/games/iron-perimeter/index.html",
       "readme": "Hold the line from a desert gun turret all the way to the edge of a black hole.",
       "added": "2026-12-25",
       "size": 2730086
@@ -570,7 +581,7 @@
       "id": "ironbeam-rescue",
       "name": "IRONBEAM",
       "title": "Ironbeam Rescue",
-      "path": "games/ironbeam-rescue/index.html",
+      "path": "../JORJ1989F03/games/ironbeam-rescue/index.html",
       "readme": "Climb a rain-soaked 1930s skyscraper as a plush fox riveter, dodge a runaway crane, and free your crew in 30 levels.",
       "added": "2026-12-25",
       "size": 48965792
@@ -579,7 +590,7 @@
       "id": "jingle-jungle-jam",
       "name": "JINGLE",
       "title": "Jingle Jungle Jam",
-      "path": "games/jingle-jungle-jam/index.html",
+      "path": "../JORJ1989F03/games/jingle-jungle-jam/index.html",
       "readme": "A clay Christmas platformer with six heroes and five worlds",
       "added": "2026-12-25",
       "size": 1523835
@@ -588,7 +599,7 @@
       "id": "kart-kingdom",
       "name": "KART",
       "title": "Kart Kingdom",
-      "path": "games/kart-kingdom/index.html",
+      "path": "../JORJ1989F08/games/kart-kingdom/index.html",
       "readme": "Race, drift and throw things round eight tracks",
       "added": "2026-12-25",
       "size": 1742859
@@ -597,7 +608,7 @@
       "id": "kept",
       "name": "KEPT",
       "title": "KEPT",
-      "path": "games/kept/index.html",
+      "path": "../JORJ1989F02/games/kept/index.html",
       "readme": "An old house, 459 animals to keep, and something that dislikes the light",
       "added": "2026-12-25",
       "size": 1410228
@@ -606,7 +617,7 @@
       "id": "lantern-lode",
       "name": "LANTLODE",
       "title": "Lantern Lode",
-      "path": "games/lantern-lode/index.html",
+      "path": "../JORJ1989F09/games/lantern-lode/index.html",
       "readme": "Drop clasped gems down a lamplit mine and match four to free the critters, in 30 levels.",
       "added": "2026-12-25",
       "size": 2792083
@@ -615,7 +626,7 @@
       "id": "lantern-row",
       "name": "LANTERN",
       "title": "Lantern Row",
-      "path": "games/lantern-row/index.html",
+      "path": "../JORJ1989F04/games/lantern-row/index.html",
       "readme": "Two lamplighters punch, kick and smash their way through a blacked-out harbour city full of clockwork machines.",
       "added": "2026-12-25",
       "size": 8550244
@@ -624,7 +635,7 @@
       "id": "lantern-run",
       "name": "LANTERUN",
       "title": "Lantern Run",
-      "path": "games/lantern-run/index.html",
+      "path": "../JORJ1989F03/games/lantern-run/index.html",
       "readme": "A 16-bit platformer about a lamplighter relighting five beacons",
       "added": "2026-12-25",
       "size": 1040684
@@ -633,7 +644,7 @@
       "id": "lantern-woods",
       "name": "LANTWOOD",
       "title": "Lantern Woods",
-      "path": "games/lantern-woods/index.html",
+      "path": "../JORJ1989F06/games/lantern-woods/index.html",
       "readme": "A farm sim about having too many jobs",
       "added": "2026-12-25",
       "size": 3033146
@@ -642,7 +653,7 @@
       "id": "lanternwake",
       "name": "LANTERNW",
       "title": "Lanternwake",
-      "path": "games/lanternwake/index.html",
+      "path": "../JORJ1989F01/games/lanternwake/index.html",
       "readme": "Row through a drowned city at night, lighting lamps and carrying lost voices home",
       "added": "2026-12-25",
       "size": 1088478
@@ -650,7 +661,7 @@
     {
       "id": "larkpost",
       "title": "Larkpost",
-      "path": "games/larkpost/index.html",
+      "path": "../JORJ1989F07/games/larkpost/index.html",
       "readme": "Carry one letter nobody can address across 30 places, with timed turn-based fights, four odd friends and 39 lost parcels.",
       "added": "2026-12-25",
       "size": 103205739
@@ -659,7 +670,7 @@
       "id": "layershift",
       "name": "LAYER",
       "title": "Layer Shift",
-      "path": "games/3d-sims/layershift/index.html",
+      "path": "../JORJ1989F01/games/3d-sims/layershift/index.html",
       "readme": "Run a 3D print shop in first person. Rush Hour gives you five minutes and a queue at the door.",
       "added": "2026-12-25",
       "size": 1416979
@@ -668,7 +679,7 @@
       "id": "liberty-95",
       "name": "LIBERTY",
       "title": "Liberty ’95",
-      "path": "games/liberty-95/index.html",
+      "path": "../JORJ1989F03/games/liberty-95/index.html",
       "readme": "Taxi and delivery jobs around Charleston, West Virginia, in 1995",
       "added": "2026-12-25",
       "size": 2771163
@@ -677,7 +688,7 @@
       "id": "living-rough",
       "name": "LIVING",
       "title": "Living Rough",
-      "path": "games/living-rough/index.html",
+      "path": "../JORJ1989F09/games/living-rough/index.html",
       "readme": "What is in your pockets, and a leaflet with four addresses on it.",
       "added": "2026-12-25",
       "size": 37996114
@@ -686,7 +697,7 @@
       "id": "lock-and-barrel",
       "name": "LOCK",
       "title": "Lock and Barrel",
-      "path": "games/lock-and-barrel/index.html",
+      "path": "../JORJ1989F04/games/lock-and-barrel/index.html",
       "readme": "Flip crabs by bumping the floor and kick them down the line as a plush badger or hare, in 36 levels with a rival who steals your lunch",
       "added": "2026-12-25",
       "size": 91123657
@@ -695,7 +706,7 @@
       "id": "lockdown",
       "name": "LOCKDOWN",
       "title": "LockDown",
-      "path": "games/lockdown/index.html",
+      "path": "../JORJ1989F05/games/lockdown/index.html",
       "readme": "Keep four neighbours alive through a siege winter. By day you hold the flat together; by night the dark is all you have.",
       "added": "2026-12-25",
       "size": 12068552
@@ -704,7 +715,7 @@
       "id": "lockdown-4k",
       "name": "LOCKDO4K",
       "title": "LockDown 4K",
-      "path": "games/lockdown-4k/index.html",
+      "path": "../JORJ1989F05/games/lockdown-4k/index.html",
       "readme": "The same siege winter, made real: every room, object, item and person modelled and lit in 3D, up to 4K.",
       "added": "2026-12-25",
       "size": 36410149
@@ -713,7 +724,7 @@
       "id": "lodgepole",
       "name": "LODGE",
       "title": "Lodgepole",
-      "path": "games/lodgepole/index.html",
+      "path": "../JORJ1989F03/games/lodgepole/index.html",
       "readme": "Live off grid in a ten-by-ten cabin with a dog named Tick. Hunt, fish, trap, cook, forge and build through four seasons, sleep under snow blocks or behind a palisade, and explore a valley with 26 places to find. Something lives on the hill, the radio knows about it, and there are four ways it can end. The hill people can be switched off.",
       "added": "2026-12-25",
       "size": 28232030
@@ -722,7 +733,7 @@
       "id": "manufacturing-point",
       "name": "MANUFACT",
       "title": "Manufacturing Point",
-      "path": "games/manufacturing-point/index.html",
+      "path": "../JORJ1989F02/games/manufacturing-point/index.html",
       "readme": "Run a factory for one shift. Machines break, readings drift, and the trucks leave at two.",
       "added": "2026-12-25",
       "size": 46765496
@@ -731,7 +742,7 @@
       "id": "melody-steps",
       "name": "MELODY",
       "title": "Melody Steps",
-      "path": "games/melody-steps/index.html",
+      "path": "../JORJ1989F01/games/melody-steps/index.html",
       "readme": "A platformer where the floor moves to the beat and landing on it counts",
       "added": "2026-12-25",
       "size": 925380
@@ -740,7 +751,7 @@
       "id": "monsoon-orchid",
       "name": "MONSOON",
       "title": "Monsoon Orchid",
-      "path": "games/monsoon-orchid/index.html",
+      "path": "../JORJ1989F04/games/monsoon-orchid/index.html",
       "readme": "Race a monsoon through 255 screens of remastered 4K cloud forest as a plush red panda botanist, with five giant bosses.",
       "added": "2026-12-25",
       "size": 117729884
@@ -749,7 +760,7 @@
       "id": "neon-borough",
       "name": "NEON",
       "title": "Neon Borough",
-      "path": "games/neon-borough/index.html",
+      "path": "../JORJ1989F08/games/neon-borough/index.html",
       "readme": "Taxi jobs and trouble in a neon harbor city, 1993",
       "added": "2026-12-25",
       "size": 450003
@@ -758,7 +769,7 @@
       "id": "night-and-day",
       "name": "NIGHTDAY",
       "title": "Night and Day",
-      "path": "games/night-and-day/index.html",
+      "path": "../JORJ1989F05/games/night-and-day/index.html",
       "readme": "Switch the world between night and day to find the way through 96 levels.",
       "added": "2026-12-25",
       "size": 36712066
@@ -767,7 +778,7 @@
       "id": "night-and-day-4k",
       "name": "NIGHT4K",
       "title": "Night and Day 4K",
-      "path": "games/night-and-day-4k/index.html",
+      "path": "../JORJ1989F05/games/night-and-day-4k/index.html",
       "readme": "Night and Day in realistic 3D: the same 96 levels and 25th Hour in 24 lands with a moving sun and moon, up to 4K",
       "added": "2026-12-25",
       "size": 38323978
@@ -776,7 +787,7 @@
       "id": "night-keeper",
       "name": "NIGHT",
       "title": "Night Keeper",
-      "path": "games/night-keeper/index.html",
+      "path": "../JORJ1989F02/games/night-keeper/index.html",
       "readme": "Look after animals in a dark lodge by flashlight, in first person",
       "added": "2026-12-25",
       "size": 953947
@@ -785,7 +796,7 @@
       "id": "nobodys-purrfect",
       "name": "NOBODY",
       "title": "Nobody’s Purrfect",
-      "path": "games/nobodys-purrfect/index.html",
+      "path": "../JORJ1989F03/games/nobodys-purrfect/index.html",
       "readme": "A card and board game arcade full of cats, with a plain mode for Dad",
       "added": "2026-12-25",
       "size": 20572357
@@ -794,7 +805,7 @@
       "id": "nuuk-drone",
       "name": "NUUK",
       "title": "Nuuk Drone Sim",
-      "path": "games/nuuk-drone/index.html",
+      "path": "../JORJ1989F06/games/nuuk-drone/index.html",
       "readme": "Fly a drone over the real Nuuk fjord in Greenland",
       "added": "2026-12-25",
       "size": 7875404
@@ -803,7 +814,7 @@
       "id": "off-course-rally",
       "name": "OFFCOURS",
       "title": "OffCourseRally",
-      "path": "games/off-course-rally/index.html",
+      "path": "../JORJ1989F04/games/off-course-rally/index.html",
       "readme": "Off-road rallying over moors, forests and fantasy land",
       "added": "2026-12-25",
       "size": 5356887
@@ -812,7 +823,7 @@
       "id": "offcut-workshop",
       "name": "OFFCUT",
       "title": "Offcut Workshop",
-      "path": "games/3d-sims/offcut-workshop/index.html",
+      "path": "../JORJ1989F01/games/3d-sims/offcut-workshop/index.html",
       "readme": "A woodshop you can walk around, with 525 plans and a stand to show off what you made.",
       "added": "2026-12-25",
       "size": 878091
@@ -821,7 +832,7 @@
       "id": "oxen-free",
       "name": "OLLY",
       "title": "Olly Olly Oxen Free",
-      "path": "games/oxen-free/index.html",
+      "path": "../JORJ1989F04/games/oxen-free/index.html",
       "readme": "A Backrooms horror story. It counts to a hundred, and then it comes looking for you.",
       "added": "2026-12-25",
       "size": 2639079
@@ -830,7 +841,7 @@
       "id": "omni-race",
       "name": "OMNI",
       "title": "Omni Race",
-      "path": "games/omni-race/index.html",
+      "path": "../JORJ1989F09/games/omni-race/index.html",
       "readme": "Every kind of race in one game, from karts to horses",
       "added": "2026-12-25",
       "size": 2021280
@@ -839,7 +850,7 @@
       "id": "one-headlight-pass",
       "name": "HEADLITE",
       "title": "One Headlight Pass",
-      "path": "games/one-headlight-pass/index.html",
+      "path": "../JORJ1989F09/games/one-headlight-pass/index.html",
       "readme": "Drive a foggy mountain pass by one headlight and glowing posts, as a plush badger with medicine to deliver. 15 roads, 6 rivals.",
       "added": "2026-12-25",
       "size": 79206619
@@ -848,7 +859,7 @@
       "id": "one-shot-e",
       "name": "ONESHOTE",
       "title": "OneShotE",
-      "path": "games/one-shot-e/index.html",
+      "path": "../JORJ1989F03/games/one-shot-e/index.html",
       "readme": "Santa’s sleigh is grounded and twelve gifts are scattered across the land",
       "added": "2026-12-25",
       "size": 853522
@@ -857,7 +868,7 @@
       "id": "paint-runner",
       "name": "PAINT",
       "title": "Paint Runner",
-      "path": "games/paint-runner/index.html",
+      "path": "../JORJ1989F01/games/paint-runner/index.html",
       "readme": "Paint the floor to bounce, run and climb through a white world",
       "added": "2026-12-25",
       "size": 488593
@@ -866,7 +877,7 @@
       "id": "patch",
       "name": "PATCH",
       "title": "Patch and the Broken Moon",
-      "path": "games/patch/index.html",
+      "path": "../JORJ1989F07/games/patch/index.html",
       "readme": "A pumpkin kid and a nervous ghost go door to door to win back a moon made of candy.",
       "added": "2026-12-25",
       "size": 2585167
@@ -875,7 +886,7 @@
       "id": "pawprint",
       "name": "PAWPRINT",
       "title": "PawPrint",
-      "path": "games/pawprint/index.html",
+      "path": "../JORJ1989F02/games/pawprint/index.html",
       "readme": "Raise one pet by hand, from the first bowl of food to old age",
       "added": "2026-12-25",
       "size": 2205417
@@ -884,7 +895,7 @@
       "id": "pelagic",
       "name": "PELAGIC",
       "title": "Pelagic",
-      "path": "games/pelagic/index.html",
+      "path": "../JORJ1989F01/games/pelagic/index.html",
       "readme": "A creature made of light wakes the sleeping sea, one call at a time",
       "added": "2026-12-25",
       "size": 592645
@@ -893,7 +904,7 @@
       "id": "petverse",
       "name": "PETVERSE",
       "title": "PetVerse",
-      "path": "games/petverse/index.html",
+      "path": "../JORJ1989F02/games/petverse/index.html",
       "readme": "A seaside house with room for 28 kinds of animal, each with a story",
       "added": "2026-12-25",
       "size": 1563231
@@ -902,7 +913,7 @@
       "id": "pew-pew",
       "name": "PEW",
       "title": "Pew!-Pew!",
-      "path": "games/pew-pew/index.html",
+      "path": "../JORJ1989F04/games/pew-pew/index.html",
       "readme": "A neon arena shooter for one or two players",
       "added": "2026-12-25",
       "size": 774514
@@ -911,7 +922,7 @@
       "id": "pew-pew-4k",
       "name": "PEW4K",
       "title": "Pew!-Pew! 4K",
-      "path": "games/pew-pew-4k/index.html",
+      "path": "../JORJ1989F04/games/pew-pew-4k/index.html",
       "readme": "Battle robots in realistic 3D, up to 4K: 115 arenas to fight in and ten courses to race on",
       "added": "2026-12-25",
       "size": 20423216
@@ -920,7 +931,7 @@
       "id": "play-something",
       "name": "PLAYSOME",
       "title": "PlaySomething!",
-      "path": "games/play-something/index.html",
+      "path": "../JORJ1989F02/games/play-something/index.html",
       "readme": "263 games in one cupboard: cards, dice, chess, sudoku, word games, roulette, puzzles, quizzes, reflexes and a full arcade, on real-looking 3D tables, with menus in walnut and leather. Solitaire is played by dragging the cards.",
       "added": "2026-12-25",
       "size": 19926877
@@ -929,7 +940,7 @@
       "id": "plush-bedlam-99",
       "name": "PBEDLAM",
       "title": "Plush Bedlam '99",
-      "path": "games/plush-bedlam-99/index.html",
+      "path": "../JORJ1989F07/games/plush-bedlam-99/index.html",
       "readme": "Late-1990s arcade wrestling where all 192 brawlers are stuffed animals, led by the Seamrippers toys",
       "added": "2026-12-26",
       "size": 9786536
@@ -938,7 +949,7 @@
       "id": "plush-valley",
       "name": "PLUSVALL",
       "title": "Plush Valley",
-      "path": "games/plush-valley/index.html",
+      "path": "../JORJ1989F04/games/plush-valley/index.html",
       "readme": "A cozy farming story made of felt and thread",
       "added": "2026-12-25",
       "size": 1329788
@@ -947,7 +958,7 @@
       "id": "plush-valley-4k",
       "name": "PLUSH4K",
       "title": "Plush Valley 4K",
-      "path": "games/plush-valley-4k/index.html",
+      "path": "../JORJ1989F07/games/plush-valley-4k/index.html",
       "readme": "The cozy farming story again, with every map, plushie, building and turnip rebuilt in realistic 3D, up to 4K",
       "added": "2026-12-25",
       "size": 38071058
@@ -956,7 +967,7 @@
       "id": "plush-voltage",
       "name": "PLUSH",
       "title": "Plush Voltage",
-      "path": "games/plush-voltage/index.html",
+      "path": "../JORJ1989F03/games/plush-voltage/index.html",
       "readme": "Get a teddy bear through mazes of live wire full of haywire stuffed animals, where the ducks want to know about grapes.",
       "added": "2026-12-25",
       "size": 7513135
@@ -965,7 +976,7 @@
       "id": "pocket-paws",
       "name": "POCKET",
       "title": "Pocket Paws Island",
-      "path": "games/pocket-paws/index.html",
+      "path": "../JORJ1989F02/games/pocket-paws/index.html",
       "readme": "A cozy island for pets, with three-part tales and a vet clinic",
       "added": "2026-12-25",
       "size": 2515571
@@ -974,7 +985,7 @@
       "id": "post",
       "name": "POST",
       "title": "Post",
-      "path": "games/post/index.html",
+      "path": "../JORJ1989F03/games/post/index.html",
       "readme": "A storybook role-playing adventure about a postwoman, 38 levels and one very late letter",
       "added": "2026-12-25",
       "size": 319752332
@@ -983,7 +994,7 @@
       "id": "printfarm",
       "name": "PRINTFAR",
       "title": "PrintFarm",
-      "path": "games/3d-sims/printfarm/index.html",
+      "path": "../JORJ1989F01/games/3d-sims/printfarm/index.html",
       "readme": "Start with nine printers and a full order book. Clear the jams, make the deadlines, fill a warehouse.",
       "added": "2026-12-25",
       "size": 474001
@@ -992,7 +1003,7 @@
       "id": "printlab",
       "name": "PRINTLAB",
       "title": "PrintLab",
-      "path": "games/3d-sims/printlab/index.html",
+      "path": "../JORJ1989F01/games/3d-sims/printlab/index.html",
       "readme": "Build a 3D printer, take orders for it, and film every print as a time-lapse.",
       "added": "2026-12-25",
       "size": 2732452
@@ -1000,7 +1011,7 @@
     {
       "id": "quiltwake",
       "title": "Quiltwake",
-      "path": "games/quiltwake/index.html",
+      "path": "../JORJ1989F02/games/quiltwake/index.html",
       "readme": "Climb into a dreaming quilt to wake a sleeping village, in turn-based fights where you change costume and start pillow fights.",
       "added": "2026-12-25",
       "size": 738
@@ -1009,7 +1020,7 @@
       "id": "racing-world",
       "name": "RACING",
       "title": "Racing World - The Big One",
-      "path": "games/racing-world/index.html",
+      "path": "../JORJ1989F06/games/racing-world/index.html",
       "readme": "Stock cars, 54 ovals, 24-car draft packs, and the wreck everyone sees coming.",
       "added": "2026-12-25",
       "size": 8593755
@@ -1018,7 +1029,7 @@
       "id": "rain-walk",
       "name": "RAIN",
       "title": "Rain Walk",
-      "path": "games/rain-walk/index.html",
+      "path": "../JORJ1989F08/games/rain-walk/index.html",
       "readme": "A quiet first-person walk through 272 places in up to 4K, from a rainy jungle river to a giant’s garden, a palace of ice and the edge of a black hole",
       "added": "2026-12-25",
       "size": 45808332
@@ -1027,7 +1038,7 @@
       "id": "rally",
       "name": "RALLY",
       "title": "Rally!!",
-      "path": "games/rally/index.html",
+      "path": "../JORJ1989F09/games/rally/index.html",
       "readme": "740 real roads from West Virginia to Antarctica, 12 vehicles, one co-driver who never stops talking.",
       "added": "2026-12-25",
       "size": 13176537
@@ -1036,7 +1047,7 @@
       "id": "resident-not-nice",
       "name": "RESIDENT",
       "title": "Resident Not Nice",
-      "path": "games/resident-not-nice/index.html",
+      "path": "../JORJ1989F05/games/resident-not-nice/index.html",
       "readme": "You have just moved in. The neighbours are not nice, and not human",
       "added": "2026-12-25",
       "size": 4473346
@@ -1045,7 +1056,7 @@
       "id": "ridge-runner-nine",
       "name": "RIDGE",
       "title": "Ridge Runner Nine",
-      "path": "games/ridge-runner-nine/index.html",
+      "path": "../JORJ1989F07/games/ridge-runner-nine/index.html",
       "readme": "Fly a rescue jet both ways over five valleys, shoot harvest drones and catch falling plush shepherds in mid-air.",
       "added": "2026-12-25",
       "size": 1613876
@@ -1054,7 +1065,7 @@
       "id": "ridgeline-roads",
       "name": "RIDGELIN",
       "title": "Ridgeline Roads",
-      "path": "games/ridgeline-roads/index.html",
+      "path": "../JORJ1989F02/games/ridgeline-roads/index.html",
       "readme": "Drive, walk or fly across six states on real map data",
       "added": "2026-12-25",
       "size": 5174000
@@ -1063,7 +1074,7 @@
       "id": "seamrippers",
       "name": "SEAM",
       "title": "Seamrippers",
-      "path": "games/seamrippers/index.html",
+      "path": "../JORJ1989F07/games/seamrippers/index.html",
       "readme": "Nine games starring teddy bears and other plush animals: four on skateboards, three on snow, a downhill street race and a wrestling show, across giant, richly detailed places from the attic to the mountain tops.",
       "added": "2026-12-25",
       "size": 3257737
@@ -1072,7 +1083,7 @@
       "id": "seven-lanterns",
       "name": "SEVEN",
       "title": "Seven Lanterns",
-      "path": "games/seven-lanterns/index.html",
+      "path": "../JORJ1989F09/games/seven-lanterns/index.html",
       "readme": "The lights under the mountain have gone out. Climb, swim and fight your way down to relight them.",
       "added": "2026-12-25",
       "size": 48049717
@@ -1081,7 +1092,7 @@
       "id": "splitline-rally",
       "name": "SPLITLIN",
       "title": "Splitline Rally",
-      "path": "games/splitline-rally/index.html",
+      "path": "../JORJ1989F02/games/splitline-rally/index.html",
       "readme": "Real West Virginia roads, with a co-driver calling every bend",
       "added": "2026-12-25",
       "size": 3760114
@@ -1090,7 +1101,7 @@
       "id": "steeped-500-doors",
       "name": "STEEPED",
       "title": "Steeped · 500 Doors",
-      "path": "games/steeped-500-doors/index.html",
+      "path": "../JORJ1989F01/games/steeped-500-doors/index.html",
       "readme": "A first-person hallway of 500 doors into endless rooms, after a cup of tea",
       "added": "2026-12-25",
       "size": 2555521
@@ -1099,7 +1110,7 @@
       "id": "street-illegal-rally",
       "name": "STREET",
       "title": "Street Illegal Rally",
-      "path": "games/street-illegal-rally/index.html",
+      "path": "../JORJ1989F04/games/street-illegal-rally/index.html",
       "readme": "Outrun the police in a golf cart. Reach the county line and collect the price on your head.",
       "added": "2026-12-25",
       "size": 26890526
@@ -1108,7 +1119,7 @@
       "id": "stuffing-showdown",
       "name": "STUFFING",
       "title": "Stuffing Showdown",
-      "path": "games/stuffing-showdown/index.html",
+      "path": "../JORJ1989F05/games/stuffing-showdown/index.html",
       "readme": "Plush toys brawl in 109 realistic 3D kitchens and stranger places",
       "added": "2026-12-25",
       "size": 69541328
@@ -1117,7 +1128,7 @@
       "id": "sunday-driver",
       "name": "SUNDAY",
       "title": "Sunday Driver",
-      "path": "games/sunday-driver/index.html",
+      "path": "../JORJ1989F09/games/sunday-driver/index.html",
       "readme": "An open-world rideshare and racing sandbox in West Virginia",
       "added": "2026-12-25",
       "size": 2913581
@@ -1126,7 +1137,7 @@
       "id": "tansy-hollow",
       "name": "TANSY",
       "title": "Tansy Hollow",
-      "path": "games/tansy-hollow/index.html",
+      "path": "../JORJ1989F03/games/tansy-hollow/index.html",
       "readme": "Grow a farm, make a home, light the lanterns of a giant oak, and wake a lighthouse by the sea.",
       "added": "2026-12-25",
       "size": 4781976
@@ -1135,7 +1146,7 @@
       "id": "deep-archive",
       "name": "DEEPARCH",
       "title": "The Deep Archive",
-      "path": "games/deep-archive/index.html",
+      "path": "../JORJ1989F01/games/deep-archive/index.html",
       "readme": "Collect fallen stars in six drowned library halls, with one light and wraiths about",
       "added": "2026-12-25",
       "size": 1016265
@@ -1144,7 +1155,7 @@
       "id": "jollywobble-hollow",
       "name": "GRUMBLE",
       "title": "The Grumble of Jollywobble Hollow",
-      "path": "games/jollywobble-hollow/index.html",
+      "path": "../JORJ1989F05/games/jollywobble-hollow/index.html",
       "readme": "A grumpy green recluse sets out to ruin Christmas, and does not manage it",
       "added": "2026-12-25",
       "size": 1186912
@@ -1153,7 +1164,7 @@
       "id": "hundred-nodes",
       "name": "HUNDRED",
       "title": "The Hundred Nodes",
-      "path": "games/hundred-nodes/index.html",
+      "path": "../JORJ1989F05/games/hundred-nodes/index.html",
       "readme": "A platformer in glowing text, with 100 worlds and 1,000 levels",
       "added": "2026-12-25",
       "size": 729666
@@ -1162,7 +1173,7 @@
       "id": "last-ferry-signal",
       "name": "FERRY",
       "title": "Last Ferry Signal",
-      "path": "games/last-ferry-signal/index.html",
+      "path": "../JORJ1989F05/games/last-ferry-signal/index.html",
       "readme": "Hide a plush otter from badger wardens, mend a dead beacon and turn the last ferry back, with someone's lunch at stake.",
       "added": "2026-12-25",
       "size": 40555672
@@ -1171,7 +1182,7 @@
       "id": "last-warm-thing",
       "name": "LAST",
       "title": "The Last Warm Thing",
-      "path": "games/last-warm-thing/index.html",
+      "path": "../JORJ1989F05/games/last-warm-thing/index.html",
       "readme": "Carry the last lantern through 15 frozen chapters, where warmth melts, grows and wakes whatever it touches",
       "added": "2026-12-25",
       "size": 19662395
@@ -1180,7 +1191,7 @@
       "id": "listening-dark",
       "name": "LISTENIN",
       "title": "The Listening Dark",
-      "path": "games/listening-dark/index.html",
+      "path": "../JORJ1989F07/games/listening-dark/index.html",
       "readme": "A bat finds its lost colony by echo, in caves where every sound is heard",
       "added": "2026-12-25",
       "size": 1299736
@@ -1189,7 +1200,7 @@
       "id": "the-quiet-crown",
       "name": "CROWN",
       "title": "The Quiet Crown",
-      "path": "games/the-quiet-crown/index.html",
+      "path": "../JORJ1989F04/games/the-quiet-crown/index.html",
       "readme": "Carry a stolen crown home, one thing at a time, as a deaf plush hare who feels footsteps through the ground: 56 rooms, five tools, six bosses and a crane that steals what you put down.",
       "added": "2026-12-25",
       "size": 68815420
@@ -1198,7 +1209,7 @@
       "id": "quiet-within",
       "name": "QUIET",
       "title": "The Quiet Within",
-      "path": "games/quiet-within/index.html",
+      "path": "../JORJ1989F02/games/quiet-within/index.html",
       "readme": "A reflective story of 60 chapters and 3,000 choices beside a changing road",
       "added": "2026-12-25",
       "size": 1327419
@@ -1207,7 +1218,7 @@
       "id": "unrung-bell",
       "name": "UNRUNG",
       "title": "The Unrung Bell",
-      "path": "games/unrung-bell/index.html",
+      "path": "../JORJ1989F03/games/unrung-bell/index.html",
       "readme": "A cozy 16-bit adventure across a valley and its silent twin, with 14 levels and four art styles",
       "added": "2026-12-25",
       "size": 64962445
@@ -1216,7 +1227,7 @@
       "id": "threadbare",
       "name": "THREADBA",
       "title": "Threadbare",
-      "path": "games/threadbare/index.html",
+      "path": "../JORJ1989F04/games/threadbare/index.html",
       "readme": "A lost rag rabbit climbs a house of thirty hidden kingdoms to get home",
       "added": "2026-12-25",
       "size": 653672
@@ -1225,7 +1236,7 @@
       "id": "tide-of-cinders",
       "name": "TIDE",
       "title": "Tide of Cinders",
-      "path": "games/tide-of-cinders/index.html",
+      "path": "../JORJ1989F06/games/tide-of-cinders/index.html",
       "readme": "Lead stranded colonists on an ocean with no shore",
       "added": "2026-12-25",
       "size": 1239552
@@ -1233,7 +1244,7 @@
     {
       "id": "tidelost",
       "title": "Tidelost",
-      "path": "games/tidelost/index.html",
+      "path": "../JORJ1989F02/games/tidelost/index.html",
       "readme": "Drive a ferry on wheels across the empty sea floor and win back the tide, in turn-based fights you push high or low.",
       "added": "2026-12-25",
       "size": 729
@@ -1242,7 +1253,7 @@
       "id": "tidewright",
       "name": "TIDEWRIG",
       "title": "Tidewright",
-      "path": "games/tidewright/index.html",
+      "path": "../JORJ1989F02/games/tidewright/index.html",
       "readme": "Keep a lighthouse lamp burning through the night",
       "added": "2026-12-25",
       "size": 322905
@@ -1251,7 +1262,7 @@
       "id": "time-served",
       "name": "TIME",
       "title": "Time Served",
-      "path": "games/time-served/index.html",
+      "path": "../JORJ1989F03/games/time-served/index.html",
       "readme": "Life inside the US justice system, from the courtroom to release, as a prisoner or as an officer.",
       "added": "2026-12-25",
       "size": 2000144
@@ -1260,7 +1271,7 @@
       "id": "tis-the-season",
       "name": "TIS",
       "title": "Tis the Season",
-      "path": "games/tis-the-season/index.html",
+      "path": "../JORJ1989F05/games/tis-the-season/index.html",
       "readme": "Walk through 101 Christmas light displays",
       "added": "2026-12-25",
       "size": 1454227
@@ -1269,7 +1280,7 @@
       "id": "tumblefell",
       "name": "TUMBLEFE",
       "title": "Tumblefell",
-      "path": "games/tumblefell/index.html",
+      "path": "../JORJ1989F09/games/tumblefell/index.html",
       "readme": "Walk a dry riverbed from the sea to the mountain as a small stack of river stones, and bring the water home.",
       "added": "2026-12-25",
       "size": 3568834
@@ -1278,7 +1289,7 @@
       "id": "tumblewick",
       "name": "TUMBLEWI",
       "title": "Tumblewick, Rainhare and Hourmouse",
-      "path": "games/tumblewick/index.html",
+      "path": "../JORJ1989F09/games/tumblewick/index.html",
       "readme": "Three platformers in one box: a pangolin with the post, a hare with a watering can and a dormouse who can stop the clock, in 72 stages with 18 bosses",
       "added": "2026-12-25",
       "size": 5060376
@@ -1287,7 +1298,7 @@
       "id": "turf-war-rally",
       "name": "TURFWARR",
       "title": "TurfWarRally",
-      "path": "games/turf-war-rally/index.html",
+      "path": "../JORJ1989F04/games/turf-war-rally/index.html",
       "readme": "Rally golf carts, tanks and hoverboards round the world",
       "added": "2026-12-25",
       "size": 6082014
@@ -1296,7 +1307,7 @@
       "id": "updraft",
       "name": "UPDRAFT",
       "title": "Updraft",
-      "path": "games/updraft/index.html",
+      "path": "../JORJ1989F02/games/updraft/index.html",
       "readme": "Two-on-two rooftop basketball, where floor vents throw you at the rim and rivals learn how you play.",
       "added": "2026-12-25",
       "size": 4515549
@@ -1305,7 +1316,7 @@
       "id": "verdigris",
       "name": "VERDIGRI",
       "title": "Verdigris",
-      "path": "games/verdigris/index.html",
+      "path": "../JORJ1989F09/games/verdigris/index.html",
       "readme": "Restore a soot-covered valley, one planting at a time",
       "added": "2026-12-25",
       "size": 259071
@@ -1314,7 +1325,7 @@
       "id": "verdigris-elsewhere",
       "name": "VERDELSE",
       "title": "Verdigris Elsewhere",
-      "path": "games/verdigris-elsewhere/index.html",
+      "path": "../JORJ1989F06/games/verdigris-elsewhere/index.html",
       "readme": "Run a frontier field office and decide what the colony passes on",
       "added": "2026-12-25",
       "size": 2243452
@@ -1323,7 +1334,7 @@
       "id": "vesperine",
       "name": "VESPERIN",
       "title": "Vesperine",
-      "path": "games/vesperine/index.html",
+      "path": "../JORJ1989F06/games/vesperine/index.html",
       "readme": "Climb, hide and grow your way out of a giant winter glasshouse as a small gecko, across 6 chapters and 30 rooms",
       "added": "2026-12-25",
       "size": 40252761
@@ -1332,7 +1343,7 @@
       "id": "wanderkith",
       "name": "WANDERKI",
       "title": "Wanderkith",
-      "path": "games/wanderkith/index.html",
+      "path": "../JORJ1989F08/games/wanderkith/index.html",
       "readme": "A creature-befriending adventure across a photo-real country, with 40 Kith, 11 towns and eight Lanterns to light",
       "added": "2026-12-25",
       "size": 53960816
@@ -1341,7 +1352,7 @@
       "id": "river-turns",
       "name": "WHERE",
       "title": "Where the River Turns",
-      "path": "games/river-turns/index.html",
+      "path": "../JORJ1989F01/games/river-turns/index.html",
       "readme": "A gentle adventure up a changing river, with 162 places and seasons",
       "added": "2026-12-25",
       "size": 1530695
@@ -1350,7 +1361,7 @@
       "id": "wick",
       "name": "WICK",
       "title": "Wick and the Long Dusk",
-      "path": "games/wick/index.html",
+      "path": "../JORJ1989F07/games/wick/index.html",
       "readme": "First you put the bay to bed. Then you find out who took the morning.",
       "added": "2026-12-25",
       "size": 3946530
@@ -1359,7 +1370,7 @@
       "id": "wild",
       "name": "WILD",
       "title": "Wild",
-      "path": "games/wild/index.html",
+      "path": "../JORJ1989F04/games/wild/index.html",
       "readme": "Survive above a gas that rises every night. Follow the story in West Virginia, or pick from 1,566 real places on 16 maps.",
       "added": "2026-12-25",
       "size": 42769189
@@ -1368,7 +1379,7 @@
       "id": "wild-and-wonderful",
       "name": "WILDWOND",
       "title": "Wild & Wonderful!",
-      "path": "games/wild-and-wonderful/index.html",
+      "path": "../JORJ1989F04/games/wild-and-wonderful/index.html",
       "readme": "Race golf carts down 196 real West Virginia roads and sew all 55 counties into a quilt.",
       "added": "2026-12-25",
       "size": 12593026
@@ -1377,7 +1388,7 @@
       "id": "wildroot",
       "name": "WILDROOT",
       "title": "Wildroot",
-      "path": "games/wildroot/index.html",
+      "path": "../JORJ1989F05/games/wildroot/index.html",
       "readme": "Realistic 3D survival across 190 lands, with a long story, a sandbox and a quiet farming mode",
       "added": "2026-12-25",
       "size": 55068842
@@ -1385,7 +1396,7 @@
     {
       "id": "windhusk",
       "title": "Windhusk",
-      "path": "games/windhusk/index.html",
+      "path": "../JORJ1989F03/games/windhusk/index.html",
       "readme": "Run, leap and glide as a caracal through 75 realistic 3D stages with 96 ways out, to free seven stolen winds.",
       "added": "2026-12-25",
       "size": 51033357
@@ -1394,7 +1405,7 @@
       "id": "zoo-garden",
       "name": "ZOO",
       "title": "Zoo Garden",
-      "path": "games/zoo-garden/index.html",
+      "path": "../JORJ1989F02/games/zoo-garden/index.html",
       "readme": "Keep 301 exotic animals of 36 species in habitats that suit them",
       "added": "2026-12-25",
       "size": 1656512
@@ -1403,7 +1414,7 @@
       "id": "zuzu",
       "name": "ZUZU",
       "title": "Zuzu and the Wind-Up Isles",
-      "path": "games/zuzu/index.html",
+      "path": "../JORJ1989F07/games/zuzu/index.html",
       "readme": "A cozy 3D platformer trilogy starring a honey badger: 68 levels, 14 bosses and five art styles",
       "added": "2026-12-25",
       "size": 58980993
@@ -1412,7 +1423,7 @@
       "id": "sunless-atlas",
       "name": "ATLAS",
       "title": "Sunless Atlas",
-      "path": "games/sunless-atlas/index.html",
+      "path": "../JORJ1989F05/games/sunless-atlas/index.html",
       "readme": "Map one giant sunken cavern with Rhea the plush pony and her dog Moss: 36 charts, five bosses, chases, time trials and a mirrored Second Survey. The line always reels you home.",
       "added": "2026-12-25",
       "size": 57634807
@@ -1421,7 +1432,7 @@
       "id": "volcano-ring-1974",
       "name": "VOLCANO",
       "title": "Volcano Ring 1974",
-      "path": "games/volcano-ring-1974/index.html",
+      "path": "../JORJ1989F06/games/volcano-ring-1974/index.html",
       "readme": "Race a home-built car round a live volcano as a plush hare: 16 tracks in five places, 12 cars, five cups with a story, ghosts, two players and roads that change on the last lap.",
       "added": "2026-12-25",
       "size": 74498819
@@ -1430,7 +1441,7 @@
       "id": "six-lantern-towns",
       "name": "SIX",
       "title": "Six Lantern Towns",
-      "path": "games/six-lantern-towns/index.html",
+      "path": "../JORJ1989F08/games/six-lantern-towns/index.html",
       "readme": "Aim bursts from three bases to save six lantern towns from a meteor storm, with a plush fox, five places and five bosses.",
       "added": "2026-12-25",
       "size": 45688754
@@ -1439,7 +1450,7 @@
       "id": "workbench-war",
       "name": "WORKBENCH",
       "title": "Workbench War",
-      "path": "games/workbench-war/index.html",
+      "path": "../JORJ1989F07/games/workbench-war/index.html",
       "readme": "Homemade remote-control tanks and biplanes duel across a real workshop bench: 30 two-minute battles in five places, plush drivers, two bosses, a cat, and split screen for two. Loser sweeps the floor.",
       "added": "2026-12-25",
       "size": 146648059
@@ -1448,7 +1459,7 @@
       "id": "factory-floor",
       "name": "FACTORY",
       "title": "Factory Floor Simulator",
-      "path": "games/factory-floor/index.html",
+      "path": "../JORJ1989F06/games/factory-floor/index.html",
       "readme": "Watch 27 things being made in realistic 3D, from bricks and steel to an airship, or work the machines yourself: ten steps each.",
       "added": "2026-12-25",
       "size": 2541501
@@ -1457,7 +1468,7 @@
       "id": "labsim",
       "name": "LABSIM",
       "title": "LabSim",
-      "path": "games/biosim-3d/index.html",
+      "path": "../JORJ1989F01/games/biosim-3d/index.html",
       "readme": "One hundred and twenty 3D labs with 1,266 topics, and a field test that asks you to point.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1467,7 +1478,7 @@
       "id": "polyglot",
       "name": "POLYGLOT",
       "title": "Polyglot",
-      "path": "games/polyglot/index.html",
+      "path": "../JORJ1989F05/games/polyglot/index.html",
       "readme": "Learn Spanish, French, Italian, German, Portuguese and Dutch side by side.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1477,7 +1488,7 @@
       "id": "bible-verses",
       "name": "BIBLE",
       "title": "Bible Verses",
-      "path": "games/bible-verses/index.html",
+      "path": "../JORJ1989F08/games/bible-verses/index.html",
       "readme": "A quiet King James Bible to read, search and mark, with devotionals and prayers.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1487,7 +1498,7 @@
       "id": "play-along-2",
       "name": "ALONG2",
       "title": "Play-Along Studio 2",
-      "path": "games/play-along-2/index.html",
+      "path": "../JORJ1989F07/games/play-along-2/index.html",
       "readme": "The chord now, the chord next, and where both sit on the neck, with a band behind you.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1497,7 +1508,7 @@
       "id": "chalktab",
       "name": "CHALKTAB",
       "title": "ChalkTab",
-      "path": "games/chalktab/index.html",
+      "path": "../JORJ1989F07/games/chalktab/index.html",
       "readme": "Scrolling guitar and bass tab on a blackboard, with the whole song laid out on a neck.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1507,7 +1518,7 @@
       "id": "chalk-band",
       "name": "CHALK",
       "title": "Chalk Band",
-      "path": "games/chalk-band/index.html",
+      "path": "../JORJ1989F07/games/chalk-band/index.html",
       "readme": "A whole band drawn in chalk, every instrument played note by note.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1517,7 +1528,7 @@
       "id": "backing-tracks",
       "name": "BACKING",
       "title": "Backing Track Video Studio",
-      "path": "games/backing-tracks/index.html",
+      "path": "../JORJ1989F07/games/backing-tracks/index.html",
       "readme": "A theory board for soloing. It shows the notes to land on before the chord changes.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1527,7 +1538,7 @@
       "id": "chord-charts",
       "name": "CHARTS",
       "title": "Chord Chart Studio",
-      "path": "games/chord-charts/index.html",
+      "path": "../JORJ1989F07/games/chord-charts/index.html",
       "readme": "A bar-by-bar chord chart on a 1920s newsreel, with the next shapes ready.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1537,7 +1548,7 @@
       "id": "play-along",
       "name": "ALONG",
       "title": "Play-Along Studio",
-      "path": "games/play-along/index.html",
+      "path": "../JORJ1989F07/games/play-along/index.html",
       "readme": "The tune on one big fretboard, with rings on the notes about to come.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1547,7 +1558,7 @@
       "id": "pocket-ref",
       "name": "POCKREF",
       "title": "Pocket Ref",
-      "path": "games/pocket-ref/index.html",
+      "path": "../JORJ1989F08/games/pocket-ref/index.html",
       "readme": "A trades and science handbook that answers back: conversions, tap drills, wire sizes and sums.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1557,7 +1568,7 @@
       "id": "fretlab",
       "name": "MANIC",
       "title": "ManicRulesGuitar",
-      "path": "games/fretlab/live/index.html",
+      "path": "../JORJ1989F08/games/fretlab/live/index.html",
       "readme": "Play along with a band and see which notes to land on.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1567,7 +1578,7 @@
       "id": "tabforge",
       "name": "TABFORGE",
       "title": "TabForge X",
-      "path": "games/tabforge/index.html",
+      "path": "../JORJ1989F06/games/tabforge/index.html",
       "readme": "Write guitar tab, hear it played, then play along with it full screen.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1577,7 +1588,7 @@
       "id": "music-toolkit",
       "name": "TOOLKIT",
       "title": "Music Toolkit",
-      "path": "games/music-toolkit/index.html",
+      "path": "../JORJ1989F04/games/music-toolkit/index.html",
       "readme": "157 music tools and a band that plays along in your key.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1587,7 +1598,7 @@
       "id": "fretly",
       "name": "FRETLY",
       "title": "Fretly",
-      "path": "games/fretly/index.html",
+      "path": "../JORJ1989F08/games/fretly/index.html",
       "readme": "Learn guitar, then get on stage. It listens to you play.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1597,7 +1608,7 @@
       "id": "easymix",
       "name": "EASYMIX",
       "title": "EasyMix Studio",
-      "path": "games/easymix/index.html",
+      "path": "../JORJ1989F08/games/easymix/index.html",
       "readme": "Open a song, pull it apart into voice, drums, bass and music, and mix it your way.",
       "kind": "app",
       "page": "full",
@@ -1608,7 +1619,7 @@
       "id": "ledgerwell",
       "name": "LEDGER",
       "title": "Ledgerwell",
-      "path": "games/ledgerwell/index.html",
+      "path": "../JORJ1989F02/games/ledgerwell/index.html",
       "readme": "Books for a small business: bills, invoices, stock, customers, suppliers and quality.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1618,7 +1629,7 @@
       "id": "popstudio-3",
       "name": "POPSTU03",
       "title": "PopStudio03",
-      "path": "games/popstudio-3/index.html",
+      "path": "../JORJ1989F05/games/popstudio-3/index.html",
       "readme": "A shelf of 245 pop-up books that open, fold and move on a wooden desk.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1628,7 +1639,7 @@
       "id": "popstudio-5",
       "name": "POPSTU05",
       "title": "PopStudio05",
-      "path": "games/popstudio-5/index.html",
+      "path": "../JORJ1989F01/games/popstudio-5/index.html",
       "readme": "Two hundred bedtime pop-ups under a warm lamp.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1638,7 +1649,7 @@
       "id": "popfold-studio",
       "name": "POPFOLD",
       "title": "PopFold Studio",
-      "path": "games/popfold-studio/index.html",
+      "path": "../JORJ1989F01/games/popfold-studio/index.html",
       "readme": "Two hundred pop-up books on a sunny playroom table.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1648,7 +1659,7 @@
       "id": "budget",
       "name": "BUDGET",
       "title": "0h $hit",
-      "path": "games/budget/index.html",
+      "path": "../JORJ1989F02/games/budget/index.html",
       "readme": "The one number that matters: what is safe to spend until payday.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1658,7 +1669,7 @@
       "id": "gsd",
       "name": "GSD",
       "title": "Get Stuff Done!",
-      "path": "games/gsd/index.html",
+      "path": "../JORJ1989F07/games/gsd/index.html",
       "readme": "Three things to do today, and 200 apps to do them with.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1668,7 +1679,7 @@
       "id": "newstart",
       "name": "NEWSTART",
       "title": "NewStart",
-      "path": "games/newstart/index.html",
+      "path": "../JORJ1989F08/games/newstart/index.html",
       "readme": "Rebuild your life one day at a time, and watch a valley grow while you do.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1678,7 +1689,7 @@
       "id": "tidewatch",
       "name": "TIDEWTCH",
       "title": "Tidewatch",
-      "path": "games/tidewatch/index.html",
+      "path": "../JORJ1989F01/games/tidewatch/index.html",
       "readme": "The markets as a stretch of night water: red buoys lean sell, green ones lean buy.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1688,7 +1699,7 @@
       "id": "quiet-corner",
       "name": "CORNER",
       "title": "Quiet Corner",
-      "path": "games/quiet-corner/index.html",
+      "path": "../JORJ1989F01/games/quiet-corner/index.html",
       "readme": "A window seat, rain on the glass, and three notebooks for the things on your mind.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1698,7 +1709,7 @@
       "id": "recipe-book",
       "name": "RECIPE",
       "title": "Recipe Book",
-      "path": "games/recipe-book/index.html",
+      "path": "../JORJ1989F04/games/recipe-book/index.html",
       "readme": "Cook from big, clear steps with timers built in, then plan the week and get the shopping list.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1708,7 +1719,7 @@
       "id": "gran-study",
       "name": "GRAN",
       "title": "Gran’s Study Time",
-      "path": "games/gran-study/index.html",
+      "path": "../JORJ1989F04/games/gran-study/index.html",
       "readme": "Math and spelling practice with Gran, with Elk River Bandit as the reward.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1718,7 +1729,7 @@
       "id": "fretboard",
       "name": "FRETS",
       "title": "Fretboard",
-      "path": "games/fretboard/index.html",
+      "path": "../JORJ1989F04/games/fretboard/index.html",
       "readme": "A quiet, dark fretboard explorer with fifty guided lessons.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1728,7 +1739,7 @@
       "id": "guitar-practice",
       "name": "GUITAR",
       "title": "Guitar Practice Suite",
-      "path": "games/guitar-practice/index.html",
+      "path": "../JORJ1989F05/games/guitar-practice/index.html",
       "readme": "Ten practice tools in one place, from finger drills to a fretboard trainer.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1738,7 +1749,7 @@
       "id": "string-shapes",
       "name": "STRINGS",
       "title": "String Shapes",
-      "path": "games/string-shapes/index.html",
+      "path": "../JORJ1989F07/games/string-shapes/index.html",
       "readme": "One finger pattern at a time, on every string.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1748,7 +1759,7 @@
       "id": "chord-practice",
       "name": "CHORDS",
       "title": "Chord Progression Practice",
-      "path": "games/chord-practice/index.html",
+      "path": "../JORJ1989F09/games/chord-practice/index.html",
       "readme": "A searchable set of chord progressions to play along with.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1758,7 +1769,7 @@
       "id": "chord-progression-pro",
       "name": "CHORDPRO",
       "title": "Chord Progression Pro",
-      "path": "games/chord-progression-pro/index.html",
+      "path": "../JORJ1989F06/games/chord-progression-pro/index.html",
       "readme": "Type a progression to hear it, see its key and get variations.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1768,7 +1779,7 @@
       "id": "training-center",
       "name": "TRAINING",
       "title": "Musician Training Center",
-      "path": "games/training-center/index.html",
+      "path": "../JORJ1989F05/games/training-center/index.html",
       "readme": "Ten music courses, from first chords to advanced harmony.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1778,7 +1789,7 @@
       "id": "multicart",
       "name": "MULTCART",
       "title": "Multicart",
-      "path": "games/multicart/index.html",
+      "path": "../JORJ1989F09/games/multicart/index.html",
       "readme": "Piano pieces as falling notes over a full 88-key keyboard.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1788,7 +1799,7 @@
       "id": "paper-cutout",
       "name": "CUTOUT",
       "title": "Paper Cutout Cartoon Studio",
-      "path": "games/paper-cutout/index.html",
+      "path": "../JORJ1989F06/games/paper-cutout/index.html",
       "readme": "Make a paper-cutout cartoon, with voices, and save it as video.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1798,7 +1809,7 @@
       "id": "claystudio-max",
       "name": "CLAYMAX",
       "title": "ClayStudioMax",
-      "path": "games/claystudio-max/index.html",
+      "path": "../JORJ1989F03/games/claystudio-max/index.html",
       "readme": "A 3D claymation studio with props, places and stop motion.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1808,7 +1819,7 @@
       "id": "claystudio",
       "name": "CLAYSTUD",
       "title": "ClayStudio",
-      "path": "games/claystudio/index.html",
+      "path": "../JORJ1989F08/games/claystudio/index.html",
       "readme": "Claymation made simple enough for a phone.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1818,7 +1829,7 @@
       "id": "origami-studio",
       "name": "ORIGAMI",
       "title": "OrigamiStudio",
-      "path": "games/origami-studio/index.html",
+      "path": "../JORJ1989F06/games/origami-studio/index.html",
       "readme": "Fold paper friends and make a stop-motion movie with them.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1828,7 +1839,7 @@
       "id": "clay-studio",
       "name": "CLAY",
       "title": "Clay Studio",
-      "path": "games/clay-studio/index.html",
+      "path": "../JORJ1989F08/games/clay-studio/index.html",
       "readme": "Shape clay models and save a stop-motion movie.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1838,7 +1849,7 @@
       "id": "paint-3d",
       "name": "PAINT3D",
       "title": "Paint 3D",
-      "path": "games/paint-3d/index.html",
+      "path": "../JORJ1989F07/games/paint-3d/index.html",
       "readme": "Draw with brushes, shapes and text, flat or in 3D.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1848,7 +1859,7 @@
       "id": "localtube",
       "name": "LOCATUBE",
       "title": "locatube",
-      "path": "games/localtube/index.html",
+      "path": "../JORJ1989F09/games/localtube/index.html",
       "readme": "Your own videos and music, arranged like a TV guide.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1858,7 +1869,7 @@
       "id": "multipip",
       "name": "MULTIPIP",
       "title": "MultiPiP",
-      "path": "games/multipip/index.html",
+      "path": "../JORJ1989F06/games/multipip/index.html",
       "readme": "Watch several of your own videos in one floating window.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1868,7 +1879,7 @@
       "id": "iso-9001",
       "name": "ISO9001",
       "title": "ISO 9001 Audit Kit",
-      "path": "games/iso-9001/index.html",
+      "path": "../JORJ1989F07/games/iso-9001/index.html",
       "readme": "Internal audits, checklists and dashboards for ISO 9001:2026.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1878,7 +1889,7 @@
       "id": "site-ready",
       "name": "SITE",
       "title": "Site Ready",
-      "path": "games/site-ready/index.html",
+      "path": "../JORJ1989F04/games/site-ready/index.html",
       "readme": "See whether a new location is ready for your quality system.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1888,7 +1899,7 @@
       "id": "emulatorjs",
       "name": "EMULATOR",
       "title": "EmulatorJS",
-      "path": "games/emulatorjs/index.html",
+      "path": "../JORJ1989F04/games/emulatorjs/index.html",
       "readme": "A player for your own homemade retro games.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1898,7 +1909,7 @@
       "id": "web-site-studio",
       "name": "WEBSITE",
       "title": "Web Site Studio",
-      "path": "games/web-site-studio/index.html",
+      "path": "../JORJ1989F07/games/web-site-studio/index.html",
       "readme": "Build a website by dragging blocks, with a Kids mode and a Pro mode.",
       "kind": "app",
       "added": "2026-12-25",
@@ -1908,7 +1919,7 @@
       "id": "mothglass",
       "name": "MOTH",
       "title": "Mothglass",
-      "path": "games/mothglass/index.html",
+      "path": "../JORJ1989F09/games/mothglass/index.html",
       "readme": "Roll a plush fox's lamp cart along the rail and shoot stained-glass moths that split in two and dive to the beat: five frozen 4K places, ten bosses, endless, boss rush, score attack and two players.",
       "added": "2026-12-25",
       "size": 63390563
@@ -1917,7 +1928,7 @@
       "id": "headcam-simulators",
       "name": "HEADCAM",
       "title": "Headcam Simulators",
-      "path": "games/headcam-simulators/index.html",
+      "path": "../JORJ1989F05/games/headcam-simulators/index.html",
       "readme": "Ski, surf, fly, dive and fight fires through a helmet camera: 42 first-person simulators in realistic 3D, up to 4K.",
       "added": "2026-12-25",
       "size": 47538690
@@ -1926,7 +1937,7 @@
       "id": "lightning-rod",
       "name": "ROD",
       "title": "Lightning Rod",
-      "path": "games/lightning-rod/index.html",
+      "path": "../JORJ1989F02/games/lightning-rod/index.html",
       "readme": "Fly a plush otter's little airship and lean the rod under it to land long slanted bolts on rogue weather towers: five places, ten bosses, endless, boss rush, score attack and two players.",
       "added": "2026-12-25",
       "size": 23176438
@@ -1935,7 +1946,7 @@
       "id": "kitefur",
       "name": "KITEFUR",
       "title": "Kitefur Trilogy",
-      "path": "games/kitefur/index.html",
+      "path": "../JORJ1989F08/games/kitefur/index.html",
       "readme": "Glide, tumble and chime through nine big 3D maps that wake up as you play: night turns to morning, the sea drains away, winter melts. Three games, three bosses, up to 4K.",
       "added": "2026-12-25",
       "size": 1320180
@@ -1944,7 +1955,7 @@
       "id": "shardfolk",
       "name": "SHARD",
       "title": "Shardfolk",
-      "path": "games/shardfolk/index.html",
+      "path": "../JORJ1989F09/games/shardfolk/index.html",
       "readme": "Three original 3D games in one, up to 4K: a platform fighter where stone creatures chip and shatter, a kart racer, and a magnetic racer you can flip upside down. 18 maps and 100 robots to battle or race.",
       "added": "2026-12-25",
       "size": 24447571
@@ -1953,7 +1964,7 @@
       "id": "goose-gate",
       "name": "GOOSE",
       "title": "Goose Gate",
-      "path": "games/goose-gate/index.html",
+      "path": "../JORJ1989F02/games/goose-gate/index.html",
       "readme": "Race a rival plush goose back and forth across ten lanes of traffic, shove her into the road, and turn it gold with a near miss: 35 stages in five places, a story, two players and a lane maker.",
       "added": "2026-12-25",
       "size": 51916849
@@ -1962,7 +1973,7 @@
       "id": "amber-orchard",
       "name": "ORCHARD",
       "title": "Amber Orchard",
-      "path": "games/amber-orchard/index.html",
+      "path": "../JORJ1989F08/games/amber-orchard/index.html",
       "readme": "Chew tunnels through living amber as a plush hawk moth, charge a seed and launch it at the machine heart inside: five places, ten bosses, endless, boss rush, score attack and two players.",
       "added": "2026-12-25",
       "size": 23822130
@@ -1971,7 +1982,7 @@
       "id": "volcano-resort",
       "name": "VOLCANOR",
       "title": "Volcano Resort",
-      "path": "games/volcano-resort/index.html",
+      "path": "../JORJ1989F09/games/volcano-resort/index.html",
       "readme": "Five plush zoo animals climb a volcano resort to free their keepers: 40 levels and 8 bonus levels in eight places, 200 Gold Tags, 8 bosses, time trials and up to 4K.",
       "added": "2026-12-25",
       "size": 152899016
@@ -1980,7 +1991,7 @@
       "id": "crumpet-squadron",
       "name": "CRUMPET",
       "title": "Crumpet Squadron",
-      "path": "games/crumpet-squadron/index.html",
+      "path": "../JORJ1989F05/games/crumpet-squadron/index.html",
       "readme": "A comic flying war over a slice of strudel, fought entirely by plush toys. Fly side-on through twelve 3D countries and 96 missions, up to 4K, and blow up nearly everything.",
       "added": "2026-12-26",
       "size": 31717465
@@ -1989,7 +2000,7 @@
       "id": "millrace",
       "name": "MILL",
       "title": "Millrace",
-      "path": "games/millrace/index.html",
+      "path": "../JORJ1989F03/games/millrace/index.html",
       "readme": "Explore five workshops as a plush beaver, solve science puzzles, build a machine for each season and race a stoat through one valley: nine kinds of puzzle, five races, two players, up to 4K.",
       "added": "2026-12-26",
       "size": 81693916
@@ -1998,7 +2009,7 @@
       "id": "opening-monday",
       "name": "MONDAY",
       "title": "Opening Monday",
-      "path": "games/opening-monday/index.html",
+      "path": "../JORJ1989F06/games/opening-monday/index.html",
       "readme": "A realistic 3D deer season on twelve real West Virginia hunting grounds: bow, crossbow, muzzleloader and rifle, wind, trail cameras, tree stands and blood trails, up to 4K.",
       "added": "2026-12-26",
       "size": 27752880
