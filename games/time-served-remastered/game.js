@@ -504,9 +504,9 @@ function visualTick(dt,t,sa,day,night){
  SKY.u.sunC.value.copy(sun.color).multiplyScalar(sun.intensity*.25);
  // the sky's own light, outdoors and through the windows
  _hz.setHex(wet?0x9aa3aa:0xb4c6d6).multiplyScalar(.05+.62*dk).lerp(_dsk,dusk*.30*(el>-.1?1:0));if(dk<=0)_hz.lerp(_nc,.7);SKY.u.haze.value.copy(_hz);scene.fog.color.copy(_hz);
- scene.environmentIntensity=.55;hemi.color.setHex(0xe8eef4);hemi.groundColor.setHex(0x9a8c78);hemi.intensity=.05+.95*dk*(wet?.7:1);indoor.intensity=.03;const dl=(.035+dk*(wet?.62:1)+dusk*.22);LIGHT.uDay.value.setRGB(.86,.94,1.06).lerp(_dsk,dusk*.45).multiplyScalar(dl*1.25);
+ scene.environmentIntensity=.55;hemi.color.setHex(0xe8eef4);hemi.groundColor.setHex(0x6f6657);hemi.intensity=.07+2.7*dk*(wet?.75:1)+dusk*.7;indoor.intensity=.03;const dl=(.035+dk*(wet?.62:1)+dusk*.22);LIGHT.uDay.value.setRGB(.86,.94,1.06).lerp(_dsk,dusk*.45).multiplyScalar(dl*1.25);
  const lamp=night?.34:1;LIGHT.uLamp.value.copy(MAT.light.emissive).lerp(_wt,.35).multiplyScalar(lamp*1.0);MAT.light.emissiveIntensity=night?1.1:3.2;KIT.lamp.emissiveIntensity=MAT.light.emissiveIntensity;
- LIGHT.uYard.value.setRGB(1,.88,.68).multiplyScalar(Math.max(0,1-dk*5)*1.5);
+ LIGHT.uYard.value.setRGB(1,.88,.68).multiplyScalar(Math.max(0,1-dk*5)*1.6);
  winGlow.forEach(g=>g.material.color.copy(_hz).lerp(_wt,.25*dk).multiplyScalar(1.6));
  clockT+=dt;if(clockT>0.5&&S){clockT=0;drawClock(Math.floor(TS.mod(S)))}
 }

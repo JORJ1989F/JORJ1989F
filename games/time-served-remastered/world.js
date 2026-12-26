@@ -19,7 +19,7 @@ const C = THREE.ShaderChunk;
 C.lights_pars_begin += `
 uniform highp sampler3D uV0; uniform highp sampler3D uV1; uniform highp sampler3D uV2; uniform vec3 uLamp, uDay, uYard; uniform float uVolOn; float gVol; vec3 gVolE;
 vec3 yardLight( vec3 vpos, vec3 n ) { if ( uYard.r <= 0. ) return vec3( 0. ); vec3 w = cameraPosition + ( vec4( - vpos, 0. ) * viewMatrix ).xyz, wn = normalize( ( vec4( n, 0. ) * viewMatrix ).xyz ); float s = 0.; vec4 P[8]; P[0] = vec4( -10.8, 9.2, 8., 60. ); P[1] = vec4( 10.8, 9.2, 8., 60. ); P[2] = vec4( -10.8, 9.2, 24., 60. ); P[3] = vec4( 10.8, 9.2, 24., 60. ); P[4] = vec4( -4.6, 4., 6.5, 7. ); P[5] = vec4( 4.6, 4., 6.5, 7. ); P[6] = vec4( -10., 8.9, -17.4, 60. ); P[7] = vec4( 6., 8.9, -17.4, 60. );
-  for ( int i = 0; i < 8; i ++ ) { vec3 d = P[ i ].xyz - w; float r2 = dot( d, d ); d *= inversesqrt( r2 ); s += P[ i ].w * max( dot( wn, d ) * .85 + .15, 0. ) * smoothstep( -.05, .55, d.y ) / ( r2 + 2. ); } return uYard * s; }
+  for ( int i = 0; i < 8; i ++ ) { vec3 d = P[ i ].xyz - w; float r2 = dot( d, d ); d *= inversesqrt( r2 ); s += P[ i ].w * max( dot( wn, d ) * .85 + .15, 0. ) * smoothstep( -.05, .55, d.y ) / ( r2 + 2. ); } return uYard * s * ( .8 + 1.9 * max( wn.y, 0. ) ); }
 vec3 roomLight( vec3 vpos, vec3 n ) {
   vec3 w = cameraPosition + ( vec4( - vpos, 0. ) * viewMatrix ).xyz, wn = normalize( ( vec4( n, 0. ) * viewMatrix ).xyz ); bool ct = w.x > 200.; vec3 q = w + wn * ( ct ? .52 : .26 ); vec3 lo = ct ? vec3( ${LV.courtX}, 0., ${LV.courtZ} ) : vec3( ${LV.x0}., 0., ${LV.z0}. );
   vec3 a = ct ? step( vec3( 289.6, -.3, -10.4 ), w ) * step( w, vec3( 310.4, 6.6, 14.4 ) ) : step( vec3( -24.13, -.3, -14.13 ), w ) * step( w, vec3( 30.13, 7.2, 6.05 ) ); gVol = a.x * a.y * a.z * uVolOn;
