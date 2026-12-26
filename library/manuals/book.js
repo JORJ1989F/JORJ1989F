@@ -7,7 +7,7 @@ document.body.insertAdjacentHTML('afterbegin', ICON_DEFS);
 // **bold**, _italic_, [A] for a controller button, {Space} for a key.
 const curl = s => s.replace(/(^|[\s(\[—-])"/g, '$1“').replace(/"/g, '”').replace(/(^|[\s(\[“])'/g, '$1‘').replace(/'/g, '’');
 const ink = s => esc(curl(s)).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/(^|\s)_(.+?)_(?=[\s.,;:!?)]|$)/g, '$1<i>$2</i>').replace(/\[([^\]]+)\]/g, '<span class="pb">$1</span>').replace(/\{([^}]+)\}/g, '<kbd>$1</kbd>');
-const path = p => ROOT + p;
+const path = p => /^https?:/.test(p) ? p : ROOT + p;
 
 /* ---------- reading a booklet file ---------- */
 function parse(text) {
