@@ -206,7 +206,7 @@ const aisleName=u=>`Aisle ${u.row+1}${u.half?'E':'W'}`;
 /* ---------- RENDERER ---------- */
 const canvas=$('#c');
 const renderer=new THREE.WebGLRenderer({canvas,antialias:true});
-renderer.setPixelRatio(Math.min(devicePixelRatio,coarse?1.25:1.5));
+renderer.setPixelRatio(Math.min(devicePixelRatio,coarse?1.25:2));
 renderer.shadowMap.enabled=!coarse;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
 const scene=new THREE.Scene();scene.background=new THREE.Color(0x1a120c);scene.fog=new THREE.Fog(0x1a120c,32,75);
 const camera=new THREE.PerspectiveCamera(70,1,.05,120);camera.rotation.order='YXZ';scene.add(camera);

@@ -1,4 +1,4 @@
-/* Pew!-Pew! 4K - reflections. A real photographed workshop (Poly Haven "Autoshop 01", CC0) lights every metal surface.
+/* Pew!-Pew! Remastered - reflections. A real photographed workshop (Poly Haven "Autoshop 01", CC0) lights every metal surface.
    The picture is stored as a PNG: colour on top, brightness exponent below. */
 import * as THREE from 'three';
 export async function loadEquirect(url) {

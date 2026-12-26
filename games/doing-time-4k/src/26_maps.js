@@ -1,5 +1,5 @@
 /* ==========================================================================
-   DOINGTIME 4K - THE MAPS
+   DOINGTIME REMASTERED - THE MAPS
    The cell block, five storeys round one well, dressed five ways; the gym,
    segregation, the infirmary and the visiting room. Same plan as the game
    has always walked on, so every door and table is where it was.

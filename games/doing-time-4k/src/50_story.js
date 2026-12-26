@@ -121,7 +121,6 @@ function dtBars(ctx) {
 function dtLogo(ctx, x, y, size) {
   setFont(ctx, size, { serif: true, fixed: true }); ctx.textAlign = 'left'; const w = ctx.measureText('Doing').width;
   for (const [s, dx, c] of [['Doing', 0, G.bone], ['Time', w + size * 0.04, Look_E()]]) { ctx.fillStyle = 'rgba(0,0,0,0.85)'; ctx.fillText(s, x + dx + 3, y + 4); ctx.fillStyle = c; ctx.fillText(s, x + dx, y); }
-  const tw = w + size * 0.04 + ctx.measureText('Time').width; setFont(ctx, size * 0.34, { serif: true, fixed: true }); ctx.fillStyle = 'rgba(0,0,0,0.85)'; ctx.fillText('4K', x + tw + size * 0.09 + 2, y - size * 0.42 + 3); ctx.fillStyle = G.bone; ctx.fillText('4K', x + tw + size * 0.09, y - size * 0.42);
 }
 function dtTally(ctx, x, y, n, per) {   // five-bar gates scratched in the wall
   ctx.lineWidth = 2; ctx.lineCap = 'round';

@@ -42,7 +42,7 @@
   const fitMode = () => (FIX800.has(state) ? '800' : 'fill');
 
   /* ---------- sizing ---------- */
-  let sizeKey = '', perfK = 2;
+  let sizeKey = '', perfK = 4;
   function setBacking(vw, k) {
     if (vw !== VW || RK !== k) {
       VW = vw; RK = k;
@@ -229,7 +229,7 @@
     const dt = now - lastT; lastT = now;
     if (state === 'play' || state === 'temple' || state === 'maze' || state === 'pac' || state === 'pong') {
       if (dt > 26) { slow++; fast = 0; } else { fast++; if (fast > 120) slow = 0; }
-      if (slow > 50 && perfK > 1) { perfK = 1; slow = 0; relayout(); }
+      if (slow > 50 && perfK > 1) { perfK = perfK > 2 ? 2 : 1; slow = 0; relayout(); }
     }
     requestAnimationFrame(watch);
   })(lastT);

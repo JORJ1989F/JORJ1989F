@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head>
-<!-- Produced by Jack Orville Rose Jr --><link rel="stylesheet" href="fonts/fonts.css"><meta charset="utf-8">
+<!-- Produced by Jack Orville Rose Jr --><link rel="stylesheet" href="fonts/fonts.css"><meta charset="utf-8"><script src="../shared/pop.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>A Walk in the Woods</title>
 <meta name="claude:search" content="A first-person walking simulator through an endless procedural forest with oaks, pines, birches, maples, willows and cherry blossom, plus ferns, mushrooms and wildflowers. Deer, foxes, rabbits, squirrels, hedgehogs, boar, bears, birds and butterflies wander and flee. Press V to switch the whole world between 300 art styles, from watercolour and woodcut to neon, thermal camera and pixel RPG. Walk with WASD or touch.">
@@ -12159,7 +12159,7 @@ async function livingSync() {
   if (S.living && !LIVE.v && !LIVE.busy && !LIVE.fail) { LIVE.busy = true; try { const m = await import('./living.js'); LIVE.v = await m.create(); } catch (e) { LIVE.fail = true; say('Living light needs 3D graphics, which this browser has turned off. Here are the painted looks instead.'); if (typeof console !== 'undefined') console.warn(e); } LIVE.busy = false; dirty = true; }
   if (LIVE.v) LIVE.v.show(LIVE.on); if (G3.v) G3.v.show(G3.on && !LIVE.on); document.body.classList.toggle('living', LIVE.on);
 }
-function livingView(C, prims) { const k = QMUL * Math.max(0.6, DYN), cw = Math.min(innerWidth, innerHeight * W / H) * Math.min(devicePixelRatio || 1, 2), w = Math.max(480, Math.min(2560, cw)) * k; let n = 0; for (const c of CELLS.values()) n += c.objs.length;
+function livingView(C, prims) { const k = QMUL * Math.max(0.6, DYN), cw = Math.min(innerWidth, innerHeight * W / H) * Math.min(devicePixelRatio || 1, 2), w = Math.max(480, Math.min(3840, cw)) * k; let n = 0; for (const c of CELLS.values()) n += c.objs.length;
   return LIVE.v.draw({ C, prims, W, H, F, HZ, w, h: w * H / W, t: T, map: MAP, look: S.look, roles: ROLES, colorOf: roleCol3, cells: CELLS, cellKey: lastCellKey + n, animals: ANIMALS, view: VIEW, house: HS, FT, wallSet, yard: YARD && (MAP === 'room' || MAP === 'empty') ? YARD.objs : [], indoor: MAP === 'room' || MAP === 'empty', groundRole: OMAPS[MAP] ? OMAPS[MAP].groundRole : MAP === 'city' ? 'walk' : 'ground', fps: started && !paused && T > 4 ? fpsS : 0 }); }
 function renderLiving(C, prims) {
   let c4; try { c4 = livingView(C, prims); } catch (e) { noteErr(e, 'living light'); if (typeof console !== 'undefined') console.warn(e); LIVE.fail = true; livingSync(); return false; }

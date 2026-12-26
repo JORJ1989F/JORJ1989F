@@ -1,4 +1,4 @@
-logo PEW! / PEW! // The 4K edition
+logo PEW! / PEW! // Remastered
 code pew4
 band #5aa9ff
 frame #3a4656

@@ -1,7 +1,7 @@
 /* The game itself: loading stages, the main loop, cameras, timing, results and replays. */
 const QUALITY = {
-  low: { shadow: 0, trees: 0.5, grass: 0.3, grassFar: 45, lod: 75, crowd: 0.5, pr: 1 },
-  med: { shadow: 1024, trees: 0.8, grass: 0.7, grassFar: 62, lod: 115, crowd: 0.8, pr: 1.5 },
+  low: { shadow: 0, trees: 0.5, grass: 0.3, grassFar: 45, lod: 75, crowd: 0.5, pr: 1.25 },
+  med: { shadow: 1024, trees: 0.8, grass: 0.7, grassFar: 62, lod: 115, crowd: 0.8, pr: 2 },
   high: { shadow: 2048, trees: 1.1, grass: 1, grassFar: 90, lod: 180, crowd: 1, pr: 2 },
 };
 /* Reference times from the demo driver at full commitment, in stage order. */

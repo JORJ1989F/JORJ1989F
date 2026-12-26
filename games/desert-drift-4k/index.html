@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <!-- Produced by Jack Orville Rose Jr -->
-<meta charset="utf-8">
-<title>Desert Drift 4K</title>
-<meta name="description" content="Slide a car across real dunes. Five desert courses, four cars, three rivals and a drift trial, in realistic 3D up to 4K.">
+<meta charset="utf-8"><script src="../shared/pop.js"></script>
+<title>Desert Drift Remastered</title>
+<meta name="description" content="Slide a car across real dunes. Five desert courses, four cars, three rivals and a drift trial, in realistic 3D.">
 <meta name="author" content="Jack Orville Rose Jr">
 <meta name="producer" content="Produced by Jack Orville Rose Jr">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
@@ -13,9 +13,9 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<canvas id="gl" tabindex="0" aria-label="Desert Drift 4K"></canvas>
+<canvas id="gl" tabindex="0" aria-label="Desert Drift Remastered"></canvas>
 <div id="ui"></div>
-<div id="load" role="status"><div class="shot"></div><div class="in"><b class="logo">Desert Drift<i>4K</i></b><p id="msg">Raising the dunes</p><div id="bar"><span></span></div></div></div>
+<div id="load" role="status"><div class="shot"></div><div class="in"><b class="logo">Desert Drift</b><p id="msg">Raising the dunes</p><div id="bar"><span></span></div></div></div>
 <div id="err" role="alert"><h1>The car would not start</h1><p id="why"></p><div class="row2"><button onclick="location.reload()">Try again</button><button class="lib" onclick="if (parent !== window) parent.postMessage({ type: 'library:exit' }, location.origin); else location.href = '../../index.html#desert-drift-4k'">Back to the library</button></div></div>
 <script type="module">
 const err = document.getElementById('err'), fail = (h, t) => { document.getElementById('load').style.display = 'none'; err.querySelector('h1').textContent = h; document.getElementById('why').textContent = t; err.style.display = 'flex'; };

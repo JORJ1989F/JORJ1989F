@@ -1,5 +1,5 @@
 /* ==========================================================================
-   DOINGTIME 4K - PEOPLE
+   DOINGTIME REMASTERED - PEOPLE
    Real bodies: eight builds of inmate, two of officer and four of visitor,
    with skin, hair, beards, creased uniforms and shoes. They walk, stand and
    talk with recorded motion. Punches, pull-ups, crouching and the rest are

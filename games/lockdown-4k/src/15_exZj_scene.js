@@ -1,5 +1,5 @@
 /* ==========================================================================
-   SECTION 53: LOCKDOWN 4K - LIGHT, PEOPLE ON THE SCENE, ANIMALS, SETTINGS
+   SECTION 53: LOCKDOWN REMASTERED - LIGHT, PEOPLE ON THE SCENE, ANIMALS, SETTINGS
    ========================================================================== */
 /* ---------- a sheet of figures, drawn once per frame and shared ---------- */
 Object.assign(Folk, {
@@ -158,7 +158,7 @@ function hookReal() {
   const si = settingsItems;
   settingsItems = function () {
     const a = si.apply(this, arguments), i = a.findIndex(q => q.label === 'Visual style'), LK = ['real', 'night', 'ember', 'classic'];
-    if (i >= 0) { a[i] = { type: 'choice', label: 'Visual style', choices: LK, get: () => (LK.includes(Save.s.look) ? Save.s.look : 'real'), set: v => { Save.s.look = v; Save.write(); if (v === 'real') Real.start(); }, fmt: v => ({ classic: 'Classic', ember: 'Ember (2.0)', night: 'Nightfall (3.0)' }[v] || 'Realistic 4K'), sub: 'Realistic: rooms, objects and people modelled and lit in 3D. The three drawn styles from the original game are still here.' };
+    if (i >= 0) { a[i] = { type: 'choice', label: 'Visual style', choices: LK, get: () => (LK.includes(Save.s.look) ? Save.s.look : 'real'), set: v => { Save.s.look = v; Save.write(); if (v === 'real') Real.start(); }, fmt: v => ({ classic: 'Classic', ember: 'Ember (2.0)', night: 'Nightfall (3.0)' }[v] || 'Realistic'), sub: 'Realistic: rooms, objects and people modelled and lit in 3D. The three drawn styles from the original game are still here.' };
       a.splice(i + 1, 0, { type: 'choice', label: 'Resolution', choices: ['auto', '4k', '1440', '1080'], get: () => Save.s.res || 'auto', set: v => { Save.s.res = v; Render.resScale = 1; Render.cheap = false; Save.write(); Render.resize(); }, fmt: v => ({ '4k': '4K (3840 x 2160)', 1440: '1440p', 1080: '1080p' }[v] || 'Automatic'), sub: 'Automatic starts at 4K and steps down only if this device cannot keep up. Now drawing at ' + Render.canvas.width + ' x ' + Render.canvas.height + '.' }); }
     return a;
   };

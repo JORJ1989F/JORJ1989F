@@ -68,7 +68,7 @@ for(const s of [-1,1]){const w=new THREE.Mesh(new THREE.BoxGeometry(.05,ROWS+.2,
 // ---------- camera / layout ----------
 let W=0,H=0,dist=30,unitPx=40,yaw=0,pitch=.42,orb=null,shake=0;
 function layout(){
-  const D=Math.min(devicePixelRatio||1,1.5);W=innerWidth;H=innerHeight;
+  const D=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;
   R.setPixelRatio(D);R.setSize(W,H,false);cam.aspect=W/H;cam.updateProjectionMatrix();
   const t=Math.tan(THREE.MathUtils.degToRad(FOV/2));
   dist=Math.max(12.5/t,7.4/(t*cam.aspect));

@@ -187,14 +187,15 @@
       "path": "games/dab/index.html",
       "readme": "A drop of paint runs through a picture book and colours it back in",
       "added": "2026-12-25",
-      "size": 4798451
+      "size": 4798451,
+      "remadeAs": "dab-4k"
     },
     {
       "id": "dab-4k",
       "name": "DAB4K",
       "title": "Dab and the Colourless Book Remastered",
       "path": "games/dab-4k/index.html",
-      "readme": "Dab's picture book again, with every page modelled in 3D and drawn for 4K screens",
+      "readme": "Dab's picture book again, with every page modelled in 3D and drawn for screens",
       "added": "2026-12-25",
       "size": 38807436
     },
@@ -232,14 +233,15 @@
       "path": "games/desert-drift/index.html",
       "readme": "Slide a car across the dunes and spend the winnings in the garage",
       "added": "2026-12-25",
-      "size": 671590
+      "size": 671590,
+      "remadeAs": "desert-drift-4k"
     },
     {
       "id": "desert-drift-4k",
       "name": "DESERT4K",
       "title": "Desert Drift Remastered",
       "path": "games/desert-drift-4k/index.html",
-      "readme": "Desert Drift in realistic 3D: the same five tracks, four cars and drift trials, up to 4K",
+      "readme": "Desert Drift in realistic 3D: the same five tracks, four cars and drift trials",
       "added": "2026-12-25",
       "size": 31928904
     },
@@ -250,7 +252,8 @@
       "path": "games/doing-time/index.html",
       "readme": "One year, five jails, a hundred neighbours. Then break out with a bar of soap.",
       "added": "2026-12-25",
-      "size": 5492574
+      "size": 5492574,
+      "remadeAs": "doing-time-4k"
     },
     {
       "id": "doing-time-4k",
@@ -276,14 +279,15 @@
       "path": "games/elk-river-bandit/index.html",
       "readme": "Run, jump and spell your way down the river as a trash-loving raccoon",
       "added": "2026-12-25",
-      "size": 9340738
+      "size": 9340738,
+      "remadeAs": "elk-river-bandit-4k"
     },
     {
       "id": "elk-river-bandit-4k",
       "name": "ELK4K",
       "title": "Elk River Bandit Remastered",
       "path": "games/elk-river-bandit-4k/index.html",
-      "readme": "The river heist with every map, animal and object made real in 3D, up to 4K",
+      "readme": "The river heist with every map, animal and object made real in 3D",
       "added": "2026-12-25",
       "size": 48715076
     },
@@ -492,7 +496,8 @@
       "path": "games/hollow-woods/index.html",
       "readme": "A boy, a firefly, and the long way through the dark.",
       "added": "2026-12-25",
-      "size": 22475223
+      "size": 22475223,
+      "remadeAs": "hollow-woods-4k"
     },
     {
       "id": "hollow-woods-4k",
@@ -555,14 +560,15 @@
       "path": "games/inkbound/index.html",
       "readme": "Draw your own platforms before the ink drips away.",
       "added": "2026-12-25",
-      "size": 18642327
+      "size": 18642327,
+      "remadeAs": "inkbound-4k"
     },
     {
       "id": "inkbound-4k",
       "name": "INKBOU4K",
       "title": "Inkbound Remastered",
       "path": "games/inkbound-4k/index.html",
-      "readme": "Inkbound again, with every page, creature and map modelled in 3D and drawn for 4K screens, and a 2D look that brings back the hand-drawn pages",
+      "readme": "Inkbound again, with every page, creature and map modelled in 3D and drawn for screens, and a 2D look that brings back the hand-drawn pages",
       "added": "2026-12-25",
       "size": 46583367
     },
@@ -680,7 +686,8 @@
       "path": "games/liberty-95/index.html",
       "readme": "Taxi and delivery jobs around Charleston, West Virginia, in 1995",
       "added": "2026-12-25",
-      "size": 2771163
+      "size": 2771163,
+      "remadeAs": "liberty-95-remastered"
     },
     {
       "id": "liberty-95-remastered",
@@ -725,14 +732,15 @@
       "path": "games/lockdown/index.html",
       "readme": "Keep four neighbours alive through a siege winter. By day you hold the flat together; by night the dark is all you have.",
       "added": "2026-12-25",
-      "size": 12068552
+      "size": 12068552,
+      "remadeAs": "lockdown-4k"
     },
     {
       "id": "lockdown-4k",
       "name": "LOCKDO4K",
       "title": "LockDown Remastered",
       "path": "games/lockdown-4k/index.html",
-      "readme": "The same siege winter, made real: every room, object, item and person modelled and lit in 3D, up to 4K.",
+      "readme": "The same siege winter, made real: every room, object, item and person modelled and lit in 3D.",
       "added": "2026-12-25",
       "size": 36410149
     },
@@ -779,7 +787,8 @@
       "path": "games/neon-borough/index.html",
       "readme": "Taxi jobs and trouble in a neon harbor city, 1993",
       "added": "2026-12-25",
-      "size": 450003
+      "size": 450003,
+      "remadeAs": "neon-borough-remastered"
     },
     {
       "id": "neon-borough-remastered",
@@ -806,14 +815,15 @@
       "path": "games/night-and-day/index.html",
       "readme": "Switch the world between night and day to find the way through 96 levels.",
       "added": "2026-12-25",
-      "size": 36712066
+      "size": 36712066,
+      "remadeAs": "night-and-day-4k"
     },
     {
       "id": "night-and-day-4k",
       "name": "NIGHT4K",
       "title": "Night and Day Remastered",
       "path": "games/night-and-day-4k/index.html",
-      "readme": "Night and Day in realistic 3D: the same 96 levels and 25th Hour in 24 lands with a moving sun and moon, up to 4K",
+      "readme": "Night and Day in realistic 3D: the same 96 levels and 25th Hour in 24 lands with a moving sun and moon",
       "added": "2026-12-25",
       "size": 38323978
     },
@@ -950,14 +960,15 @@
       "path": "games/pew-pew/index.html",
       "readme": "A neon arena shooter for one or two players",
       "added": "2026-12-25",
-      "size": 774514
+      "size": 774514,
+      "remadeAs": "pew-pew-4k"
     },
     {
       "id": "pew-pew-4k",
       "name": "PEW4K",
       "title": "Pew!-Pew! Remastered",
       "path": "games/pew-pew-4k/index.html",
-      "readme": "Battle robots in realistic 3D, up to 4K: 115 arenas to fight in and ten courses to race on",
+      "readme": "Battle robots in realistic 3D: 115 arenas to fight in and ten courses to race on",
       "added": "2026-12-25",
       "size": 20423216
     },
@@ -986,14 +997,15 @@
       "path": "games/plush-valley/index.html",
       "readme": "A cozy farming story made of felt and thread",
       "added": "2026-12-25",
-      "size": 1329788
+      "size": 1329788,
+      "remadeAs": "plush-valley-4k"
     },
     {
       "id": "plush-valley-4k",
       "name": "PLUSH4K",
       "title": "Plush Valley Remastered",
       "path": "games/plush-valley-4k/index.html",
-      "readme": "The cozy farming story again, with every map, plushie, building and turnip rebuilt in realistic 3D, up to 4K",
+      "readme": "The cozy farming story again, with every map, plushie, building and turnip rebuilt in realistic 3D",
       "added": "2026-12-25",
       "size": 38071058
     },
@@ -1299,7 +1311,8 @@
       "path": "games/time-served/index.html",
       "readme": "Life inside the US justice system, from the courtroom to release, as a prisoner or as an officer.",
       "added": "2026-12-25",
-      "size": 2000144
+      "size": 2000144,
+      "remadeAs": "time-served-remastered"
     },
     {
       "id": "time-served-remastered",

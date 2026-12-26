@@ -1,4 +1,4 @@
-/* Pew!-Pew! 4K - the things robots hide behind. Every rectangle in a layout becomes a real object of the same footprint:
+/* Pew!-Pew! Remastered - the things robots hide behind. Every rectangle in a layout becomes a real object of the same footprint:
    barriers, crates, sandbags, brickwork, boulders, pipes, logs, containers and so on. Corners and tops are modelled, and the surfaces are photographs. */
 import * as THREE from 'three';
 import { Detail, Kit, rbox, cyl, pipe, ball, torus, lathe, ext, crease, PI, TAU } from './kit.js';

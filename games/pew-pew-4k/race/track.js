@@ -1,4 +1,4 @@
-/* Pew!-Pew! 4K racing - the shape of a course. A closed line through a few points, with a width, a slope to the side and two edges.
+/* Pew!-Pew! Remastered racing - the shape of a course. A closed line through a few points, with a width, a slope to the side and two edges.
    Everything that drives, flies or rolls finds its place on this line, so bridges and tunnels can cross over each other. No graphics here. */
 const TAU = Math.PI * 2, clamp = (v, a, b) => v < a ? a : v > b ? b : v, lerp = (a, b, t) => a + (b - a) * t;
 export const wrapA = a => { a = (a + Math.PI) % TAU; return (a < 0 ? a + TAU : a) - Math.PI; };

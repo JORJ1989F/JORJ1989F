@@ -7,7 +7,7 @@ const LANES=[-2,0,2];
 
 // ---------- renderer / scene ----------
 const R=new THREE.WebGLRenderer({canvas:$('c'),antialias:true});
-R.setPixelRatio(Math.min(devicePixelRatio,1.5));
+R.setPixelRatio(Math.min(devicePixelRatio,2));
 R.outputColorSpace=THREE.SRGBColorSpace;
 R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.05;
 R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFShadowMap;

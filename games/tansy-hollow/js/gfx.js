@@ -113,7 +113,7 @@ export class Gfx{
     this.hemi=new T.HemisphereLight('#bde','#775',1.4);this.scene.add(this.sun,this.sun.target,this.hemi);this.sky=makeSky();this.scene.add(this.sky);
     this.lights=[];for(let i=0;i<6;i++){const l=new T.PointLight('#ffb765',0,13,1.6);this.lights.push(l);this.scene.add(l)}
     this.lampPos=[];this.tune('high');this.shadowR=26}
-  tune(q){this.q=q;const o={low:[.7,1024,0,0,0],medium:[1,2048,2,1,0],high:[1.5,2048,4,1,0],ultra:[2,4096,4,1,1]}[q]||[1.5,2048,4,1,0];this.opt=o;
+  tune(q){this.q=q;const o={low:[.7,1024,0,0,0],medium:[1.25,2048,2,1,0],high:[2,2048,4,1,0],ultra:[2,4096,4,1,1]}[q]||[1.5,2048,4,1,0];this.opt=o;
     const s=this.sun.shadow;if(s.mapSize.x!==o[1]){s.mapSize.set(o[1],o[1]);s.map?.dispose();s.map=null}
     this.comp?.renderTarget1.dispose();this.comp?.renderTarget2.dispose();
     const rt=new T.WebGLRenderTarget(4,4,{type:T.HalfFloatType,samples:o[2]});this.comp=new EffectComposer(this.r,rt);this.comp.addPass(new RenderPass(this.scene,this.cam));

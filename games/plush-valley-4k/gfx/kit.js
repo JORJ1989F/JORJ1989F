@@ -1,4 +1,4 @@
-/* Plush Valley 4K: shared kit. Textures, materials, geometry builder and the instancing pool. Produced by Jack Orville Rose Jr. */
+/* Plush Valley Remastered: shared kit. Textures, materials, geometry builder and the instancing pool. Produced by Jack Orville Rose Jr. */
 import * as THREE from 'three';
 import { mergeGeometries } from '../vendor/addons/utils/BufferGeometryUtils.js';
 export { THREE };

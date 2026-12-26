@@ -1,4 +1,4 @@
-logo DOING / TIME // The 4K edition
+logo DOING / TIME // Remastered
 code doin4k
 band #d18a3e
 frame #8a7a5c

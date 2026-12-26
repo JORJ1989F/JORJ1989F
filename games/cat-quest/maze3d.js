@@ -29,7 +29,7 @@ let dirty=false;
 // ---------- three.js scene ----------
 const cvs=$('c');
 const R=new THREE.WebGLRenderer({canvas:cvs,antialias:true});
-R.setPixelRatio(Math.min(1.5,devicePixelRatio));R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFShadowMap;
+R.setPixelRatio(Math.min(2,devicePixelRatio));R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFShadowMap;
 R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.05;
 const scene=new THREE.Scene();scene.background=new THREE.Color('#2a2050');scene.fog=new THREE.Fog('#2a2050',13,30);
 const cam=new THREE.PerspectiveCamera(52,1,.1,120);

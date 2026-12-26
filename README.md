@@ -21,6 +21,10 @@ Leave a game with Shift+Esc, or the button in the top left corner.
 
 Put it in a folder with an `index.html`, such as `games/my-game/index.html`, and push it. HELP finds it by itself about a minute later, and its folder name is what you type. A line in `games.json` can give it a nicer title, a shorter name to type and a description, but it doesn't need one. Add `"kind": "app"` to put it with the apps, and `"page": "full"` if it has to open as a page of its own.
 
+To make the characters stand out from the scenery, make this the first script in the page's `<head>`: `<script src="../shared/pop.js"></script>`. It finds what moves by itself and gives it more light, more color and a thin dark edge, and sets the scenery back a little. The top of `games/shared/pop.js` lists the settings.
+
+When a game gets a remastered version, add `"remadeAs": "the-new-id"` to the old one's line in `games.json` and `library/games.json`. The old one is then put away in every view until "Show originals" is pressed.
+
 ## What is where
 
 - `dos/` is the whole computer. It doesn't depend on the front page, so `index.html` can be changed or replaced freely.

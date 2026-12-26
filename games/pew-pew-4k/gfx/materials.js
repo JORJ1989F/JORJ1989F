@@ -1,4 +1,4 @@
-/* Pew!-Pew! 4K - surfaces.
+/* Pew!-Pew! Remastered - surfaces.
    Every surface (concrete, steel, paint, brick, ice...) is generated on the graphics card when the game starts,
    as colour + height and normal + roughness + metal maps. Nothing is downloaded, and the size follows the quality setting. */
 import * as THREE from 'three';

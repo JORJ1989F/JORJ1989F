@@ -1,4 +1,4 @@
-/* Pew!-Pew! 4K - where the arenas are. The second word of an arena's name says what kind of place it is (a harbor, a forge, a canyon...),
+/* Pew!-Pew! Remastered - where the arenas are. The second word of an arena's name says what kind of place it is (a harbor, a forge, a canyon...),
    the first says the weather and the hour. Each place has its own ground, cover, edge and surroundings. */
 import * as THREE from 'three';
 import { AIR } from './materials.js';

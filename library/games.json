@@ -2971,7 +2971,8 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. Lettering under the SIL Open Font License.",
-   "readme": "A drop of paint runs through a picture book and colours it back in"
+   "readme": "A drop of paint runs through a picture book and colours it back in",
+   "remadeAs": "dab-4k"
   },
   {
    "id": "dab-4k",
@@ -3081,7 +3082,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. Pictures modelled and rendered in Blender. Lettering under the SIL Open Font License.",
-   "readme": "Dab's picture book again, with every page modelled in 3D and drawn for 4K screens"
+   "readme": "Dab's picture book again, with every page modelled in 3D and drawn for screens"
   },
   {
    "id": "dead-mile",
@@ -3507,14 +3508,15 @@
     "Keyboard, controller and touch"
    ],
    "credits": "Produced by Jack Orville Rose Jr. Made with the Godot Engine (MIT).",
-   "readme": "Slide a car across the dunes and spend the winnings in the garage"
+   "readme": "Slide a car across the dunes and spend the winnings in the garage",
+   "remadeAs": "desert-drift-4k"
   },
   {
    "id": "desert-drift-4k",
    "title": "Desert Drift Remastered",
    "path": "../games/desert-drift-4k/index.html",
    "manual": "manuals/books/desert-drift-4k.txt",
-   "tagline": "Desert Drift in realistic 3D: five deserts, four cars and a lot of sideways, up to 4K.",
+   "tagline": "Desert Drift in realistic 3D: five deserts, four cars and a lot of sideways.",
    "kind": "game",
    "categories": [
     "Racing"
@@ -3646,7 +3648,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. 3D graphics by three.js (MIT). The Mirage GT is shaped from Car Concept by Eric Chadwick and Darmstadt Graphics Group (CC BY 4.0, changed). Photographed surfaces from Poly Haven and ambientCG (CC0). Leaves from EZ-Tree by Daniel Greenheck (MIT). The Barlow typeface is under the SIL Open Font License 1.1.",
-   "readme": "Desert Drift in realistic 3D: the same five tracks, four cars and drift trials, up to 4K"
+   "readme": "Desert Drift in realistic 3D: the same five tracks, four cars and drift trials"
   },
   {
    "id": "doing-time",
@@ -3790,14 +3792,15 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. Built on the jail from LockDown. 3D graphics by three.js (MIT). Lettering: Barlow Semi Condensed and Saira Stencil One, under the SIL Open Font License. All characters are fictional.",
-   "exit": "own"
+   "exit": "own",
+   "remadeAs": "doing-time-4k"
   },
   {
    "id": "doing-time-4k",
    "title": "DoingTime Remastered",
    "path": "../games/doing-time-4k/index.html",
    "manual": "manuals/books/doing-time-4k.txt",
-   "tagline": "The same year inside, made real: five jails, a hundred neighbours and one long night, in 3D up to 4K.",
+   "tagline": "The same year inside, made real: five jails, a hundred neighbours and one long night, in 3D.",
    "kind": "game",
    "categories": [
     "Life sims"
@@ -4071,14 +4074,15 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "readme": "Run, jump and spell your way down the river as a trash-loving raccoon"
+   "readme": "Run, jump and spell your way down the river as a trash-loving raccoon",
+   "remadeAs": "elk-river-bandit-4k"
   },
   {
    "id": "elk-river-bandit-4k",
    "title": "Elk River Bandit Remastered",
    "path": "../games/elk-river-bandit-4k/index.html",
    "manual": "manuals/books/elk-river-bandit-4k.txt",
-   "tagline": "The river heist again, with every map, animal and mossy log made real in 3D, up to 4K.",
+   "tagline": "The river heist again, with every map, animal and mossy log made real in 3D.",
    "kind": "game",
    "categories": [
     "Platformers",
@@ -4216,7 +4220,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. The animals, props, places, skies and water are made for the game. The people are made from MakeHuman data, and the photographed surfaces, scanned rocks and some plants are from Poly Haven and ambientCG (all CC0). Bark and some leaves from EZ-Tree by Daniel Greenheck (MIT). 3D graphics by three.js (MIT). Lettering: Sofia Sans, under the SIL Open Font License 1.1.",
-   "readme": "The river heist with every map, animal and object made real in 3D, up to 4K"
+   "readme": "The river heist with every map, animal and object made real in 3D"
   },
   {
    "id": "elk-river-harvest",
@@ -6915,7 +6919,8 @@
      "Escape or P"
     ]
    ],
-   "credits": "Produced by Jack Orville Rose Jr. IM Fell English font by Igino Marini, SIL Open Font License."
+   "credits": "Produced by Jack Orville Rose Jr. IM Fell English font by Igino Marini, SIL Open Font License.",
+   "remadeAs": "hollow-woods-4k"
   },
   {
    "id": "hollow-woods-4k",
@@ -7749,7 +7754,8 @@
      "Esc"
     ]
    ],
-   "credits": "Produced by Jack Orville Rose Jr. Made with Godot Engine (MIT). Lettering: Rubik Wet Paint, Caveat Brush and Patrick Hand (SIL Open Font License)."
+   "credits": "Produced by Jack Orville Rose Jr. Made with Godot Engine (MIT). Lettering: Rubik Wet Paint, Caveat Brush and Patrick Hand (SIL Open Font License).",
+   "remadeAs": "inkbound-4k"
   },
   {
    "id": "inkbound-4k",
@@ -7898,7 +7904,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. Made with Godot Engine (MIT). Pictures modelled and rendered in Blender. Lettering: Rubik Wet Paint, Caveat Brush and Patrick Hand (SIL Open Font License).",
-   "readme": "Inkbound again, with every page, creature and map modelled in 3D and drawn for 4K screens, and a 2D look that brings back the hand-drawn pages"
+   "readme": "Inkbound again, with every page, creature and map modelled in 3D and drawn for screens, and a 2D look that brings back the hand-drawn pages"
   },
   {
    "id": "iron-perimeter",
@@ -9326,7 +9332,8 @@
     "16-bit look"
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "readme": "Taxi and delivery jobs around Charleston, West Virginia, in 1995"
+   "readme": "Taxi and delivery jobs around Charleston, West Virginia, in 1995",
+   "remadeAs": "liberty-95-remastered"
   },
   {
    "id": "liberty-95-remastered",
@@ -9919,14 +9926,15 @@
      "Esc"
     ]
    ],
-   "credits": "Produced by Jack Orville Rose Jr. Art, animation, music and sound are made in code. Lettering: Sofia Sans and Vollkorn, under the SIL Open Font License. No real places, people or conflicts are depicted."
+   "credits": "Produced by Jack Orville Rose Jr. Art, animation, music and sound are made in code. Lettering: Sofia Sans and Vollkorn, under the SIL Open Font License. No real places, people or conflicts are depicted.",
+   "remadeAs": "lockdown-4k"
   },
   {
    "id": "lockdown-4k",
    "title": "LockDown Remastered",
    "path": "../games/lockdown-4k/index.html",
    "manual": "manuals/books/lockdown-4k.txt",
-   "tagline": "The same siege winter, made real: every room, object, item and person modelled and lit in 3D, up to 4K.",
+   "tagline": "The same siege winter, made real: every room, object, item and person modelled and lit in 3D.",
    "kind": "game",
    "categories": [
     "Survival and horror"
@@ -10673,7 +10681,8 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "readme": "Taxi jobs and trouble in a neon harbor city, 1993"
+   "readme": "Taxi jobs and trouble in a neon harbor city, 1993",
+   "remadeAs": "neon-borough-remastered"
   },
   {
    "id": "neon-borough-remastered",
@@ -11067,7 +11076,8 @@
      "Esc"
     ]
    ],
-   "credits": "Produced by Jack Orville Rose Jr. Made with the Godot Engine (MIT). Lettering is Caprasimo and Alegreya Sans, under the SIL Open Font License."
+   "credits": "Produced by Jack Orville Rose Jr. Made with the Godot Engine (MIT). Lettering is Caprasimo and Alegreya Sans, under the SIL Open Font License.",
+   "remadeAs": "night-and-day-4k"
   },
   {
    "id": "night-and-day-4k",
@@ -11211,7 +11221,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. Made with the Godot Engine (MIT) and three.js (MIT). Trees from EZ-Tree by Daniel Greenheck (MIT). Photographs and scans from Poly Haven and ambientCG (CC0). Lettering is Caprasimo and Alegreya Sans, under the SIL Open Font License.",
-   "readme": "Night and Day in realistic 3D: the same 96 levels and 25th Hour in 24 lands with a moving sun and moon, up to 4K"
+   "readme": "Night and Day in realistic 3D: the same 96 levels and 25th Hour in 24 lands with a moving sun and moon"
   },
   {
    "id": "night-keeper",
@@ -12721,14 +12731,15 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "readme": "A neon arena shooter for one or two players"
+   "readme": "A neon arena shooter for one or two players",
+   "remadeAs": "pew-pew-4k"
   },
   {
    "id": "pew-pew-4k",
    "title": "Pew!-Pew! Remastered",
    "path": "../games/pew-pew-4k/index.html",
    "manual": "manuals/books/pew-pew-4k.txt",
-   "tagline": "Battle robots in realistic 3D, up to 4K. Fight in 115 arenas, or drop their wheels and race.",
+   "tagline": "Battle robots in realistic 3D. Fight in 115 arenas, or drop their wheels and race.",
    "kind": "game",
    "categories": [
     "Action and strategy",
@@ -12911,7 +12922,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. The robots, arenas, crowd, music and sounds are made in code. 3D graphics by three.js (MIT). Photographed surfaces and skies from Poly Haven and ambientCG (CC0). Leaves from EZ-Tree by Daniel Greenheck (MIT). The Saira typeface is under the SIL Open Font License 1.1.",
-   "readme": "Battle robots in realistic 3D, up to 4K: 115 arenas to fight in and ten courses to race on"
+   "readme": "Battle robots in realistic 3D: 115 arenas to fight in and ten courses to race on"
   },
   {
    "id": "play-something",
@@ -13365,14 +13376,15 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr.",
-   "readme": "A cozy farming story made of felt and thread"
+   "readme": "A cozy farming story made of felt and thread",
+   "remadeAs": "plush-valley-4k"
   },
   {
    "id": "plush-valley-4k",
    "title": "Plush Valley Remastered",
    "path": "../games/plush-valley-4k/index.html",
    "manual": "manuals/books/plush-valley-4k.txt",
-   "tagline": "The felt-and-thread farm made real: fur, grass, water and weather in 3D, up to 4K.",
+   "tagline": "The felt-and-thread farm made real: fur, grass, water and weather in 3D.",
    "kind": "game",
    "categories": [
     "Life sims"
@@ -13531,7 +13543,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. The plush cast, animals, buildings, furniture and items are modelled in code; music and sound are made in code. Photographed surfaces and some plants and rocks are from Poly Haven and ambientCG (CC0), and some leaves are from EZ-Tree (MIT). 3D by three.js (MIT). Lettering: Gluten, Nunito and Barlow Semi Condensed, under the SIL Open Font License.",
-   "readme": "The cozy farming story again, with every map, plushie, building and turnip rebuilt in realistic 3D, up to 4K"
+   "readme": "The cozy farming story again, with every map, plushie, building and turnip rebuilt in realistic 3D"
   },
   {
    "id": "plush-voltage",
@@ -17944,7 +17956,8 @@
      "F4, F8"
     ]
    ],
-   "credits": "Produced by Jack Orville Rose Jr. 3D graphics by three.js (MIT), kept in games/time-served/vendor/. All characters are fictional adults. State rules, prices and facility details are approximations, and none of it is legal advice."
+   "credits": "Produced by Jack Orville Rose Jr. 3D graphics by three.js (MIT), kept in games/time-served/vendor/. All characters are fictional adults. State rules, prices and facility details are approximations, and none of it is legal advice.",
+   "remadeAs": "time-served-remastered"
   },
   {
    "id": "time-served-remastered",

@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><script src="../shared/hubpad.js" data-app="sunday-driver"></script><script src="../shared/remote.js" data-store="add" data-dir="sunday-driver" data-paths="maps/tiles/"></script>
+<head><script src="../shared/pop.js"></script><script src="../shared/hubpad.js" data-app="sunday-driver"></script><script src="../shared/remote.js" data-store="add" data-dir="sunday-driver" data-paths="maps/tiles/"></script>
 <!-- Produced by Jack Orville Rose Jr -->
 <meta name="author" content="Jack Orville Rose Jr">
 <meta name="producer" content="Produced by Jack Orville Rose Jr">
@@ -823,7 +823,7 @@ function roadDetail(){
 // ================= SCENE =================
 const canvas=$('gl');
 const renderer=new THREE.WebGLRenderer({canvas,antialias:true,powerPreference:'high-performance'});
-renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.5));renderer.setSize(innerWidth,innerHeight);
+renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));renderer.setSize(innerWidth,innerHeight);
 const scene=new THREE.Scene();const camera=new THREE.PerspectiveCamera(65,innerWidth/innerHeight,0.1,3200);
 scene.fog=new THREE.Fog(0xcfe4f2,300,1400);
 let envTex=null;
@@ -2460,7 +2460,7 @@ const pct=v=>Math.round(v*100)+'%',fx=v=>v.toFixed(2)+'Ã—',x1=v=>v.toFixed(1)+'Ã
 // --- Graphics
 const GFX_PRE={low:{resScale:0.6,drawDist:0.55,fogDist:0.6,fpsCap:30,autoPerf:true,sunPow:1,nightWin:0.6,rainSize:1},medium:{resScale:0.8,drawDist:0.8,fogDist:0.85,fpsCap:60,autoPerf:true},high:{resScale:1,drawDist:1,fogDist:1,fpsCap:0,autoPerf:true},ultra:{resScale:1.5,drawDist:1.4,fogDist:1.5,fpsCap:0,autoPerf:false}};
 sel('gfxPreset','graphics','Quality','Graphics preset','One tap sets resolution, draw distance, fog and frame cap.','high',[['low','Low'],['medium','Medium'],['high','High'],['ultra','Ultra'],['custom','Custom']],v=>{if(v!=='custom'&&GFX_PRE[v])for(const k in GFX_PRE[v])setOpt(k,GFX_PRE[v][k],true);});
-rng('resScale','graphics','Quality','Resolution scale','Render sharpness. Lower is faster, higher is crisper.',1,0.4,2,0.05,pct,v=>{renderer.setPixelRatio(clamp(Math.min(window.devicePixelRatio||1,1.5)*v,0.4,3));renderer.setSize(innerWidth,innerHeight);});
+rng('resScale','graphics','Quality','Resolution scale','Render sharpness. Lower is faster, higher is crisper.',1,0.4,2,0.05,pct,v=>{renderer.setPixelRatio(clamp(Math.min(window.devicePixelRatio||1,2)*v,0.4,3));renderer.setSize(innerWidth,innerHeight);});
 rng('drawDist','graphics','Quality','Draw distance','How far the world is drawn.',1,0.4,1.6,0.05,pct,v=>{camera.far=Math.max(900,3200*Math.min(v,1));camera.updateProjectionMatrix();});
 rng('fogDist','graphics','Quality','Fog distance','Distance at which the world fades into haze.',1,0.3,2.5,0.05,pct,()=>{});
 sel('fpsCap','graphics','Quality','Frame rate limit','Cap the frame rate to save battery and heat.',0,[[0,'Off'],[30,'30'],[45,'45'],[60,'60'],[90,'90'],[120,'120']],()=>{});

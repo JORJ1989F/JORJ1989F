@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <!-- Produced by Jack Orville Rose Jr -->
-<meta charset="utf-8">
-<title>Pew!-Pew! 4K</title>
-<meta name="claude:search" content="Pew!-Pew! 4K is a realistic 3D robot game for one to four players. Pick one of 106 battle robots and fight in 115 arenas with a tournament, survival, king of the hill, target practice, daily duel and custom matches, or race: the robots drop their wheels and become the karts on ten realistic courses with items, drifting, cups, time trials, three difficulty levels and two-player split screen. Output up to 4K. Works with keyboard and mouse, controllers and touch.">
+<meta charset="utf-8"><script src="../shared/pop.js"></script>
+<title>Pew!-Pew! Remastered</title>
+<meta name="claude:search" content="Pew!-Pew! Remastered is a realistic 3D robot game for one to four players. Pick one of 106 battle robots and fight in 115 arenas with a tournament, survival, king of the hill, target practice, daily duel and custom matches, or race: the robots drop their wheels and become the karts on ten realistic courses with items, drifting, cups, time trials, three difficulty levels and two-player split screen. Output. Works with keyboard and mouse, controllers and touch.">
 <meta name="author" content="Jack Orville Rose Jr">
 <meta name="producer" content="Produced by Jack Orville Rose Jr">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Pew!-Pew! 4K">
+<meta name="apple-mobile-web-app-title" content="Pew!-Pew! Remastered">
 <meta name="format-detection" content="telephone=no"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="pwa-icons/icon-192.png"><link rel="apple-touch-icon" href="pwa-icons/icon-192.png">
 <style>
 @font-face{font-family:PewText;src:url(fonts/text.woff2) format("woff2");font-weight:100 900;font-display:block}
@@ -32,7 +32,7 @@ canvas{display:block;position:fixed;left:0;top:0;touch-action:none;outline:none}
 </head>
 <body>
 <canvas id="gl" aria-hidden="true"></canvas>
-<canvas id="c" tabindex="0" aria-label="Pew!-Pew! 4K game"></canvas>
+<canvas id="c" tabindex="0" aria-label="Pew!-Pew! Remastered game"></canvas>
 <div id="load" role="status"><b><i>PEW!</i>-<u>PEW!</u></b><p id="msg">Building the arena</p><div id="bar"><span></span></div></div>
 <div id="err"><span>The arena overheated. Press R to restart.</span><small id="why">Your saved progress is safe.</small></div>
 <script type="module">
@@ -40,7 +40,7 @@ const bar = document.querySelector('#bar span'), load = document.getElementById(
 const say = f => { bar.style.width = Math.round(4 + f * 96) + '%'; };
 const fail = (t, w) => { load.style.display = 'none'; err.firstElementChild.textContent = t; why.textContent = w; err.style.display = 'flex'; };
 const t = document.createElement('canvas').getContext('webgl2');
-if (!t) fail('This browser has no 3D graphics', 'Pew!-Pew! 4K needs WebGL 2. Turn on hardware acceleration in the browser settings, or try a newer browser.');
+if (!t) fail('This browser has no 3D graphics', 'Pew!-Pew! Remastered needs WebGL 2. Turn on hardware acceleration in the browser settings, or try a newer browser.');
 else try {
   await Promise.race([Promise.all([document.fonts.load('600 20px PewText'), document.fonts.load('800 20px PewDisplay')]), new Promise(r => setTimeout(r, 2500))]);
   const [{ World }, { boot }] = await Promise.all([import('./gfx/view.js'), import('./game.js')]); say(0.05);

@@ -1,4 +1,4 @@
-# Elk River Bandit 4K
+# Elk River Bandit Remastered
 
 The realistic 3D edition of [Elk River Bandit](../elk-river-bandit/): the same rules, maps, levels, words and songs, with every place, animal and object made again in 3D. Produced by Jack Orville Rose Jr.
 

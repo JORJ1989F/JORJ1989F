@@ -1,4 +1,4 @@
-logo PLUSH / VALLEY // The 4K edition
+logo PLUSH / VALLEY // Remastered
 code plushv4k
 band #d8544f
 frame #6f9a52
@@ -75,7 +75,7 @@ fig 5
 # How Sharp Is Your Screen?
 **3D resolution** in Settings can be 720p, 1080p, 1440p or 4K. Automatic uses the size of your own screen, and steps down by itself if the computer cannot keep up.
 **3D detail** changes how much grass, shadow and fur is drawn. It restarts the game, and your farm is saved first.
-$ Do you have a farm in the original Plush Valley? The first time you open the 4K edition in the same browser, it copies your farms across. After that the two are separate.
+$ Do you have a farm in the original Plush Valley? The first time you open the Remastered edition in the same browser, it copies your farms across. After that the two are separate.
 ## Hints from the crier
 - Rain waters everything. Use the day to go fishing.
 - If a tree is in the way, it turns see-through as you walk behind it.

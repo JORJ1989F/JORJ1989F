@@ -1,5 +1,5 @@
 /* ==========================================================================
-   DOINGTIME 4K - LIGHT
+   DOINGTIME REMASTERED - LIGHT
    Every map is lit by light that was traced ahead of time and stored in small
    3D grids: one for the lamps, one for daylight, one for what is left on at
    night. Walls, floors, objects and people all read the same grids, so a

@@ -266,7 +266,7 @@ export class Gfx {
   /** Drop the effects a graphics card is most likely to refuse. Returns false when there is nothing left to drop. */
   simplify() { this.plain = (this.plain ?? 0) + 1; if (this.plain > 2) return false; this.setQuality(this.q); return true; }
   setQuality(q) {
-    this.q = q; const mob = this.coarse; this.pre = { ...PRE[q === 'auto' ? (mob ? 'medium' : 'high') : q] }; if (q === 'auto') { this.pre.h = Math.min(mob ? 900 : 1440, Math.round(innerHeight * (devicePixelRatio || 1))); if (mob) { this.pre.fol = .45; this.pre.aa = 2; this.pre.sh = 1024; } }
+    this.q = q; const mob = this.coarse; this.pre = { ...PRE[q === 'auto' ? (mob ? 'medium' : 'high') : q] }; if (q === 'auto') { this.pre.h = Math.min(mob ? 900 : 2160, Math.round(innerHeight * (devicePixelRatio || 1))); if (mob) { this.pre.fol = .45; this.pre.aa = 2; this.pre.sh = 1024; } }
     if (this.plain) { this.pre.aa = 0; this.pre.bloom = false; this.pre.rays = 0; } this.scale = 1; const sh = this.sun.shadow; sh.mapSize.set(this.pre.sh, this.pre.sh); sh.map?.dispose(); sh.map = null;
     const c = sh.camera, d = this.pre.sd; c.left = c.bottom = -d; c.right = c.top = d; c.near = 1; c.far = 140; c.updateProjectionMatrix(); this.build();
   }

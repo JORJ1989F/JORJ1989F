@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
+<html lang="en"><head><meta charset="utf-8"><script src="../shared/pop.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <!-- Produced by Jack Orville Rose Jr --><meta name="author" content="Jack Orville Rose Jr">
 <title>! platformer</title><script src="../shared/leave.js"></script>
@@ -39,7 +39,10 @@ try { sk.value = localStorage.getItem('bang-skin') || '0'; } catch (e) {}
 // In the library's phone view the controls sit outside the picture, so the pages leave out their own buttons.
 const still = h => document.documentElement.classList.contains('phone-view') ? h.replace(/<head[^>]*>/i, m => m + "<script>{const mm=window.matchMedia.bind(window);window.matchMedia=q=>/coarse/.test(q)?{matches:false,addEventListener(){},removeEventListener(){},addListener(){}}:mm(q)}<" + "/script>") : h;
 let cur = null;
-function load(k) { if (!PAGES[k] && !THEMES[k]) k = 'swiss'; cur = k; sel.value = k; bar.classList.add('off'); f.srcdoc = still(inl(PAGES[k] || themed(THEMES[k]))); try { localStorage.setItem('bang-style', k); } catch (e) {} }
+// ../shared/pop.js inside the frame: a clearer picture, and a bright edge around the hero and the bugs
+const POP1 = '__PAINT(ctx, x, y, h.face, pose, { lv: S.lv % 3, t: S.t }, __bang(ctx, x, y, h.face, pose));', POP2 = '__skinDraw(ctx, x, y, h.face, pose, S, __bang(ctx, x, y, h.face, pose), !!__PAINT);', fig = s => '(window.Pop ? Pop.figure : (c, d) => d())(ctx, () => ' + s.slice(0, -1) + ', { light: "#fff", wide: 34, edge: 9 });';
+const popIn = h => h.replace('<head>', () => '<head><script src="../shared/pop.js" data-pop=\'{"bright":1,"tone":1.04,"vivid":1.1}\'><' + '/script>').replace(POP1, () => fig(POP1)).replace(POP2, () => fig(POP2)).replace('</body>', () => '<script>if (window.Pop) for (const n of ["drawBug", "drawHero", "hero"]) if (typeof window[n] === "function") { const b = window[n]; window[n] = function () { return Pop.figure(ctx, () => b.apply(this, arguments), { light: "#fff", wide: 34, edge: 9 }); }; }<' + '/script></body>');
+function load(k) { if (!PAGES[k] && !THEMES[k]) k = 'swiss'; cur = k; sel.value = k; bar.classList.add('off'); f.srcdoc = popIn(still(inl(PAGES[k] || themed(THEMES[k])))); try { localStorage.setItem('bang-style', k); } catch (e) {} }
 sel.addEventListener('change', () => { load(sel.value); sel.blur(); setTimeout(() => { try { f.contentWindow.focus(); } catch (e) {} }, 60); });
 sk.addEventListener('change', () => { try { localStorage.setItem('bang-skin', sk.value); } catch (e) {} try { f.contentWindow.postMessage({ bang: 'skin', v: +sk.value }, '*'); } catch (e) {} sk.blur(); setTimeout(() => { try { f.contentWindow.focus(); } catch (e) {} }, 60); });
 addEventListener('message', ev => { if (ev.source === f.contentWindow && ev.data && ev.data.bang === 'skin') sk.value = String(ev.data.v); });

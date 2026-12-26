@@ -20,7 +20,7 @@ class Game {
     for (const n of ['c_mouse']) loadPlush(n);
   }
   mod(m) { if (m && m.id && m.name && m.place >= 0 && m.place < 5 && ['last', 'score', 'build'].includes(m.win) && Array.isArray(m.balls || [])) { if (!EVENTS.some(e => e.id === m.id)) EVENTS.push({ balls: ['iron'], speed: 11, rule: 'A home-made event.', isNew: 'From your mods folder', ...m, mod: 1 }); } }
-  applyQuality(first) { const q = this.S.quality, n = q === 'auto' ? (this.autoQ ??= matchMedia('(pointer:coarse)').matches ? 1 : 2) : +q; setQuality(n); if (P.has('q')) setQuality(+P.get('q')); if (!first) { this.g.ms = -1; this.g.w = 0; this.g.resize(); } }
+  applyQuality(first) { const q = this.S.quality, n = q === 'auto' ? (this.autoQ ??= matchMedia('(pointer:coarse)').matches ? 1 : Math.max(innerWidth,innerHeight)*devicePixelRatio>2600 ? 3 : 2) : +q; setQuality(n); if (P.has('q')) setQuality(+P.get('q')); if (!first) { this.g.ms = -1; this.g.w = 0; this.g.resize(); } }
   saveSettings() { this.S.slot = this.slot; SV.save('settings', this.S); } saveSlot() { this.D.at = Date.now(); SV.save('slot' + this.slot, this.D); }
   async place(i, ev, portrait = innerHeight > innerWidth) { this.portrait = portrait; this.input.portrait = portrait; const looks = this.seats.map(s => s.dev || s.mine ? { ...this.D.looks[s.clan] } : this.aiLook(s.clan)); await this.st.load(i, ev, portrait); await this.st.cast(this.seats.map(s => s.clan), looks); this.audio.place(i); this.placeAt = i; this.evAt = ev; this.ppm(); }
   aiLook() { return {}; }

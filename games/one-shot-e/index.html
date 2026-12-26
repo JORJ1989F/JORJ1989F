@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><script src="pad-config.js"></script><script src="../shared/hubpad.js" data-app="random-gift"></script>
+<head><script src="../shared/pop.js"></script><script src="pad-config.js"></script><script src="../shared/hubpad.js" data-app="random-gift"></script>
 <!-- Produced by Jack Orville Rose Jr -->
 <meta name="author" content="Jack Orville Rose Jr">
 <meta name="producer" content="Produced by Jack Orville Rose Jr">
@@ -138,8 +138,8 @@
 const MODES = [
   { id:"potato",  name:"Potato",        tex:40,  oct:2, dens:.15, shadows:0, sway:0, fx:0, light:0, dpr:.6,  view:1.0, desc:"Chunky pixels and bare terrain. Runs on anything." },
   { id:"low",     name:"Low",           tex:80,  oct:3, dens:.4,  shadows:0, sway:0, fx:0, light:0, dpr:.8,  view:1.0, desc:"Basic terrain and sparse props." },
-  { id:"medium",  name:"Medium",        tex:160, oct:4, dens:1,   shadows:1, sway:0, fx:0, light:1, dpr:1,   view:1.0, desc:"Lit terrain, shadows, normal prop density." },
-  { id:"high",    name:"High",          tex:256, oct:5, dens:2.5, shadows:1, sway:1, fx:1, light:1, dpr:1.5, view:1.0, desc:"Swaying plants, 2.5x props, fireflies and water shimmer." },
+  { id:"medium",  name:"Medium",        tex:160, oct:4, dens:1,   shadows:1, sway:0, fx:0, light:1, dpr:1.5, view:1.0, desc:"Lit terrain, shadows, normal prop density." },
+  { id:"high",    name:"High",          tex:256, oct:5, dens:2.5, shadows:1, sway:1, fx:1, light:1, dpr:2, view:1.0, desc:"Swaying plants, 2.5x props, fireflies and water shimmer." },
   { id:"ultra",   name:"Ultra",         tex:384, oct:6, dens:6,   shadows:1, sway:1, fx:2, light:1, dpr:2,   view:1.0, desc:"6x props, fine terrain grain, soft light and ambient particles.  " },
   { id:"super",   name:"Supercomputer", tex:512, oct:7, dens:10,  shadows:1, sway:1, fx:3, light:1, dpr:2.5, view:1.0, desc:"10x props, maximum terrain resolution, 7 noise layers. Needs a strong GPU/CPU." },
 ];
@@ -1142,7 +1142,8 @@ function drawDecals(c, x0, y0, vw, vh){
 function drawDust(c){ for (const p of DUST){ c.fillStyle = `rgba(${p.col},${p.life*.5})`; c.beginPath(); c.arc(p.x, p.y, 2 + (1 - p.life)*4, 0, 6.283); c.fill(); } }
 
 const AK = 1.6; // actors drawn 1.6x so character detail is readable next to the scenery
-function drawActor(c, a, t){
+function drawActor(...a){return (window.Pop&&Pop.figure||((c,f)=>f()))(a[0],()=>drawActor__pop(...a),{light:"rgba(255,250,230,.7)"})}
+function drawActor__pop(c, a, t){
   const d = a.def, g = a.g || (a.g = groundAt(a.x, a.y)), H = d.h || 40, s = { t, ph: a.ph, amp: a.amp, odo: a.odo || 0, run: a.run, play: a.play };
   const sw = (d.k === "quad" ? d.len*.55 : d.k === "bi" ? H*.3 : 24)*AK;
   const lift = d.float ? 8 : 0;

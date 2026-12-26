@@ -3610,7 +3610,7 @@ class PlayScene {
     items.push({ type: 'head', label: 'SCREEN FILTERS' }, ...filterItems());
     if (this.pauseExtra) this.pauseExtra(items);
     items.push({ label: 'Quit to menu', sub: Game.run && MODE_BY_ID[Game.run.mode] && MODE_BY_ID[Game.run.mode].kind === 'campaign' ? 'Progress is kept from the last dawn.' : 'This run will end.', act: () => { Game.ov.length = 0; Game.go('Title', {}, 'flicker'); } });
-    const run = Game.run, info = (run && MODE_BY_ID[run.mode] ? MODE_BY_ID[run.mode].n + '   day ' + run.day + '   ' : '') + 'DoingTime v' + VERSION;
+    const run = Game.run, info = (run && MODE_BY_ID[run.mode] ? MODE_BY_ID[run.mode].n + '   day ' + run.day + '   ' : '') + 'DoingTime';
     Game.push(menuOverlay({ title: 'Paused', key: 'pause', w: 340, y: 130, items, onBack: () => Game.pop(), noBackItem: true, extra: (ctx, m) => { txt(ctx, info, W / 2, m.y + m.height() + 64, 10, G.dust, 'center', { normal: true }); txt(ctx, Input.glyph('pause') + ' to resume', W / 2, m.y - 10, 10, G.pewter, 'center', { normal: true }); } }));
     Snd.sfx('page');
   }
@@ -4740,7 +4740,7 @@ class TitleScene {
     txt(ctx, 'a quiet winter in Greywater', 600, 160, 12, G.pewter, 'left', { normal: true, rot: -0.02 });
     this.menu.render(ctx);
     drawTip(ctx, this.tip, H - 30);
-    ctx.save(); ctx.translate(W - 52, H - 18); ctx.rotate(-0.04); UI.paper(ctx, -40, -11, 80, 20, { seed: 61, jit: 1, plain: true }); ctx.fillStyle = G.ink; ctx.beginPath(); ctx.arc(-32, -1, 2, 0, TAU); ctx.fill(); txt(ctx, 'v' + VERSION, 4, 3, 10, G.ink, 'center', { outline: false, fixed: true }); ctx.restore();
+    
     ctx.save(); ctx.translate(872, 150); ctx.rotate(0.08 + (Save.s.reduce ? 0 : Math.sin(t * 2) * 0.02)); ctx.fillStyle = G.bone; ctx.beginPath(); ctx.moveTo(-40, -9); ctx.lineTo(28, -9); ctx.lineTo(34, 0); ctx.lineTo(28, 9); ctx.lineTo(-40, 9); ctx.closePath(); ctx.fill(); ctx.fillStyle = G.ink; ctx.beginPath(); ctx.arc(24, 0, 2, 0, TAU); ctx.fill(); txt(ctx, 'NEW IN ' + VERSION.split('.').slice(0, 2).join('.'), -8, 3.5, 8.5, G.ink, 'center', { outline: false, fixed: true }); ctx.restore();   // a swing tag for the update
     if (!Save.ok) txt(ctx, 'playing without storage', W - 100, H - 10, 9, G.fog, 'right', { normal: true });
     UI.icon(ctx, 'ember', 20, H - 14, 10, G.chalk); txt(ctx, 'Embers ' + Save.data.embers, 30, H - 10, 10, G.pewter, 'left');
@@ -5071,7 +5071,7 @@ class EndingScene {
   }
 }
 
-const CREDITS = ['JORJ', 'presents', '', 'LOCKDOWN', '', 'a quiet winter in Greywater', '', 'Everything here is drawn and sounded in code:', 'the city, the people, the music box.', '', 'The survivors', 'Marta, Dov, Ines, Toby, Granny Beatrix,', 'Ravi, Yara, Pavel, and one Lamplighter', '', 'Also appearing', 'Mr. Halloran of 5B (weather)', 'the neighbor from 6A', 'a grey cat (unpaid)', 'a mouse (signage)', '', 'No dogs, cats, pigeons or mice were harmed.', 'The Grey Coats, the Magpies and the long guns are invented.', 'No real places, people or conflicts are depicted.', '', 'For everyone who kept a small light going', 'for somebody else.', '', 'Release ' + VERSION, 'Free to play in any browser, offline too.'];
+const CREDITS = ['JORJ', 'presents', '', 'LOCKDOWN', '', 'a quiet winter in Greywater', '', 'The survivors', 'Marta, Dov, Ines, Toby, Granny Beatrix,', 'Ravi, Yara, Pavel, and one Lamplighter', '', 'Also appearing', 'Mr. Halloran of 5B (weather)', 'the neighbor from 6A', 'a grey cat (unpaid)', 'a mouse (signage)', '', 'No dogs, cats, pigeons or mice were harmed.', 'The Grey Coats, the Magpies and the long guns are invented.', 'No real places, people or conflicts are depicted.', '', 'For everyone who kept a small light going', 'for somebody else.', '', 'Release ' + VERSION, 'Free to play in any browser, offline too.'];
 class CreditsScene {
   enter(p) { this.p = p; this.t = 0; Snd.setTrack('ending'); Snd.tension = 0; }
   update(dt) { this.t += dt; if (!this.done && this.t > 0.6 && (Input.menu.ok || Input.menu.back || Input.ptr.click)) { this.done = true; this.p.next(); } }   // 1.2: waits for the player at the end
@@ -5134,7 +5134,7 @@ class SplashScene {
     if (a2 > 0) {
       ctx.globalAlpha = a2; ctx.fillStyle = grey(140); ctx.fillRect(cx - 150 * a2, cy + 82, 300 * a2, 1.5);
       txt(ctx, 'p r e s e n t s', cx, cy + 104, 13, G.bone, 'center', { outline: false });
-      txt(ctx, 'DoingTime 4K', cx, cy + 144, 22, G.paper, 'center', { serif: true, rot: -0.01 });
+      txt(ctx, 'DoingTime Remastered', cx, cy + 144, 22, G.paper, 'center', { serif: true, rot: -0.01 });
       txt(ctx, 'one year, five jails', cx, cy + 168, 11, G.dust, 'center', { outline: false, normal: true });
       ctx.globalAlpha = 1;
     }

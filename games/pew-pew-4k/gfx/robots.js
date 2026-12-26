@@ -1,4 +1,4 @@
-/* Pew!-Pew! 4K - the battlers as real machines.
+/* Pew!-Pew! Remastered - the battlers as real machines.
    16 hulls, 14 weapons, 5 faces, 5 antennas, 6 paint trims and 8 hats, built from chamfered parts. 1 unit here = the battler's radius. Forward is +x. */
 import * as THREE from 'three';
 import { Detail, Kit, rbox, lathe, cyl, pipe, ball, torus, capsule, ext, rrShape, frame, tube, ngon, star, PI, TAU } from './kit.js';

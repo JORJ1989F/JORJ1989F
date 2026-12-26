@@ -14,7 +14,7 @@ const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 
 const cvs=$('c');
 const R=new THREE.WebGLRenderer({canvas:cvs,antialias:true});
-R.setPixelRatio(Math.min(1.5,devicePixelRatio));R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFShadowMap;
+R.setPixelRatio(Math.min(2,devicePixelRatio));R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFShadowMap;
 R.toneMapping=THREE.ACESFilmicToneMapping;
 const scene=new THREE.Scene();scene.fog=new THREE.Fog('#1d1640',32,60);
 const cam=new THREE.PerspectiveCamera(40,1,.1,120);let DIST=20,camD=20;

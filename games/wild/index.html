@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><script src="../shared/pop.js"></script>
 
 <title>Wild</title>
 <meta name="author" content="Produced by Jack Orville Rose Jr">
@@ -3799,7 +3799,7 @@ vec3 s=vec3(texture2D(t,u+ca).r,texture2D(t,u).g,texture2D(t,u-ca).b);vec3 g=tex
 else s=max(s+(s-min(g*.25,s*3.))*.16,0.);
 s+=texture2D(b,u).rgb*.5+texture2D(r,u).rgb*rc;s*=exp;float l=dot(s,vec3(.25,.6,.15));s=mix(s,l*vec3(.62,.82,1.25),nite*.45*(1.-smoothstep(.0,.6,l)));
 if(under>.01){float ud=length(c);s=mix(s,s*vec3(.34,.86,.74)+vec3(.006,.035,.032)*(1.+ud),under);s=mix(s,vec3(.012,.07,.066),under*smoothstep(.15,.8,ud)*.7);}s=agx(s);float d=length(c*vec2(1.,.82));s*=1.-vig*smoothstep(.32,.86,d);s*=1.-foc*smoothstep(.25,.75,d)*.75;{float gy=dot(s,vec3(.3,.6,.1));s=mix(s,vec3(gy)*.8,dim*.75);s*=1.-dim*smoothstep(.55-dim*.5,.85-dim*.35,d);}s=mix(s,vec3(dot(s,vec3(.33))),choke*.75+mad*.3);s*=1.-choke*smoothstep(.55-choke*.4,.8,d);s=mix(s,s*vec3(1.,.22,.16)+vec3(.12,0.,0.)*red,red*smoothstep(.12,.7,d)*(length(hd)<.1?1.:.25+1.1*smoothstep(-.1,.8,dot(normalize(c+1e-4),normalize(hd)))));s+=(h(v*res+fract(time)*91.)-.5)*(.022+nite*.02+mad*.03)*gr;gl_FragColor=vec4(s,1.);}`);
-function resize() { const pr = Math.min(devicePixelRatio || 1, Q().px, Math.sqrt(3.2e6 / (innerWidth * innerHeight))) * scale * S.res, w = innerWidth, h = innerHeight; renderer.setPixelRatio(1); W2_ = Math.max(2, Math.round(w * pr)); H2_ = Math.max(2, Math.round(h * pr)); renderer.setSize(W2_, H2_, false); for (const r of [rtS, rtA, rtB, rtC]) r?.dispose(); const o = { type: THREE.HalfFloatType, depthBuffer: false }; rtS = new THREE.WebGLRenderTarget(W2_, H2_, { type: THREE.HalfFloatType, samples: Q().msaa }); const a = W2_ >> 2, b = H2_ >> 2; rtA = new THREE.WebGLRenderTarget(a, b, o); rtB = new THREE.WebGLRenderTarget(a, b, o); rtC = new THREE.WebGLRenderTarget(a, b, o); cam.aspect = vmCam.aspect = w / h; vmCam.fov = w / h < 1.15 ? 2 * Math.atan(Math.tan(28 * PI / 180) * 1.15 / (w / h)) * 180 / PI : 56; // keep the hands on screen when upright
+function resize() { const pr = Math.min(devicePixelRatio || 1, Q().px, Math.sqrt(6.4e6 / (innerWidth * innerHeight))) * scale * S.res, w = innerWidth, h = innerHeight; renderer.setPixelRatio(1); W2_ = Math.max(2, Math.round(w * pr)); H2_ = Math.max(2, Math.round(h * pr)); renderer.setSize(W2_, H2_, false); for (const r of [rtS, rtA, rtB, rtC]) r?.dispose(); const o = { type: THREE.HalfFloatType, depthBuffer: false }; rtS = new THREE.WebGLRenderTarget(W2_, H2_, { type: THREE.HalfFloatType, samples: Q().msaa }); const a = W2_ >> 2, b = H2_ >> 2; rtA = new THREE.WebGLRenderTarget(a, b, o); rtB = new THREE.WebGLRenderTarget(a, b, o); rtC = new THREE.WebGLRenderTarget(a, b, o); cam.aspect = vmCam.aspect = w / h; vmCam.fov = w / h < 1.15 ? 2 * Math.atan(Math.tan(28 * PI / 180) * 1.15 / (w / h)) * 180 / PI : 56; // keep the hands on screen when upright
   cam.updateProjectionMatrix(); vmCam.updateProjectionMatrix(); }
 function applyQ(soft) { if (!soft) scale = 1; resize(); if (W.ready) { aim(true); updateLOD(P.x, P.z, true); updateUnder(P.x, P.z, true); if (!soft) updateChunks(P.x, P.z, true); } }
 // Build every shader and send every mesh to the card while the loading screen is up, so play starts without a hitch

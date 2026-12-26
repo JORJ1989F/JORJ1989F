@@ -669,7 +669,7 @@ function shadowFollow(force){const d=camera.position.distanceTo(controls.target)
 
 // ---------- quality / post ----------
 let composer=null,bloom=null;
-function setQuality(q){const pr=q==='low'?1:Math.min(devicePixelRatio,q==='ultra'?2:1.5);renderer.setPixelRatio(pr);const shadows=q!=='low';
+function setQuality(q){const pr=q==='low'?1:Math.min(devicePixelRatio,2);renderer.setPixelRatio(pr);const shadows=q!=='low';
  if(renderer.shadowMap.enabled!==shadows){renderer.shadowMap.enabled=shadows;scene.traverse(o=>{if(o.material){(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>m.needsUpdate=true);}});}
  sun.shadow.mapSize.set(q==='ultra'?4096:2048,q==='ultra'?4096:2048);if(sun.shadow.map){sun.shadow.map.dispose();sun.shadow.map=null;}
  WS.lights.proc.forEach(l=>l.visible=q!=='low');
@@ -1375,7 +1375,7 @@ function lightPool(){for(const [k,key] of [['hall','nh'],['proc','np']]){const L
 function lightTick(dt){LP.acc+=dt;if(LP.acc<.15)return;LP.acc=0;if(LP.nh<WS.lights.hall.length||LP.np<WS.lights.proc.length){const n=lastNight;for(let i=LP.nh;i<WS.lights.hall.length;i++)WS.lights.hall[i].intensity=n?55:0;lightPool();}if(!LP.pool[0].visible)return;const cp=camera.position;const act=LP.virt.filter(v=>v.src.intensity>0.02&&v.src.visible!==false).map(v=>({v,d:v.p.distanceToSquared(cp)})).sort((a,b)=>a.d-b.d).slice(0,LP.pool.length);LP.pool.forEach((l,i)=>{const a=act[i];if(!a){l.intensity=0;return;}const s=a.v.src;l.position.copy(a.v.p);l.color.copy(s.color);l.intensity=s.intensity;l.distance=s.distance;l.decay=s.decay;});}
 // ---------- render quality (7 levels) ----------
 let aoPass=null;
-function setQuality2(q){const map={potato:.5,vlow:.75,low:1,high:Math.min(devicePixelRatio,1.5),ultra:Math.min(devicePixelRatio,2),extreme:Math.min(devicePixelRatio*1.25,2.5),max:Math.min(devicePixelRatio*1.5,3)};const pr=map[q]||1;renderer.setPixelRatio(pr);SIM.quality=q;
+function setQuality2(q){const map={potato:.5,vlow:.75,low:Math.min(devicePixelRatio,1.25),high:Math.min(devicePixelRatio,2),ultra:Math.min(devicePixelRatio,2),extreme:Math.min(devicePixelRatio*1.25,2.5),max:Math.min(devicePixelRatio*1.5,3)};const pr=map[q]||1;renderer.setPixelRatio(pr);SIM.quality=q;
  const shadows=!['potato','vlow','low'].includes(q);if(renderer.shadowMap.enabled!==shadows){renderer.shadowMap.enabled=shadows;scene.traverse(o=>{if(o.material){(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>m.needsUpdate=true);}});}
  const maxTex=renderer.capabilities.maxTextureSize||4096;const sm=q==='max'?Math.min(8192,maxTex):q==='extreme'||q==='ultra'?4096:2048;sun.shadow.mapSize.set(sm,sm);if(sun.shadow.map){sun.shadow.map.dispose();sun.shadow.map=null;}
  lightVis(q);scene.fog.near=q==='potato'?200:q==='vlow'?300:420;scene.fog.far=q==='potato'?900:q==='vlow'?1400:2400;

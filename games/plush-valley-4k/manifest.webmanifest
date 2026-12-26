@@ -1,6 +1,6 @@
 {
- "name": "Plush Valley 4K",
- "short_name": "Plush Valley 4K",
+ "name": "Plush Valley Remastered",
+ "short_name": "Plush Valley Remastered",
  "start_url": "./index.html",
  "scope": "./",
  "display": "standalone",

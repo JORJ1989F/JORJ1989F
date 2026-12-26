@@ -473,9 +473,9 @@ export const CARS = [
 
 export const QUALITY = {
   lowest: { label: 'Lowest', pr: 0.8, shadow: 1024, shadowR: 26, msaa: 0, ao: false, fxaa: true, bloom: false, grass: 0, field: 0, trees: 2600, rocks: 350, terrainVerts: 150000, particles: 500, treeShadow: false, extras: 'light', ground: 0, treeLod: 38, shrubs: 0, shrubD: 0 },
-  low: { label: 'Low', pr: 0.75, shadow: 1024, shadowR: 32, msaa: 0, ao: false, fxaa: true, bloom: false, grass: 9000, field: 60, trees: 6000, rocks: 900, terrainVerts: 220000, particles: 900, treeShadow: false, ground: 1, treeLod: 70, shrubs: 2500, shrubD: 50 },
-  medium: { label: 'Medium', pr: 1.0, shadow: 2048, shadowR: 42, msaa: 4, ao: false, fxaa: false, bloom: true, grass: 22000, field: 80, trees: 13000, rocks: 1800, terrainVerts: 340000, particles: 1500, treeShadow: true, ground: 2, treeLod: 110, shrubs: 5000, shrubD: 70 },
-  high: { label: 'High', pr: 1.25, shadow: 2048, shadowR: 48, msaa: 0, ao: true, aoScale: 0.5, fxaa: true, bloom: true, grass: 46000, field: 104, trees: 21000, rocks: 2600, terrainVerts: 450000, particles: 2400, treeShadow: true, ground: 2, treeLod: 170, shrubs: 9000, shrubD: 95 },
+  low: { label: 'Low', pr: 1.0, shadow: 1024, shadowR: 32, msaa: 0, ao: false, fxaa: true, bloom: false, grass: 9000, field: 60, trees: 6000, rocks: 900, terrainVerts: 220000, particles: 900, treeShadow: false, ground: 1, treeLod: 70, shrubs: 2500, shrubD: 50 },
+  medium: { label: 'Medium', pr: 1.6, shadow: 2048, shadowR: 42, msaa: 4, ao: false, fxaa: false, bloom: true, grass: 22000, field: 80, trees: 13000, rocks: 1800, terrainVerts: 340000, particles: 1500, treeShadow: true, ground: 2, treeLod: 110, shrubs: 5000, shrubD: 70 },
+  high: { label: 'High', pr: 2.0, shadow: 2048, shadowR: 48, msaa: 0, ao: true, aoScale: 0.5, fxaa: true, bloom: true, grass: 46000, field: 104, trees: 21000, rocks: 2600, terrainVerts: 450000, particles: 2400, treeShadow: true, ground: 2, treeLod: 170, shrubs: 9000, shrubD: 95 },
   ultra: { label: 'Ultra', pr: 2.0, shadow: 4096, shadowR: 56, msaa: 0, ao: true, aoScale: 0.75, fxaa: true, bloom: true, grass: 80000, field: 136, trees: 32000, rocks: 3600, terrainVerts: 620000, particles: 3400, treeShadow: true, ground: 2, treeLod: 260, shrubs: 14000, shrubD: 130 },
 };
 

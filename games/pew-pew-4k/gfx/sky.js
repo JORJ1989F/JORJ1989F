@@ -1,4 +1,4 @@
-/* Pew!-Pew! 4K - skies. Photographed panoramas (Poly Haven, CC0) that you can see, that light every surface and that show up in reflections. */
+/* Pew!-Pew! Remastered - skies. Photographed panoramas (Poly Haven, CC0) that you can see, that light every surface and that show up in reflections. */
 import * as THREE from 'three';
 const SUN = { day: .599, clouds: .637, sunset: .535, dusk: .645, gold: .785, grey: .601, storm: .47, night: .313 }, TX = {}, ENV = new Map(); let base = './', eqM, quad, scn, cam;
 export function skyInit(b) { base = b + 'assets/sky/'; }

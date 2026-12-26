@@ -1,4 +1,4 @@
-/* Plush Valley 4K: the camera and darkroom. HDR render, contact shading, bloom, focus and film grading. Produced by Jack Orville Rose Jr. */
+/* Plush Valley Remastered: the camera and darkroom. HDR render, contact shading, bloom, focus and film grading. Produced by Jack Orville Rose Jr. */
 import { THREE, U, Q, clamp } from './kit.js';
 const VS = 'varying vec2 u;void main(){u=position.xy*.5+.5;gl_Position=vec4(position.xy,0.,1.);}';
 const pass = (fs, un) => new THREE.ShaderMaterial({ vertexShader: VS, fragmentShader: fs, uniforms: un, depthTest: false, depthWrite: false, toneMapped: false });

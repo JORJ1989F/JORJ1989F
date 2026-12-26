@@ -1,4 +1,4 @@
-/* Picture size and speed help for Inkbound 4K. Loaded before the game engine.
+/* Picture size and speed help for Inkbound Remastered. Loaded before the game engine.
    1. The engine asks the graphics card "is the scissor test on?" during frames, and each question stalls the game. We already know, so we answer.
    2. Settings > Picture size: Auto draws at your screen's own resolution up to 4K and steps down while the frame rate is under 50.
       720p, 1080p, 1440p and 4K draw at exactly that height on any screen. */

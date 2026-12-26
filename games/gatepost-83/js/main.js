@@ -17,7 +17,7 @@ const NAME={weather:'Weather',dir:'Direction',view:'View',assist:'Driving help',
 const S={stage:0,weather:0,dir:0,view:0,assist:0,gears:0,look:1,quality:touch?1:-1,codriver:0,volume:3,fps:0,best:{}};
 try{const o=JSON.parse(localStorage.getItem('gatepost83')||'{}');for(const k in S)if(k in o)S[k]=o[k]}catch(e){}
 const save=()=>{try{localStorage.setItem('gatepost83',JSON.stringify(S))}catch(e){}};if(!(STAGES[S.stage]))S.stage=0;if(TEST)Object.assign(S,TEST);
-const Q=[{dpr:.8,msaa:0,sh:0,grass:.35,dist:.7,blur:6},{dpr:1,msaa:2,sh:1024,grass:.65,dist:.85,blur:8},{dpr:1.35,msaa:4,sh:2048,grass:1.1,dist:1,blur:12},{dpr:2,msaa:4,sh:4096,grass:1.8,dist:1.35,blur:16}];
+const Q=[{dpr:.8,msaa:0,sh:0,grass:.35,dist:.7,blur:6},{dpr:1.25,msaa:2,sh:1024,grass:.65,dist:.85,blur:8},{dpr:2,msaa:4,sh:2048,grass:1.1,dist:1,blur:12},{dpr:2,msaa:4,sh:4096,grass:1.8,dist:1.35,blur:16}];
 const WX=[
  {zen:[.86,.92,1.0],hor:[1.22,1.23,1.22],cl:[1.42,1.43,1.45],dk:[.80,.84,.90],cov:1,sun:[.35,.80,-.25],sc:[.25,.24,.22],dl:[1,.97,.89],di:1.9,hs:[.92,.97,1.06],hg:[.40,.41,.27],hi:1.75,fog:[1.08,1.10,1.10],fd:.00078,env:.8,exp:.90,tr:.30,wet:0,wind:1},
  {zen:[.16,.28,.52],hor:[1.15,.80,.50],cl:[1.35,.98,.72],dk:[.42,.38,.44],cov:.50,sun:[-.72,.34,-.45],sc:[2.6,1.65,.85],dl:[1,.70,.40],di:4.6,hs:[.52,.64,.92],hg:[.26,.22,.13],hi:.95,fog:[.86,.68,.50],fd:.00062,env:.7,exp:.80,tr:.75,wet:0,wind:.7},

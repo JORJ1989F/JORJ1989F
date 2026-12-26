@@ -1,4 +1,4 @@
-/* Pew!-Pew! 4K racing - the rules of a race: how a bot on wheels drives, slides, jumps, bumps, what the items do, and the rivals.
+/* Pew!-Pew! Remastered racing - the rules of a race: how a bot on wheels drives, slides, jumps, bumps, what the items do, and the rivals.
    No graphics and no sound here: what happens is told through ev(kind, data). */
 import { wrapA, rngOf } from './track.js';
 const TAU = Math.PI * 2, clamp = (v, a, b) => v < a ? a : v > b ? b : v, lerp = (a, b, t) => a + (b - a) * t, hyp = Math.hypot, sgn = Math.sign;

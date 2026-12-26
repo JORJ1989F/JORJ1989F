@@ -26,7 +26,7 @@ const scene=new THREE.Scene();
 const cam=new THREE.PerspectiveCamera(FOV,1,.1,200);
 const camBase=new THREE.Vector3(0,0,10);
 function layout(){
-  const D=Math.min(devicePixelRatio||1,1.5);W=innerWidth;H=innerHeight;
+  const D=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;
   R.setPixelRatio(D);R.setSize(W,H,false);
   cam.aspect=W/H;cam.updateProjectionMatrix();
   const t=Math.tan(THREE.MathUtils.degToRad(FOV/2));

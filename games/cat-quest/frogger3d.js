@@ -29,7 +29,7 @@ const BKEY='cf3-best';let BEST=0;try{BEST=+localStorage.getItem(BKEY)||0;}catch(
 
 // ---------- scene ----------
 const R3=new THREE.WebGLRenderer({canvas:$('c'),antialias:true});
-R3.setPixelRatio(Math.min(1.5,devicePixelRatio));
+R3.setPixelRatio(Math.min(2,devicePixelRatio));
 const scene=new THREE.Scene();
 scene.background=new THREE.Color('#9fe0ff');
 scene.fog=new THREE.Fog('#9fe0ff',26,80);

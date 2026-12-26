@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="utf-8">
+<head><meta charset="utf-8"><script src="../shared/pop.js"></script>
 
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>Night Keeper — First-Person Horror Pet Simulator</title>
@@ -295,9 +295,9 @@ window.NK = window.NK || {};
   'use strict';
   const PRESETS = {
     potato: { label: 'Potato', pixelRatio: 0.5, antialias: false, shadows: false, shadowSize: 256, fur: 0, tex: 128, segs: 8, dust: 0, grain: false, fogFar: 16, lampShadows: false, maxPets: 3, bloomish: false },
-    low: { label: 'Low', pixelRatio: 0.75, antialias: false, shadows: false, shadowSize: 512, fur: 0, tex: 256, segs: 12, dust: 60, grain: false, fogFar: 22, lampShadows: false, maxPets: 5, bloomish: false },
-    medium: { label: 'Medium', pixelRatio: 1, antialias: false, shadows: true, shadowSize: 1024, fur: 6, tex: 512, segs: 20, dust: 160, grain: true, fogFar: 28, lampShadows: false, maxPets: 8, bloomish: true },
-    high: { label: 'High', pixelRatio: 1.25, antialias: true, shadows: true, shadowSize: 2048, fur: 12, tex: 1024, segs: 28, dust: 320, grain: true, fogFar: 34, lampShadows: false, maxPets: 12, bloomish: true },
+    low: { label: 'Low', pixelRatio: 1, antialias: false, shadows: false, shadowSize: 512, fur: 0, tex: 256, segs: 12, dust: 60, grain: false, fogFar: 22, lampShadows: false, maxPets: 5, bloomish: false },
+    medium: { label: 'Medium', pixelRatio: 1.5, antialias: false, shadows: true, shadowSize: 1024, fur: 6, tex: 512, segs: 20, dust: 160, grain: true, fogFar: 28, lampShadows: false, maxPets: 8, bloomish: true },
+    high: { label: 'High', pixelRatio: 2, antialias: true, shadows: true, shadowSize: 2048, fur: 12, tex: 1024, segs: 28, dust: 320, grain: true, fogFar: 34, lampShadows: false, maxPets: 12, bloomish: true },
     ultra: { label: 'Ultra', pixelRatio: 2, antialias: true, shadows: true, shadowSize: 2048, fur: 20, tex: 1024, segs: 36, dust: 600, grain: true, fogFar: 40, lampShadows: false, maxPets: 16, bloomish: true },
     super: { label: 'Super Computer', pixelRatio: 3, antialias: true, shadows: true, shadowSize: 4096, fur: 32, tex: 2048, segs: 48, dust: 1400, grain: true, fogFar: 46, lampShadows: true, maxPets: 24, bloomish: true }
   };
@@ -314,7 +314,7 @@ window.NK = window.NK || {};
       const dpr = window.devicePixelRatio || 1;
       if (this.data.preset === 'super' && !this.data.custom.pixelRatio) p.effectivePixelRatio = Math.min(Math.max(dpr, 1) * 1.5, 3); // supersampling
       else if (p.pixelRatio <= 1) p.effectivePixelRatio = p.pixelRatio;
-      else p.effectivePixelRatio = Math.min(p.pixelRatio, Math.max(dpr, 1) * 1.25);
+      else p.effectivePixelRatio = Math.min(p.pixelRatio, Math.max(dpr, 1) * 1.5);
       return p;
     },
     horrorScale() { return { off: 0, low: 0.45, normal: 1, nightmare: 1.9 }[this.data.horror] ?? 1; },

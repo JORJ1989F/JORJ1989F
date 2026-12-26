@@ -1,4 +1,4 @@
-/* Pew!-Pew! 4K racing - shows a race: the bots on their wheels, items, traps, smoke and sparks, the light of the place, and the camera. */
+/* Pew!-Pew! Remastered racing - shows a race: the bots on their wheels, items, traps, smoke and sparks, the light of the place, and the camera. */
 import * as THREE from 'three';
 import { AIR, SETS, surfMat } from '../gfx/materials.js';
 import { needPhotos, PHOTO } from '../gfx/photo.js';

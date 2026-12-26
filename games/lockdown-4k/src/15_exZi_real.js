@@ -1,5 +1,5 @@
 /* ==========================================================================
-   SECTION 52: LOCKDOWN 4K - THE WORLD
+   SECTION 52: LOCKDOWN REMASTERED - THE WORLD
    Rooms, streets, furniture and finds are pictures modelled and lit in 3D and
    packed into gfx/. This section loads them and lays them out exactly where
    the drawn versions stood, so nothing about how the game plays has moved.

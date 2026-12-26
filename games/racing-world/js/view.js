@@ -10,7 +10,7 @@ import { FX } from './fx.js';
 import { FS } from './replay.js';
 export const QUALITY = {
   low:    { px: 1, cap: 1.5, mp: 2.4, sharp: 1, mirror: 640, shadow: 0,    post: false, msaa: 0, tex: 512,  smoke: 420,  fire: 160, sparks: 300,  debris: 110, skids: 900,  mult: .5,  phys: false },
-  medium: { px: 1.15, cap: 2, mp: 4.6, sharp: 1, mirror: 1024, shadow: 2048, post: true,  msaa: 4, tex: 1024,  smoke: 900,  fire: 300, sparks: 700,  debris: 200, skids: 1800, mult: .75, phys: false },
+  medium: { px: 1.15, cap: 2, mp: 6.4, sharp: 1, mirror: 1024, shadow: 2048, post: true,  msaa: 4, tex: 1024,  smoke: 900,  fire: 300, sparks: 700,  debris: 200, skids: 1800, mult: .75, phys: false },
   high:   { px: 1.6, cap: 2, mp: 8.4, sharp: 2, mirror: 1536, shadow: 4096, post: true, msaa: 4, tex: 1024, smoke: 1700, fire: 520, sparks: 1400, debris: 320, skids: 3000, mult: 1,   phys: true },
   ultra:  { px: 2, cap: 3, mp: 14.8, sharp: 2, mirror: 2048, shadow: 4096, post: true, msaa: 8, tex: 1536, smoke: 1900, fire: 560, sparks: 1700, debris: 360, skids: 3600, mult: 1.1, phys: true },
 };

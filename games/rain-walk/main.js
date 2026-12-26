@@ -89,7 +89,7 @@ function lean(dt){const gone=$('start').classList.contains('gone');if(!gone&&!sm
 function aim(){const w=cv.clientWidth,h=cv.clientHeight;if(Math.abs(slide.x)+Math.abs(slide.y)<.001)camera.clearViewOffset();else camera.setViewOffset(w,h,slide.x*w,slide.y*h,w,h)}
 function resize(){boardL=null;const w=Math.max(1,cv.clientWidth),h=Math.max(1,cv.clientHeight),dpr=devicePixelRatio||1,cap=n=>Math.sqrt(n/(w*h));
   // 4K draws 3840 by 2160 worth of pixels whatever the screen; High and Auto start at the screen's own resolution, and Auto climbs from there
-  let k=ultra?Math.min(4,cap(UHD)):!hq?Math.min(dpr,2,cap(1.1e6))*scale:Math.min(Math.min(Math.max(dpr,touch?1:1.25),cap(touch?1.9e6:3.7e6))*scale,cap(UHD),Math.max(dpr,2));
+  let k=ultra?Math.min(4,cap(UHD)):!hq?Math.min(dpr,2,cap(1.1e6))*scale:Math.min(Math.min(Math.max(dpr,touch?1:1.25),cap(touch?1.9e6:6e6))*scale,cap(UHD),Math.max(dpr,2));
   const nw=Math.max(2,Math.round(w*k)),nh=Math.max(2,Math.round(h*k));camera.aspect=w/h;camera.fov=w>h?70:lerp(70,88,clamp((1-w/h)/.5,0,1));aim();camera.updateProjectionMatrix();U.uAspect.value=w/h;aoM.uniforms.uScale.value=.5/Math.tan(camera.fov*Math.PI/360);
   if(nw==W&&nh==H&&RT)return;W=nw;H=nh;$('res').textContent=W+' × '+H;renderer.setPixelRatio(1);renderer.setSize(W,H,false);targets()}
 function quality(q){const was=hq;hq=q!='low';if(q!='low')weak=false;ultra=q=='4k';ceil=9;scale=q=='low'?.85:1;PU.uSharp.value=hq?.55:0;M.leaf.alphaToCoverage=hq;if(hq)M.leaf.defines.A2C=1;else delete M.leaf.defines.A2C;M.leaf.needsUpdate=true;PU.uAO.value=hq?1:0;if(was!=hq&&RT){targets()}resize()}

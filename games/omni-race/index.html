@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><script src="../shared/hubpad.js" data-app="omni-race"></script>
+<head><script src="../shared/pop.js"></script><script src="../shared/hubpad.js" data-app="omni-race"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>Omni Race — Every Race Mode</title>
@@ -3300,7 +3300,7 @@ function speak(t) { if (!AU.voice || AU.muted || (APP.W && APP.W.demo)) return; 
 /* ============================================================
    APP — screens, previews, career, story, ranked, builder, loop
    ============================================================ */
-const APP = { mode: 'menu', W: null, sel: Object.assign({}, DEF, store.get('sel', {})), tab: 'lab', cam: null, last: null, overAt: 0, shown: false, demo: null, dpr: store.get('dpr', Math.min(1.5, window.devicePixelRatio || 1)) };
+const APP = { mode: 'menu', W: null, sel: Object.assign({}, DEF, store.get('sel', {})), tab: 'lab', cam: null, last: null, overAt: 0, shown: false, demo: null, dpr: store.get('dpr', Math.min(2, window.devicePixelRatio || 1)) };
 const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
 const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
 const cv = $('#cv'), ctx = cv.getContext('2d');

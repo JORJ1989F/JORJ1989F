@@ -197,7 +197,7 @@ async function openBook(g) {
   single = false; size(); show(); if (Q.get('view') === 'flow' || (Q.get('view') !== 'page' && (innerWidth < 700 ? v !== 'page' : v === 'flow'))) setFlow(true); document.body.dataset.ready = pages.length;
 }
 async function rack(games) {
-  const l = games.filter(g => g.manual).sort((a, b) => a.title.replace(/^(the|a) |^\W+/i, '').localeCompare(b.title.replace(/^(the|a) |^\W+/i, ''))); $('rack').hidden = false;
+  let on = false; try { on = localStorage.getItem('game-library-originals') === 'on'; } catch (e) { /* put away */ } const l = games.filter(g => g.manual && (on || !g.remadeAs || !games.some(x => x.id === g.remadeAs))).sort((a, b) => a.title.replace(/^(the|a) |^\W+/i, '').localeCompare(b.title.replace(/^(the|a) |^\W+/i, ''))); $('rack').hidden = false;
   $('rack').innerHTML = `<h2>Instruction books</h2>${[['Games', l.filter(g => g.kind === 'game')], ['Apps', l.filter(g => g.kind !== 'game')]].filter(x => x[1].length).map(([n, l]) => `<h3>${n} <small>${l.length}</small></h3><ul>${l.map(g => `<li><a href="?book=${esc(g.id)}${framed ? '&library' : ''}" data-b="${esc(g.id)}"><div class="mini"></div>${esc(g.title)}</a></li>`).join('')}</ul>`).join('')}`;
   await Promise.all(['900 20px Besley', '400 12px Besley', '400 20px Fjalla', '400 12px Arimo'].map(f => document.fonts.load(f)));
   const draw = async a => { const g = l.find(x => x.id === a.dataset.b), t = await fetch(path(g.manual)).then(r => r.ok ? r.text() : '').catch(() => ''), c = cover(g, parse(t).set), m = a.firstChild; m.append(c); c.fitLogo(); c.style.transform = `scale(${m.clientWidth / 460})`; };

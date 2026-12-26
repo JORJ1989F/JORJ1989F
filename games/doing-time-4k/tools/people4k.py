@@ -1,4 +1,4 @@
-# DoingTime 4K: shapes and dresses the inmates, officers and visitors from the CC0 MakeHuman base mesh and
+# DoingTime Remastered: shapes and dresses the inmates, officers and visitors from the CC0 MakeHuman base mesh and
 # wardrobe, and packs them for the game. Needs the helper scripts in ../../lockdown-4k/tools/people.
 import os,sys,json,struct,subprocess
 from folk import *

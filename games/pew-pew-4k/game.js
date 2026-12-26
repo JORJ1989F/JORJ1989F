@@ -1,4 +1,4 @@
-/* Pew!-Pew! 4K - the game. Produced by Jack Orville Rose Jr.
+/* Pew!-Pew! Remastered - the game. Produced by Jack Orville Rose Jr.
    Rules, battlers, arenas, AI, modes and sound come from Pew!-Pew! 4.0; the drawing is now done in 3D by gfx/view.js.
    This file owns the 2D layer on top: menus, scoreboard, bars and touch controls. */
 import { raceScenes } from './race/ui.js';
@@ -8,7 +8,7 @@ export function boot(view) {
 /* =====================================================================
    1. CONSTANTS, UTILITIES, EVENT BUS, TWEENS, SAVE SYSTEM
    ===================================================================== */
-const VERSION = '7.0.0 4K';
+const VERSION = '7.0.0';
 const DEBUG = /[?&]debug/.test(location.search);
 const WW = 1280, WH = 720;            // arena world size
 const TICK = 1 / 60, TAU = Math.PI * 2;
@@ -427,7 +427,7 @@ const CUTSCENES = {
   win: [{ who: 'ann', text: 'The new champion! Everyone say "Over... clack"!' }, { who: 'rival', text: 'Good duel. I will be in my shed.' }, { who: 'you', text: 'Same time next season?' }],
   flawless: [{ who: 'mascot', text: 'FLAWLESS. I made a new sign.' }, { who: 'ann', text: 'Not one point lost! The League is renaming a trophy after you!' }, { who: 'you', text: 'Can it be a small trophy? For the hat shelf.' }]
 };
-const CREDITS = ['PEW!-PEW!', 'The 4K edition', '', 'Design, code, sound, art', 'All built in code', 'Produced by Jack Orville Rose Jr', '', '3D engine: three.js', 'Photographed surfaces and skies: Poly Haven, ambientCG (CC0)', 'Leaves: EZ-Tree by Daniel Greenheck (MIT)', 'Reflections: Autoshop 01, Poly Haven', 'Lettering: Saira', '', 'Fighters', 'Volt  -  Bulwark  -  Zip', 'Sniper Sue  -  Scatter  -  Ricochet', '', 'Special thanks', 'The tiny mascot with the sign', 'Everyone who said "one more match"', '', 'No blood. No brands. No problem.', 'v' + VERSION];
+const CREDITS = ['PEW!-PEW!', 'A neon arena shooter', '', 'Produced by Jack Orville Rose Jr', '', '3D engine: three.js', 'Photographed surfaces and skies: Poly Haven, ambientCG (CC0)', 'Leaves: EZ-Tree by Daniel Greenheck (MIT)', 'Reflections: Autoshop 01, Poly Haven', 'Lettering: Saira', '', 'Fighters', 'Volt  -  Bulwark  -  Zip', 'Sniper Sue  -  Scatter  -  Ricochet', '', 'Special thanks', 'The tiny mascot with the sign', 'Everyone who said "one more match"', '', 'No blood. No brands. No problem.'];
 
 /* =====================================================================
    2b. BATTLERS: 6 originals + 100 generated, each a unique combination of
@@ -2636,7 +2636,7 @@ class TitleScene {
   }
   render(c, al) {
     Back.draw({ sign: true, lift: L.portrait ? 0.2 : -0.35 }); const top = this.layoutTop(), g = c.createLinearGradient(0, top - 150, 0, L.h); g.addColorStop(0, 'rgba(6,8,11,0)'); g.addColorStop(0.45, 'rgba(6,8,11,0.55)'); g.addColorStop(1, 'rgba(6,8,11,0.86)'); c.fillStyle = g; c.fillRect(0, top - 150, L.w, L.h - top + 150); this.menu.render(c);
-    const y = L.h - 14 - L.safe.b / L.s; label(c, 'v' + VERSION + (Save.memOnly ? '  (progress not saved)' : ''), 14 + L.safe.l / L.s, y, 12, '#9aa4b2', 'left'); if (!Input.coarse) label(c, Input.prompt('ok') + ' select     ' + Input.prompt('back') + ' back     M mute', L.w - 14, y, 12, '#9aa4b2', 'right'); label(c, 'Produced by Jack Orville Rose Jr', L.w / 2, y, 13, '#dfe5ec'); drawFxStage(c);
+    const y = L.h - 14 - L.safe.b / L.s; label(c, (Save.memOnly ? 'Progress not saved' : ''), 14 + L.safe.l / L.s, y, 12, '#9aa4b2', 'left'); if (!Input.coarse) label(c, Input.prompt('ok') + ' select     ' + Input.prompt('back') + ' back     M mute', L.w - 14, y, 12, '#9aa4b2', 'right'); label(c, 'Produced by Jack Orville Rose Jr', L.w / 2, y, 13, '#dfe5ec'); drawFxStage(c);
   }
 }
 

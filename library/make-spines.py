@@ -28,7 +28,7 @@ for g in games:
         want = s.get('axes', {'wght': 800})
         f = instancer.instantiateVariableFont(f, {a.axisTag: min(a.maxValue, max(a.minValue, want.get(a.axisTag, a.defaultValue))) for a in f['fvar'].axes})
     o = subset.Options(); o.flavor = 'woff2'; o.layout_features = ['kern', 'liga']; o.name_IDs = [0, 13, 14]; o.hinting = False; o.notdef_outline = True
-    sub = subset.Subsetter(o); sub.populate(text=g['title'] + ' '); sub.subset(f)
+    sub = subset.Subsetter(o); sub.populate(text=g['title'] + (' (original)' if g.get('remadeAs') else ' ')); sub.subset(f)
     b = io.BytesIO(); f.flavor = 'woff2'; f.save(b)
     out.append("@font-face{font-family:'spine-%s';font-display:swap;src:url(data:font/woff2;base64,%s) format('woff2')}" % (g['id'], base64.b64encode(b.getvalue()).decode()))
 open('spines.css', 'w', encoding='utf8').write('\n'.join(out) + '\n')

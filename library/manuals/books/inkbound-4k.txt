@@ -1,4 +1,4 @@
-logo INK / BOUND 4K
+logo INK / BOUND // Remastered
 code inkbound-4k
 band #1c3c9c
 frame #6a4a2e

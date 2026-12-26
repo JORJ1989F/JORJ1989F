@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><script src="../../shared/pop.js"></script>
 
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>HomeFix 3D 2.0</title>
 <meta name="author" content="Jack Orville Rose Jr">
 <!-- Produced by Jack Orville Rose Jr -->
 <link href="../offline-fonts/fonts.css" rel="stylesheet">
-<script src="../../shared/truelight.js" data-look='{"detail":0.9,"scale":0.5,"bump":0.9,"gloss":1,"ao":1,"radius":0.45,"reach":40,"bounce":0.6,"bloom":0.08,"clarity":0.3,"film":0.3,"calm":0.2,"sharp":0.2,"vig":0.1,"grain":0,"warm":0,"wood":1}'></script>
+<script src="../../shared/truelight.js" data-look='{"detail":0.9,"scale":0.5,"bump":0.9,"gloss":1,"ao":1,"radius":0.45,"reach":40,"bounce":0.6,"bloom":0.08,"clarity":0.3,"film":0.3,"calm":0.08,"sharp":0.2,"vig":0.1,"grain":0,"warm":0,"wood":1}'></script>
 <script src="../shared/deck.js"></script>
 <script type="importmap">{"imports":{"three":"../shared/vendor/three.module.min.js","three/addons/":"../shared/vendor/addons/"}}</script>
 <style>
@@ -1498,7 +1498,7 @@ let rebinding=null;
 function applyCfg(){document.documentElement.style.setProperty('--ts',CFG.text/100);document.body.classList.toggle('cb',CFG.cb);saveCfg();refreshKeyLabels()}
 
 /* ================= QUALITY / POST ================= */
-const PRESETS={low:{pr:.75,sm:0,post:false},medium:{pr:1,sm:1024,post:true,bloom:true,grain:true},high:{pr:Math.min(devicePixelRatio,1.5),sm:2048,post:true,bloom:true,ao:true,grain:true},ultra:{pr:Math.min(devicePixelRatio,2),sm:4096,post:true,bloom:true,ao:true,grain:true}};
+const PRESETS={low:{pr:.75,sm:0,post:false},medium:{pr:Math.min(devicePixelRatio,1.5),sm:1024,post:true,bloom:true,grain:true},high:{pr:Math.min(devicePixelRatio,2),sm:2048,post:true,bloom:true,ao:true,grain:true},ultra:{pr:Math.min(devicePixelRatio,2),sm:4096,post:true,bloom:true,ao:true,grain:true}};
 let POST=null,post=null,grain=null,QL='medium';
 const GRAIN={uniforms:{tDiffuse:{value:null},t:{value:0},a:{value:.03}},vertexShader:'varying vec2 vUv;void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:'uniform sampler2D tDiffuse;uniform float t;uniform float a;varying vec2 vUv;float h(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233))+t)*43758.5453);}void main(){vec4 c=texture2D(tDiffuse,vUv);c.rgb+=(h(vUv*1000.)-.5)*a;gl_FragColor=c;}'};
 async function loadPost(){try{const[a,b,c,d,e]=await Promise.all(['EffectComposer','RenderPass','UnrealBloomPass','OutputPass','ShaderPass'].map(n=>import(`three/addons/postprocessing/${n}.js`)));POST={EC:a.EffectComposer,RP:b.RenderPass,BP:c.UnrealBloomPass,OP:d.OutputPass,SP:e.ShaderPass};try{POST.AO=(await import('three/addons/postprocessing/GTAOPass.js')).GTAOPass}catch(e){}}catch(e){POST=null}}

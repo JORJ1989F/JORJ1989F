@@ -1,4 +1,4 @@
-# DoingTime 4K: the walking, running, standing and talking clips, turned to face the game's way.
+# DoingTime Remastered: the walking, running, standing and talking clips, turned to face the game's way.
 # Motion from the CMU Graphics Lab Motion Capture Database, by way of games/wanderkith/people/motion.json.
 import json,base64,struct,gzip,numpy as np,sys
 d=json.load(open('/home/claude/start/games/wanderkith/people/motion.json'));use=['walkA','walkC','walkOld','brisk','jog','run','idleA','idleB','idleE','idleOld','talkA','talkB'];H={};B=[];o=0

@@ -1,4 +1,4 @@
-/* Plush Valley 4K: what glows underground, and the light that comes in through windows. Produced by Jack Orville Rose Jr. */
+/* Plush Valley Remastered: what glows underground, and the light that comes in through windows. Produced by Jack Orville Rose Jr. */
 import { THREE, V3, U, Q, TAU, B, M, enh, proto, Proto, rng, h2, lerp, clamp, sstep } from './kit.js';
 const PI = Math.PI;
 let CM = null; const crystalMat = () => CM || (CM = (() => { const m = new THREE.MeshStandardMaterial({ color: 0xffffff, vertexColors: true, roughness: .08, metalness: 0, envMapIntensity: 5, flatShading: true }); m.userData.uv = 1; return enh(m, { wear: 0, snow: 0, wet: 0, key: 'crystal', frag: f => f.replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\n{vec3 vv=normalize(vViewPosition);float fr=1.-abs(dot(vv,normal));float v=texture2D(uNz,vW.xz*1.7+vW.y*1.3).r;float pu=.82+.18*sin(uT*1.4+vW.x*1.7+vW.z);totalEmissiveRadiance+=diffuseColor.rgb*(.22+1.5*pow(fr,2.2)+1.1*smoothstep(.45,.75,v))*pu*1.25;diffuseColor.rgb*=.35;}') }); })());

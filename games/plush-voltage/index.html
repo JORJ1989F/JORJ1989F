@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><script src="../shared/pop.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>Plush Voltage</title>
 <meta name="claude:search" content="Plush Voltage is an arcade maze shooter: guide Biscuit the teddy bear through electrified mazes, pop runaway stuffed animals and dodge a hungry vacuum cleaner. Twelve game variations at up to 4K, for keyboard, gamepad or touch, in the spirit of early 1980s maze shooters.">
@@ -1046,7 +1046,8 @@ function gameOver() {
 
 // ------------------------------------------------------------------ drawing
 function drawShadow(g, x, y, s, a = 1) { g.globalAlpha = a; g.drawImage(SHADOW, x - s, y - s * .42, s * 2, s * .84); g.globalAlpha = 1; }
-function sprite(g, img, col, row, x, y, scale = 1) {
+function sprite(...a){return (window.Pop&&Pop.figure||((c,f)=>f()))(a[0],()=>sprite__pop(...a))}
+function sprite__pop(g, img, col, row, x, y, scale = 1) {
   const k = SCALE * scale;
   g.drawImage(img, col * SPR, row * SPR, SPR, SPR, Math.round(x - FEETX * k), Math.round(y - FEETY * k), SPR * k, SPR * k);
 }

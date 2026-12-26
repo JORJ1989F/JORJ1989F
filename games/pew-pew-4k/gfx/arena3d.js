@@ -1,4 +1,4 @@
-/* Pew!-Pew! 4K - builds an arena: photographed ground, real cover, the edge, the surroundings, lamps, plants and litter.
+/* Pew!-Pew! Remastered - builds an arena: photographed ground, real cover, the edge, the surroundings, lamps, plants and litter.
    Layouts come straight from the game (1280 x 720 units = 32 x 18 metres); only the look is new. */
 import * as THREE from 'three';
 import { SETS, TRI, AIR, AIR_GLSL, patch, surfMat, onRebake } from './materials.js';

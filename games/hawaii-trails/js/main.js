@@ -83,7 +83,7 @@ const S = {
   waypoint: null, log: [], trailStartId: null, stars: {}, mission: null, auto: false, force: null, xpTotalExp: 0,
 };
 const settings = { fov: 72, q: matchMedia('(pointer:coarse)').matches ? 0 : 1, sens: 1, invY: false, third: false };
-const Q = [{ ring: 2, fl: 0.55, near: 450, far: 900, dpr: 1 }, { ring: 3, fl: 1, near: 700, far: 1700, dpr: 1.5 }, { ring: 3, fl: 1.25, near: 900, far: 2300, dpr: 2 }];
+const Q = [{ ring: 2, fl: 0.55, near: 450, far: 900, dpr: 1 }, { ring: 3, fl: 1, near: 700, far: 1700, dpr: 2 }, { ring: 3, fl: 1.25, near: 900, far: 2300, dpr: 2 }];
 const env = { rain: 0, cloud: 0.35, temp: 25, wx: '', wind: 3, gust: 4, windFrom: 62, windV: [0, 0, 0], cloudOff: [0, 0], humidity: 60 };
 // calendar: day 1 of the trek is Saturday 22 August 2026
 const DAY1 = Date.UTC(2026, 7, 22);

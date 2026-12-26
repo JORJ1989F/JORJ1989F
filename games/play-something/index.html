@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en" class="ps2">
-<head>
+<head><script src="../shared/pop.js"></script>
 <script src="dos.js"></script><script src="pad.js"></script><script>/* Jack's Projects: this app and its games keep their saved data under "play:", so "erase all" can't touch the other apps */
 window.__ns=function(w){try{var real=w.localStorage,P='play:',own=Object.prototype.hasOwnProperty,keys=function(){var r=[];for(var i=0;i<real.length;i++){var k=real.key(i);if(k&&k.indexOf(P)===0)r.push(k.slice(P.length))}return r},
 api={getItem:function(k){return real.getItem(P+k)},setItem:function(k,v){real.setItem(P+k,String(v))},removeItem:function(k){real.removeItem(P+k)},clear:function(){keys().forEach(function(k){real.removeItem(P+k)})},key:function(i){var a=keys();return i<a.length?a[i]:null}},
@@ -8139,7 +8139,7 @@ window.__goF=function(id,GL){
     try{var AC0=window.AudioContext||window.webkitAudioContext;if(AC0){var c0=window.__actx||(window.__actx=new AC0());if(c0.state==='suspended')c0.resume()}}catch(e){}
     var el=document.createElement('iframe');el.className='gfr';el.setAttribute('allow','autoplay');
     el.style.cssText='position:fixed;left:0;top:0;width:100%;height:100%;border:0;z-index:2000;background:#0e3f2d';
-    var html=dec(G[id]);var PRE2=PRE+(window.__saved?window.__saved.js:'')+((window.__music&&window.__music.sol[id])?window.__music.btn:'');html=html.indexOf('<head>')>=0?html.replace('<head>',function(){return '<head>'+PRE2}):PRE2+html;
+    var html=dec(G[id]);var PRE2=PRE+(window.__saved?window.__saved.js:'')+((window.__music&&window.__music.sol[id])?window.__music.btn:'');html=html.indexOf('<head>')>=0?html.replace('<head>',function(){return '<head><script src="../shared/pop.js" data-pop=\'{"bright":1,"tone":1.04,"vivid":1.1}\'><\/script>'+PRE2}):PRE2+html;
     el.style.opacity='0';el.style.transition='opacity .25s';var sp=document.createElement('div');sp.id='spin';sp.innerHTML='<i></i>';document.body.appendChild(sp);var shown=false;function showIt(){if(shown)return;shown=true;el.style.opacity='1';sp.style.opacity='0';setTimeout(function(){sp.remove()},300)}el.onload=function(){setTimeout(showIt,60)};setTimeout(showIt,15000);el.srcdoc=__nsHtml(html);document.body.appendChild(el);FR[id]={el:el,adv:want};
   }else{
     var w=FR[id].el.contentWindow;FR[id].el.style.display='block';window.__consumed();

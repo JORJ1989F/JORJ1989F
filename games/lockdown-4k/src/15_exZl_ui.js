@@ -1,5 +1,5 @@
 /* ==========================================================================
-   SECTION 55: LOCKDOWN 4K - PICTURES IN THE INTERFACE
+   SECTION 55: LOCKDOWN REMASTERED - PICTURES IN THE INTERFACE
    Every item has its own picture, shown beside its name wherever a list,
    a trade, a recipe or a find mentions it. Faces in the HUD are real close-ups.
    ========================================================================== */

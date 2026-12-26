@@ -1,4 +1,4 @@
-/* Pew!-Pew! 4K - geometry kit: chamfered, machined-looking parts that are merged into a few meshes.
+/* Pew!-Pew! Remastered - geometry kit: chamfered, machined-looking parts that are merged into a few meshes.
    Each vertex carries its own material (colour, metal, roughness, edge wear, glow), so a whole robot draws in a handful of calls. */
 import * as THREE from 'three';
 export const PI = Math.PI, TAU = PI * 2;

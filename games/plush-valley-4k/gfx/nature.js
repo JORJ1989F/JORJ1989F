@@ -1,4 +1,4 @@
-/* Plush Valley 4K: trees, hedges, stones, wild plants and crops. Produced by Jack Orville Rose Jr. */
+/* Plush Valley Remastered: trees, hedges, stones, wild plants and crops. Produced by Jack Orville Rose Jr. */
 import { THREE, V3, U, Q, TAU, B, M, Proto, proto, mat, glow, enh, tx, url, track, rng, h2, fbm, lerp, clamp, leafGeo, boxUV, col } from './kit.js';
 import { GLTFLoader } from '../vendor/addons/loaders/GLTFLoader.js';
 

@@ -1,4 +1,4 @@
-/* Plush Valley 4K: meadow flowers, fallen leaves and petals, and the small things that fly. Produced by Jack Orville Rose Jr. */
+/* Plush Valley Remastered: meadow flowers, fallen leaves and petals, and the small things that fly. Produced by Jack Orville Rose Jr. */
 import { THREE, V3, U, Q, TAU, B, M, NOISE, proto, rng, h2, lerp, clamp, sstep, leafGeo } from './kit.js';
 import { G } from './land.js';
 const PI = Math.PI, N = (h, m, l) => Q.tier === 'high' ? h : Q.tier === 'medium' ? m : l, R = 34;

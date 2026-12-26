@@ -517,7 +517,8 @@ function playerFrame(L) {
   if (!p.on) return L.djT > 0 ? 'p_dj' : p.vy < 0 ? 'p_jump' : 'p_fall';
   if (Math.abs(p.vx) > .6) { L.rt = (L.rt || 0) + Math.abs(p.vx) * .045; return 'p_run' + (Math.floor(L.rt) % 6); } return 'p_idle' + (Math.floor(L.t / 30) % 2);
 }
-function drawPlayer(c, L) {
+function drawPlayer(...a){return (window.Pop&&Pop.figure||((c,f)=>f()))(a[0],()=>drawPlayer__pop(...a),{dark:0,light:"rgba(255,255,255,.95)",wide:10})}
+function drawPlayer__pop(c, L) {
   const p = L.p; for (const t of L.trail) spr(c, 'p_dash', t.x + 13, t.y + 40, { s: .5, flip: t.f < 0, a: t.l / 30 });
   if (L.state === 'dead') { const k = L.st; if (k > 40) return; spr(c, 'p_hurt', p.x + 13, p.y + 40 - Math.sin(k / 40 * Math.PI) * 60, { s: .5, a: 1 - k / 40 }); return; }
   if (L.inv > 0 && L.state === 'play' && Math.floor(L.inv / 4) % 2) return;
@@ -588,7 +589,8 @@ function cutUpdate() {
   if (edge.esc) { CUT.i = CUT.shots.length; nextShot(); }
 }
 function nextShot() { narrStop(); CUT.i++; CUT.t = 0; CUT.typed = 0; Aud.sfx('page'); if (CUT.i >= CUT.shots.length) { const d = CUT.done; CUT.i = CUT.shots.length - 1; go(() => { d && d(); }); } }
-function drawActor(c, a, t) {
+function drawActor(...a){return (window.Pop&&Pop.figure||((c,f)=>f()))(a[0],()=>drawActor__pop(...a),{dark:0,light:"rgba(255,255,255,.9)",wide:8})}
+function drawActor__pop(c, a, t) {
   const fr = Math.floor(t * 8) % 6;
   if (a.penny) { const st = a.penny === 'talk' ? 'penny_talk' : a.penny === 'tilt' ? 'penny_tilt' : 'penny_idle'; spr(c, st, a.x, a.y + Math.sin(t * 2) * 3, { s: a.s, flip: a.flip }); }
   else if (a.spr) { const wob = 1 + Math.sin(t * 2.2) * .03; spr(c, a.spr === 'boss_blot_0' ? 'boss_blot_' + (Math.floor(t * 3) % 2) : a.spr, a.x, a.y, { s: a.s, sy: wob }); }

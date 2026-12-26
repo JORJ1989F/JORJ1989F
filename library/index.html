@@ -198,11 +198,17 @@ html.phone :is(.shots,.az){scrollbar-width:none}html.phone :is(.shots,.az)::-web
 {
 const $ = id => document.getElementById(id), main = $('main'), dlg = $('dlg');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const KEY = 'game-library', state = { games: [], name: "J@ck's Projects", q: '', cat: '', sort: 'name', cur: '', view: 'spines', box: 'ps2' };
+const KEY = 'game-library', state = { games: [], all: [], name: "J@ck's Projects", q: '', cat: '', sort: 'name', cur: '', view: 'spines', box: 'ps2' };
 let log = {}; try { log = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { /* starts empty */ }
 const VIEW = KEY + '-view'; try { if (localStorage.getItem(VIEW) === 'covers') state.view = 'covers'; } catch (e) { /* starts with spines */ }
 const BOXES = [['atari', 'Atari cartridges'], ['nes', 'NES cartridges'], ['snes', 'SNES cartridges'], ['ps1', 'PS1 cases'], ['ps2', 'PS2 cases']], BOX = KEY + '-box'; try { const b = localStorage.getItem(BOX); if (BOXES.some(x => x[0] === b)) state.box = b; } catch (e) { /* starts with PS2 cases */ }
 document.addEventListener('change', e => { if (e.target.id !== 'box') return; state.box = e.target.value; try { localStorage.setItem(BOX, state.box); } catch (x) { /* not kept */ } for (const b of document.querySelectorAll('.spine')) { b.classList.remove(...BOXES.map(x => x[0])); b.classList.add(state.box); } fit(); });
+// A game that has been made again is put away, and its newer version stands in its place. "Show originals" brings the old ones back.
+const OLDS = KEY + '-originals'; let olds = false; try { olds = localStorage.getItem(OLDS) === 'on'; } catch (e) { /* put away */ }
+const isOld = g => !!g.remadeAs && state.all.some(x => x.id === g.remadeAs), byId = id => state.all.find(g => g.id === id);
+const sift = () => { for (const g of state.all) if (isOld(g) && !/original\)$/.test(g.title)) g.title += ' (original)'; state.games = state.all.filter(g => olds || !isOld(g)); };
+const oldBtn = () => { const n = state.all.filter(isOld).length; return n ? `<button id="olds" class="btn" style="border-radius:0" aria-pressed="${olds}">${olds ? 'Hide' : 'Show'} ${n} originals</button>` : ''; };
+const twin = g => { const o = isOld(g) ? byId(g.remadeAs) : state.all.find(x => x.remadeAs === g.id); return o ? `<button class="btn" style="border-radius:0" data-open="${esc(o.id)}">${isOld(g) ? 'Newer version' : 'Original version'}</button>` : ''; };
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(log)); } catch (e) { /* not kept */ } };
 const rec = id => log[id] || (log[id] = { secs: 0, runs: 0, last: 0, fav: false });
 // On claude.ai a game with a page of its own ("claude" in games.json) opens there. The rest play here.
@@ -286,12 +292,12 @@ const refresh = () => { const s = $('shelf'); if (!s) return; s.innerHTML = shel
 // The box in hand: the last one played, or the front of whichever spine is being pointed at.
 let ready = null;
 const hold = (g, look) => { const h = $('top'); if (h && g) h.innerHTML = `<div class="hand">${box(g)}<div class="said"><h2>${esc(g.title)}</h2><p>${esc(g.tagline)}</p>${look ? `<p class="small">${esc((tags(g).length ? tags(g) : cats(g)).join(', '))}. ${history(g)}.</p>` : `<div class="acts">${playBtn(g)}<button class="btn" data-open="${esc(g.id)}">Details</button></div><p class="small">${rec(g.id).last ? history(g) : 'Newest on the shelf'}</p>`}</div></div>`; };
-const look = e => { const b = e.target.closest && e.target.closest('.spine'); if (b && $('top') && main.clientWidth > 900) hold(state.games.find(g => g.id === b.dataset.open), true); };
+const look = e => { const b = e.target.closest && e.target.closest('.spine'); if (b && $('top') && main.clientWidth > 900) hold(byId(b.dataset.open), true); };
 main.addEventListener('mouseover', look); main.addEventListener('focusin', e => { if (e.target.matches('.spine') ) look(e); else if ($('top') && !e.target.closest('#top')) hold(ready); });
 main.addEventListener('mouseout', e => { if ($('top') && e.target.closest('.unit') && !(e.relatedTarget && e.relatedTarget.closest && e.relatedTarget.closest('.unit'))) hold(ready); });
 function home() {
   state.cur = ''; const used = [...state.games].sort((a, b) => rec(b.id).last - rec(a.id).last)[0]; ready = used && rec(used.id).last ? used : [...state.games].reverse().sort((a, b) => (kindOf(b) === 'app') - (kindOf(a) === 'app') || newest(a, b))[0];
-  main.innerHTML = `<div class="wrap room${state.games.length ? '' : ' bare'}"><aside id="top" aria-label="In hand"></aside><div id="lib"><div class="tools">${catMenu()}${tagMenu()}<select id="sort" aria-label="Sort">${[['name', 'A to Z'], ['recent', 'Recently used'], ['time', 'Most played'], ['added', 'Newest']].map(([v, n]) => `<option value="${v}" ${v === state.sort ? 'selected' : ''}>${n}</option>`).join('')}</select><div class="view" role="group" aria-label="Show">${[['spines', 'Spines'], ['covers', 'Covers']].map(([v, n]) => `<button data-view="${v}" aria-pressed="${v === state.view}">${n}</button>`).join('')}</div><select id="box" aria-label="Case style" ${state.view === 'covers' ? 'hidden' : ''}>${BOXES.map(([v, n]) => `<option value="${v}" ${v === state.box ? 'selected' : ''}>${n}</option>`).join('')}</select></div><div id="shelf"></div><p class="small">Produced by Jack Orville Rose Jr</p></div></div>`;
+  main.innerHTML = `<div class="wrap room${state.games.length ? '' : ' bare'}"><aside id="top" aria-label="In hand"></aside><div id="lib"><div class="tools">${catMenu()}${tagMenu()}<select id="sort" aria-label="Sort">${[['name', 'A to Z'], ['recent', 'Recently used'], ['time', 'Most played'], ['added', 'Newest']].map(([v, n]) => `<option value="${v}" ${v === state.sort ? 'selected' : ''}>${n}</option>`).join('')}</select><div class="view" role="group" aria-label="Show">${[['spines', 'Spines'], ['covers', 'Covers']].map(([v, n]) => `<button data-view="${v}" aria-pressed="${v === state.view}">${n}</button>`).join('')}</div><select id="box" aria-label="Case style" ${state.view === 'covers' ? 'hidden' : ''}>${BOXES.map(([v, n]) => `<option value="${v}" ${v === state.box ? 'selected' : ''}>${n}</option>`).join('')}</select>${oldBtn()}</div><div id="shelf"></div><p class="small">Produced by Jack Orville Rose Jr</p></div></div>`;
   hold(ready); refresh();
 }
 // A playthrough is one or more films shown as one, with chapters. Times in the list count from the start of the first film.
@@ -326,10 +332,10 @@ const phoneKeys = g => { const d = (window.PHONE_DECKS || {})[g.id] || {}, l = [
 const holder = id => (state.games.find(g => g.parts && g.parts.some(p => p.id === id)) || { id }).id;   // an app that now lives inside a combined entry
 function page(id) {
   id = holder(id);
-  const g = state.games.find(x => x.id === id); if (!g) return home(); state.cur = id; const r = rec(id);
+  const g = byId(id); if (!g) return home(); state.cur = id; const r = rec(id);
   const row = state.games.filter(x => kindOf(x) === kindOf(g)).sort(byName), at = row.indexOf(g), from = Math.max(0, Math.min(at - 3, row.length - 7));
   main.innerHTML = `<div class="scene" style="${paint(g)}">${g.hero ? art(g, 'hero') : ''}<button class="btn" data-open="">Back to the shelf</button></div>
-    <div class="wrap"><div class="sheet" style="${paint(g)}">${box(g)}<div class="name"><h1>${esc(g.title)}</h1><p>${esc(g.tagline)}</p>${five(g)}<div class="bar">${playBtn(g)}${bookBtn(g)}${g.playthrough && !HOSTED ? '<button class="btn" data-watch>Watch the playthrough</button>' : ''}<button class="btn fav" data-fav="${esc(id)}" aria-pressed="${!!r.fav}">${r.fav ? '★ Favorite' : '☆ Add to favorites'}</button><span class="small">${history(g)}</span></div></div></div>
+    <div class="wrap"><div class="sheet" style="${paint(g)}">${box(g)}<div class="name"><h1>${esc(g.title)}</h1><p>${esc(g.tagline)}</p>${five(g)}<div class="bar">${playBtn(g)}${bookBtn(g)}${g.playthrough && !HOSTED ? '<button class="btn" data-watch>Watch the playthrough</button>' : ''}<button class="btn fav" data-fav="${esc(id)}" aria-pressed="${!!r.fav}">${r.fav ? '★ Favorite' : '☆ Add to favorites'}</button>${twin(g)}<span class="small">${history(g)}</span></div></div></div>
     ${filmHtml(g)}${(g.shots || []).length ? `<section class="part"><h2>Screenshots</h2><div class="shots">${g.shots.map(([s, c], i) => `<button data-shot="${i}"><img src="${esc(s)}" alt="${esc(c)}" loading="lazy">${esc(c)}</button>`).join('')}</div></section>` : ''}
     <div class="part back"><section>${(g.about || []).length || (g.features || []).length ? '<h2>About</h2>' : ''}${(g.about || []).map(p => `<p>${esc(p)}</p>`).join('')}${(g.features || []).length ? `<ul class="feat">${g.features.map(f => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}</section>
     <section>${(g.controls || []).length ? `<h2>Controls</h2>${PhoneView.on ? phoneKeys(g) : ''}<table><thead><tr><th></th><th>Controller</th><th class="kb">Keyboard</th></tr></thead><tbody>${g.controls.filter(c => !PhoneView.on || c[1]).map(c => `<tr>${c.map((x, i) => i ? `<td${i > 1 ? ' class="kb"' : ''}>${esc(x)}</td>` : `<th scope="row">${esc(x)}</th>`).join('')}</tr>`).join('')}</tbody></table>` : ''}</section></div>
@@ -345,7 +351,7 @@ const go = id => { location.hash = id || 'library'; };
 /* ---------- playing ---------- */
 let live = null, tick = 0, hush = 0;
 function play(id) {
-  const g = state.games.find(x => x.id === id); if (!g || live) return; const r = rec(id); r.runs++; r.last = Date.now(); save();
+  const g = byId(id); if (!g || live) return; const r = rec(id); r.runs++; r.last = Date.now(); save();
   if (g.page === 'full') { location.href = g.path; return; }   // needs a page of its own instead of a frame
   const src = g.path + (g.path.includes('?') ? '&' : '?') + 'library';
   // On a phone the game gets the picture and its controls sit beside it: see mobile/shell.js. Swiping back leaves the game.
@@ -355,7 +361,7 @@ function play(id) {
   clearInterval(tick); tick = setInterval(count, 5000);
 }
 function book(id) {
-  if (live) return; const g = state.games.find(x => x.id === id), f = document.createElement('iframe'); f.allow = 'gamepad; fullscreen'; f.title = g ? g.title + ' instruction book' : 'Instruction books'; f.src = 'manuals/index.html?library' + (g ? '&book=' + encodeURIComponent(g.id) : ''); f.addEventListener('load', () => { $('wait').hidden = true; f.focus(); });
+  if (live) return; const g = byId(id), f = document.createElement('iframe'); f.allow = 'gamepad; fullscreen'; f.title = g ? g.title + ' instruction book' : 'Instruction books'; f.src = 'manuals/index.html?library' + (g ? '&book=' + encodeURIComponent(g.id) : ''); f.addEventListener('load', () => { $('wait').hidden = true; f.focus(); });
   $('wait').hidden = false; $('wait').textContent = g ? 'Opening the ' + g.title + ' book' : 'Opening the instruction books'; $('stage').prepend(f); $('stage').hidden = false; $('leave').hidden = true; document.title = f.title; live = { f, id, book: true, t: Date.now() };
 }
 function count() { if (!live || live.book) return; const n = Date.now(); if (!document.hidden) rec(live.id).secs += Math.min(10, (n - live.t) / 1000); live.t = n; rec(live.id).last = n; save(); }
@@ -378,8 +384,8 @@ document.addEventListener('click', e => {
   else if (d.cat !== undefined || d.word !== undefined || d.clear !== undefined) { state.cat = d.cat || ''; state.q = $('find').value = d.word || ''; main.scrollTop = 0; if (state.cur || state.tag) go(''); else home(); }
   else if (d.tag !== undefined) { state.cat = ''; state.q = $('find').value = ''; goTag(d.tag); }
   else if (d.open !== undefined) !d.open && state.from ? goTag(state.from) : go(d.open); else if (d.play !== undefined) play(d.play); else if (d.book !== undefined) book(d.book); else if (d.ext !== undefined) { const r = rec(d.ext); r.runs++; r.last = Date.now(); save(); }
-  else if (d.fav !== undefined) { const r = rec(d.fav); r.fav = !r.fav; save(); t.setAttribute('aria-pressed', r.fav); t.textContent = r.fav ? '★ Favorite' : '☆ Add to favorites'; const n = main.querySelector('.spine.on'); if (n) n.outerHTML = spine(state.games.find(g => g.id === d.fav), true); fit(); }
-  else if (d.shot !== undefined) { const [s, c] = state.games.find(g => g.id === state.cur).shots[d.shot]; dlg.className = 'pic'; dlg.innerHTML = `<img src="${esc(s)}" alt="${esc(c)}"><p>${esc(c)}</p><button class="btn" data-close>Close</button>`; dlg.showModal(); }
+  else if (d.fav !== undefined) { const r = rec(d.fav); r.fav = !r.fav; save(); t.setAttribute('aria-pressed', r.fav); t.textContent = r.fav ? '★ Favorite' : '☆ Add to favorites'; const n = main.querySelector('.spine.on'); if (n) n.outerHTML = spine(byId(d.fav), true); fit(); }
+  else if (d.shot !== undefined) { const [s, c] = byId(state.cur).shots[d.shot]; dlg.className = 'pic'; dlg.innerHTML = `<img src="${esc(s)}" alt="${esc(c)}"><p>${esc(c)}</p><button class="btn" data-close>Close</button>`; dlg.showModal(); }
   else if (d.add !== undefined) { dlg.className = ''; dlg.innerHTML = `<h2>Add an app or game</h2><ol><li>Put it in its own folder, such as <code>library/games/my-game/</code>, with an <code>index.html</code> inside.</li><li>Add an entry to <code>library/games.json</code>. This is enough:</li></ol><pre>{ "id": "my-game",
   "title": "My game",
   "path": "games/my-game/index.html",
@@ -391,6 +397,7 @@ document.addEventListener('click', e => {
 });
 dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
 $('home').addEventListener('click', () => go('')); $('books').addEventListener('click', () => book('')); addEventListener('hashchange', route); addEventListener('popstate', () => { if (live && live.phone) leave(); });
+main.addEventListener('click', e => { if (e.target.id !== 'olds') return; olds = !olds; try { localStorage.setItem(OLDS, olds ? 'on' : 'off'); } catch (x) { /* not kept */ } sift(); home(); const b = $('olds'); b && b.focus(); });
 $('find').addEventListener('input', e => { state.q = e.target.value; if (state.cur) return go(''); refresh(); });
 main.addEventListener('input', e => { if (e.target.id === 'sort') { state.sort = e.target.value; refresh(); } else if (e.target.id === 'cat') { state.cat = e.target.value; refresh(); } else if (e.target.id === 'tag') goTag(e.target.value); });
 
@@ -414,7 +421,7 @@ function poll(now) {
 requestAnimationFrame(poll);
 
 fetch('games.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(j => {
-  state.name = j.library || state.name; document.title = state.name; state.games = (j.games || []).filter(g => g && g.id && g.title && g.path); $('books').hidden = HOSTED || !state.games.some(g => g.manual); route(); }).catch(e => { main.innerHTML = `<div class="wrap" style="padding-top:40px"><h2>The library could not load</h2><p>${location.protocol === 'file:' ? 'Browsers block this when the page is opened straight from a folder. Start a small web server there, for example <code>python3 -m http.server</code>, and open the address it prints.' : 'Check that <code>games.json</code> is next to this page and has no typing mistakes. A missing comma is the usual cause.'}</p></div>`; console.error(e); });
+  state.name = j.library || state.name; document.title = state.name; state.all = (j.games || []).filter(g => g && g.id && g.title && g.path); sift(); $('books').hidden = HOSTED || !state.games.some(g => g.manual); route(); }).catch(e => { main.innerHTML = `<div class="wrap" style="padding-top:40px"><h2>The library could not load</h2><p>${location.protocol === 'file:' ? 'Browsers block this when the page is opened straight from a folder. Start a small web server there, for example <code>python3 -m http.server</code>, and open the address it prints.' : 'Check that <code>games.json</code> is next to this page and has no typing mistakes. A missing comma is the usual cause.'}</p></div>`; console.error(e); });
 }
 </script>
 </body>

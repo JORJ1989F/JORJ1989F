@@ -114,7 +114,7 @@ async function opening() {
 window.refreshTouch = refreshTouch;
 function refreshTouch() { const open = $('#sheets').children.length, busy = W.busy && !Folk.race1, on = isTouch && !open && ((Mode === 'field' && !busy && !In.stack.length) || Mode === 'mini'); show('#touch', on); show('#mapbar', Mode === 'map' && !open); show('#menuBtn', Mode === 'field' || Mode === 'map'); const b = $('#bA'); if (b) b.textContent = Mode === 'mini' ? 'Jump' : 'Use'; show('#belt', Mode === 'field' && !open && !Demo.on && !!D && $('#talk').classList.contains('hide')); }
 const PR = isTouch ? [1, 1.4, 2, 2] : [.8, 1, 1.4, 2];
-function resize() { Cam.W = innerWidth; Cam.H = innerHeight; const big = Math.sqrt(3.2e6 / (Cam.W * Cam.H)); R3.setPixelRatio(Math.max(.75, Math.min(devicePixelRatio || 1, PR[Post.lvl], Math.max(1, big)))); R3.setSize(Cam.W, Cam.H, false); Post.size(cv.width, cv.height); Cam.fit(); if (Mode === 'battle') Bt.view(); }
+function resize() { Cam.W = innerWidth; Cam.H = innerHeight; const big = Math.sqrt(6.4e6 / (Cam.W * Cam.H)); R3.setPixelRatio(Math.max(.75, Math.min(devicePixelRatio || 1, PR[Post.lvl], Math.max(1, big)))); R3.setSize(Cam.W, Cam.H, false); Post.size(cv.width, cv.height); Cam.fit(); if (Mode === 'battle') Bt.view(); }
 function setPicture(l) { if (l === Post.lvl) return; Post.lvl = l; resize(); Wx.refresh(); }
 let last = 0, slow = 0, quick = 0, lifts = 0;
 function frame(now) {

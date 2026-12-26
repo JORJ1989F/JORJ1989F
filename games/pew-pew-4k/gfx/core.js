@@ -1,4 +1,4 @@
-/* Pew!-Pew! 4K - the renderer. Everything is drawn in high dynamic range with 4x edge smoothing, then goes through
+/* Pew!-Pew! Remastered - the renderer. Everything is drawn in high dynamic range with 4x edge smoothing, then goes through
    ambient shading, bloom, lens blur for the far stands and a film tone curve. Output can be as large as 3840 x 2160. */
 import * as THREE from 'three';
 

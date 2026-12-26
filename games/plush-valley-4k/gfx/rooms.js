@@ -1,4 +1,4 @@
-/* Plush Valley 4K: what makes each indoor place its own. Everything here hangs on a wall, stands on a counter or lies flat, so no one bumps into it. Produced by Jack Orville Rose Jr. */
+/* Plush Valley Remastered: what makes each indoor place its own. Everything here hangs on a wall, stands on a counter or lies flat, so no one bumps into it. Produced by Jack Orville Rose Jr. */
 import { THREE, TAU, B, M, proto, mat, glow, rng, h2, lerp, clamp, leafGeo } from './kit.js';
 import { Leaves, leafMat } from './nature.js';
 import { shapeAt, lampGlass } from './build.js';

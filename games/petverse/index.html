@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>  <meta charset="utf-8">
+<head>  <meta charset="utf-8"><script src="../shared/pop.js"></script>
 
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
   <title>PetVerse </title>
@@ -3575,8 +3575,8 @@ PS.PRESETS = (function () {
   return {
     potato: { label: '🥔 Potato', pr: .5, aa: false, shadows: false, shadowSize: 512, shells: 0, tex: 128, seg: 8, grass: 0, lambert: true, trees: 4, stars: 0, desc: 'Flat lighting, no fur, half resolution. Runs on a toaster.' },
     low: { label: '🔋 Low', pr: .75, aa: false, shadows: false, shadowSize: 512, shells: 0, tex: 256, seg: 12, grass: 0, lambert: false, trees: 8, stars: 300, desc: 'PBR lighting, no shadows, no fur shells.' },
-    medium: { label: '⚖️ Medium', pr: 1, aa: true, shadows: true, shadowSize: 1024, shells: 8, tex: 512, seg: 18, grass: 5000, trees: 12, stars: 800, desc: 'Shadows, 8-layer fur, grass.' },
-    high: { label: '✨ High', pr: Math.min(dpr, 1.5), aa: true, shadows: true, shadowSize: 2048, shells: 16, tex: 1024, seg: 24, grass: 14000, soft: true, trees: 16, stars: 1500, desc: 'Soft shadows, 16-layer fur, dense grass.' },
+    medium: { label: '⚖️ Medium', pr: Math.min(dpr, 1.5), aa: true, shadows: true, shadowSize: 1024, shells: 8, tex: 512, seg: 18, grass: 5000, trees: 12, stars: 800, desc: 'Shadows, 8-layer fur, grass.' },
+    high: { label: '✨ High', pr: Math.min(dpr, 2), aa: true, shadows: true, shadowSize: 2048, shells: 16, tex: 1024, seg: 24, grass: 14000, soft: true, trees: 16, stars: 1500, desc: 'Soft shadows, 16-layer fur, dense grass.' },
     ultra: { label: '💎 Ultra', pr: dpr, aa: true, shadows: true, shadowSize: 4096, shells: 28, tex: 1024, seg: 32, grass: 28000, soft: true, trees: 20, stars: 2500, desc: '28-layer fur, 4K shadows, native resolution.' },
     super: { label: '🖥️ Super Computer', pr: Math.min(dpr * 1.5, 3), aa: true, shadows: true, shadowSize: 4096, shells: 48, tex: 2048, seg: 44, grass: 60000, soft: true, trees: 26, stars: 4000, desc: '48-layer fur, supersampled, 60k grass blades. Bring a GPU.' }
   };

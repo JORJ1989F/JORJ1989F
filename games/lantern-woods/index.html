@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><script src="../shared/hubpad.js" data-app="weird-games/games/lanternwoods"></script><meta charset="utf-8"><title>Lantern Woods: The Last Light</title>
+<html lang="en"><head><script src="../shared/pop.js"></script><script src="../shared/hubpad.js" data-app="weird-games/games/lanternwoods"></script><meta charset="utf-8"><title>Lantern Woods: The Last Light</title>
 <meta name="author" content="Jack Orville Rose Jr">
 <!-- Produced by Jack Orville Rose Jr -->
 <meta name="theme-color" content="#10091c"><meta name="description" content="Lantern Woods: The Last Light. A pixel-art farm sim about having too many jobs. 500 characters, 100 monsters, 50 mazes, 50 missions. Free, offline, no ads."><meta property="og:type" content="website"><meta property="og:title" content="Lantern Woods: The Last Light"><meta property="og:description" content="A pixel-art farm sim about having too many jobs. Free, offline, no ads."><meta name="twitter:card" content="summary_large_image"><meta name="apple-mobile-web-app-title" content="Lantern Woods">
@@ -4287,7 +4287,8 @@ function drawGround(sx,sy,x0,y0){const tm=Date.now()/1000,se=season();
   const kk=key(x,y);if(S.til[kk])g.drawImage(tile(S.crop[kk]?.w?'s1':'s0',0),px,py)}
  for(const d of deco)if(d.x>=x0-1&&d.x<=x0+VW+1&&d.y>=y0&&d.y<=y0+VH+2)shadow(d.x*T-sx+16,d.y*T-sy+28,d.k=='tree'?18:d.k=='pine'?12:10);
  LAN.forEach((l,i)=>{const px=l.x*T-sx+16,py=l.y*T-sy+26;g.fillStyle='#6a6a70';g.beginPath();g.ellipse(px,py,22,9,0,0,7);g.fill();g.fillStyle='#8a8a92';g.beginPath();g.ellipse(px,py-3,18,7,0,0,7);g.fill();if(i==4||S.lit[i]){g.strokeStyle=S.lit[i]?'rgba(255,210,100,'+(.6+.3*Math.sin(tm*3))+')':'rgba(140,120,220,.6)';g.beginPath();g.ellipse(px,py-3,13,5,0,0,7);g.stroke()}})}
-function drawChar(px,py,d,walk,col,id,label,outfit){const t=Date.now()/1000,b=walk?Math.abs(Math.sin(t*11))*2:Math.sin(t*2)*.6,lg=walk?Math.sin(t*11)*3:0;shadow(px+16,py+31,11);
+function drawChar(...a){return (window.Pop&&Pop.figure||((c,f)=>f()))(g,()=>drawChar__pop(...a),{wide:10,edge:5})}
+function drawChar__pop(px,py,d,walk,col,id,label,outfit){const t=Date.now()/1000,b=walk?Math.abs(Math.sin(t*11))*2:Math.sin(t*2)*.6,lg=walk?Math.sin(t*11)*3:0;shadow(px+16,py+31,11);
  const R=(x,y,w,h,c)=>{g.fillStyle=c;g.fillRect(px+x,py+y,w,h)},hair=id=='b'?'#9a9a9a':id=='w'?'#eee':id=='m'?'#c8742a':id=='p'?'#3a2616':'#6a3a1a',sk='#f2c9a0',ssk='#d6a27a';
  R(10,24+Math.max(0,-lg),5,7,'#2a2a44');R(17,24+Math.max(0,lg),5,7,'#2a2a44');R(10,29+Math.max(0,-lg),5,2,'#14100a');R(17,29+Math.max(0,lg),5,2,'#14100a');
  py-=b;R(7,11,18,15,'#1a1208');R(8,12,16,13,col);R(8,12,16,3,'rgba(255,255,255,.25)');R(19,15,5,10,'rgba(0,0,0,.2)');R(8,22,16,2,'#4a3018');R(15,22,2,2,'#e8c860');
@@ -4421,7 +4422,8 @@ function startAct(kk){const c=S.crop[kk];ACT={n:(c&&c.a>=CROPS[c.k].d&&S.tool!=3
 function curAnim(){const n=Date.now();if(ACT&&n-ACT.t<ACTS[ACT.n]*130)return[ACT.n,(n-ACT.t)/130|0];if(n-mvF<150)return runF?['run',(n/70|0)%8]:['walk',(n/110|0)%8];return['idle',(n/320|0)%4]}
 drawPlayer=function(px,py,sc,d,outfit){let a=sc==1?curAnim():['idle',(Date.now()/320|0)%4];if(mode=='battle'&&battle&&Date.now()-(battle.fb||0)<500)a=['chop',(Date.now()-battle.fb)/125|0];g.save();g.translate(px-16*sc,py-14*sc);g.scale(sc,sc);drawFig(g,0,0,d,a[0],a[1],Object.assign({},PL,wearPal()));g.restore()};
 const NP={b:['#9a9a9a'],p:['#3a2616'],w:['#eeeeee'],m:['#c8742a']};
-function drawChar(px,py,d,walk,col,id,label){const dx=S.x-CAMX-px,dy=S.y-CAMY-py;if(Math.abs(dx)+Math.abs(dy)<120)d=Math.abs(dx)>Math.abs(dy)?(dx>0?1:3):(dy>0?0:2);
+function drawChar(...a){return (window.Pop&&Pop.figure||((c,f)=>f()))(g,()=>drawChar__pop(...a),{wide:10,edge:5})}
+function drawChar__pop(px,py,d,walk,col,id,label){const dx=S.x-CAMX-px,dy=S.y-CAMY-py;if(Math.abs(dx)+Math.abs(dy)<120)d=Math.abs(dx)>Math.abs(dy)?(dx>0?1:3):(dy>0?0:2);
  drawFig(g,px,py,d,'idle',(Date.now()/380|0)%4,{shirt:col,pants:'#3a3040',hair:(NP[id]||['#6a3a1a'])[0],hat:0});
  if(label){g.font='bold 10px monospace';const w=g.measureText(label).width+8;g.fillStyle='rgba(20,12,6,.8)';g.fillRect(px+16-w/2,py-14,w,13);txt(label,px+16,py-4,10,'#fff','center',1)}}
 const go0=gfxObjs;gfxObjs=function(O,sx,sy){CAMX=sx;CAMY=sy;go0(O,sx,sy)};

@@ -1,4 +1,4 @@
-/* Pew!-Pew! 4K - everything you can touch in an arena: 50 map items, pads, portals, crates, ducks, pickups and targets.
+/* Pew!-Pew! Remastered - everything you can touch in an arena: 50 map items, pads, portals, crates, ducks, pickups and targets.
    Sizes are in metres. Each builder returns { g, u(state, t, dt) }. */
 import * as THREE from 'three';
 import { Kit, rbox, cyl, pipe, ball, torus, lathe, ext, rrShape, tube, star, ngon, PI, TAU } from './kit.js';

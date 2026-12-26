@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><script src="../shared/hubpad.js" data-app="glimmer-tide"></script>
+<head><script src="../shared/pop.js"></script><script src="../shared/hubpad.js" data-app="glimmer-tide"></script>
 <!-- Produced by Jack Orville Rose Jr -->
 <meta name="author" content="Jack Orville Rose Jr">
 <meta name="producer" content="Produced by Jack Orville Rose Jr">
@@ -475,7 +475,8 @@ function drawDark(now) {
   g.fillStyle = warm; g.beginPath(); g.arc(G.px, G.py, r, 0, 6.283); g.fill();
   g.globalCompositeOperation = 'source-over';
 }
-function drawFlares(now) {
+function drawFlares(...a){return (window.Pop&&Pop.figure||((c,f)=>f()))(g,()=>drawFlares__pop(...a),{light:"rgba(255,236,170,.9)",dark:0})}
+function drawFlares__pop(now) {
   g.globalCompositeOperation = 'lighter';
   for (const f of game.flares) {
     const pulse = .6 + .4 * Math.sin(now * 4 + f.ph);
@@ -489,7 +490,8 @@ function drawFlares(now) {
   }
   g.globalCompositeOperation = 'source-over';
 }
-function drawBoat(now) {
+function drawBoat(...a){return (window.Pop&&Pop.figure||((c,f)=>f()))(g,()=>drawBoat__pop(...a))}
+function drawBoat__pop(now) {
   const G = game;
   const a = Math.atan2(G.vy, G.vx || .001);
   g.save(); g.translate(G.px, G.py); g.rotate(a);

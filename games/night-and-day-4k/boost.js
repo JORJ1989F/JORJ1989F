@@ -1,4 +1,4 @@
-/* Night and Day 4K: loaded before the game engine.
+/* Night and Day Remastered: loaded before the game engine.
    1. The engine asks the graphics card "is the scissor test on?" during frames, and each question stalls the game. We already know, so we answer.
    2. The engine draws only the lettering and menus here, on a see-through picture over the 3D one, no larger than 4K.
    3. If the 3D picture cannot start, the page opens again with the flat one from Night and Day. Add ?flat to the address to ask for that. */

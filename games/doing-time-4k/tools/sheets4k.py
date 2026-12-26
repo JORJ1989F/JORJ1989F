@@ -1,4 +1,4 @@
-# DoingTime 4K: the skin, cloth and hair sheets the people are drawn with, repacked from CC0 MakeHuman textures.
+# DoingTime Remastered: the skin, cloth and hair sheets the people are drawn with, repacked from CC0 MakeHuman textures.
 import os,sys,json
 from people4k import *
 from PIL import Image

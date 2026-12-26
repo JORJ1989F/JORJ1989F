@@ -41,7 +41,7 @@ const save = () => { try { localStorage.setItem(SAVE, JSON.stringify(S)); } catc
 
 /* ---------- 3. renderer and quality ---------- */
 const touch = matchMedia('(pointer:coarse)').matches, canvas = $('view');
-const QS = { low: { px: .75, sh: 0, spots: 2, spSh: 0, refl: .28, msaa: 0, grass: .3, rain: 1400, trees: .6 }, medium: { px: 1, sh: 1024, spots: 3, spSh: 0, refl: .4, msaa: 2, grass: .6, rain: 3000, trees: .85 }, high: { px: 1.35, sh: 2048, spots: 4, spSh: 1, refl: .5, msaa: 4, grass: 1, rain: 5000, trees: 1 } };
+const QS = { low: { px: .75, sh: 0, spots: 2, spSh: 0, refl: .28, msaa: 0, grass: .3, rain: 1400, trees: .6 }, medium: { px: 1.25, sh: 1024, spots: 3, spSh: 0, refl: .4, msaa: 2, grass: .6, rain: 3000, trees: .85 }, high: { px: 2, sh: 2048, spots: 4, spSh: 1, refl: .5, msaa: 4, grass: 1, rain: 5000, trees: 1 } };
 let Q, qName; const pickQ = () => { qName = S.set.q === 'auto' ? (touch ? 'medium' : 'high') : S.set.q; Q = QS[qName]; }; pickQ();
 let R; try { R = new T.WebGLRenderer({ canvas, antialias: false, powerPreference: 'high-performance' }); } catch (e) { $('loadmsg').textContent = 'This game needs WebGL 2. Turn on graphics acceleration in the browser and reload.'; throw e; }
 R.shadowMap.enabled = true; R.shadowMap.type = T.PCFSoftShadowMap; R.shadowMap.autoUpdate = false; R.info.autoReset = false;

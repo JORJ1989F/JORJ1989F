@@ -1,4 +1,4 @@
-/* DoingTime 4K keeps its own saves. The first time it opens, it takes a copy of whatever you had in DoingTime.
+/* DoingTime Remastered keeps its own saves. The first time it opens, it takes a copy of whatever you had in DoingTime.
    Produced by Jack Orville Rose Jr */
 (() => { try { if (localStorage.getItem('doingtime4k-v1') == null) for (const k of ['v1', 'year-1', 'ghosts', 'book']) { const v = localStorage.getItem('doingtime-' + k); if (v != null) localStorage.setItem('doingtime4k-' + k, v); } } catch (e) { /* no storage */ } })();
 
@@ -3614,7 +3614,7 @@ class PlayScene {
     items.push({ type: 'head', label: 'SCREEN FILTERS' }, ...filterItems());
     if (this.pauseExtra) this.pauseExtra(items);
     items.push({ label: 'Quit to menu', sub: Game.run && MODE_BY_ID[Game.run.mode] && MODE_BY_ID[Game.run.mode].kind === 'campaign' ? 'Progress is kept from the last dawn.' : 'This run will end.', act: () => { Game.ov.length = 0; Game.go('Title', {}, 'flicker'); } });
-    const run = Game.run, info = (run && MODE_BY_ID[run.mode] ? MODE_BY_ID[run.mode].n + '   day ' + run.day + '   ' : '') + 'DoingTime v' + VERSION;
+    const run = Game.run, info = (run && MODE_BY_ID[run.mode] ? MODE_BY_ID[run.mode].n + '   day ' + run.day + '   ' : '') + 'DoingTime';
     Game.push(menuOverlay({ title: 'Paused', key: 'pause', w: 340, y: 130, items, onBack: () => Game.pop(), noBackItem: true, extra: (ctx, m) => { txt(ctx, info, W / 2, m.y + m.height() + 64, 10, G.dust, 'center', { normal: true }); txt(ctx, Input.glyph('pause') + ' to resume', W / 2, m.y - 10, 10, G.pewter, 'center', { normal: true }); } }));
     Snd.sfx('page');
   }
@@ -4744,7 +4744,7 @@ class TitleScene {
     txt(ctx, 'a quiet winter in Greywater', 600, 160, 12, G.pewter, 'left', { normal: true, rot: -0.02 });
     this.menu.render(ctx);
     drawTip(ctx, this.tip, H - 30);
-    ctx.save(); ctx.translate(W - 52, H - 18); ctx.rotate(-0.04); UI.paper(ctx, -40, -11, 80, 20, { seed: 61, jit: 1, plain: true }); ctx.fillStyle = G.ink; ctx.beginPath(); ctx.arc(-32, -1, 2, 0, TAU); ctx.fill(); txt(ctx, 'v' + VERSION, 4, 3, 10, G.ink, 'center', { outline: false, fixed: true }); ctx.restore();
+    
     ctx.save(); ctx.translate(872, 150); ctx.rotate(0.08 + (Save.s.reduce ? 0 : Math.sin(t * 2) * 0.02)); ctx.fillStyle = G.bone; ctx.beginPath(); ctx.moveTo(-40, -9); ctx.lineTo(28, -9); ctx.lineTo(34, 0); ctx.lineTo(28, 9); ctx.lineTo(-40, 9); ctx.closePath(); ctx.fill(); ctx.fillStyle = G.ink; ctx.beginPath(); ctx.arc(24, 0, 2, 0, TAU); ctx.fill(); txt(ctx, 'NEW IN ' + VERSION.split('.').slice(0, 2).join('.'), -8, 3.5, 8.5, G.ink, 'center', { outline: false, fixed: true }); ctx.restore();   // a swing tag for the update
     if (!Save.ok) txt(ctx, 'playing without storage', W - 100, H - 10, 9, G.fog, 'right', { normal: true });
     UI.icon(ctx, 'ember', 20, H - 14, 10, G.chalk); txt(ctx, 'Embers ' + Save.data.embers, 30, H - 10, 10, G.pewter, 'left');
@@ -5075,7 +5075,7 @@ class EndingScene {
   }
 }
 
-const CREDITS = ['JORJ', 'presents', '', 'LOCKDOWN', '', 'a quiet winter in Greywater', '', 'Everything here is drawn and sounded in code:', 'the city, the people, the music box.', '', 'The survivors', 'Marta, Dov, Ines, Toby, Granny Beatrix,', 'Ravi, Yara, Pavel, and one Lamplighter', '', 'Also appearing', 'Mr. Halloran of 5B (weather)', 'the neighbor from 6A', 'a grey cat (unpaid)', 'a mouse (signage)', '', 'No dogs, cats, pigeons or mice were harmed.', 'The Grey Coats, the Magpies and the long guns are invented.', 'No real places, people or conflicts are depicted.', '', 'For everyone who kept a small light going', 'for somebody else.', '', 'Release ' + VERSION, 'Free to play in any browser, offline too.'];
+const CREDITS = ['JORJ', 'presents', '', 'LOCKDOWN', '', 'a quiet winter in Greywater', '', 'The survivors', 'Marta, Dov, Ines, Toby, Granny Beatrix,', 'Ravi, Yara, Pavel, and one Lamplighter', '', 'Also appearing', 'Mr. Halloran of 5B (weather)', 'the neighbor from 6A', 'a grey cat (unpaid)', 'a mouse (signage)', '', 'No dogs, cats, pigeons or mice were harmed.', 'The Grey Coats, the Magpies and the long guns are invented.', 'No real places, people or conflicts are depicted.', '', 'For everyone who kept a small light going', 'for somebody else.', '', 'Release ' + VERSION, 'Free to play in any browser, offline too.'];
 class CreditsScene {
   enter(p) { this.p = p; this.t = 0; Snd.setTrack('ending'); Snd.tension = 0; }
   update(dt) { this.t += dt; if (!this.done && this.t > 0.6 && (Input.menu.ok || Input.menu.back || Input.ptr.click)) { this.done = true; this.p.next(); } }   // 1.2: waits for the player at the end
@@ -5138,7 +5138,7 @@ class SplashScene {
     if (a2 > 0) {
       ctx.globalAlpha = a2; ctx.fillStyle = grey(140); ctx.fillRect(cx - 150 * a2, cy + 82, 300 * a2, 1.5);
       txt(ctx, 'p r e s e n t s', cx, cy + 104, 13, G.bone, 'center', { outline: false });
-      txt(ctx, 'DoingTime 4K', cx, cy + 144, 22, G.paper, 'center', { serif: true, rot: -0.01 });
+      txt(ctx, 'DoingTime Remastered', cx, cy + 144, 22, G.paper, 'center', { serif: true, rot: -0.01 });
       txt(ctx, 'one year, five jails', cx, cy + 168, 11, G.dust, 'center', { outline: false, normal: true });
       ctx.globalAlpha = 1;
     }
@@ -9183,7 +9183,7 @@ function itemPicker(target, scene) {
   for (const [c, n] of cats) {
     const ks = Object.keys(ITEMS).filter(k => (ITEMS[k].cat || 'other') === c); if (!ks.length) continue;
     items.push({ type: 'head', label: n.toUpperCase() });
-    for (const k of ks) items.push({ label: ITEMS[k].n, right: () => 'x' + have(k), sub: 'Press to add one to ' + into + '. ' + (ITEMS[k].v13 ? 'New in 1.3.' : ''), act: () => add(k, 1) });
+    for (const k of ks) items.push({ label: ITEMS[k].n, right: () => 'x' + have(k), sub: 'Press to add one to ' + into + '. ', act: () => add(k, 1) });
   }
   const rest = Object.keys(ITEMS).filter(k => !cats.some(c => c[0] === (ITEMS[k].cat || 'other')));
   if (rest.length) { items.push({ type: 'head', label: 'OTHER' }); for (const k of rest) items.push({ label: ITEMS[k].n, right: () => 'x' + have(k), act: () => add(k, 1) }); }
@@ -10198,7 +10198,7 @@ function hookFun() {
   Game.renderCommon = function (ctx) { Fun.draw(ctx); common.call(this, ctx); };
   const sw = Game.switchTo;
   Game.switchTo = function (name, p) { if (Fun.st && !/NightSortie|NightHome|HomeDay/.test(name)) Fun.st = null; if (/^(NightSortie|NightHome|HomeDay|Walk|Panel|Market)$/.test(name)) Fun.stamp = null; Fun.pops.length = 0; sw.call(this, name, p); };
-  const entry = { label: 'Feats and Renown', sub: 'Your streaks, grades, medals and title. New in 1.6.', act: () => Game.push(funOverlay()) };
+  const entry = { label: 'Feats and Renown', sub: 'Your streaks, grades, medals and title.', act: () => Game.push(funOverlay()) };
   const TE = TitleScene.prototype.enter;
   TitleScene.prototype.enter = function (p) { const r = TE.call(this, p); if (this.menu) { this.menu.items.splice(Math.min(9, this.menu.items.length - 1), 0, Object.assign({}, entry)); this.menu.fix(1); } return r; };
   const TR = TitleScene.prototype.render;
@@ -15703,7 +15703,7 @@ function dtFill(people, meId, rng) {
 })();
 
 /* ==========================================================================
-   DOINGTIME 4K - LIGHT
+   DOINGTIME REMASTERED - LIGHT
    Every map is lit by light that was traced ahead of time and stored in small
    3D grids: one for the lamps, one for daylight, one for what is left on at
    night. Walls, floors, objects and people all read the same grids, so a
@@ -15787,7 +15787,7 @@ const Real = {
 };
 
 /* ==========================================================================
-   DOINGTIME 4K - PEOPLE
+   DOINGTIME REMASTERED - PEOPLE
    Real bodies: eight builds of inmate, two of officer and four of visitor,
    with skin, hair, beards, creased uniforms and shoes. They walk, stand and
    talk with recorded motion. Punches, pull-ups, crouching and the rest are
@@ -15960,7 +15960,7 @@ class CrowdP {
 CrowdP.v = V3(); CrowdP.o = V3(1, 1, 1); CrowdP.m = new THREE.Matrix4(); CrowdP.t = new THREE.Matrix4(); CrowdP.b = new THREE.Matrix4(); CrowdP.e = new THREE.Euler(); CrowdP.q = new THREE.Quaternion(); CrowdP.q2 = new THREE.Quaternion(); CrowdP.r = Array.from({ length: 28 }, () => new THREE.Quaternion());
 
 /* ==========================================================================
-   DOINGTIME 4K - THE KIT
+   DOINGTIME REMASTERED - THE KIT
    Everything that does not move is built from these shapes: rounded boxes,
    pipes, turned metal, cushions and lettering. One material draws them all
    from photographed surfaces, with worn edges, grime, waxed floors and the
@@ -16108,7 +16108,7 @@ class Signs3 {
 }
 
 /* ==========================================================================
-   DOINGTIME 4K - THE MAPS
+   DOINGTIME REMASTERED - THE MAPS
    The cell block, five storeys round one well, dressed five ways; the gym,
    segregation, the infirmary and the visiting room. Same plan as the game
    has always walked on, so every door and table is where it was.
@@ -16339,7 +16339,7 @@ const MAP4 = {
 };
 
 /* ==========================================================================
-   DOINGTIME 4K - THE YARD
+   DOINGTIME REMASTERED - THE YARD
    Open sky, worn grass, a rubber track, iron, half a court, two towers and a
    double fence, with a town, trees and hills on the far side of it.
    Produced by Jack Orville Rose Jr
@@ -16459,7 +16459,7 @@ const Sky4 = {
 };
 
 /* ==========================================================================
-   DOINGTIME 4K - DRAWING IT
+   DOINGTIME REMASTERED - DRAWING IT
    One pass for every camera that stands in the world: the light of the room,
    soft shadows under people, the waxed floor's reflection, the haze in the
    air, then shade in the corners, glare and film. Up to 3840 x 2160.
@@ -16678,7 +16678,7 @@ Object.assign(RX, {
 try { RX.gentle = sessionStorage.getItem('dt.gentle') === '1'; } catch (e) { /* private */ }
 
 /* ==========================================================================
-   DOINGTIME 4K - THE POD
+   DOINGTIME REMASTERED - THE POD
    Hands the renderer everybody on this floor, then letters the picture with
    names, signs and speech.        Produced by Jack Orville Rose Jr
    ========================================================================== */
@@ -16828,7 +16828,7 @@ const FPV = {
 })();
 
 /* ==========================================================================
-   DOINGTIME 4K - WHERE THE CAMERAS STAND        Produced by Jack Orville Rose Jr
+   DOINGTIME REMASTERED - WHERE THE CAMERAS STAND        Produced by Jack Orville Rose Jr
    ========================================================================== */
 /* where the cameras stand now that there are walls to respect */
 (() => {
@@ -16974,7 +16974,6 @@ function dtBars(ctx) {
 function dtLogo(ctx, x, y, size) {
   setFont(ctx, size, { serif: true, fixed: true }); ctx.textAlign = 'left'; const w = ctx.measureText('Doing').width;
   for (const [s, dx, c] of [['Doing', 0, G.bone], ['Time', w + size * 0.04, Look_E()]]) { ctx.fillStyle = 'rgba(0,0,0,0.85)'; ctx.fillText(s, x + dx + 3, y + 4); ctx.fillStyle = c; ctx.fillText(s, x + dx, y); }
-  const tw = w + size * 0.04 + ctx.measureText('Time').width; setFont(ctx, size * 0.34, { serif: true, fixed: true }); ctx.fillStyle = 'rgba(0,0,0,0.85)'; ctx.fillText('4K', x + tw + size * 0.09 + 2, y - size * 0.42 + 3); ctx.fillStyle = G.bone; ctx.fillText('4K', x + tw + size * 0.09, y - size * 0.42);
 }
 function dtTally(ctx, x, y, n, per) {   // five-bar gates scratched in the wall
   ctx.lineWidth = 2; ctx.lineCap = 'round';

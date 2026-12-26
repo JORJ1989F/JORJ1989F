@@ -2,7 +2,7 @@
 
 ## 4.0.0
 
-**LockDown 4K.** The same game with every picture made again. The rules, story, levels and controls are those of 3.0. The original stays in `games/lockdown/`. New code is in `src/15_exZg_index.js` to `15_exZn_jail.js`, and the pictures are in `gfx/`.
+**LockDown Remastered.** The same game with every picture made again. The rules, story, levels and controls are those of 3.0. The original stays in `games/lockdown/`. New code is in `src/15_exZg_index.js` to `15_exZn_jail.js`, and the pictures are in `gfx/`.
 
 ### The look
 - **Realistic 4K is the new default style.** Settings > Visual style still has Nightfall, Ember and Classic.

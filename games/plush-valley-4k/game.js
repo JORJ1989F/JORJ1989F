@@ -1,6 +1,6 @@
 /* =====================================================================
    PLUSH VALLEY — a cozy felt-and-thread farming story.
-   4K edition: the same game with its picture rebuilt in 3D (see gfx/). Sound and music are generated.
+   The same game with its picture rebuilt in 3D (see gfx/). Sound and music are generated.
    Sections: CONFIG & UTILS / DATA TABLES / ENGINE (events, input, audio,
    save, tween, particles) / DRAWING / WORLD & TILES / ENTITIES & AI /
    SYSTEMS (time, farming, director, story, economy, fishing) / UI /
@@ -13,7 +13,7 @@ window.__mmPlaying = function () { return (game.sceneName === 'world' && game.wo
 /* =====================================================================
    SECTION: CONFIG & UTILS
    ===================================================================== */
-const VERSION = '4K 3.1';
+const VERSION = '3.1';
 let VIEW_W = 960;
 const VIEW_H = 540, TILE = 32;
 /* ----- play-area zoom (V key, or ZOOM on the phone controller) ----- */
@@ -3667,7 +3667,7 @@ class TitleScene extends Scene {
     panel(ctx, -238, -60, 476, 120, PAL.cream, { kind: 'sheet', seam: 'rgba(232,87,74,0.55)' }); drawText(ctx, 'PLUSH VALLEY', 0, -8, { size: 60, align: 'center', face: 'disp', col: PAL.tomato, outline: PAL.ink, ow: 8, noScale: true }); drawText(ctx, 'a cozy felt-and-thread farming story', 0, 38, { size: 15, align: 'center', col: PAL.navy, outline: null, noScale: true }); ctx.restore();
     // menu
     drawButtons(ctx, this, this.items, VIEW_W - 262, 26, 236, 34, 4, { size: 17, groups: [5, 8], small: 5 });
-    drawText(ctx, 'Produced by Jack Orville Rose Jr · ' + VERSION + (DEBUG ? ' · DEBUG' : ''), 12, VIEW_H - 12, G3 ? { size: 12, col: PAL.cream, outline: 'rgba(30,22,36,0.7)', ow: 3 } : { size: 12, col: PAL.ink, outline: null });
+    drawText(ctx, 'Produced by Jack Orville Rose Jr' + (DEBUG ? ' · DEBUG' : ''), 12, VIEW_H - 12, G3 ? { size: 12, col: PAL.cream, outline: 'rgba(30,22,36,0.7)', ow: 3 } : { size: 12, col: PAL.ink, outline: null });
     // tiny mouse with sign (tap 5x = secret)
     const my = VIEW_H - 40; blob(ctx, 40, my, 9, 8, '#c8b8c8'); blob(ctx, 33, my - 8, 5, 5, '#c8b8c8'); blob(ctx, 47, my - 8, 5, 5, '#c8b8c8'); ctx.fillStyle = '#8a5a3a'; ctx.fillRect(52, my - 30, 3, 26); panel(ctx, 44, my - 52, 56, 24, PAL.cream, { r: 4 }); drawText(ctx, this.mouseTaps ? 'EEP' : 'HI.', 72, my - 40, { size: 12, align: 'center', col: PAL.ink, outline: null });
     game.ui.hit(20, my - 55, 90, 70, () => { this.mouseTaps++; game.audio.sfx('squeak'); if (this.mouseTaps >= 5) { this.mouseTaps = 0; game.bus.emit('konami'); game.ui.toast(game.audio.squawk ? 'Secret: SQUAWK MODE on!' : 'Squawk mode off.'); } });
@@ -3909,7 +3909,7 @@ class SettingsScene extends Scene {
 }
 /* ---------- Credits (plushies dance), with the post-credits stinger ---------- */
 class CreditsScene extends Scene {
-  enter(arg) { this.arg = arg || {}; this.t = 0; this.stung = false; game.audio.setMusic('victory'); this.lines = ['PLUSH VALLEY', VERSION, '', 'Design, code, art & music', 'made of code, felt and good intentions', '', '4K edition', 'Every map, plushie and turnip rebuilt in 3D', '', 'With thanks to', 'three.js (3D engine)', 'Poly Haven and ambientCG (surfaces and scans, CC0)', 'EZ-Tree by Daniel Greenheck (leaves)', '', 'Starring', ...VILLAGERS.map(v => v.name), '', 'Playable plushies', ...CHARACTERS.slice(0, 8).map(c => c.name), '', 'Special thanks', 'The Sleeping Giant (for snoring responsibly)', 'The tiny mouse with the sign', 'Every dust bunny that said "boing"', '', 'Thank you for playing!', 'The farm goes on...']; }
+  enter(arg) { this.arg = arg || {}; this.t = 0; this.stung = false; game.audio.setMusic('victory'); this.lines = ['PLUSH VALLEY', '', 'Produced by', 'Jack Orville Rose Jr', '', 'Every map, plushie and turnip rebuilt in 3D', '', 'With thanks to', 'three.js (3D engine)', 'Poly Haven and ambientCG (surfaces and scans, CC0)', 'EZ-Tree by Daniel Greenheck (leaves)', '', 'Starring', ...VILLAGERS.map(v => v.name), '', 'Playable plushies', ...CHARACTERS.slice(0, 8).map(c => c.name), '', 'Special thanks', 'The Sleeping Giant (for snoring responsibly)', 'The tiny mouse with the sign', 'Every dust bunny that said "boing"', '', 'Thank you for playing!', 'The farm goes on...']; }
   update(dt, m) { this.t += dt; if (m.back || m.ok || this.t > this.lines.length * 1.1 + 6) { if (this.arg.stinger && !this.stung) { this.stung = true; game.playCutscenes(['stinger'], () => (this.arg.back ? this.arg.back() : game.setScene('title'))); return; } if (!this.stung) { if (this.arg.back) this.arg.back(); else game.setScene('title'); } } }
   render(ctx) { ctx.fillStyle = PAL.navy; ctx.fillRect(0, 0, VIEW_W, VIEW_H); for (let i = 0; i < 40; i++) drawStar(ctx, hash2(i, 3) * VIEW_W, hash2(i, 4) * VIEW_H, 1.5 + Math.sin(game.time * 2 + i), '#fff', 0);
     this.lines.forEach((l, i) => { const y = VIEW_H + 40 + i * 40 - this.t * 40; if (y < -40 || y > VIEW_H + 40) return; drawText(ctx, l, VIEW_W / 2, y, { size: i === 0 ? 40 : l && this.lines[i - 1] === '' ? 20 : 16, align: 'center', col: i === 0 ? PAL.tomato : PAL.cream }); });
@@ -3956,7 +3956,7 @@ const GUIDE_SECTIONS = [
     [`Choosing a way to play`, `Quick Start drops you straight onto a Relaxed farm. Story Mode follows the five chapters of the campaign. Free Farm is a sandbox with no pressure. Play Modes has minigames, festivals and challenges. You can change your mind at any time, and your saves stay separate.`]
   ]},
   { t: 'Controls', b: [
-    [`Keyboard`, `Move with W A S D or the arrow keys. Use the current tool or plant with Space or Z. Talk, harvest, open things and confirm with E or Enter. Eat the selected item with F or X. Open your pack with Tab or I. Press Q and R, or [ and ], to change the hotbar. Keys 1 to 0 pick a hotbar slot directly. Hold Shift to run. Press C to swap, T to emote, N for the map, J for your Odd Jobs list, H for What now?, and M to mute. Esc or P opens the pause menu. F3 opens the debug overlay.`],
+    [`Keyboard`, `Move with W A S D or the arrow keys. Use the current tool or plant with Space or Z. Talk, harvest, open things and confirm with E or Enter. Eat the selected item with F or X. Open your pack with Tab or I. Press Q and R, or [ and ], to change the hotbar. Keys 1 to 0 pick a hotbar slot directly. Hold Shift to run. Press C to swap, T to emote, N for the map, J for your Odd Jobs list, H for What now?, and M to mute. Esc or P opens the pause menu.`],
     [`Mouse`, `Left click uses the selected tool or item. Right click talks or interacts. The mouse wheel changes the hotbar slot. Clicking in menus works everywhere.`],
     [`Gamepad`, `A uses a tool and talks. X eats. Y opens the pack. B cancels. Start pauses. LB and RB change the hotbar. Hold the run button to run. Up to four players can join a co-op farm; each pad presses A to join.`],
     [`Touch`, `Drag on the left side of the screen to move. The big USE button on the right uses your tool. Tap menus directly. Tap-to-move is an option in Settings. You can resize and fade the touch buttons. On touch devices a Go Fullscreen button appears on the title screen.`],
@@ -4101,14 +4101,6 @@ const GUIDE_SECTIONS = [
     [`Friends`, `Give gifts the villager loves. You get more hearts for the same effort.`],
     [`Festivals`, `Mark day 14 on your calendar. Festival prizes are worth the trouble.`],
     [`Stuck or confused`, `Press H for What now, and check the Journal and Collect tabs in the pause menu.`]
-  ]},
-  { t: 'Release Notes', b: [
-    [`v1.2.0 "Odd Jobs"`, `55 Odd Jobs from the villagers (press J). 50 new forageable plants and beach finds, 50 new buildable decorations, lights, paths, furniture and scarecrows, 50 new crafted goods, and 100 new crafting recipes sorted into categories. Recipes now unlock from skills and Odd Jobs. Export and import every save and your profile as one file to move between browsers. The Player's Guide gained Odd Jobs, Foraging Guide, Crafting Catalog and Backup & Transfer sections.`],
-    [`v1.1.0 "Fresh Fluff"`, `The polish update. Farm School is fixed, so the shipping step now completes. A few wild goodies spawn beside the bin on Day 1.`],
-    [`New gameplay`, `The Shipping menu lets you pick what to ship. What now (press H) suggests next steps. The guide arrow leads to tutorial targets, the chapter star, festivals and your bed. Crop info shows days left and whether a crop is watered. Hold-to-repeat works for farming tools and seeds. The shipped total now resets each night.`],
-    [`New visuals`, `Player, villager, racer and merchant sprites are 25% bigger. Hotbar pickups fly into their slot. Chopped trees fall. Water has shoreline foam and lily pads. Villagers show name tags and friendship hearts when you are close. The HUD has a new clock dial, a money counter that rolls up and down, and a tidier Fluff meter and quest tracker. Dawn, evening, rain, snow and fog were all improved.`],
-    [`Menus and dialogue`, `Menus, dialogue and the recap screen were reworked. Tutorial, Village Crier and action hints have a clearer layout.`],
-    [`Player's Guide`, `This guide is now in the game: from the splash screen, the title menu, and the pause menu. A JORJ link on the splash screen opens the JORJ page.`]
   ]}
 ];
 class GuideView {
@@ -4162,7 +4154,7 @@ class HowToScene extends Scene {
   enter() { this.t = 0; this.page = 0; }
   update(dt, m) { this.t += dt; if (m.back) { game.setScene('title'); return; } if (m.right || m.ok) this.page = (this.page + 1) % 3; if (m.left) this.page = (this.page + 2) % 3; }
   render(ctx) { drawQuiltBG(ctx, game.time); drawTitleBar(ctx, 'How to Play', 'Page ' + (this.page + 1) + '/3 · ◀ ▶'); panel(ctx, 100, 100, 760, 380, PAL.cream);
-    const pages = [[['Move', 'WASD / Arrows · Left stick · Drag (touch)'], ['Use tool / plant / place', 'Space or Z · (A) · USE button · Left click'], ['Interact / talk / harvest', 'E or Enter · (A) · TALK button · Right click'], ['Eat selected', 'F or X · (X) · EAT button'], ['Hotbar', '1-0, Q/R, mouse wheel · LB/RB · TOOL button'], ['Run', 'Shift · LT · push the stick far'], ['Pack / menus', 'Tab or I · (Y) · MENU'], ['Pause / options', 'Esc or P · Start'], ['Emote', 'T · Back/View · :) button'], ['Mute', 'M'], ['Debug overlay', 'F3']],
+    const pages = [[['Move', 'WASD / Arrows · Left stick · Drag (touch)'], ['Use tool / plant / place', 'Space or Z · (A) · USE button · Left click'], ['Interact / talk / harvest', 'E or Enter · (A) · TALK button · Right click'], ['Eat selected', 'F or X · (X) · EAT button'], ['Hotbar', '1-0, Q/R, mouse wheel · LB/RB · TOOL button'], ['Run', 'Shift · LT · push the stick far'], ['Pack / menus', 'Tab or I · (Y) · MENU'], ['Pause / options', 'Esc or P · Start'], ['Emote', 'T · Back/View · :) button'], ['Mute', 'M']],
       [['The loop', 'Till grass with the Hoe, plant seeds, water daily, harvest when ripe, ship in the bin!'], ['Fluff', 'Tools spend Fluff. Eat food or sleep to refill. At zero you take a nap.'], ['Days & seasons', 'Days run 6am-2am. 14 days per season. Each season has new crops and a festival.'], ['Friends', 'Talk daily and give gifts. Hearts unlock heart events and best-friend bonds.'], ['Money', 'Ship goods overnight, sell at shops, or stash coins in the Piggy Jar for interest.']],
       [['Story', 'Restore the Great Quilt across 5 chapters. Goals show on the left; a star marks each set-piece.'], ['Co-op', '2-4 local players share the farm. Each pad presses A to join.'], ['Touch', 'Drag the left side to move. Big USE button on the right. Tap menus directly.'], ['Silly stuff', 'Whoopee benches, banana puddles, jelly blocks, popcorn carts, wacky weather...'], ['Secret', 'There may be a code. There may be a mouse. Who can say?']]];
     pages[this.page].forEach((r, i) => { drawText(ctx, r[0], 130, 140 + i * 31, { size: 14, col: PAL.tomato, outline: null }); drawText(ctx, r[1], 360, 140 + i * 31, { size: 13, col: PAL.ink, outline: null, maxW: 480 }); }); game.ui.hit(100, 100, 760, 380, () => { this.page = (this.page + 1) % 3; }); drawBackBtn(ctx, () => game.setScene('title')); }

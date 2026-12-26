@@ -1,4 +1,4 @@
-logo DESERT / DRIFT // The 4K edition
+logo DESERT / DRIFT // Remastered
 code ddr4
 band #d98a3d
 frame #9a5a2c

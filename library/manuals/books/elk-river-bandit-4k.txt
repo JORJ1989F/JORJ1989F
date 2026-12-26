@@ -1,4 +1,4 @@
-logo ELK RIVER / BANDIT // The 4K edition
+logo ELK RIVER / BANDIT // Remastered
 code erb4
 band #c98a2b
 frame #3d5a3c

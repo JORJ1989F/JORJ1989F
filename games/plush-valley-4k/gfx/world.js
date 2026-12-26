@@ -1,4 +1,4 @@
-/* Plush Valley 4K: turns the running game into a lit 3D scene, every frame. Produced by Jack Orville Rose Jr. */
+/* Plush Valley Remastered: turns the running game into a lit 3D scene, every frame. Produced by Jack Orville Rose Jr. */
 import { THREE, V3, U, Q, TAU, B, M, Pool, Proto, proto, mat, glow, enh, rng, h2, vnoise, fbm, lerp, clamp, sstep, col, tx, leafGeo } from './kit.js';
 import { T, G, Field, terrainMat, buildTerrain, useField, waterMat, makeGrass, grassSeason, Sky, farHills } from './land.js';
 import * as N from './nature.js';

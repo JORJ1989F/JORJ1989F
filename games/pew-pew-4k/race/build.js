@@ -1,4 +1,4 @@
-/* Pew!-Pew! 4K racing - turns a course into a place: road, land, edges, bridges, tunnels, ramps, trees, houses, crowds and lamps.
+/* Pew!-Pew! Remastered racing - turns a course into a place: road, land, edges, bridges, tunnels, ramps, trees, houses, crowds and lamps.
    Anything there are many of is modelled once and stamped along the road, sorted into patches so only the part in view is drawn. */
 import * as THREE from 'three';
 import { SETS, AIR, AIR_GLSL, patch, surfMat, onRebake } from '../gfx/materials.js';
