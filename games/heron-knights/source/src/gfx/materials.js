@@ -1,8 +1,8 @@
 // Heron Knights. Produced by Jack Orville Rose Jr. Physically based surfaces: felt toys, basalt, lava light from below, and air that thickens with distance.
 import * as THREE from 'three';
 export const U = { time: { value: 0 }, lavaY: { value: 0 }, lavaC: { value: new THREE.Color(5, 1.5, 0.35) }, sunDir: { value: new THREE.Vector3(0.4, 0.6, 0.5) }, sunC: { value: new THREE.Color(1, 1, 1) }, fogC: { value: new THREE.Color(0.5, 0.6, 0.7) }, fogS: { value: new THREE.Color(1, 0.8, 0.6) }, fogD: { value: new THREE.Vector4(0.006, 0.05, 0, 40) }, camP: { value: new THREE.Vector3() }, wind: { value: 1 }, flashSky: { value: 0 } };
-export const T = {}; const TL = new THREE.TextureLoader();
-export const TEX = ['felt', 'basalt', 'rockdark', 'rockgrey', 'rockmoss', 'lavarock', 'crust', 'sulphur', 'ashg'];
+export const T = {}, QUAL = { oct: 4 }; const TL = new THREE.TextureLoader();
+export const TEX = ['felt', 'basalt', 'rockgrey', 'rockmoss', 'lavarock', 'crust', 'sulphur', 'ashg'];
 export function loadTex(name, srgb, rep = true) { return new Promise((ok, no) => TL.load(`./tex/${name}.webp`, t => { if (rep) t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = srgb ? THREE.SRGBColorSpace : THREE.NoColorSpace; t.anisotropy = 8; T[name] = t; ok(t); }, undefined, no)); }
 export const loadSurfaces = tick => Promise.all(TEX.flatMap(n => [loadTex(n + '_c', true).then(tick), loadTex(n + '_n', false).then(tick)]));
 export const NOISE = `
@@ -10,7 +10,11 @@ float h21(vec2 p){ p=fract(p*vec2(123.34,456.21)); p+=dot(p,p+45.32); return fra
 float h31(vec3 p){ p=fract(p*vec3(.1031,.1030,.0973)); p+=dot(p,p.yxz+33.33); return fract((p.x+p.y)*p.z); }
 float vn2(vec2 p){ vec2 i=floor(p),f=fract(p); f=f*f*(3.-2.*f); return mix(mix(h21(i),h21(i+vec2(1,0)),f.x),mix(h21(i+vec2(0,1)),h21(i+vec2(1,1)),f.x),f.y); }
 float vn3(vec3 p){ vec3 i=floor(p),f=fract(p); f=f*f*(3.-2.*f); return mix(mix(mix(h31(i),h31(i+vec3(1,0,0)),f.x),mix(h31(i+vec3(0,1,0)),h31(i+vec3(1,1,0)),f.x),f.y),mix(mix(h31(i+vec3(0,0,1)),h31(i+vec3(1,0,1)),f.x),mix(h31(i+vec3(0,1,1)),h31(i+vec3(1,1,1)),f.x),f.y),f.z); }
-float fbm2(vec2 p){ float a=.5,s=0.; for(int i=0;i<4;i++){ s+=a*vn2(p); p=p*2.03+17.1; a*=.5; } return s; }`;
+
+#ifndef OCT
+#define OCT 4
+#endif
+float fbm2(vec2 p){ float a=.5,s=0.; for(int i=0;i<OCT;i++){ s+=a*vn2(p); p=p*2.03+17.1; a*=.5; } return s; }`;
 export const AIR = `
 uniform vec3 uFogC,uFogS,uSunDir,uCamP; uniform vec4 uFogD; uniform float uLavaY,uTime,uFlash; uniform vec3 uLavaC,uSunC;
 vec3 airMix(vec3 c, vec3 wp){ vec3 d=wp-uCamP; float L=length(d); vec3 r=d/L; float s=pow(max(dot(r,uSunDir),0.),6.); vec3 f=mix(uFogC,uFogS,s*.8)*(1.+uFlash*1.5);
@@ -63,7 +67,7 @@ export function toyMat(o = {}) {
       .replace('#include <emissivemap_fragment>', `
       vec3 Vv=normalize(vViewPosition); vec3 wN=inverseTransformDirection(normal,viewMatrix); float fz=pow(1.-clamp(dot(normal,Vv),0.,1.),2.6); float ao=clamp(vCol.a,0.,1.);
       vec3 lit=lavaLight(vWP,wN); totalEmissiveRadiance+=diffuseColor.rgb*lit*ao*(1.-vMat.w)*.9+lit*vMat.w*.35*diffuseColor.rgb;
-      { float wrap=clamp(dot(wN,uSunDir)*.5+.5,0.,1.); totalEmissiveRadiance+=vMat.x*fz*(diffuseColor.rgb*.8+.012)*(uSunC*wrap*wrap*.26+uFogC*.32)*ao; }
+      { float wrap=clamp(dot(wN,uSunDir)*.5+.5,0.,1.); vec3 vd=normalize(uCamP-vWP); float back=smoothstep(-.35,.75,dot(-vd,uSunDir)); float rim=pow(1.-clamp(dot(normal,Vv),0.,1.),3.2)*smoothstep(-.35,.45,dot(wN,uSunDir)); totalEmissiveRadiance+=(diffuseColor.rgb*.85+.035)*uSunC*rim*(.25+.55*back)*(.35+.65*vMat.x)*ao; totalEmissiveRadiance+=vMat.x*fz*(diffuseColor.rgb*.8+.012)*(uSunC*wrap*wrap*.12+uFogC*.30)*ao; }
       totalEmissiveRadiance+=pow(max(vCol.rgb,0.),vec3(2.2))*max(vMat.z,0.)*2.55*2.2; diffuseColor.rgb*=mix(1.,ao,.75);
       totalEmissiveRadiance=mix(totalEmissiveRadiance,vec3(2.6,2.2,1.9),uHit*.8); totalEmissiveRadiance+=uHot*vec3(2.4,.6,.1)*(.3+fz);`)
       .replace('#include <aomap_fragment>', '#include <aomap_fragment>\n reflectedLight.indirectDiffuse*=vCol.a; reflectedLight.indirectSpecular*=mix(vCol.a,1.,.3);')
@@ -72,8 +76,8 @@ export function toyMat(o = {}) {
 }
 // ---- rock: hexagonal basalt with cracks, worn edges, moss or ash on top, and heat where it meets the lava
 export function rockMat(o = {}) {
-  const M = new THREE.MeshStandardMaterial({ roughness: 1, metalness: 0, envMapIntensity: o.env ?? 0.9 }), u = { tA: { value: T[(o.tex || 'basalt') + '_c'] }, tN: { value: T[(o.tex || 'basalt') + '_n'] }, tB: { value: T[(o.top || 'rockmoss') + '_c'] }, tBn: { value: T[(o.top || 'rockmoss') + '_n'] }, uTone: { value: new THREE.Color(o.tone ?? 0xffffff) }, uTopC: { value: new THREE.Color(o.topc ?? 0x6f8a3a) }, uTopK: { value: o.topk ?? 0.6 }, uWet: { value: o.wet || 0 }, uBright: { value: o.bright || 1 }, uHeat: { value: o.heat ?? 1 }, uS: { value: o.scale || 0.45 }, uCr: { value: o.crack ?? 1 } }; M.userData.u = u; M.vertexColors = false;
-  M.customProgramCacheKey = () => 'rock' + (o.inst ? 1 : 0);
+  const M = new THREE.MeshStandardMaterial({ roughness: 1, metalness: 0, envMapIntensity: o.env ?? 0.9 }), u = { tA: { value: T[(o.tex || 'basalt') + '_c'] }, tN: { value: T[(o.tex || 'basalt') + '_n'] }, tB: { value: T[(o.top || 'rockmoss') + '_c'] }, tBn: { value: T[(o.top || 'rockmoss') + '_n'] }, uTone: { value: new THREE.Color(o.tone ?? 0xffffff) }, uTopC: { value: new THREE.Color(o.topc ?? 0x6f8a3a) }, uTopK: { value: o.topk ?? 0.6 }, uWet: { value: o.wet || 0 }, uBright: { value: o.bright || 1 }, uHeat: { value: o.heat ?? 1 }, uS: { value: o.scale || 0.45 }, uCr: { value: o.crack ?? 1 }, uGuano: { value: o.guano ?? 0.6 } }; M.userData.u = u; M.defines = { ...M.defines, OCT: QUAL.oct }; M.vertexColors = false;
+  M.customProgramCacheKey = () => 'rock' + (o.inst ? 1 : 0) + M.defines.OCT;
   M.onBeforeCompile = s => {
     Object.assign(s.uniforms, u); bindAir(s);
     s.vertexShader = s.vertexShader.replace('#include <common>', `#include <common>
@@ -84,24 +88,28 @@ export function rockMat(o = {}) {
       #endif
       vRP=w.xyz; vRN=normalize(mat3(modelMatrix)*wn); vWP=(modelMatrix*w).xyz; }`);
     s.fragmentShader = s.fragmentShader.replace('#include <common>', `#include <common>
-      varying vec4 vRk; varying vec3 vWP,vRP,vRN; uniform sampler2D tA,tN,tB,tBn; uniform vec3 uTone,uTopC; uniform float uTopK,uWet,uBright,uHeat,uS,uCr; float rR; vec3 rN; float rHeat; float rTop;
+      varying vec4 vRk; varying vec3 vWP,vRP,vRN; uniform sampler2D tA,tN,tB,tBn; uniform vec3 uTone,uTopC; uniform float uTopK,uWet,uBright,uHeat,uS,uCr,uGuano; float rR; vec3 rN; float rHeat; float rTop;
       ${NOISE}${AIR}`).replace('#include <map_fragment>', `
       vec3 gn=normalize(vRN); vec3 bw=pow(abs(gn),vec3(6.)); bw/=bw.x+bw.y+bw.z; vec3 off=vRk.x*vec3(7.3,3.1,5.7); vec3 q=vRP*uS+off;
       vec3 a=texture2D(tA,q.zy).rgb*bw.x+texture2D(tA,q.xz).rgb*bw.y+texture2D(tA,q.xy).rgb*bw.z; vec3 nx=texture2D(tN,q.zy).rgb,ny=texture2D(tN,q.xz).rgb,nz=texture2D(tN,q.xy).rgb; rR=nx.b*bw.x+ny.b*bw.y+nz.b*bw.z;
-      vec2 ax=nx.rg*2.-1.,ay=ny.rg*2.-1.,az=nz.rg*2.-1.; rN=bw.x*vec3(0.,ax.y,ax.x)+bw.y*vec3(ay.x,0.,ay.y)+bw.z*vec3(az.x,az.y,0.);
-      float m1=vn3(vRP*.55),m2=vn3(vRP*2.7+9.); a*=(.72+.6*vRk.x)*(.8+.45*m1); a*=uTone*uBright;
+      vec2 ax=nx.rg*2.-1.,ay=ny.rg*2.-1.,az=nz.rg*2.-1.; rN=(bw.x*vec3(0.,ax.y,ax.x)+bw.y*vec3(ay.x,0.,ay.y)+bw.z*vec3(az.x,az.y,0.))*1.35; a=mix(a,a*a*3.2,.45);
+      float m1=vn3(vRP*.55),m2=vn3(vRP*2.7+9.); a*=(.72+.6*vRk.x)*(.8+.45*m1); a*=uTone*uBright; { float st=vn3(vRP*vec3(1.9,.13,1.9)+3.); a*=.72+.55*st; 
+#if OCT>2
+float gu=smoothstep(.66,.86,vn3(vRP*vec3(2.6,.22,2.6)+21.))*smoothstep(.2,1.,vRk.z)*(1.-abs(gn.y)); a=mix(a,vec3(.42,.40,.36),gu*.55*uGuano); a=mix(a,a*vec3(1.22,.92,.74),smoothstep(.6,.85,vn3(vRP*.8+40.))*.35);
+#endif
+ }
       // cooling cracks across each column
       float cy=vRP.y*1.05+vRk.x*13.+m2*.10; float seg=floor(cy); float cr=smoothstep(.035,.0,abs(fract(cy)-.5)-.004)*step(.35,h21(vec2(seg,vRk.x*91.)))*(1.-abs(gn.y))*uCr; a*=1.-.62*cr; rN.y+=cr*.9*sign(fract(cy)-.5);
-      float edge=vRk.y; a=mix(a,a*1.55+vec3(.022,.021,.02),smoothstep(.25,1.,edge)*(.35+.65*m2));
+      float edge=vRk.y; float side=1.-smoothstep(.25,.6,abs(gn.y)); a=mix(a,a*1.7+vec3(.026,.025,.024),smoothstep(.25,1.,edge)*(.35+.65*m2)*(1.-side)); a*=mix(1.,.22,side*smoothstep(.62,1.,edge+.12*(m2-.5))); a*=1.+side*.35*smoothstep(.62,.40,edge)*smoothstep(.12,.40,edge);
       // whatever lies on top
       vec3 tq=vRP*.5; vec3 b=texture2D(tB,tq.xz).rgb; vec2 bn=texture2D(tBn,tq.xz).rg*2.-1.; float up=smoothstep(.45,.85,gn.y); float cov=up*smoothstep(.62-uTopK*.75,.78-uTopK*.6,m1*.6+m2*.4+b.g*.25); float drip=smoothstep(.0,.6,vRk.z)*smoothstep(.55,.8,vn3(vRP*vec3(3.,.5,3.)+4.))*(1.-up)*uTopK*.6; rTop=max(cov,drip);
       vec3 tc=b*uTopC*2.6; a=mix(a,tc,rTop); rN=mix(rN,vec3(bn.x,0.,bn.y)*1.1,cov);
       float ao=vRk.w; a*=mix(1.,ao,.9);
       float hy=vWP.y-uLavaY; rHeat=smoothstep(1.7,-.3,hy+(m2-.5)*1.6)*uHeat; a*=1.-.35*rHeat; diffuseColor.rgb=a;`)
-      .replace('#include <roughnessmap_fragment>', 'float roughnessFactor=clamp(mix(.42+.62*rR,.95,rTop)-uWet*(.38+.25*smoothstep(.4,.9,vRN.y))*(1.-rTop*.5)*(.4+.9*vn3(vRP*1.3)),.06,1.);').replace('#include <metalnessmap_fragment>', 'float metalnessFactor=0.;')
+      .replace('#include <roughnessmap_fragment>', 'float roughnessFactor=clamp(mix(.42+.62*rR,.95,rTop)-uWet*(.38+.25*smoothstep(.4,.9,vRN.y))*(1.-rTop*.92)*(.4+.9*vn3(vRP*1.3)),.06,1.);').replace('#include <metalnessmap_fragment>', 'float metalnessFactor=0.;')
       .replace('#include <normal_fragment_maps>', 'normal=normalize((viewMatrix*vec4(normalize(normalize(vRN)+rN*.95),0.)).xyz);')
       .replace('#include <emissivemap_fragment>', `
-      { vec3 wN=normalize(normalize(vRN)+rN*.6); vec3 lit=lavaLight(vWP,wN); totalEmissiveRadiance+=diffuseColor.rgb*lit*vRk.w*1.15; float ck=pow(1.-abs(vn3(vRP*vec3(2.2,1.6,2.2)+vec3(0.,-uTime*.05,0.))*2.-1.),9.); totalEmissiveRadiance+=uLavaC*rHeat*rHeat*(.05+1.1*ck)*.8; float gl=pow(1.-clamp(dot(normal,normalize(vViewPosition)),0.,1.),4.); totalEmissiveRadiance+=gl*lit*.10*(1.-roughnessFactor*.6); }`)
+      { vec3 wN=normalize(normalize(vRN)+rN*.6); vec3 lit=lavaLight(vWP,wN); totalEmissiveRadiance+=diffuseColor.rgb*lit*vRk.w*.72; if(rHeat>.01){ float ck=pow(1.-abs(vn3(vRP*vec3(2.2,1.6,2.2)+vec3(0.,-uTime*.05,0.))*2.-1.),9.); totalEmissiveRadiance+=uLavaC*rHeat*rHeat*(.05+1.1*ck)*.8; } float gl=pow(1.-clamp(dot(normal,normalize(vViewPosition)),0.,1.),4.); totalEmissiveRadiance+=gl*lit*.10*(1.-roughnessFactor*.6); float tr=smoothstep(-.3,.6,dot(normalize(vWP-uCamP),uSunDir)); totalEmissiveRadiance+=rTop*diffuseColor.rgb*uSunC*tr*(.10+.35*gl)*vRk.w; }`)
       .replace('#include <aomap_fragment>', '#include <aomap_fragment>\n reflectedLight.indirectDiffuse*=vRk.w; reflectedLight.indirectSpecular*=vRk.w*vRk.w;').replace('#include <fog_fragment>', FOGF);
   }; return M;
 }
