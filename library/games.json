@@ -3267,7 +3267,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. Built on the jail from LockDown. The jails, furniture and yard are modelled in code; music and sound are made in code. Photographed surfaces and skies are from Poly Haven and ambientCG, and the people are made from MakeHuman data (all CC0). Movement is from the CMU motion capture database. Trees are grown with EZ-Tree and 3D is drawn by three.js (both MIT). Lettering: Barlow Semi Condensed and Saira Stencil One, under the SIL Open Font License. All characters are fictional.",
-   "readme": "The same year inside, with every jail, cell, yard and neighbour rebuilt in realistic 3D, up to 4K",
+   "readme": "The same year inside, with every jail, cell, yard and neighbour rebuilt in realistic 3D",
    "exit": "own",
    "cover": "../games/doing-time-4k/art/cover.jpg"
   },
@@ -17482,7 +17482,7 @@
     ]
    ],
    "credits": "Produced by Jack Orville Rose Jr. Rooi, the husks, the stages, the map, the story, the rules and the music were made for this game. Its surfaces, skies, plants, rocks and objects are photographs and scans from Poly Haven (CC0). The music is played on the FluidR3 GM instruments by Frank Wen (MIT). 3D graphics by three.js (MIT), with meshoptimizer (MIT). Lettering: Rakkas and Alegreya Sans, under the SIL Open Font License 1.1.",
-   "readme": "Run, leap and glide as a caracal through 75 realistic 3D stages with 96 ways out, to free seven stolen winds, up to 4K",
+   "readme": "Run, leap and glide as a caracal through 75 realistic 3D stages with 96 ways out, to free seven stolen winds",
    "cover": "../games/windhusk/art/cover.jpg"
   },
   {
