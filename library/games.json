@@ -24985,6 +24985,45 @@
      "The club, such as it is"
     ]
    ]
+  },
+  {
+   "id": "seedship-meridian",
+   "title": "Seedship Meridian",
+   "path": "../games/seedship-meridian/index.html",
+   "kind": "game",
+   "tagline": "Guard a flying seed cabinet, then land, lower a basket on its cable, and bring strange plush animals home two by two.",
+   "added": "2026-12-26",
+   "categories": [
+    "Arcade and collections"
+   ],
+   "tags": [
+    "Shooter",
+    "Arcade",
+    "3D",
+    "Plush",
+    "Boss Fights"
+   ],
+   "credits": "Produced by Jack Orville Rose Jr.",
+   "cover": "../games/seedship-meridian/art/cover.jpg",
+   "hero": "../games/seedship-meridian/art/hero.jpg",
+   "shots": [
+    [
+     "../games/seedship-meridian/art/shot1.jpg",
+     "The first one waits while its mate calls"
+    ],
+    [
+     "../games/seedship-meridian/art/shot2.jpg",
+     "The ice machine arrives"
+    ],
+    [
+     "../games/seedship-meridian/art/shot3.jpg",
+     "Mind the edge"
+    ],
+    [
+     "../games/seedship-meridian/art/shot4.jpg",
+     "Not long before the sun gets here"
+    ]
+   ]
   }
  ]
 }

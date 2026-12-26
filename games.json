@@ -2002,6 +2002,15 @@
       "readme": "A realistic 3D deer season on twelve real West Virginia hunting grounds: bow, crossbow, muzzleloader and rifle, wind, trail cameras, tree stands and blood trails, up to 4K.",
       "added": "2026-12-26",
       "size": 27752880
+    },
+    {
+      "id": "seedship-meridian",
+      "name": "SEED",
+      "title": "Seedship Meridian",
+      "path": "games/seedship-meridian/index.html",
+      "readme": "Defend a flying seed cabinet, then land and lower a basket on a cable to bring strange plush animals home in pairs before a red sun arrives: five worlds, ten landings, ten bosses, endless, boss rush, score attack and two players.",
+      "added": "2026-12-26",
+      "size": 50243995
     }
   ]
 }
