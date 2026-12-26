@@ -1867,6 +1867,15 @@
       "readme": "Roll a plush fox's lamp cart along the rail and shoot stained-glass moths that split in two and dive to the beat: five frozen 4K places, ten bosses, endless, boss rush, score attack and two players.",
       "added": "2026-12-25",
       "size": 63390563
+    },
+    {
+      "id": "headcam-simulators",
+      "name": "HEADCAM",
+      "title": "Headcam Simulators",
+      "path": "games/headcam-simulators/index.html",
+      "readme": "Ski, surf, fly, dive and fight fires through a helmet camera: 42 first-person simulators in realistic 3D, up to 4K.",
+      "added": "2026-12-25",
+      "size": 47538690
     }
   ]
 }

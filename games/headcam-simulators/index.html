@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<!-- Headcam Simulators. Produced by Jack Orville Rose Jr -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Headcam simulators</title>
+<meta name="claude:search" content="A collection of first-person 3D action-sport simulator games that run in the browser: skiing, surfing, wingsuit, motocross, fighter jet, diving with orcas, firefighting and more. Pick a tile, read the controls, and play for medals. Wide action-camera view with photo-scanned terrain, real-time lighting and output up to 4K.">
+<style>
+@font-face{font-family:Archivo;src:url(lib/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1213);--ink:light-dark(#0f1213,#f3f5f5);--dim:light-dark(#566063,#a3adb0);--line:light-dark(#dfe4e5,#2a3032);--hot:#ff4a1c;--hi:light-dark(#c93208,#ff7a55)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,.big{font-stretch:118%;font-weight:800;line-height:1.05;letter-spacing:-.015em;margin:0}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;min-height:44px}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.btn{background:var(--hot);color:#140400;font-weight:750;font-stretch:108%;padding:0 26px;border-radius:3px;min-height:52px}
+.btn:hover{background:#ff6a42}.btn:disabled{background:#8a9396;color:#101415;cursor:progress}
+.ghost{border:1.5px solid currentColor;border-radius:3px;padding:0 18px;font-weight:600}
+.ghost:hover{background:color-mix(in srgb,currentColor 14%,transparent)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<style>#gl{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;display:block;touch-action:none;background:#000}</style>
+
+<main id="menu">
+<style>
+#menu{position:relative;z-index:2;background:var(--bg);min-height:100vh}
+#hero{position:relative;height:min(62vh,640px);min-height:400px;color:#fff;overflow:hidden;background:#1b2224}
+#hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.42),transparent 34%,transparent 46%,rgba(0,0,0,.74))}
+#hero header,#hero .in{position:absolute;z-index:1;left:0;right:0;max-width:1320px;margin:auto;padding:0 24px}
+#hero header{top:16px;display:flex;align-items:center;gap:14px}
+#hero header claude-people,#hero header claude-comment,#hero header claude-share{--claude-color:#fff;--claude-background:rgba(8,12,14,.4);--claude-radius:3px;--claude-height:44px}#hero header strong{font-stretch:125%;font-weight:850;font-size:21px;flex:1}
+#hero .in{bottom:26px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:end}
+#hero h1{font-size:clamp(34px,5.4vw,60px);text-shadow:0 2px 18px rgba(0,0,0,.35)}
+#hero p{margin:8px 0 0;max-width:58ch;font-size:17px;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+#hero .acts{display:flex;gap:10px;flex-wrap:wrap}
+#bar{max-width:1320px;margin:auto;padding:18px 24px 0;display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;justify-content:space-between}
+#tabs{display:flex;flex-wrap:wrap;gap:4px}
+#tabs button{padding:0 14px;border-radius:3px;font-weight:600;color:var(--dim)}
+#tabs button.on{background:var(--ink);color:var(--bg)}
+#tally{color:var(--dim);font-size:15px}
+#grid{max-width:1320px;margin:auto;padding:6px 24px 40px}
+#grid h2{font-size:26px;margin:26px 0 12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,236px),1fr));gap:14px}
+.card{position:relative;display:block;text-align:left;padding:0;overflow:hidden;border-radius:4px;background:#1b2224;color:#fff;aspect-ratio:16/10}
+.card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.card:hover img{transform:scale(1.05)}
+.card::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.78))}
+.card .t{position:absolute;z-index:1;left:14px;right:14px;bottom:10px;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.card b{font-size:17px;font-weight:750;font-stretch:106%;line-height:1.15}.card i{font-style:normal;font-size:13px;opacity:.85;font-variant-numeric:tabular-nums}
+.md{position:absolute;z-index:1;top:10px;right:10px;font-style:normal;font-size:13px;font-weight:700;padding:2px 9px;border-radius:99px;color:#15100a}
+.m1.md{background:#d9935a}.m2.md{background:#d5dbde}.m3.md{background:#ffd23e}
+#menu footer{border-top:1px solid var(--line);color:var(--dim);font-size:14px}#menu footer p{max-width:1320px;margin:auto;padding:20px 24px 34px;text-wrap:pretty}
+#menu footer a{color:var(--hi)}
+@media(max-width:640px){#hero header,#hero .in{padding:0 16px}#hero .in{grid-template-columns:1fr;gap:14px;bottom:18px}#hero header{gap:8px;flex-wrap:wrap}#hero header strong{font-size:19px}#hero header .ghost{padding:0 12px;font-size:15px}#grid,#bar{padding-left:16px;padding-right:16px}.cards{grid-template-columns:1fr 1fr;gap:10px}.card{aspect-ratio:1}.card b{font-size:15px}.card i{display:none}}
+</style>
+<div id="hero"><img src="shot/mtb.jpg" alt="">
+ <header><strong>Headcam</strong><button class="ghost" id="setb">Settings</button><button class="ghost" id="full">Full screen</button><claude-people></claude-people><claude-comment></claude-comment><claude-share></claude-share></header>
+ <div class="in"><div><h1>Couloir ski</h1><p>Drop a steep alpine couloir and thread the rock slot at the bottom.</p></div><div class="acts"><button class="btn" id="play">Play this one</button><button class="ghost" id="dice">Surprise me</button></div></div></div>
+<div id="bar"><div id="tabs"></div><div id="tally"></div></div>
+<div id="grid"></div>
+<footer><p><b>Produced by Jack Orville Rose Jr.</b> The times on the tiles are the moments in the reference video that each one is based on. All scenes are drawn live in your browser. Ground materials are photo scans from Poly Haven and ambientCG (CC0). People are based on MakeHuman (CC0). Leaf and bark scans are from ez-tree by Daniel Greenheck (MIT). Reef fish are the Barramundi Fish sample model (CC0) and the grey snapper from <a href="https://github.com/BabylonJS/Assets">Babylon.js Assets</a> (CC BY 4.0, adapted). Earth imagery in the orbital simulator is by <a href="https://www.solarsystemscope.com/textures/">Solar System Scope</a> (CC BY 4.0). Rendering uses three.js (MIT). Lettering is Archivo (SIL Open Font License).</p></footer>
+</main>
+
+<section id="brief" hidden>
+<style>
+#brief{position:fixed;inset:0;z-index:5;background:#0c0f10;color:#fff;overflow:auto;display:grid;align-items:end}
+#brief>img{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.8)}
+#brief .p{position:relative;padding:clamp(20px,4vw,52px);background:linear-gradient(transparent,rgba(0,0,0,.82) 45%);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 56px;align-items:end;min-height:72vh}
+#brief h1{font-size:clamp(34px,6vw,68px)}#brief p{max-width:56ch;margin:12px 0 0;font-size:17px}#brief .goal{font-weight:650}
+#brief dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:7px 22px;font-size:16px}#brief dt{font-weight:750;white-space:nowrap}#brief dd{margin:0;opacity:.92}
+#brief .acts{grid-column:1/-1;display:flex;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){#brief .p{grid-template-columns:1fr}#brief dl{font-size:15px;gap:5px 14px}#brief dt{white-space:normal}}
+</style>
+<img alt=""><div class="p"><div><h1></h1><p class="bl"></p><p class="goal"></p></div><dl></dl><div class="acts"><button class="btn" id="go" disabled>Building the world</button><button class="ghost" id="backb">Back</button></div></div>
+</section>
+
+<div id="hudw" hidden>
+<style>
+#hudw{position:fixed;inset:0;z-index:3;pointer-events:none;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.55),0 0 2px rgba(0,0,0,.5);font-variant-numeric:tabular-nums}
+#hudw::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,8,10,.42),transparent 19%,transparent 76%,rgba(4,8,10,.46))}#hudw>*{position:absolute}#spd{left:26px;bottom:20px;display:flex;align-items:baseline;gap:8px}#hv{font-size:clamp(46px,8vw,86px);font-weight:850;font-stretch:125%;line-height:.85;letter-spacing:-.03em}#hu{font-size:17px;font-weight:600}
+#rt{right:26px;bottom:20px;text-align:right;display:grid;gap:2px}#clock{font-size:30px;font-weight:750;font-stretch:115%;line-height:1}#score{font-size:19px;font-weight:650}
+#rows{left:26px;top:20px;display:grid;gap:5px;font-size:15px}#rows div{display:flex;gap:12px;align-items:center}#rows span{min-width:92px;opacity:.9}#rows i{width:130px;height:7px;border-radius:4px;background:linear-gradient(90deg,#fff calc(var(--k)*100%),rgba(255,255,255,.28) 0);box-shadow:0 0 5px rgba(0,0,0,.4)}#rows i.low{background:linear-gradient(90deg,var(--hot) calc(var(--k)*100%),rgba(255,255,255,.28) 0)}
+#prog{left:0;right:0;top:0;height:4px;background:rgba(255,255,255,.22)}#prog i{display:block;height:100%;background:var(--hot);width:0}
+#msg{left:50%;top:21%;transform:translateX(-50%);text-align:center;opacity:0;transition:opacity .35s;width:min(92vw,760px)}#msg.on{opacity:1}#msg::before{content:"";position:absolute;z-index:-1;inset:-34px -8%;background:radial-gradient(closest-side,rgba(4,8,10,.42),transparent)}#msg b{display:block;font-size:clamp(26px,4.4vw,46px);font-stretch:118%;font-weight:850;line-height:1.05}#msg span{font-size:17px;font-weight:550}
+#pops{right:26px;top:42%;text-align:right;font-weight:750;font-size:18px}#pops div{animation:pop 1.7s both}#pops .bad{color:#ffb39f}@keyframes pop{0%{opacity:0;transform:translateX(16px)}10%{opacity:1;transform:none}75%{opacity:1}100%{opacity:0}}
+#pbtn{pointer-events:auto;right:18px;top:14px;padding:0 14px;font-weight:650;text-shadow:inherit}#fps{right:92px;top:27px;font-size:13px;opacity:.75}
+#cross{left:50%;top:50%;width:26px;height:26px;margin:-13px;border:2px solid #fff;border-radius:50%;box-shadow:0 0 4px rgba(0,0,0,.5),inset 0 0 4px rgba(0,0,0,.4)}#cross.hot{border-color:var(--hot);transform:scale(1.35)}#cross.frame{width:46vw;height:46vh;margin:-23vh -23vw;border-radius:4px;border-width:2px;opacity:.75}#cross.frame.hot{border-color:#fff;opacity:1}
+#mark{left:0;top:0}#mark::before{content:"";position:absolute;left:-9px;top:-9px;width:14px;height:14px;border:2.5px solid #fff;transform:rotate(45deg)}#mark.off::before{background:var(--hot);border-color:var(--hot)}#mark span{position:absolute;left:16px;top:-11px;white-space:nowrap;font-size:14px;font-weight:650}
+#touch{inset:0}#stick{pointer-events:auto;position:absolute;left:20px;bottom:96px;width:138px;height:138px;border-radius:50%;background:rgba(8,13,15,.3);border:1.5px solid rgba(255,255,255,.65);touch-action:none}#stick i{position:absolute;left:43px;top:43px;width:50px;height:50px;border-radius:50%;background:rgba(255,255,255,.75)}
+#touch button{pointer-events:auto;position:absolute;width:82px;height:82px;border-radius:50%;background:rgba(8,13,15,.38);border:1.5px solid rgba(255,255,255,.75);font-weight:700;font-size:14px;touch-action:none;user-select:none;-webkit-user-select:none}#ta{right:20px;bottom:96px}#tb{right:112px;bottom:76px}#tc{right:34px;bottom:190px}
+@media(max-width:640px){#rows{font-size:13px;top:14px;left:14px}#rows span{min-width:70px}#rows i{width:84px}#fps{display:none}#spd{left:16px;bottom:14px}#rt{right:16px;bottom:14px}}
+</style>
+<div id="prog"><i></i></div><div id="rows"></div><div id="spd"><span id="hv"></span><span id="hu"></span></div><div id="rt"><div id="score"></div><div id="clock"></div></div><div id="msg" role="status"><b></b><span></span></div><div id="pops"></div><div id="cross" hidden></div><div id="mark" hidden><span></span></div><div id="fps"></div>
+<div id="touch" hidden><div id="stick"><i></i></div><button id="ta"></button><button id="tb"></button><button id="tc"></button></div><button id="pbtn">Pause</button>
+</div>
+
+<style>
+.sheet{position:fixed;inset:0;z-index:6;display:grid;place-items:center;padding:20px;background:rgba(6,9,10,.46);color:#fff;overflow:auto}
+.sheet .p{width:min(440px,100%);background:#0f1314;border-radius:6px;padding:28px;display:grid;gap:12px}
+.sheet h1{font-size:32px}.sheet .row{display:flex;gap:10px;flex-wrap:wrap}.sheet .btn,.sheet .ghost{flex:1 1 130px}
+#ev{font-size:56px;font-weight:850;font-stretch:122%;line-height:1;font-variant-numeric:tabular-nums}#em{font-weight:650;font-size:18px}.m3 #em{color:#ffd23e}.m2 #em{color:#d5dbde}.m1 #em{color:#e8a56e}
+#el{display:grid;gap:4px;font-variant-numeric:tabular-nums}#el div{display:flex;justify-content:space-between;border-top:1px solid #2a3133;padding-top:5px}
+#sett{z-index:9}#sett label{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px}#sett select,#sett input[type=range]{font:inherit;font-size:16px;color:#fff;background:#1c2224;border:1.5px solid #485256;border-radius:4px;min-height:44px;padding:0 10px;width:200px;accent-color:var(--hot)}#sett input[type=checkbox]{width:26px;height:26px;accent-color:var(--hot)}#sett small{color:#b1babd;font-size:14px}
+</style>
+<div id="pause" class="sheet" hidden><div class="p"><h1>Paused</h1><button class="btn" id="resume">Resume</button><div class="row"><button class="ghost" id="restart">Restart</button><button class="ghost" id="setb2">Settings</button></div><div class="row"><button class="ghost" id="full2">Full screen</button><button class="ghost" id="quit">Main menu</button></div></div></div>
+<div id="end" class="sheet" hidden><div class="p"><h1></h1><div id="ev"></div><div id="em"></div><div id="el"></div><button class="btn" id="again">Go again</button><div class="row"><button class="ghost" id="next">Next one</button><button class="ghost" id="home">Main menu</button></div></div></div>
+<div id="sett" class="sheet" hidden><div class="p"><h1>Settings</h1>
+<label>Resolution<select id="s-res"><option value="auto">Automatic</option><option value="1080">1080p</option><option value="1440">1440p</option><option value="2160">4K (2160p)</option></select></label>
+<label>Detail<select id="s-level"><option value="1">Performance</option><option value="2">High</option><option value="3">Ultra</option></select></label>
+<label>Volume<input type="range" id="s-vol" min="0" max="1" step=".05"></label>
+<label>Wide action-camera lens<input type="checkbox" id="s-fish"></label>
+<label>Motion blur<input type="checkbox" id="s-blur"></label>
+<label>Camera shake<input type="checkbox" id="s-shake"></label>
+<small>4K with Ultra detail needs a strong graphics card. If play gets slow, the picture size drops by itself. A new detail level applies from the next start.</small>
+<button class="btn" id="sclose">Done</button></div></div>
+<div id="nogl" class="sheet" hidden style="z-index:20"><div class="p"><h1>WebGL 2 is needed</h1><p>This browser could not start 3D graphics. Try a current version of Chrome, Edge, Firefox or Safari with hardware acceleration on.</p></div></div>
+
+<script type="importmap">{"imports":{"three":"./lib/three.module.min.js"}}</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
