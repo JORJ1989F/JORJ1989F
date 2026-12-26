@@ -1957,6 +1957,15 @@
       "readme": "Chew tunnels through living amber as a plush hawk moth, charge a seed and launch it at the machine heart inside: five places, ten bosses, endless, boss rush, score attack and two players.",
       "added": "2026-12-25",
       "size": 23822130
+    },
+    {
+      "id": "volcano-resort",
+      "name": "VOLCANOR",
+      "title": "Volcano Resort",
+      "path": "games/volcano-resort/index.html",
+      "readme": "Five plush zoo animals climb a volcano resort to free their keepers: 40 levels and 8 bonus levels in eight places, 200 Gold Tags, 8 bosses, time trials and up to 4K.",
+      "added": "2026-12-25",
+      "size": 152899016
     }
   ]
 }

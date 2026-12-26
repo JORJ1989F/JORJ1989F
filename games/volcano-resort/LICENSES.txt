@@ -1,0 +1,21 @@
+VOLCANO RESORT
+Produced by Jack Orville Rose Jr
+
+Made for this game: levels, code, the plush cast, most of the scenery, music, sound effects, icon and menus.
+
+MODELS and their surfaces: Poly Haven (polyhaven.com), CC0 public domain, thinned and repacked:
+CashRegister_01, GothicBed_01, Lantern_01, Ottoman_01, Sofa_01, anthurium_botany_01, barrel_03, barrel_stove, bleach_bottle, boombox, boulder_01, brass_vase_01, bronze_whale_statue, calathea_orbifolia_01, cardboard_box_01, celandine_01, cement_bag, coast_rocks_05, dead_tree_trunk, electric_stove, fern_02, flower_gazania, garden_gnome, gothic_statue, horse_statue_01, industrial_storage_cart, lambis_shell, life_jacket, lion_head, marble_bust_01, metal_trash_can, modern_arm_chair_01, namaqualand_boulder_02, outdoor_table_chair_set_01, pachira_aquatica_01, planter_box_01, plastic_crate_01, plastic_monobloc_chair_01, potted_plant_01, potted_plant_02, propane_tank, rock_07, rock_face_02, rock_moss_set_01, rock_moss_set_02, shrub_02, shrub_03, stone_01, television_02, throw_pillows_01, tool_cart, treasure_chest, tree_stump_01, vintage_grandfather_clock_01, vintage_oil_lamp, vintage_suitcase, weed_plant_02, wicker_basket_01, wine_barrel_01, wooden_barrels_01, wooden_bucket_01, wooden_crate_01
+
+MATERIALS: Poly Haven, CC0:
+bamboo_wall, blue_metal_plate, blue_painted_planks, box_profile_metal_sheet, coast_sand_01, container_side, coral_stone_wall, corrugated_iron_02, curly_teddy_natural, dark_paneled_wood, dark_wooden_planks, diagonal_parquet, distressed_painted_planks, floor_tiles_06, granite_tile_03, grass_ground, marble_01, metal_plate, mossy_cobblestone, mossy_stone_wall, polar_fleece, rock_face_03, rough_linen, rusty_metal, slab_tiles, square_tiles_03, volcanic_herringbone_01, volcanic_rock_tiles
+The leafy branches (spray) are built from the scanned leaves of island_tree_01, Poly Haven, CC0.
+
+SKIES: Poly Haven, CC0:
+kloofendal_48d_partly_cloudy_puresky, kloofendal_overcast_puresky, industrial_sunset_puresky, qwantani_dusk_2_puresky, kloofendal_43d_clear_puresky, qwantani_night_puresky, industrial_sunset_02_puresky, qwantani_moon_noon_puresky
+
+The CC0 files were taken from the mirrors at github.com/zuujis-cc0.
+
+FONTS: Bungee and Rubik, SIL Open Font License 1.1 (see the fonts folder)
+3D ENGINE: Three.js, MIT License, Copyright 2010-2026 three.js authors (see Three-LICENSE.txt)
+TEXTURE DECODER: Basis Universal by Binomial LLC, Apache License 2.0 (see the basis folder)
+WINDOWS APP ONLY: Electron, MIT License, and Chromium (see LICENSES.chromium.html)

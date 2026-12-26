@@ -1,0 +1,8 @@
+// Sends the robot to every postcard and back to the path. Produced by Jack Orville Rose Jr
+import { LEVELS, BONUS } from '../src/data/levels.js'; import { World } from '../src/game/world.js'; import { Bot } from './bot.mjs';
+const all = [...LEVELS, ...BONUS], dt = 1 / 120; let ok = 0, back = 0, n = 0, miss = [];
+for (let i = 0; i < all.length; i++) { const N = new World(all[i], i, {}).P.secrets.length; if (N < 3) console.log(i, 'has', N); for (let k = 0; k < N; k++) { n++; const W = new World(all[i], i, {}); W.foes = []; W.P.zones.length = 0; const g = W.P.secrets[k], I0 = W.P.isles[g.isle], p = W.p; p.x = p.px = I0.x; p.y = I0.y + 0.05; p.z = p.pz = I0.z; p.safe = [p.x, p.y, p.z, I0.h]; W.cp = [...p.safe]; const post = g.y > I0.y, nav = post ? [{ x: g.x, y: g.y - 0.8, z: g.z, exact: 1 }] : [{ x: g.edge[0], y: g.edge[1], z: g.edge[2], drop: 0 }, { x: g.x, y: g.y - 0.8, z: g.z, drop: 1 }];
+  const b = new Bot(W, nav, {}); b.goal = 1; let t = 0; while (!g.got && t < 25) { W.events.length = 0; W.step(dt, b.step(dt)); t += dt; if (!b.node()) b.i = 0; }
+  if (!g.got) { miss.push([i, k, post, [p.x - g.x, p.y - g.y, p.z - g.z].map((v) => +v.toFixed(1)).join()]); continue; } ok++;
+  const b2 = new Bot(W, [{ x: I0.x, y: I0.y, z: I0.z, exact: 1 }], {}); b2.goal = 1; const f0 = W.falls; t = 0; while (b2.node() && t < 20) { W.events.length = 0; W.step(dt, b2.step(dt)); t += dt; } if (!b2.node() && W.falls === f0) back++; else miss.push([i, k, 'return', W.falls - f0]); } }
+console.log(ok, 'of', n, 'postcards reached,', back, 'with a way back'); for (const m of miss) console.log(m.join(' '));

@@ -1,0 +1,28 @@
+MODS FOR VOLCANO RESORT
+
+Make a text file ending in .json, such as my-level.json, and put it in %APPDATA%\VolcanoResort\mods. Start the game again. Mod levels are under Mods in the lobby.
+A mod is only numbers and words. It can't run programs.
+
+This one makes a short level in the Hot Springs and a slightly higher jump:
+
+{
+  "tuning": { "jump": 10.5 },
+  "levels": [
+    {
+      "name": "My Level",
+      "place": 4,
+      "path": [
+        ["gaps", { "n": 4 }],
+        ["isle", { "foes": ["walk"], "cp": 1 }, 40],
+        ["stairs", { "n": 4 }],
+        ["isle", {}, null],
+        ["bounce", { "n": 1, "up": 3 }],
+        ["isle", { "foes": ["walk", "walk"] }, 30],
+        ["ramp", { "len": 12, "rise": 3 }]
+      ]
+    }
+  ]
+}
+
+"place" is 1 to 8, in map order. In an isle, "cp": 1 adds a checkpoint, and the number after it turns the path.
+The names of all pieces and numbers are in src/data/levels.js and src/data/tuning.js, in the source on the web page's repository.
