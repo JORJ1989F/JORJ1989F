@@ -8,6 +8,7 @@ if exist "%DATA%\install-path.txt" set /p OLD=<"%DATA%\install-path.txt"
 taskkill /im GooseGate.exe /f >nul 2>&1
 ping -n 2 127.0.0.1 >nul
 powershell -NoProfile -ExecutionPolicy Bypass -Command "foreach($d in @([Environment]::GetFolderPath('Desktop'),[Environment]::GetFolderPath('Programs'))){Remove-Item -LiteralPath (Join-Path $d 'Goose Gate.lnk') -ErrorAction SilentlyContinue}"
+for %%D in ("%USERPROFILE%\Desktop" "%APPDATA%\Microsoft\Windows\Start Menu\Programs") do if exist "%%~D\Goose Gate.lnk" del "%%~D\Goose Gate.lnk"
 set "KEEP=Y"
 set /p KEEP=Keep your saves? [Y/N, Enter keeps them] 
 if /i "%KEEP%"=="N" rmdir /s /q "%DATA%"
