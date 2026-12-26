@@ -25,7 +25,7 @@ Isolde is a deaf plush hare who delivers the post. She can hold one thing at a t
 - The offline Windows app and installer
 - Composed music (the sound is generated wind, hum and effects)
 - Full key remapping, a voice slider and a mods folder
-- A picture pass at 4K, and a speed check on real graphics cards
+- A speed check on real graphics cards, and a look at 4K
 - Play tests with real people
 
 ## Building
