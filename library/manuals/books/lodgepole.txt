@@ -5,7 +5,7 @@ frame #2d4633
 deep #16211a
 icon tree
 save The game saves by itself every minute and a half, when you sleep, and when you leave.
-warn Winter can kill you. So can the wrong mushroom.
+warn Winter can kill you. So can the wrong mushroom. The hill people are meant to be frightening, and you can leave them out of a new game or switch them off in Settings.
 = story Ten Feet by Ten
 The truck made it as far as the washout. After that it was on foot, and it was mostly at night.
 It is government land. Nobody gave you leave to build here, so you built small. No road, and no light you can see from the ridge.
@@ -41,9 +41,12 @@ Eight bars, in the corner of the picture. They stay faint while they are fine.
 | Protein | Meat, fish, mushrooms |
 ! Wet is worse than cold. Get out of the rain, or stand by a fire until you dry.
 ## Hurt or sick
-- **A cut** bleeds until you bandage it. Leave it and it goes bad, and then it needs arnica salve.
-- **A sprain** slows you down. Rest, or use salve.
-- **A bad stomach** passes sooner with pine-needle tea.
+- **Look yourself over** after tall grass or still water. Ticks and leeches do not announce themselves.
+- **A cut** bleeds until you dress it. Leave it and it goes bad.
+- **A sprain** slows you down. Splint it.
+- **A snakebite** wants antivenin, and sitting still.
+- **Cabin fever** comes of staying in too long. You will have to sleep outside to shake it.
+! These are game rules, not medicine. The plants in here are not advice.
 # Wood
 fig 2 right
 - Take the axe to a tree until it falls. Stand to one side.
@@ -64,6 +67,20 @@ Your pole is in your pack from the first morning, with a few grubs. There are mo
 3. Hold to pull him in. When he runs, let go, or the line breaks.
 $ Sunrise and sunset are best. In winter, chop a hole in the ice first.
 A spear works in the shallows too, and a willow basket staked in the creek fishes by itself.
+# Building
+fig 8
+Open the notebook, mark a thing out on the ground, then carry the pieces to it a few at a time.
+| To | Build |
+| Sleep out | Lean-to, debris hut, snow shelter, bough bed |
+| Keep things out | Palisade, gate, stakes, can line, torch post |
+| Eat and drink | Rain catcher, charcoal filter, garden bed, deadfall |
+| Make things | Tanning frame, charcoal clamp, forge, workbench, bear cache |
+$ Sleep outside with a fire or behind a wall. Cans on a wire wake you up sooner.
+## Looking after what you have
+- A dull axe takes twice the swings. Hone it on a stone, or file it.
+- A dirty gun does not always go off. Fat and a rag.
+- Raw meat keeps about a day in the heat and all winter in the cold.
+- You get better at whatever you do a lot of.
 # Trapping
 - Look for droppings and small tracks along the brush at the edge of a meadow, or by the creek. That is a hare run.
 - Set the snare right on it, from your pack. The prompt tells you how good the spot is.
@@ -74,7 +91,10 @@ A spear works in the shallows too, and a willow basket staked in the creek fishe
 - Crouch, and stop when a head comes up.
 - Aim just behind the shoulder. A gut shot spoils meat and means a long walk.
 - Follow the blood, or send Tick to follow it. You can get most of your arrows back.
-- Ducks sit on the lake until the ice comes. Tick swims out for them.
+- Somebody left a rifle in this valley, and a duck gun, and shells for both.
+- For ducks, float decoys off the blind, get low and blow the call. Shoot in front of them.
+- Quail run before they fly. Pick one bird.
+- At night, a lantern and a gig will get you a frog supper.
 # Tick
 fig 0 right
 He is not a pet so much as a partner with opinions.
@@ -90,6 +110,23 @@ fig 5
 - **Hares** go white in winter.
 - **Wolves** come in the dark, and for raw meat. They will not come close to a fire.
 - **The bear** keeps to itself and sleeps through winter. If it stands up, back away slowly.
+- **Rattlesnakes** sun themselves on rock and warn you first. Black widows do not.
+# The Ones on the Hill
+fig 11 right
+Some nights there is somebody at the edge of the trees. They come in two sizes, much too big and much too small.
+- The tall ones do not move while you are looking at them.
+- The little ones come in threes, for food and shiny things.
+- The big one cannot turn quickly. Put something between you.
+- None of them like a fire, a torch or a flare.
+$ On the second evening look at your own front door. After dark, turn on what you find there.
+It is a long story and there are four ways it can end. After any of them you can go on living here.
+# Farther Out
+fig 9
+Twenty-six places are out there, and your map starts nearly empty.
+- **Harrow** was a town. Go in the daytime.
+- **The gorge** has fixed ropes down to the bottom. Tick finds his own way round.
+- **Below ground** take a light, go softly, and do not whistle.
+- **The drowned wood, the burn, the old radio station.** Look in everything.
 # Company
 Being alone out here wears on you as surely as the cold does. When your spirits are low the color goes out of things.
 There is paper on the table. After a while there may be something else to talk to as well. It does not talk back.
@@ -105,6 +142,7 @@ There is paper on the table. After a while there may be something else to talk t
 | Spear | 2 sticks, 1 stone, 1 cord |
 | Two pemmican | 2 dried meat, 1 fat, 3 berries |
 | Drying rack | 6 sticks, 1 cord |
+| Two torches | 2 sticks, 1 pitch, 2 fiber |
 | Snowshoes | 4 sticks, 2 cord, 1 hide |
 | Fur coat | 3 hides, 2 cord |
 ## Last words of advice

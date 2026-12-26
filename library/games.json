@@ -8040,14 +8040,24 @@
     "realistic",
     "3d",
     "4k",
-    "free roam"
+    "free roam",
+    "building",
+    "shelter",
+    "horror",
+    "hill people",
+    "cave",
+    "ghost town",
+    "radio",
+    "torch",
+    "forge",
+    "multiple endings"
    ],
    "genres": [
     "Survival",
     "Life sim",
     "Exploration"
    ],
-   "version": "2.0",
+   "version": "3.0",
    "added": "2026-12-25",
    "input": [
     "Keyboard and mouse",
@@ -8094,21 +8104,43 @@
     [
      "../games/lodgepole/art/shot8.jpg",
      "He has your line and the whole lake"
+    ],
+    [
+     "../games/lodgepole/art/shot9.jpg",
+     "Seven logs, seven points, and a gate"
+    ],
+    [
+     "../games/lodgepole/art/shot10.jpg",
+     "Somebody took a few of the boards"
+    ],
+    [
+     "../games/lodgepole/art/shot11.jpg",
+     "Harrow. Go in the daytime"
+    ],
+    [
+     "../games/lodgepole/art/shot12.jpg",
+     "Two and a half hours of light"
     ]
    ],
    "about": [
     "You live alone in a ten-by-ten log cabin above a mountain lake, with no road, no neighbors and a black and white dog named Tick. Start in any season. Snow is always coming, and everything you put by before then will matter in January.",
     "Fell trees and split them on the block, come up on deer from downwind and follow the blood afterward, set snares on the hare runs, fight a trout in without breaking the line, and cook it before it burns. Keep an eye on warmth, food, water, sleep and your spirits, which wear down as surely as the rest. Tick sits when you ask, tracks game, warns you of trouble and stands up to wolves.",
-    "Spring, summer, autumn and winter each change the whole valley, with sun, storms, fog and falling snow. If you only want to walk the dog, free roam takes away the hunger and lets you set the season, the hour and the weather."
+    "Spring, summer, autumn and winter each change the whole valley, with sun, storms, fog and falling snow. If you only want to walk the dog, free roam takes away the hunger and lets you set the season, the hour and the weather.",
+    "There is also something on the hill. After a couple of nights somebody leaves you a radio, and a long story starts that runs through a dead town, a gorge, a lava tube and a place that is not on the map. It is frightening, it has four endings, and you can leave it out."
    ],
    "features": [
     "Four full seasons, each three to ten days long",
+    "Twenty-six places to find, from a hot spring to a ghost town and a lava tube",
+    "The hill people, far too tall or far too small, and a story with four endings (optional)",
+    "Twenty-one things to build: shelters, palisades, traps, a garden, a forge",
+    "Wounds you treat yourself, layered clothes, tools that dull, food that spoils, skills that grow",
     "Tick, a dog who comes, stays, tracks and fights beside you",
     "A cabin with a working stove, a bunk and a porch to stack with wood",
     "Fishing you have to fight for: four kinds of fish, a line that breaks, and ice to chop through",
     "Hunting with wind, scent, blood trails and a dog who can follow them",
     "Snares on hare runs and willow baskets in the creek",
     "Food that browns, burns and smokes in front of you, with fourteen things to cook",
+    "Bird hunting with decoys, frog gigging, 18 wild plants, and snakes and spiders to look out for",
     "Eight needs to look after, from warmth to spirits",
     "Three levels of difficulty, and a free roam with no danger",
     "Up to 4K, with automatic detail",
@@ -8160,12 +8192,22 @@
     [
      "Change tool",
      "LB / RB",
-     "1 to 6, or the wheel"
+     "1 to 0, or the wheel"
     ],
     [
      "Lantern",
      "R3",
      "F"
+    ],
+    [
+     "Torch in hand",
+     "LB / RB",
+     "G"
+    ],
+    [
+     "Building notebook",
+     "In the pack",
+     "N"
     ],
     [
      "Whistle for Tick",
@@ -8203,7 +8245,7 @@
      "Esc"
     ]
    ],
-   "credits": "Produced by Jack Orville Rose Jr. The story, cabin, animals, hands, water, weather, sounds and interface were made for this game. Ground, bark, logs and wool are photographs from Poly Haven and ambientCG (CC0), and some leaves and rocks come from EZ-Tree (MIT). 3D graphics by three.js (MIT). Lettering: Barlow and Kalam (SIL Open Font License).",
+   "credits": "Produced by Jack Orville Rose Jr. The story, cabin, animals, hands, water, weather, sounds and interface were made for this game. Ground, bark, logs and wool are photographs from Poly Haven and ambientCG (CC0), and some leaves and rocks come from EZ-Tree (MIT). Hands and the hill people are shaped from MakeHuman data (CC0). 3D graphics by three.js (MIT). Lettering: Barlow and Kalam (SIL Open Font License).",
    "readme": "First-person wilderness survival in a ten-by-ten cabin with a dog named Tick, through four seasons, up to 4K"
   },
   {
