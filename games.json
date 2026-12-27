@@ -2108,6 +2108,16 @@
       "readme": "Survival and building with beasts who choose to work beside you, on one island with five lands",
       "added": "2026-12-26",
       "size": 5388493
+    },
+    {
+      "id": "endless-quilts",
+      "name": "QUILTS",
+      "title": "Endless Quilts",
+      "kind": "app",
+      "path": "games/endless-quilts/index.html",
+      "readme": "A 3D patchwork quilt simulator: random quilts of 50,000 different swatches sew themselves together and drape as real cloth, in a room of clothes, bedding and a hundred kinds of hand-knitted dolls, in up to 4K",
+      "added": "2026-12-27",
+      "size": 1973192
     }
   ]
 }

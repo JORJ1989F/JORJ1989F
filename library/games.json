@@ -26510,6 +26510,80 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr. Models, textures, music and sound are original and made in code. 3D drawing uses three.js (MIT). Chakra Petch and Exo 2 are under the SIL Open Font License 1.1.",
    "readme": "Survival and building with beasts who choose to work beside you, on one island with five lands"
+  },
+  {
+   "id": "endless-quilts",
+   "title": "Endless Quilts",
+   "path": "../games/endless-quilts/index.html",
+   "tagline": "50,000 swatches, no two alike.",
+   "kind": "app",
+   "action": "Open",
+   "categories": [
+    "Art and animation"
+   ],
+   "tags": [
+    "Creative",
+    "3D"
+   ],
+   "keywords": [
+    "quilt",
+    "patchwork",
+    "fabric",
+    "cloth simulation",
+    "sewing",
+    "knitting",
+    "dolls",
+    "screensaver",
+    "relaxing",
+    "4k"
+   ],
+   "genres": [
+    "Design"
+   ],
+   "version": "1.0",
+   "added": "2026-12-27",
+   "input": [
+    "None needed"
+   ],
+   "cover": "../games/endless-quilts/art/cover.jpg",
+   "spine": {
+    "bg": "#261e3e",
+    "ink": "#fff0cd",
+    "size": 1
+   },
+   "hero": "../games/endless-quilts/art/hero.jpg",
+   "shots": [
+    [
+     "../games/endless-quilts/art/shot1.jpg",
+     "A sunset in patchwork on the washing line"
+    ],
+    [
+     "../games/endless-quilts/art/shot2.jpg",
+     "Hand-knitted dolls on the shelf"
+    ],
+    [
+     "../games/endless-quilts/art/shot3.jpg",
+     "A dress, a skirt and a scarf"
+    ],
+    [
+     "../games/endless-quilts/art/shot4.jpg",
+     "The daybed"
+    ],
+    [
+     "../games/endless-quilts/art/shot5.jpg",
+     "Indigo clamshells"
+    ],
+    [
+     "../games/endless-quilts/art/shot6.jpg",
+     "Twisted squares"
+    ]
+   ],
+   "about": [
+    "Sit back and watch. Thousands of swatches swirl in the air, sew themselves into a quilt, and drop over a bed, a pole or a washing line.",
+    "Every quilt is random: 28 layouts, 510 fabric designs and 10 finishes. Around it are clothes on a rail, a made-up daybed, blankets, and shelves with a hundred kinds of hand-knitted dolls. Double-click for full screen."
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. Every fabric, doll and piece of clothing is drawn by the page's own code.",
+   "readme": "A 3D patchwork quilt simulator: random quilts of 50,000 different swatches sew themselves together and drape as real cloth, in a room of clothes, bedding and a hundred kinds of hand-knitted dolls, in up to 4K"
   }
  ]
 }
