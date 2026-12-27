@@ -36,7 +36,9 @@
   }
   /* ---------- the heavy test: a planted farm in a night storm, played by itself ---------- */
   const STEP = 1 / 60, FAST = window.LAB_FAST || 1, sleep = ms => new Promise(r => setTimeout(r, ms)), W = () => game.world;
-  let home = null, beat = 0, dim = '';
+  let home = null, beat = 0, dim = '', testFarm = null;
+  /* the test farm is never saved, so it cannot take the place of a real one */
+  const keep = game.saveSlotAuto; game.saveSlotAuto = function () { if (testFarm === 'starting' || (testFarm && this.world === testFarm)) return; return keep.call(this); };
   const drive = () => { const w = W(), f = game.fx, K = game.input.keysDown; if (!home || !w || game.sceneName !== 'world') return; const p = w.players[0]; beat++; if (w.ui.stack) w.ui.stack.length = 0; w.frozen = false; w.weather = 'storm'; w.time = 21 * 60; p.energy = p.maxEnergy || 100;
     for (const k of ['KeyW', 'KeyA', 'KeyS', 'KeyD']) K[k] = false; K[['KeyD', 'KeyA', 'KeyA', 'KeyD'][Math.floor(beat / 40) % 4]] = true; K.ShiftLeft = true;
     for (let i = 0; i < 60 && f.count < f.cap - 30; i++) f.spawn({ x: p.x + (Math.random() - .5) * 700, y: p.y + (Math.random() - .5) * 400, vz: 80, g: 120, life: .6 + Math.random(), size: 3, type: ['dot', 'heart', 'star'][beat % 3], col: '#ffd060', map: w.curMap }); };
@@ -55,7 +57,7 @@
     busy = true; lab.querySelectorAll('button').forEach(b => { b.disabled = true; }); $('lab-now').textContent = 'Hands off for about 2 minutes';
     try {
       dim = ''; try { if (!document.fullscreenElement) await Promise.race([document.documentElement.requestFullscreen(), sleep(1500)]); } catch (e) { /* the window it has, then */ }
-      set.mute = true; game.audio.applyVolumes(); say('Starting a farm'); home = null; game.quickStart();
+      set.mute = true; game.audio.applyVolumes(); say('Starting a farm'); home = null; testFarm = 'starting'; game.quickStart(); testFarm = game.world;
       for (let i = 0; i < 300 && !(game.sceneName === 'world' && LoadPage.state === 'idle'); i++) await sleep(400); if (game.sceneName !== 'world') throw new Error('the farm did not open'); await sleep(1200);
       dim = innerWidth + 'x' + innerHeight; const crops = plant(); game.tick = function (dt) { drive(); return tick.call(this, dt); };
       const rec = { when: new Date().toISOString(), gpu: G3.gpu, detail: G3.tier, window: dim, dpr: devicePixelRatio, cores: navigator.hardwareConcurrency || 0, full: !!document.fullscreenElement, crops, live: [], px: [] };
