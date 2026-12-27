@@ -69,7 +69,7 @@ try {
   await PV3D.start(document.getElementById('gl'), (d, n) => { const k = n ? d / Math.max(n, 70) : 0; shown = Math.max(shown, k); page.progress(Math.min(.96, shown)); page.say(lines[Math.min(lines.length - 1, Math.floor(shown * lines.length))]); });
   PV3D.started = true;
 } catch (e) { console.warn('3D is not available here:', e); PV3D && (PV3D.failed = e); page.say('No 3D graphics here, so the original drawings will be used'); await new Promise(r => setTimeout(r, 900)); }
-await add('game.js'); await add('mobile-mode.js');
+await add('game.js'); await add('mobile-mode.js'); if (/[?&]sizetest/.test(location.search)) await add('size-lab.js'); // the screen size test: index.html?sizetest
 </script>
 <script>window.PV3D = null; try { if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol) && !/[?&]debug/.test(location.search)) navigator.serviceWorker.register('sw.js').catch(function () {}); } catch (e) {}</script>
 </body>

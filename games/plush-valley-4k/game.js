@@ -1063,7 +1063,8 @@ const Store = {
   set(k, v) { this.mem[k] = v; try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } },
   del(k) { delete this.mem[k]; try { localStorage.removeItem(k); } catch (e) { /* none */ } }
 };
-const DEFAULT_SETTINGS = { music: 0.6, sfx: 0.8, mute: false, quality: 'auto', lowfx: false, silly: true, colorblind: false, textSize: 1, subtitles: true,
+const SCREENS = [[1, 'full'], [.7071, 'half the pixels'], [.5, 'a quarter']]; // Settings, Screen size
+const DEFAULT_SETTINGS = { screenK: 1, screenFill: false, music: 0.6, sfx: 0.8, mute: false, quality: 'auto', lowfx: false, silly: true, colorblind: false, textSize: 1, subtitles: true,
   rumble: true, haptics: true, touchSize: 1, touchOpacity: 0.75, autoUse: true, tapMove: false, holdToggle: false, keys: null };
 function defaultProfile() {
   return { version: SAVE_VERSION, settings: Object.assign({}, DEFAULT_SETTINGS), stitches: 3, achievements: {}, unlocks: { hats: ['none', 'straw'], dances: ['basic'], skins: ['classic'], colors: {}, chars: [] },
@@ -3893,6 +3894,7 @@ class SettingsScene extends Scene {
   enter(arg) { this.t = 0; this.focus = 0; this.scroll = 0; this.arg = arg || {}; }
   items() { const s = game.settings; const tog = (k, label, inv) => ({ label, right: (inv ? !s[k] : s[k]) ? 'ON' : 'off', fn: () => { s[k] = !s[k]; game.saveProfile(); game.audio.applyVolumes(); } }); const adj = (k, label, step, mn, mx, fmt) => ({ label, right: fmt(s[k]), adj: d => { s[k] = clamp(Math.round((num(s[k]) + d * step) * 100) / 100, mn, mx); game.saveProfile(); game.audio.applyVolumes(); } });
     const out = [adj('music', 'Music volume', 0.1, 0, 1, v => Math.round(v * 100) + '%'), adj('sfx', 'SFX volume', 0.1, 0, 1, v => Math.round(v * 100) + '%'), tog('mute', 'Mute (M)'),
+      { label: 'Screen size  (smaller runs faster)', right: (SCREENS.find(q => q[0] === s.screenK) || [0, Math.round(s.screenK * 100) + '%'])[1], fn: () => { s.screenK = SCREENS[(SCREENS.findIndex(q => q[0] === s.screenK) + 1) % SCREENS.length][0]; game.saveProfile(); game.resize(); } }, { label: 'Around a smaller screen', right: s.screenFill ? 'stretch to fill' : 'black border', fn: () => { s.screenFill = !s.screenFill; game.saveProfile(); game.resize(); } },
       ...(G3 ? [{ label: '3D resolution' + (G3.resSet === 'auto' ? '  (now ' + G3.resNow() + ')' : ''), right: G3.resSet === 'auto' ? 'automatic' : G3.resSet, fn: () => G3.setRes(G3.RES[(G3.RES.indexOf(G3.resSet) + 1) % G3.RES.length]) }, { label: '3D detail  (restarts the game)', right: G3.tier, fn: () => { if (game.world) game.saveSlotAuto(); G3.setTier({ high: 'medium', medium: 'low', low: 'high' }[G3.tier]); location.reload(); } }, { label: 'Camera (B)', right: ['tilted', 'low', 'from above'][G3.saved], fn: () => G3.setView((G3.saved + 1) % 3) }] : []),
       { label: G3 ? 'Interface and particles' : 'Quality', right: s.quality, fn: () => { const q = ['auto', 'high', 'medium', 'low']; s.quality = q[(q.indexOf(s.quality) + 1) % 4]; game.saveProfile(); } }, tog('lowfx', 'Low-FX'), tog('silly', 'Reduce Silliness (less shake/flash/zoom)', true), tog('colorblind', 'Colorblind-safe indicators'),
       adj('textSize', 'Text size', 0.1, 0.8, 1.3, v => Math.round(v * 100) + '%'), tog('subtitles', 'Narrator subtitles'), tog('rumble', 'Controller rumble'), tog('haptics', 'Phone haptics'), adj('touchSize', 'Touch button size', 0.1, 0.7, 1.4, v => Math.round(v * 100) + '%'), adj('touchOpacity', 'Touch button opacity', 0.1, 0.3, 1, v => Math.round(v * 100) + '%'),
@@ -4498,8 +4500,11 @@ class Game {
   }
   resize() {
     const ww = Math.max(1, innerWidth), wh = Math.max(1, innerHeight); const s = Math.min(ww / VIEW_W, wh / VIEW_H); const cw = Math.floor(VIEW_W * s), ch = Math.floor(VIEW_H * s);
-    this.canvas.style.width = cw + 'px'; this.canvas.style.height = ch + 'px'; const dpr = Math.min(2.5, window.devicePixelRatio || 1); this.scale = s * dpr * this.renderScale;
-    this.canvas.width = Math.max(1, Math.floor(VIEW_W * this.scale)); this.canvas.height = Math.max(1, Math.floor(VIEW_H * this.scale)); this.ctx.imageSmoothingEnabled = true; this.ctx.imageSmoothingQuality = 'high'; if (G3) G3.resize(cw, ch);
+    /* Screen size: a smaller picture has fewer pixels to draw. 0.7071 of the width and height is half of them, 0.5 is a quarter. */
+    const phone = window.MobileMode && window.MobileMode.on, k = phone ? 1 : clamp(num(this.settings.screenK) || 1, .3, 1), edge = !this.settings.screenFill, f = edge ? k : 1;
+    document.body.style.background = document.getElementById('wrap').style.background = k < 1 && edge ? '#000' : '';
+    this.canvas.style.width = Math.floor(cw * f) + 'px'; this.canvas.style.height = Math.floor(ch * f) + 'px'; const dpr = Math.min(2.5, window.devicePixelRatio || 1); this.scale = s * dpr * this.renderScale * k;
+    this.canvas.width = Math.max(1, Math.floor(VIEW_W * this.scale)); this.canvas.height = Math.max(1, Math.floor(VIEW_H * this.scale)); this.ctx.imageSmoothingEnabled = true; this.ctx.imageSmoothingQuality = 'high'; if (G3) G3.resize(cw, ch, k, edge ? 1 : 0);
   }
   setScene(name, arg) { const sc = this.scenes[name]; if (!sc) return; if (LP && name === 'boot') return this.transition.waiting ? undefined : this.transition.start('cloth', () => arg && arg.next ? arg.next() : this.setScene('title'), 0, 0, 'pillows'); if (this.scene && this.scene.exit) { try { this.scene.exit(); } catch (e) { console.warn(e); } } this.scene = sc; this.sceneName = name; sc.t = 0; sc.enter(arg); this.input.pointer.tapped = null; }
   touchUIActive() { return !(window.MobileMode && window.MobileMode.on) && this.input.touchMode && (this.sceneName === 'world' && this.world && !this.world.ui.modal || this.sceneName === 'minigame'); }
@@ -5872,7 +5877,7 @@ let CLOTH = null; function cloth3() { if (!CLOTH) { CLOTH = new Image(); CLOTH.s
 if (G3) { cloth3(); drawQuiltBG = function (ctx, t, tint) { const im = cloth3(); ctx.fillStyle = '#272a4c'; ctx.fillRect(0, 0, VIEW_W, VIEW_H); if (im) { const s = Math.max(VIEW_W / im.width, VIEW_H / im.height); ctx.drawImage(im, (VIEW_W - im.width * s) / 2, (VIEW_H - im.height * s) / 2, im.width * s, im.height * s); } if (tint && tint[0]) { ctx.save(); ctx.globalCompositeOperation = 'soft-light'; ctx.globalAlpha = 0.35; ctx.fillStyle = tint[0]; ctx.fillRect(0, 0, VIEW_W, VIEW_H); ctx.restore(); } }; }
 
 /* ---------- boot ---------- */
-const game = new Game();
+const game = new Game(); if (/[?&]sizetest/.test(location.search)) window.PlushGame = game; // for size-lab.js
 const boot = () => { try { game.init(); if (window.PV3D && PV3D.up) PV3D.up(); } catch (e) { showCrash(e && e.stack || e); } };
 if (G3) G3.attach({ T, TILE, ACTOR_SCALE, ITEMS, CROPS, SPECIES, HATS, PLACEABLES, CHAPTERS, game, genFarm, genVillage, genWilds, genCave }).then(boot, e => { console.error(e); showCrash(e && e.stack || e); }); else boot();
 
