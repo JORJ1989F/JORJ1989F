@@ -2118,6 +2118,16 @@
       "readme": "A 3D patchwork quilt simulator: random quilts of 50,000 different swatches sew themselves together and drape as real cloth, in a room of clothes, bedding and a hundred kinds of hand-knitted dolls, in up to 4K",
       "added": "2026-12-27",
       "size": 1973192
+    },
+    {
+      "id": "learn-to-fold",
+      "name": "FOLD",
+      "title": "Learn to Fold",
+      "kind": "app",
+      "path": "games/learn-to-fold/index.html",
+      "readme": "618 paper models and 500 paper airplanes that fold themselves step by step, with lines that show where to fold",
+      "added": "2026-12-28",
+      "size": 20934741
     }
   ]
 }

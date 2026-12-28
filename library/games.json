@@ -26584,6 +26584,83 @@
    ],
    "credits": "Produced by Jack Orville Rose Jr. Every fabric, doll and piece of clothing is drawn by the page's own code.",
    "readme": "A 3D patchwork quilt simulator: random quilts of 50,000 different swatches sew themselves together and drape as real cloth, in a room of clothes, bedding and a hundred kinds of hand-knitted dolls, in up to 4K"
+  },
+  {
+   "id": "learn-to-fold",
+   "title": "Learn to Fold",
+   "path": "../games/learn-to-fold/index.html",
+   "tagline": "Pick a model from the shelf and watch the paper fold itself, step by step.",
+   "kind": "app",
+   "action": "Open",
+   "categories": [
+    "Art and animation",
+    "Learning and reference"
+   ],
+   "tags": [
+    "Creative",
+    "3D",
+    "Lessons"
+   ],
+   "keywords": [
+    "origami",
+    "paper",
+    "folding",
+    "paper airplanes",
+    "crafts",
+    "kids",
+    "step by step",
+    "pop-up cards",
+    "paper toys",
+    "how to fold"
+   ],
+   "genres": [
+    "Paper crafts"
+   ],
+   "version": "1.0",
+   "added": "2026-12-28",
+   "input": [
+    "Mouse",
+    "Keyboard",
+    "Touch"
+   ],
+   "cover": "../games/learn-to-fold/art/cover.jpg",
+   "spine": {
+    "bg": "#a5daee",
+    "ink": "#10254a",
+    "font": "../games/learn-to-fold/fonts/caprasimo-latin-400-normal.woff2"
+   },
+   "hero": "../games/learn-to-fold/art/hero.jpg",
+   "shots": [
+    [
+     "../games/learn-to-fold/art/shot1.jpg",
+     "The shelves"
+    ],
+    [
+     "../games/learn-to-fold/art/shot2.jpg",
+     "A circus tent, halfway done"
+    ],
+    [
+     "../games/learn-to-fold/art/shot3.jpg",
+     "Putting a fire dragon together"
+    ],
+    [
+     "../games/learn-to-fold/art/shot4.jpg",
+     "The finished cat in a box"
+    ]
+   ],
+   "about": [
+    "Every finished model stands on a shelf. Tap one and a sheet of paper on the table folds itself into it, while you fold along with your own paper.",
+    "Dashed lines show where the next fold goes, and earlier creases stay in the paper. Stop after each fold, play it again, slow it down, or turn the paper to look from another side."
+   ],
+   "features": [
+    "618 models, from a simple dog to a circus tent",
+    "500 paper airplanes",
+    "100 folding techniques",
+    "A shelf of fun things for kids",
+    "Every step animated"
+   ],
+   "credits": "Produced by Jack Orville Rose Jr. Lettering under the SIL Open Font License.",
+   "readme": "618 paper models and 500 paper airplanes that fold themselves step by step, with lines that show where to fold"
   }
  ]
 }
